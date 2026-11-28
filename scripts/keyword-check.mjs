@@ -388,7 +388,8 @@ async function checkItem(item, bingKey) {
     candidates: [...collected.values()],
   };
 
-  if (level === "none") {
+  // Cluster items keep their researched keyword (and queue order); only non-cluster items are rewritten.
+  if (level === "none" && !item.cluster) {
     const variant = pickVariant(item, result.candidates);
     if (variant) {
       result.previousKeyword = item.keyword;
@@ -456,7 +457,10 @@ async function main() {
     else if (item.status === "pending") pending.push(item);
     else doneOrOther.push(item);
   }
-  queue.items = [...doneOrOther, ...reorderTodos(rechecked), ...pending];
+  // Cluster todos stay in file order (pillar first); the demand-based reorder applies only to the other todos.
+  const clustered = rechecked.filter((x) => x.cluster);
+  const loose = rechecked.filter((x) => !x.cluster);
+  queue.items = [...doneOrOther, ...clustered, ...reorderTodos(loose), ...pending];
   writeQueue(queue);
 
   console.log("");
@@ -467,7 +471,7 @@ async function main() {
     console.log(`${pad(row.id, 22)} ${pad(row.level, 6)} ${pad(row.bing, 8)} ${pad(row.autocomplete, 5)} ${kw}`);
   }
   console.log("");
-  console.log(`Checked ${report.length} todo keyword(s). Queue updated and reordered by demand.`);
+  console.log(`Checked ${report.length} todo keyword(s). Queue updated (cluster items keep their order; other todos reordered by demand).`);
 }
 
 main().catch((err) => {

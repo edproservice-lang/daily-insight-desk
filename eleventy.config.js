@@ -168,6 +168,13 @@ export default function (eleventyConfig) {
     const other = list.filter((post) => post.data.silo !== silo).sort(byRecent);
     return [...same, ...other].slice(0, 3);
   });
+  // Topic-cluster hub: the cluster pillar first, then the other published articles of the same cluster.
+  eleventyConfig.addFilter("clusterMates", (guides, cluster, currentUrl) => {
+    if (!cluster) return [];
+    const list = (guides || []).filter((post) => post.data.cluster === cluster && post.url !== currentUrl);
+    const rank = (post) => (post.data.clusterRole === "pillar" ? 0 : 1);
+    return list.sort((a, b) => rank(a) - rank(b) || String(a.data.title || "").localeCompare(String(b.data.title || ""))).slice(0, 12);
+  });
   eleventyConfig.addFilter("withAffiliateNote", withAffiliateNote);
   eleventyConfig.addFilter("isoDate", toIsoDate);
   eleventyConfig.addFilter("rfc822Date", toRfc822Date);

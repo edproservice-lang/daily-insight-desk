@@ -12,3 +12,12 @@
 - Opens a PR labeled `autowriter`. **Never auto-merges** — review, edit, merge.
 
 New product: add it to `src/_data/products.js` with João's own affiliate link, a producer image (optional `storyImages: [...]`), and benefits-only `summary` and `points` (no cons or trade-offs; write benefits as what the product is designed to do, not “according to the seller”; that copy appears in the product box), then add or flip its queue item to `todo`.
+
+## Topic clusters (buyer-intent SEO)
+
+Queue items can carry `cluster`, `role` (`pillar` or `support`), `pillar` (id of the pillar item) and `intent` (`best`, `vs`, `worth-it`, `pros-cons`, `overview`, `fit`, `how-to`). Cluster items run in file order (pillar first) and `keyword-check.mjs` never rewrites their keyword or reorders them; other todos run after them.
+
+- The prompt adds the cluster, the intent format, the pillar URL (must be linked once) and the published siblings (link 2-3). The checks fail a draft that skips the pillar link or a sibling link, or that lacks a comparison table on best/vs/worth-it/pros-cons/overview items and on pillars.
+- Drafts open with the answer and a recommendation or verdict in 40-60 words, then a comparison table (no invented specs: only the PRODUCT block facts), "Who it's ideal for" bullets by situation, and affiliate CTAs after the table, in the audience section and in the sales section.
+- Front matter stores `cluster` and `clusterRole`; the article layout renders a "More on this topic" hub (pillar first). New supporting articles also try to get a backlink from the pillar.
+- Each cluster keyword was verified in Google Autocomplete (US) before it was queued. The plan and evidence are in `/workspace/dailyinsightdesk/seo-plan.md` on the box.
