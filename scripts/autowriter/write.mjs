@@ -438,6 +438,14 @@ function autoFix(a, ctx) {
   return a;
 }
 
+// ---------- topic clusters (pillar + supporting articles) ----------
+const CLUSTER_TABLE_INTENTS = new Set(["best", "vs", "pros-cons", "overview", "worth-it"]);
+function clusterMates(item, existing) {
+  if (!item.cluster) return { pillar: null, siblings: [] };
+  const same = existing.filter((g) => g.data.cluster === item.cluster && g.data.permalink !== undefined);
+  return { pillar: same.find((g) => g.data.clusterRole === "pillar") || null, siblings: same.filter((g) => g.data.clusterRole !== "pillar") };
+}
+
 function checkArticle(a, ctx) {
   const errs = [];
   for (const k of ["title", "metaTitle", "description", "dek", "slug", "body", "faq", "story", "sources", "related", "heroQuery", "heroAlt"]) if (!a[k]) errs.push(`missing field ${k}`);
@@ -500,6 +508,14 @@ function checkArticle(a, ctx) {
     if (/^#/.test(line)) errs.push(`internal link inside a heading: ${l.full}`);
     if (/^(click here|here|this|read more|this guide)$/i.test(l.text.trim())) errs.push(`weak anchor text "${l.text}"`);
   }
+  if (ctx.item?.cluster) {
+    const mates = clusterMates(ctx.item, ctx.existing);
+    if (mates.pillar && !targets.includes(mates.pillar.url)) errs.push(`link once, inside a sentence, to the cluster pillar article ${mates.pillar.url} ("${mates.pillar.data.title}")`);
+    if (mates.siblings.length >= 2 && !mates.siblings.some((g) => targets.includes(g.url))) errs.push("link to at least one sibling article from the same topic cluster (see the cluster list)");
+    if (CLUSTER_TABLE_INTENTS.has(ctx.item.intent) || ctx.item.role === "pillar") {
+      if (!/^\|.+\|[ \t]*\n\|[ \t:|-]+\|[ \t]*$/m.test(body)) errs.push("body needs one Markdown comparison table (header row, separator row, 3-5 rows) as specified in the prompt");
+    }
+  }
   const productHref = ctx.product && PRODUCTS[ctx.product] ? PRODUCTS[ctx.product].href : "";
   for (const l of mdLinks(body).filter((x) => /^https?:/i.test(x.href))) {
     let host = ""; try { host = new URL(l.href).hostname.replace(/^www\./, ""); } catch {}
@@ -530,6 +546,30 @@ function checkArticle(a, ctx) {
 }
 
 // ---------- prompt ----------
+const INTENT_FORMAT = {
+  best: "BEST-OF GUIDE: open with the pick for the reader's situation; then the comparison table; then 'what to look for' criteria; then who each option suits.",
+  vs: "HEAD-TO-HEAD: open with a clear verdict by situation (when to choose A, when to choose B); then the comparison table; then 3-4 situations with a pick each.",
+  "worth-it": "BUYING DECISION: open with a yes/no/it-depends verdict and the one condition that decides it; then the comparison table or a short fit checklist; then the cases where it pays off.",
+  "pros-cons": "PROS AND CONS: open with the one-sentence balance; then the comparison table; then the pros and the good-to-know tips in detail.",
+  overview: "PRODUCT OVERVIEW (not a review): describe what it is and what it is designed to do using only the PRODUCT block; never claim testing or ratings; include the comparison table against the usual alternatives.",
+  fit: "FIT GUIDE: open with whether it suits this exact situation and why; then a short table of situations; then how to get the best results there.",
+  "how-to": "HOW-TO: open with the shortest correct answer; then numbered steps; then mistakes to avoid. A small table is optional.",
+};
+function clusterBlock(item, existing) {
+  if (!item.cluster) return "";
+  const { pillar, siblings } = clusterMates(item, existing);
+  const lines = [`TOPIC CLUSTER: "${item.cluster}". This article is the ${item.role === "pillar" ? "PILLAR (the main hub for this topic)" : "supporting article"}. QUERY INTENT: ${item.intent || "informational"}.`];
+  if (INTENT_FORMAT[item.intent]) lines.push(`FORMAT: ${INTENT_FORMAT[item.intent]}`);
+  if (item.role === "pillar") {
+    lines.push("As the pillar, cover the whole topic broadly and link to 3 of the supporting articles below when any exist, then to other relevant existing articles to reach 3-6 links.");
+  } else if (pillar) {
+    lines.push(`PILLAR YOU MUST LINK (once, in a sentence in the first half of the body, descriptive anchor): ${pillar.url} | ${pillar.data.title}`);
+  }
+  if (siblings.length) lines.push(`SIBLING ARTICLES IN THIS CLUSTER (link to ${item.role === "pillar" ? "3" : "2-3"} that are most relevant, inside normal sentences):\n${siblings.map((g) => `- ${g.url} | ${g.data.title}`).join("\n")}`);
+  lines.push("All cluster links count toward the 3-6 internal links limit.");
+  return lines.join("\n");
+}
+
 function buildPrompt(item, existing, feedback) {
   const product = item.product ? PRODUCTS[item.product] : null;
   const list = existing.map((g) => `- ${g.url} | ${g.data.title} | ${g.data.description}`).join("\n");
@@ -558,17 +598,20 @@ ARTICLE TOPIC: ${item.topic}
 TARGET LONG-TAIL SEARCH: "${item.keyword}"
 SILO: ${item.silo}
 TODAY: ${TODAY}
+${clusterBlock(item, existing)}
 ${productBlock}
 
 HARD RULES
-1. Body: 1,300-1,700 words of Markdown. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body.
+1. Body: 1,300-1,700 words of Markdown. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English and, for a best/vs/worth-it question, states the clear recommendation or verdict (the right type of option for the reader's situation, or the featured product when it matches the query) in that same paragraph. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body.
 2. Never claim we tested, tried, used, measured, or reviewed anything. Also never state or imply that we did not test or use a product. Do not write phrases such as "we haven't tested", "we have not used", "we did not use", "not hands-on", "this desk has not tested", or "not a test by Daily Insight Desk." No testimonials, quotes from customers, review counts, star ratings, or invented statistics. No medical or health claims. No prices or specs unless given above. Attribute official publications (.gov, .edu, or a care/manual page) clearly. For the featured product, state the given benefits confidently as what the product is designed to do or does (for example, "RepelNest pouches are a poison-free deterrent you place without bait," not "according to the seller, RepelNest..."). Never write hedging phrases such as "according to the seller," "the manufacturer says," "the brand claims," "per the product page," "per the seller," "per the maker," "the seller says," "the seller presents," or "is marketed as." You may still point readers to the current offer, price, or care instructions on the seller's page.
 2b. PRODUCT SALES SECTION: when a product is provided, the "Where X fits" section (or equivalent) and any paragraph that sells the product must be benefits-only and should persuade the reader to look at the offer. Write those benefits as facts about what the product is designed to do, not as attributed claims. Never mention cons, trade-offs, drawbacks, or what the product cannot do in that section.
 2c. PROS AND AUDIENCE: do not undercut the product in "## Pros and cons" or the audience section either. Lead with strong benefits. Turn any limitations into gentle, constructive "good to know" / "best results when" tips (usage, care, or fit). Frame the audience as "who it's ideal for," not "who should skip it." Stay honest: no false claims, no medical claims, no fake testimonials, and never say or imply that we did not test or use the product.
 3. INTERNAL LINKS: put 3-6 links to DIFFERENT existing articles from the list below INSIDE normal sentences, as Markdown links [descriptive anchor](/path/). Anchors are 2-6 natural words describing the target topic (vary them; never "click here"/"this guide"). Each target at most once. Never inside headings. Only use URLs from this list:
 ${list}
 4. EXTERNAL SOURCES: cite 2-3 real, neutral authority pages (US .gov, .edu extension services, or an official manufacturer care/manual page) that you are confident exist at that exact URL; link each once inside a sentence in the body and list it in "sources". Also add 2 extra backup candidates at the end of "sources" with "inline": false (prefer stable top-level pages like epa.gov, cdc.gov, usda.gov, extension.umn.edu, extension.psu.edu that are certain to exist). Mark the linked ones "inline": true. Never link to stores, Amazon, marketplaces, or blogs/roundups with affiliate links.
-5. FAQ: 4-6 real questions people search, answers 2-4 sentences.
+4b. COMPARISON TABLE (required when FORMAT below says so, welcome elsewhere): right after "The short answer" add ONE Markdown table with a header row, a separator row, and 3-5 data rows, 3-4 columns, for example Option | How it works | Best for | Good to know. Rows are the options or situations the query compares. For the featured product use ONLY facts from the PRODUCT block above. For other options use general, qualitative traits that are common knowledge for that type of product. Never put prices, ratings, dimensions, wattage, BTU, PSI or other numbers in the table unless they appear in the PRODUCT block, never name other brands or products, and never write "tested". Keep cell text short. Do not put links in table cells.
+4c. WHO IT'S FOR AND CALLS TO ACTION: in "## Who it's ideal for" use short bullets by situation ("If you ...: ..."). When a product is provided, put one natural affiliate CTA link in the paragraph right after the table (or the short answer, if there is no table), one in the "Who it's ideal for" section, and one in the benefits-only sales section; each anchor describes the benefit or the next step in 4-8 specific words (for example "see what's included and the current price"), and never "click here" or "buy now".
+5. FAQ: 4-6 real questions people search (phrase them like the People Also Ask box), answers 2-4 sentences, the first sentence answering directly.
 5b. STYLE: US spelling (color, not colour). No brand names except the product above. Do not copy the product facts word for word; paraphrase briefly and let the product box carry the details. Only attribute a claim to a source if that page is specifically about it; otherwise state general advice without attribution. Internal links must read naturally: if a target is only loosely related, write a short bridging sentence that gives the reader a real reason to click.
 6. Web Story: exactly 7 cards. Card 1 is a cover. The last card invites reading the full guide. Card titles 3-7 words, text max 18 words. For each card give a concrete stock-photo search query (2-4 plain words, a real scene, no brand names, no text) and alt text describing that scene. ${product ? 'Set "kind":"product" on exactly one card about the product itself; other cards "kind":"stock".' : 'All cards "kind":"stock".'}
 7. "related": choose the 3 most related existing articles (href from the list) with a one-sentence note on why.
@@ -985,6 +1028,7 @@ function frontMatter(a, item, wc, heroCredit, storyPages) {
     ogImage: `/assets/images/guide-${a.slug}-1600.webp`, ogAlt: a.heroAlt, permalink: `/${item.silo}/${a.slug}/`,
     story: { slug: a.slug, ...(item.product ? { product: item.product } : {}), pages: storyPages },
     related: a.related.slice(0, 3), toc, faq: a.faq.map((f) => ({ q: f.q, a: f.a })),
+    ...(item.cluster ? { cluster: item.cluster, clusterRole: item.role || "support" } : {}),
     autowriter: { provider: a._provider || "gemini", model: a._model, queueId: item.id },
   };
   return yaml.dump(fm, { lineWidth: -1, noRefs: true, quotingType: '"' }).replace(/^(date|updated): ["']?(\d{4}-\d\d-\d\d)["']?$/gm, "$1: $2");
@@ -1061,7 +1105,7 @@ async function draftPassing(item, existing, feedback, provider) {
   log(`drafting with ${provider}`);
   let a = await draft(item, existing, feedback, provider);
   a = autoFix(a, { product: item.product, existing });
-  let errs = checkArticle(a, { product: item.product, existing });
+  let errs = checkArticle(a, { product: item.product, existing, item });
   if (!a.sources.length) a.sources = await rescueSources(a);
   if (!a.sources.length) errs.push("none of your source URLs returned HTTP 200; give real, stable .gov/.edu/manufacturer URLs");
   if (errs.length) {
@@ -1069,7 +1113,7 @@ async function draftPassing(item, existing, feedback, provider) {
     try {
       a = await repairDraft(a, errs, item, existing, provider);
       a = autoFix(a, { product: item.product, existing });
-      errs = checkArticle(a, { product: item.product, existing });
+      errs = checkArticle(a, { product: item.product, existing, item });
       if (!a.sources.length) a.sources = await rescueSources(a);
       if (!a.sources.length) errs.push("no verified sources");
     } catch (e) {
@@ -1080,7 +1124,7 @@ async function draftPassing(item, existing, feedback, provider) {
     log(`repair still has issues (${provider}): ${errs.join(" | ")}; doing a full redraft`);
     a = await draft(item, existing, errs, provider);
     a = autoFix(a, { product: item.product, existing });
-    errs = checkArticle(a, { product: item.product, existing });
+    errs = checkArticle(a, { product: item.product, existing, item });
     if (!a.sources.length) a.sources = await rescueSources(a);
     if (!a.sources.length) errs.push("no verified sources");
     if (errs.length) throw new Error(`draft 2 still fails (${provider}): ${errs.join(" | ")}`);
@@ -1269,16 +1313,18 @@ async function writeArticle(item, existing) {
 }
 
 // ---------- backlinks from older articles ----------
-async function addBacklinks(newUrl, a, existing) {
+async function addBacklinks(newUrl, a, existing, item = {}) {
   const cands = [];
-  for (const g of existing) {
+  const hubUrl = item.cluster && item.role !== "pillar" ? clusterMates(item, existing).pillar?.url : null;
+  const ordered = hubUrl ? [...existing.filter((g) => g.url === hubUrl), ...existing.filter((g) => g.url !== hubUrl)] : existing;
+  for (const g of ordered) {
     if (g.raw.includes(`](${newUrl})`)) continue;
     const paras = g.body.split("\n").map((t, i) => ({ i, t })).filter((p) => p.t.length > 120 && !/^(#|-|\*|\{%|\||>|\d+\.|<)/.test(p.t) && (p.t.match(/\]\(/g) || []).length < 2);
     for (const p of paras.slice(0, 8)) cands.push({ file: g.file.slice(ROOT.length + 1), line: p.i, text: p.t });
   }
   if (!cands.length) return [];
   const prompt = `A new article was published: "${a.title}" at ${newUrl}. Summary: ${a.description}
-From the paragraphs below (from OTHER articles on the same site), pick up to 3 where a reader would genuinely benefit from a link to the new article. For each, return an EXACT phrase copied character-for-character from that paragraph (2-7 words, not already inside [...](...), not a heading) that naturally describes the new article's topic. At most one per file. If nothing fits naturally, return fewer or none. Do not rewrite anything.
+From the paragraphs below (from OTHER articles on the same site), pick up to 3 where a reader would genuinely benefit from a link to the new article.${hubUrl ? ` Strongly prefer a paragraph from the cluster pillar (${hubUrl}); include it if any paragraph there fits.` : ""} For each, return an EXACT phrase copied character-for-character from that paragraph (2-7 words, not already inside [...](...), not a heading) that naturally describes the new article's topic. At most one per file. If nothing fits naturally, return fewer or none. Do not rewrite anything.
 Return JSON: {"links":[{"file":"","line":0,"phrase":""}]}
 PARAGRAPHS:
 ${cands.map((c) => JSON.stringify(c)).join("\n")}`;
@@ -1378,7 +1424,7 @@ for (const item of queue.items) {
       const existing = guides();
       if (attemptNote) item._buildError = attemptNote;
       const r = await writeArticle(item, existing);
-      const backs = await addBacklinks(r.url, r.a, existing);
+      const backs = await addBacklinks(r.url, r.a, existing, item);
       removeSoon(item.topic);
       const err = build();
       if (err) throw Object.assign(new Error("build failed"), { buildLog: err });
