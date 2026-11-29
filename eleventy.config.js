@@ -105,7 +105,8 @@ export default function (eleventyConfig) {
   });
   markdown.use(markdownItAnchor, {
     slugify,
-    level: 2,
+    // H3s also get ids so in-article jumps to subsections do not fail the site check.
+    level: [2, 3],
     permalink: false,
   });
 
