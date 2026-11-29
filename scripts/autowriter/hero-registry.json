@@ -234,6 +234,15 @@
       "sourceUrl": "https://pixabay.com/photos/glass-bottle-oil-wellness-flowers-4108085/",
       "sourceId": "4108085",
       "role": "hero"
+    },
+    {
+      "slug": "mouse-repellent-pouches-for-rv",
+      "file": "src/assets/images/guide-mouse-repellent-pouches-for-rv-1600.webp",
+      "sha256": "7ea0f46402f357411ff4e588989deabb40100691bfebdddfc1aada59fabd0275",
+      "dhash": "c664e2c6c6b0371e",
+      "sourceUrl": "https://pixabay.com/photos/vehicle-travel-outdoors-3307908/",
+      "sourceId": "3307908",
+      "role": "hero"
     }
   ]
 }
