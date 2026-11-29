@@ -68,6 +68,12 @@ jobs:
           BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
         run: node scripts/keyword-check.mjs
 
+      - name: Refill product coverage
+        run: node scripts/autowriter/refill-queue.mjs
+
+      - name: Check product article coverage
+        run: node scripts/autowriter/coverage-check.mjs
+
       - name: Write articles
         id: write
         env:

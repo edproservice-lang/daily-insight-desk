@@ -1,0 +1,194 @@
+{
+  "warmmio": {
+    "silo": "outdoor",
+    "cluster": "portable-plug-heaters",
+    "pillar": "heater-best-plug-in",
+    "stems": [
+      "outlet space heater",
+      "space heater with timer and remote",
+      "portable heater with adjustable thermostat",
+      "best small portable heater",
+      "is a small ceramic heater enough for a bedroom"
+    ]
+  },
+  "heatoor": {
+    "silo": "outdoor",
+    "cluster": "wall-mounted-heaters",
+    "pillar": "wall-heater-best",
+    "stems": [
+      "best portable wall heater",
+      "plug in wall heater no wiring",
+      "wall heater with remote and timer",
+      "heater and fan combo for bedroom"
+    ]
+  },
+  "drydon": {
+    "silo": "outdoor",
+    "cluster": "mini-dehumidifiers",
+    "pillar": "dehumidifier-best-mini",
+    "stems": [
+      "dehumidifier with auto shut off",
+      "best dehumidifier for rv",
+      "quiet mini dehumidifier",
+      "dehumidifier for walk in closet",
+      "thermoelectric dehumidifier for bathroom"
+    ]
+  },
+  "seesprox": {
+    "silo": "outdoor",
+    "cluster": "mini-leaf-blowers",
+    "pillar": "blower-best-mini",
+    "stems": [
+      "best handheld cordless blower",
+      "best compact cordless leaf blower",
+      "battery leaf blower for driveway",
+      "cordless blower for garage dust"
+    ]
+  },
+  "fountail": {
+    "silo": "cleaning",
+    "cluster": "pet-fountains",
+    "pillar": "fountain-best-stainless",
+    "stems": [
+      "cordless pet water fountain",
+      "battery powered pet fountain",
+      "best cat fountain for picky drinkers",
+      "pet fountain with rechargeable battery"
+    ]
+  },
+  "jetstrike": {
+    "silo": "outdoor",
+    "cluster": "hose-wands",
+    "pillar": "wand-best-high-pressure",
+    "stems": [
+      "best hose spray wand",
+      "jet wand for garden hose",
+      "metal hose nozzle with trigger",
+      "hose attachment for cleaning driveway"
+    ]
+  },
+  "blizzair": {
+    "silo": "outdoor",
+    "cluster": "portable-wall-ac",
+    "pillar": "wall-ac-best-no-install",
+    "stems": [
+      "portable wall air conditioner no install",
+      "do portable wall air conditioners work",
+      "portable air conditioner for apartment no window",
+      "room air conditioner no installation"
+    ]
+  },
+  "jetterix": {
+    "silo": "outdoor",
+    "cluster": "hose-rinsing",
+    "stems": [
+      "best garden hose nozzle for low water pressure",
+      "how to wash a car with a garden hose",
+      "garden hose nozzle for vinyl siding"
+    ]
+  },
+  "katori": {
+    "silo": "kitchen",
+    "cluster": "cutting-boards",
+    "stems": [
+      "best titanium cutting board",
+      "how to stop a cutting board from slipping",
+      "cutting board that is easy to clean"
+    ]
+  },
+  "katusharp": {
+    "silo": "kitchen",
+    "cluster": "rolling-sharpeners",
+    "stems": [
+      "rolling knife sharpener vs electric",
+      "how often to use a rolling knife sharpener"
+    ]
+  },
+  "cloedar": {
+    "silo": "kitchen",
+    "cluster": "rolling-sharpeners",
+    "stems": [
+      "best rolling knife sharpener for home cooks"
+    ]
+  },
+  "rowelle": {
+    "silo": "cleaning",
+    "cluster": "garment-steamer",
+    "stems": [
+      "best handheld steamer for travel",
+      "can you steam curtains with a handheld steamer"
+    ]
+  },
+  "windobotz": {
+    "silo": "cleaning",
+    "cluster": "window-cleaning-robots",
+    "stems": [
+      "window cleaning robot for outside windows",
+      "how to get streak free windows"
+    ]
+  },
+  "aircooler": {
+    "silo": "outdoor",
+    "cluster": "cooling-without-ac",
+    "stems": [
+      "how to cool a room without ac",
+      "portable evaporative cooler for garage"
+    ]
+  },
+  "nuroclean": {
+    "silo": "cleaning",
+    "cluster": "cleaning-tablets",
+    "stems": [
+      "are cleaning tablets better than spray bottles",
+      "how to make a reusable all purpose cleaner"
+    ]
+  },
+  "repelnest": {
+    "silo": "outdoor",
+    "cluster": "mouse-repellent-pouches",
+    "stems": [
+      "mouse repellent pouches for attic",
+      "do peppermint mouse pouches work in a shed"
+    ]
+  },
+  "ionclear": {
+    "silo": "cleaning",
+    "cluster": "salt-water-spray",
+    "stems": [
+      "is electrolyzed water safe on granite",
+      "hypochlorous acid spray for kitchen counters"
+    ]
+  },
+  "fuugu": {
+    "silo": "cleaning",
+    "cluster": "foaming-toilet-cleaner",
+    "stems": [
+      "best foaming toilet bowl cleaner",
+      "how to remove hard water rings from a toilet"
+    ]
+  },
+  "matsato": {
+    "silo": "kitchen",
+    "cluster": "chef-knives",
+    "stems": [
+      "santoku knife vs chef knife for home cooks",
+      "best santoku knife for beginners"
+    ]
+  },
+  "lidvio": {
+    "silo": "cleaning",
+    "cluster": "toilet-uv-light",
+    "stems": [
+      "are uv toilet lights worth it",
+      "uv light under toilet seat safety"
+    ]
+  },
+  "pestpulse": {
+    "silo": "outdoor",
+    "cluster": "plug-in-pest-repellent",
+    "stems": [
+      "do ultrasonic pest repellers work for mice",
+      "best plug in pest repellent for apartments"
+    ]
+  }
+}

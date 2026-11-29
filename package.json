@@ -5,7 +5,9 @@
   "type": "module",
   "description": "Daily Insight Desk — a static home and garden guide for dailyinsightdesk.com",
   "scripts": {
-    "build": "eleventy && node scripts/check-site.js",
+    "build": "eleventy && node scripts/check-site.js && node scripts/autowriter/coverage-check.mjs",
+    "coverage-check": "node scripts/autowriter/coverage-check.mjs",
+    "refill-queue": "node scripts/autowriter/refill-queue.mjs",
     "dev": "eleventy --serve --port 8080"
   },
   "dependencies": {
