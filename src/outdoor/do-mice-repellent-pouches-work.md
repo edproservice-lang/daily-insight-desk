@@ -125,7 +125,7 @@ autowriter:
 
 ## The short answer
 
-Yes, mice repellent pouches work well in enclosed spaces like garages, attics, and storage sheds when paired with good sanitation. For property owners seeking a clean, poison-free deterrent that requires no messy cleanup or snap trap resets, scented repellent pouches offer a reliable, hassle-free layer of protection.
+Yes, mice repellent pouches work well in enclosed spaces like garages, attics, and storage sheds when paired with good sanitation. For property owners seeking a clean, poison-free deterrent that requires no messy cleanup or snap trap resets, [scented repellent pouches](/outdoor/best-mouse-repellent-pouches/) offer a reliable, hassle-free layer of protection.
 
 | Option | How it works | Best for | Good to know |
 | --- | --- | --- | --- |

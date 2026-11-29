@@ -225,6 +225,15 @@
       "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
       "sourceId": "2568755",
       "role": "hero"
+    },
+    {
+      "slug": "best-mouse-repellent-pouches",
+      "file": "src/assets/images/guide-best-mouse-repellent-pouches-1600.webp",
+      "sha256": "08b782ac2ce6414f54893f3aa457f48f37e60816d9c40be2ea2fac9c1da6aac2",
+      "dhash": "96f74d1db49d9c4e",
+      "sourceUrl": "https://pixabay.com/photos/glass-bottle-oil-wellness-flowers-4108085/",
+      "sourceId": "4108085",
+      "role": "hero"
     }
   ]
 }
