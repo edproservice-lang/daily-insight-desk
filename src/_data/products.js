@@ -239,6 +239,142 @@ const products = {
     height: 800,
     caption: "Seller photo. Package details can change.",
   },
+
+  seesprox: {
+    name: "SEES ProX leaf blower",
+    summary:
+      "A cordless portable mini leaf blower for snow, leaves, dust, and grass clippings. It uses a brushless motor and a rechargeable battery, with a listed max air speed of 160 mph.",
+    points: [
+      "It is a compact cordless unit (10.83 in high, 4.72 in long, 1.97 in wide) that weighs 4.41 lb, so you can carry it around the yard without a cord.",
+      "A brushless motor is listed with a max air speed of 160 mph, for clearing leaves, dust, grass clippings, and light snow.",
+      "The box lists the blower, a charging cable, and a rechargeable battery. A 30-day money-back guarantee is stated on the offer. See the current offer and package details on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/9SQWKW9/",
+    cta: "See the current SEES ProX offer",
+    image: "/assets/images/products/seesprox.webp",
+    alt: "Seller photo of a lime-green SEES ProX cordless leaf blower with its rechargeable battery, charger, and a carrying case",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Package details can change.",
+  },
+  blizzair: {
+    name: "BlizzAir portable air conditioner",
+    summary:
+      "A portable plug-and-play wall unit designed to cool (and also heat) a room without a window kit, drilling, or a professional installer. It uses FrostCore™ heat-exchange and dual cooling coils, with six modes: Cool, Heat, Eco, Timer, Fan, and Swing.",
+    points: [
+      "It is designed as a plug-and-play unit: no window kit, drilling, or installer is required. A remote and a touchscreen are included.",
+      "Six modes are listed: Cool, Heat, Eco, Timer, Fan, and Swing. The seller states it is designed for rooms up to 550 sq ft. Humidity sensors are described as pulling moisture while it cools.",
+      "Overnight safety features listed on the offer include overheat, overload, and short-circuit protection, plus a Sleep mode. A 30-day money-back guarantee is stated. See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.pixlbonk.com/J2D6CNH/9K6FF9D/",
+    cta: "See the current BlizzAir offer",
+    image: "/assets/images/products/blizzair.webp",
+    alt: "Seller photo of a white wall-mounted BlizzAir unit with a front vent and a right-hand control panel",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Appearance and included items can vary.",
+  },
+  drydon: {
+    name: "Drydon mini dehumidifier",
+    summary:
+      "A compact thermoelectric (Peltier) dehumidifier with no compressor. It has a 1,000 ml tank, uses 22.5 W, and is listed as extracting up to 350 ml (12 oz) per day at 86°F and 80% relative humidity, at 36 dB.",
+    points: [
+      "It is designed for small spaces such as a bathroom, bedroom, closet, kitchen, small basement, or a caravan or RV. One-button operation, with auto shut-off when the tank is full.",
+      "Listed specs: 22.5 W, a DC 9V 2.5A adaptor, 145 × 217 mm (5.7 × 8.54 in), 1,200 g (2.65 lb), 36 dB, and an operating range of 59–104°F and above 45% relative humidity.",
+      "The box lists the unit, a removable tank, and a power cord. A 30-day money-back guarantee is stated on the offer. See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/9P9NQCR/",
+    cta: "See the current Drydon offer",
+    image: "/assets/images/products/drydon.webp",
+    alt: "Seller photo of a white Drydon mini dehumidifier beside its retail box",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Package details can change.",
+  },
+  ultraair: {
+    name: "Ultra Air Cooler",
+    summary:
+      "A portable cooling offer listed by the affiliate network. The official landing page did not load — the tracking link returned an empty response — so product facts and a seller photo could not be verified.",
+    points: [
+      "This listing is held until the offer landing page can be read and a seller photo can be added.",
+      "No specifications are listed here because they could not be verified from the seller’s page.",
+      "See the current offer page if it is available; details may change.",
+    ],
+    href: "https://www.treejammer.com/J2D6CNH/9PQ6P18/",
+    cta: "See the current Ultra Air Cooler offer",
+    caption: "No seller photo yet. The official landing page could not be read.",
+    coverageHold: true,
+    coverageHoldReason:
+      "Official landing did not load (the tracking link redirected to an empty HTTP 204 response; a guessed domain was for sale). Facts and a seller photo could not be verified. The buyer-intent cluster is held until the page can be read.",
+  },
+  jetstrike: {
+    name: "JetStrike water hose wand",
+    summary:
+      "A high-pressure hose wand with a 0.12 in brass tip and a 17.09 in metal wand. It uses a squeeze trigger and needs no electricity, gas, or chemicals.",
+    points: [
+      "It is designed for outdoor rinsing on driveways, patios, decks, fences, siding, cars, and furniture, using your existing hose.",
+      "Listed specs: brass tip 0.12 in, metal wand 17.09 in, and a weight of 0.77 lb / 12.3 oz (350 g). The package size is listed as 17.3 × 2.4 × 1.6 in.",
+      "The offer lists a high-pressure wand, a brass inlet coupling, and a detachable quick-connect hose adapter in the box. A 30-day money-back guarantee is stated. See the current offer and fit details on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/9HSXKF1/",
+    cta: "See the current JetStrike offer",
+    image: "/assets/images/products/jetstrike.webp",
+    alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Package details can change.",
+  },
+  warmmio: {
+    name: "Warmmio portable heater",
+    summary:
+      "A compact plug-and-play ceramic portable heater with an adjustable thermostat, a remote, a touch screen, and a timer. The seller states it is designed to heat rooms up to 12 square meters.",
+    points: [
+      "Ceramic heating plates warm the room. You plug it in — no installation. A remote, a touch screen, and a timer are included, with an adjustable thermostat.",
+      "Safety features listed on the offer include overheating protection, automatic shut-off, and a built-in kill switch. The main frame is described as cool to the touch, with warm grates.",
+      "A 30-day money-back guarantee is stated on the offer. See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.pixlbonk.com/J2D6CNH/B5471J9/",
+    cta: "See the current Warmmio offer",
+    image: "/assets/images/products/warmmio.webp",
+    alt: "Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Appearance and included items can vary.",
+  },
+  fountail: {
+    name: "FounTail pet fountain",
+    summary:
+      "A wireless rechargeable pet fountain in 304 food-grade stainless steel, BPA-free, with a 4 L (135 oz) bowl, triple-layer filtration, and three flow modes.",
+    points: [
+      "It is cordless and rechargeable. The seller states it can run up to 30 days per charge. Operation is listed as under 25 dB, with a water-level indicator and three flow modes.",
+      "The bowl is 304 food-grade stainless steel and BPA-free. Triple-layer filtration (carbon plus sediment/mechanical) is listed, with a filter life of about two weeks. The unit is described as tool-free and dishwasher safe. Dimensions are listed as 4 L — 9.25 × 4 in.",
+      "A 30-day money-back guarantee is stated on the offer. See the current offer, filter replacements, and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/9GMLCQF/",
+    cta: "See the current FounTail offer",
+    image: "/assets/images/products/fountail.webp",
+    alt: "Seller photo of a stainless-steel FounTail pet fountain with a small dog drinking from the bowl",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Appearance and included items can vary.",
+  },
+  heatoor: {
+    name: "Heatoor portable heater",
+    summary:
+      "A PTC ceramic plug-in wall heater with 360° heat circulation, a remote, a touchscreen, and a timer. The seller states it is designed for rooms up to 50 m² (538 sq ft), depending on insulation. It also has a cooling fan mode for warmer months.",
+    points: [
+      "It is a no-tools, no-vents, no-wiring install: you plug it in and, if you want, use the included wall-mount kit.",
+      "PTC ceramic heating with 360° circulation, a remote, a touchscreen, a timer, auto shut-off, and overheat protection. The outer casing is described as cool to the touch. A cooling fan mode is listed for warmer months.",
+      "The box lists the main unit, a remote, a wall-mount kit, and a user guide. A 30-day money-back guarantee and a 1-year limited warranty are stated on the offer. See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.clickomundo.com/J2D6CNH/B8J1ZB6/",
+    cta: "See the current Heatoor offer",
+    image: "/assets/images/products/heatoor.webp",
+    alt: "Seller photo of a white wall-mounted Heatoor heater with a front vent and a right-hand control panel",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Package details can change.",
+  },
 };
 
 export default products;

@@ -35,7 +35,7 @@ function affiliateImageLink(product, imgHtml) {
   return `<a class="product-photo-link affiliate-link" data-product="${esc(product.name)}" href="${esc(product.href)}" rel="sponsored nofollow noopener" target="_blank">${imgHtml}</a>`;
 }
 
-const productByImage = new Map(Object.values(products).map((product) => [product.image, product]));
+const productByImage = new Map(Object.values(products).filter((product) => product.image).map((product) => [product.image, product]));
 
 function toIsoDate(value) {
   if (!value) return "";
@@ -61,7 +61,7 @@ function assetPath(urlPath) {
 
 const AFFILIATE_NOTE_TEXT = "We may earn a commission if you buy through our links, at no extra cost to you.";
 const AFFILIATE_NOTE_HTML = `<p class="affiliate-note">${AFFILIATE_NOTE_TEXT}</p>\n`;
-const AFFILIATE_LINK_RE = /<a\b[^>]*?(?:class="[^"]*\baffiliate-link\b[^"]*"|href="https?:\/\/(?:www\.)?(?:clickrtrckr|clickomundo|treejammer|tricklyn|flatmountains)\.com[^"]*")[^>]*>/i;
+const AFFILIATE_LINK_RE = /<a\b[^>]*?(?:class="[^"]*\baffiliate-link\b[^"]*"|href="https?:\/\/(?:www\.)?(?:clickrtrckr|clickomundo|treejammer|tricklyn|flatmountains|pixlbonk)\.com[^"]*")[^>]*>/i;
 
 function findAffiliateNoteInsertionPoint(before) {
   const blocks = [
@@ -122,7 +122,7 @@ export default function (eleventyConfig) {
       } catch {
         host = "";
       }
-      const ownTracking = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com", "flatmountains.com"].includes(host);
+      const ownTracking = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com", "flatmountains.com", "pixlbonk.com"].includes(host);
       const ownSite = host === "dailyinsightdesk.com";
       const authority = host.endsWith(".gov") || host.endsWith(".edu") || host.endsWith(".gov.uk") || host.endsWith(".ac.uk");
       token.attrSet("target", "_blank");
@@ -218,17 +218,22 @@ export default function (eleventyConfig) {
     const points = product.points
       .map((point) => `<li>${esc(point)}</li>`)
       .join("");
-    const photo = `<img class="product-photo" src="${esc(product.image)}" width="${product.width}" height="${product.height}" alt="${esc(productAlt(product))}" loading="lazy" decoding="async">`;
+    let media = "";
+    if (product.image) {
+      const photo = `<img class="product-photo" src="${esc(product.image)}" width="${product.width}" height="${product.height}" alt="${esc(productAlt(product))}" loading="lazy" decoding="async">`;
+      media = affiliateImageLink(product, photo);
+    }
+    const caption = product.caption ? `<p class="product-caption">${esc(product.caption)}</p>` : "";
     return `<aside class="product" aria-label="${esc(product.name)} offer">
       <p class="product-kicker">Seller offer · Affiliate link</p>
       <div class="product-layout">
-        ${affiliateImageLink(product, photo)}
+        ${media}
         <div>
           <h3>${esc(product.name)}</h3>
           <p>${esc(product.summary)}</p>
           <ul>${points}</ul>
           <a class="btn affiliate-link" data-product="${esc(product.name)}" href="${esc(product.href)}" rel="sponsored nofollow noopener" target="_blank">${esc(product.cta)}</a>
-          <p class="product-caption">${esc(product.caption)}</p>
+          ${caption}
         </div>
       </div>
     </aside>`;

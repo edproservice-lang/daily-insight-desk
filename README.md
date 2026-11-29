@@ -8,7 +8,7 @@ npm run build
 npm run dev
 ```
 
-`npm run build` writes `_site/` and checks that internal links, canonical URLs, the sitemap, `robots.txt`, and the RSS feed at `/feed.xml` resolve. `/feed`, `/feed/`, and `/rss.xml` redirect to that feed. It also validates every AMP Web Story. Guides live in `src/cleaning/` and `src/kitchen/`. Shelf copy and upcoming titles live in `src/_data/silos.js`. Affiliate URLs live in `src/_data/products.js` and should stay exactly as they are.
+`npm run build` writes `_site/`, checks that internal links, canonical URLs, the sitemap, `robots.txt`, and the RSS feed at `/feed.xml` resolve, and runs `scripts/autowriter/coverage-check.mjs` so every catalog product still has published articles or queued todos (products on `coverageHold` warn instead of failing). `/feed`, `/feed/`, and `/rss.xml` redirect to that feed. It also validates every AMP Web Story. Guides live in `src/cleaning/` and `src/kitchen/`. Shelf copy and upcoming titles live in `src/_data/silos.js`. Affiliate URLs live in `src/_data/products.js` and should stay exactly as they are. Every product in that catalog must keep a pipeline of articles — see `scripts/autowriter/COVERAGE.md`.
 
 The `{% product "id" %}` shortcode renders the offer box. Its photo is a link to that product’s affiliate URL, with `rel="sponsored nofollow noopener"` and `target="_blank"`, the same as the button. A markdown image whose address is a product photo in that file is linked the same way. The alt text is the product name plus the photo description. Hero images, story posters, and other photos are not linked.
 
