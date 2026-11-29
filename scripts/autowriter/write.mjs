@@ -48,6 +48,26 @@ const T0 = Date.now();
 const log = (...a) => console.log(`[autowriter +${Math.round((Date.now() - T0) / 1000)}s]`, ...a);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const sh = (cmd) => execSync(cmd, { cwd: ROOT, stdio: "pipe", encoding: "utf8", maxBuffer: 64 << 20 });
+// Leave headroom under the 60-minute GitHub Actions job limit. One topic also
+// has a cap so a retry loop cannot burn the whole run.
+const JOB_LIMIT_MS = Math.max(10 * 60_000, Number(process.env.AUTOWRITER_JOB_MS || 50 * 60_000) || 50 * 60_000);
+const ARTICLE_LIMIT_MS = Math.max(3 * 60_000, Number(process.env.AUTOWRITER_ARTICLE_MS || 16 * 60_000) || 16 * 60_000);
+const GEMINI_CURL_MAX_SEC = Math.max(60, Number(process.env.GEMINI_CURL_TIMEOUT || 600) || 600);
+let articleDeadline = 0;
+function remainingMs() {
+  const caps = [JOB_LIMIT_MS - (Date.now() - T0)];
+  if (articleDeadline) caps.push(articleDeadline - Date.now());
+  return Math.min(...caps);
+}
+function budgetMessage() {
+  if (articleDeadline && Date.now() >= articleDeadline) return "article time budget exceeded";
+  if (Date.now() - T0 >= JOB_LIMIT_MS) return "job time budget exceeded";
+  return "";
+}
+function assertBudget(where) {
+  const msg = budgetMessage();
+  if (msg) throw Object.assign(new Error(`${where}: ${msg}`), { budget: true });
+}
 
 function slugify(value) {
   return String(value).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
@@ -82,7 +102,7 @@ let groqLastAt = 0;
 let groqRateWaitMs = 0;
 async function groqCooldown() {
   if (!groqLastTokens || !groqLastAt) return;
-  const minInterval = Math.ceil((groqLastTokens / GROQ_TPM) * 60_000) + 1500;
+  const minInterval = Math.ceil((groqLastTokens / GROQ_TPM) * 60_000) + 8000;
   const wait = minInterval - (Date.now() - groqLastAt);
   if (wait > 500) {
     log(`groq cooldown ${Math.round(wait / 1000)}s to stay under ${GROQ_TPM} TPM (last call ~${groqLastTokens} tokens)`);
@@ -122,13 +142,20 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
   try {
     for (const model of models) {
       for (let attempt = 0; attempt < 2; attempt++) {
+        assertBudget(`gemini ${model}`);
+        const timeoutSec = Math.max(20, Math.min(GEMINI_CURL_MAX_SEC, Math.floor(remainingMs() / 1000) - 20));
+        if (timeoutSec < 45) throw Object.assign(new Error(`gemini ${model}: not enough time left for a call`), { budget: true });
         let raw = "", code = 0;
         try {
-          raw = execFileSync("curl", ["-sS", "-m", "600", "-H", `@${hdr}`, "--data-binary", `@${req}`, "-w", "\n%{http_code}",
+          raw = execFileSync("curl", ["-sS", "-m", String(timeoutSec), "-H", `@${hdr}`, "--data-binary", `@${req}`, "-w", "\n%{http_code}",
             `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`], { encoding: "utf8", maxBuffer: 64 << 20 });
           const cut = raw.lastIndexOf("\n");
           code = Number(raw.slice(cut + 1)); raw = raw.slice(0, cut);
-        } catch (e) { lastErr = `${model} curl failed (${String(e.message).split("\n")[0].slice(0, 120)})`; log(lastErr); continue; }
+        } catch (e) {
+          lastErr = `${model} curl failed (${String(e.message).split("\n")[0].slice(0, 120)})`;
+          log(lastErr);
+          break; // a hang or timeout on this model; try the next one
+        }
         let data = {};
         try { data = JSON.parse(raw); } catch {}
         if (code !== 200) {
@@ -143,12 +170,12 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
           if ([400, 403, 404].includes(code)) break;
           if (code === 503 || code === 429 || code === 500) {
             OVERLOAD_HITS++;
-            if (OVERLOAD_HITS >= 4) {
+            if (OVERLOAD_HITS >= 2) {
               GEMINI_DEAD = lastErr;
               throw Object.assign(new Error("Gemini overloaded or rate-limited repeatedly, giving up: " + lastErr), { fatal: !canUseGroq() });
             }
-            if (attempt === 0) { await sleep(10000 * OVERLOAD_HITS); continue; }
-            break; // try the next model
+            await sleep(Math.min(15_000, 8_000 * OVERLOAD_HITS));
+            break; // try the next model; same-model retries after 503 have hung for 10 minutes
           }
           await sleep(5000);
           continue;
@@ -206,7 +233,9 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
       }
       for (let attempt = 0; attempt < 3; attempt++) {
         if (GROQ_DEAD) throw killGroq(GROQ_DEAD);
+        assertBudget(`groq ${model}`);
         await groqCooldown();
+        if (budgetMessage()) throw Object.assign(new Error(`groq ${model}: ${budgetMessage()}`), { budget: true });
         if (useJsonFormat) payload.response_format = { type: "json_object" };
         else delete payload.response_format;
         writeFileSync(req, JSON.stringify(payload));
@@ -235,6 +264,20 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
           if (code === 429 && /tokens per day|\bTPD\b|requests per day|\bRPD\b/i.test(`${errMsg} ${raw}`)) {
             log(`${model} daily quota exhausted; skipping to the next Groq model`);
             break;
+          }
+          // 413 on Groq's free tier is often a TPM (tokens-per-minute) refusal, not a context overflow.
+          if (code === 413 && /tokens per minute|\bTPM\b|rate_limit/i.test(`${errMsg} ${raw}`)) {
+            groqLastTokens = Math.max(groqLastTokens, GROQ_TPM);
+            groqLastAt = Date.now() - 1000;
+            GROQ_OVERLOAD_HITS++;
+            const wait = Math.max(groqRetryMs(headerText, errMsg, attempt), 65_000);
+            groqRateWaitMs += wait;
+            if (GROQ_OVERLOAD_HITS >= 4 || groqRateWaitMs >= GROQ_RATE_BUDGET_MS) {
+              throw killGroq(`${lastErr} (rate-limit budget exhausted)`);
+            }
+            log(`waiting ${Math.round(wait / 1000)}s after Groq TPM 413 (budget ${Math.round(groqRateWaitMs / 1000)}s/${Math.round(GROQ_RATE_BUDGET_MS / 1000)}s)`);
+            await sleep(wait);
+            continue;
           }
           if (code === 503 || code === 429 || code === 500) {
             GROQ_OVERLOAD_HITS++;
@@ -411,6 +454,15 @@ function autoFix(a, ctx) {
     if (!known.has(target) || seen.has(target) || internalCount >= 6) return t;
     seen.add(target); internalCount++;
     return m;
+  });
+  // drop in-page jumps to headings that will not exist (H2/H3 plus layout ids)
+  const headingIds = new Set(["sources", "faq-title", "faq", "main", "cluster-title", "related-title", "recommend-title"]);
+  for (const hm of a.body.matchAll(/^#{2,3}[ \t]+(.+?)[ \t]*#*[ \t]*$/gm)) headingIds.add(slugify(hm[1].trim()));
+  a.body = a.body.replace(/\[([^\]]+)\]\(#([^)]+)\)/g, (m, text, id) => {
+    const slug = slugify(id);
+    if (headingIds.has(id) || headingIds.has(slug)) return m;
+    log(`auto-removed broken in-page link #${id}`);
+    return text;
   });
   // insert one in-sentence affiliate CTA when missing
   const product = ctx.product ? PRODUCTS[ctx.product] : null;
@@ -1133,6 +1185,7 @@ async function draftPassing(item, existing, feedback, provider) {
 }
 
 async function writeArticle(item, existing) {
+  assertBudget("writeArticle");
   const providers = writerProviders();
   if (!providers.length) throw Object.assign(new Error("No article writer available (need GEMINI_API_KEY or GROQ_API_KEY)"), { fatal: true });
   let a;
@@ -1359,8 +1412,23 @@ function removeSoon(topic) {
 }
 
 function build() {
-  try { sh("npx eleventy --quiet && node scripts/check-site.js"); return null; }
+  try { sh("rm -rf _site && npx eleventy --quiet && node scripts/check-site.js"); return null; }
   catch (e) { return `${e.stdout || ""}\n${e.stderr || ""}`.trim().slice(-3000); }
+}
+
+function recordMade(n) {
+  if (!process.env.GITHUB_OUTPUT) return;
+  appendFileSync(process.env.GITHUB_OUTPUT, `made=${n}\n`);
+}
+
+function pushBranch() {
+  if (!process.env.GITHUB_ACTIONS) return;
+  try {
+    sh("git push -u origin HEAD");
+    log("pushed branch so a job timeout cannot lose this draft");
+  } catch (e) {
+    log(`push failed: ${String(e.stderr || e.message).replace(/\s+/g, " ").slice(0, 200)}`);
+  }
 }
 
 // ---------- main ----------
@@ -1415,11 +1483,28 @@ for (const item of queue.items) {
     log(`stopping after ${itemsStarted} attempted topic(s); not walking the rest of the queue`);
     break;
   }
+  // Keep ~12 minutes for one more topic, or stop if the job budget is almost gone.
+  const minToStart = made > 0 ? Math.min(ARTICLE_LIMIT_MS, 12 * 60_000) : 3 * 60_000;
+  if (remainingMs() < minToStart) {
+    log(`stopping with ${Math.round(remainingMs() / 1000)}s left; not enough time to start ${item.id}`);
+    break;
+  }
   itemsStarted++;
-  log(`writing ${item.id}: ${item.topic}`);
+  articleDeadline = Date.now() + Math.min(ARTICLE_LIMIT_MS, Math.max(3 * 60_000, remainingMs() - 60_000));
+  log(`writing ${item.id}: ${item.topic} (article budget ${Math.round((articleDeadline - Date.now()) / 1000)}s)`);
   let ok = false;
   let attemptNote = null;
   for (let attempt = 0; attempt < 2 && !ok && !fatalStop; attempt++) {
+    if (attempt > 0) {
+      if (budgetMessage()) {
+        log(`skipping retry for ${item.id}: ${budgetMessage()}`);
+        break;
+      }
+      if (remainingMs() < 3 * 60_000) {
+        log(`skipping retry for ${item.id}: only ${Math.round(remainingMs() / 1000)}s left`);
+        break;
+      }
+    }
     try {
       const existing = guides();
       if (attemptNote) item._buildError = attemptNote;
@@ -1433,11 +1518,17 @@ for (const item of queue.items) {
       sh(`git add -A src scripts/autowriter/queue.json scripts/autowriter/hero-registry.json && git commit -q -m ${JSON.stringify(`Autowriter: ${r.a.title}`)}`);
       results.push({ ...r, backs, provider: r.a._provider, model: r.a._model, sources: r.a.sources.length, images: r.a._imageReport });
       made++; ok = true;
+      recordMade(made);
+      pushBranch();
       log(`done ${r.url} via ${r.a._provider}/${r.a._model} (${r.wc} words, ${r.internal} internal links, ${backs.length} backlinks)`);
     } catch (e) {
-      log(`attempt ${attempt + 1} failed for ${item.id}: ${e.message}${e.buildLog ? `\n${e.buildLog}` : ""}`);
+      log(`attempt ${attempt + 1} failed for ${item.id}: ${e.message}`);
+      if (e.buildLog) {
+        for (const line of String(e.buildLog).split(/\n/).filter(Boolean).slice(-20)) log(`  ${line}`);
+      }
       attemptNote = e.buildLog || e.message;
       if (e.fatal) fatalStop = e.message;
+      if (e.budget && remainingMs() < 90_000) fatalStop = fatalStop || e.message;
       sh("git checkout -q -- src scripts/autowriter/queue.json scripts/autowriter/hero-registry.json && git clean -fdq src");
       usedImages.clear();
       loadHeroRegistry();
@@ -1445,6 +1536,7 @@ for (const item of queue.items) {
       await indexPublishedImages();
     }
   }
+  articleDeadline = 0;
   if (!ok) results.push({ failed: item.id, topic: item.topic, reason: String(attemptNote).slice(0, 300) });
 }
 
@@ -1460,5 +1552,5 @@ const backs = results.flatMap((r) => (r.backs || []).map((b) => `- ${b.file}: li
 if (backs.length) lines.push("", "### Backlinks inserted in older articles", ...backs);
 lines.push("", "Checklist: read for accuracy, confirm no invented specs or prices, check story images, then merge.");
 writeFileSync(SUMMARY, lines.join("\n") + "\n");
-if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `made=${made}\n`);
+recordMade(made);
 log(`made ${made} article(s)`);

@@ -85,16 +85,29 @@ jobs:
           [ -n "$FORCE_PROVIDER" ] || unset FORCE_PROVIDER
           node scripts/autowriter/write.mjs "$ARTICLES"
 
+      # Run even if the write step is cancelled at the 60-minute cap, so any
+      # article already committed on this branch is still pushed and opened as a PR.
       - name: Open pull request (no auto-merge)
-        if: steps.write.outputs.made != '0'
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           BR="${{ steps.branch.outputs.name }}"
-          git push -u origin "$BR"
+          git push -u origin "HEAD:refs/heads/$BR" || true
+          COMMITS=$(git log --format=%s origin/main..HEAD 2>/dev/null | grep -c '^Autowriter:' || true)
+          if [ "${COMMITS:-0}" -eq 0 ]; then
+            echo "No autowriter commits to open a PR for"
+            exit 0
+          fi
           gh label create autowriter --color 6E8B3D --description "Draft written by the free autowriter" 2>/dev/null || true
-          TITLE="Autowriter drafts $(TZ=America/Sao_Paulo date +%Y-%m-%d) ($(git log --format=%s origin/main..HEAD | grep -c '^Autowriter:') article(s))"
-          gh pr create --base main --head "$BR" --title "$TITLE" --body-file autowriter-summary.md --label autowriter
+          TITLE="Autowriter drafts $(TZ=America/Sao_Paulo date +%Y-%m-%d) (${COMMITS} article(s))"
+          if gh pr view "$BR" --json url -q .url 2>/dev/null; then
+            echo "Pull request already exists for $BR"
+          else
+            BODY="${GITHUB_WORKSPACE}/autowriter-summary.md"
+            [ -f "$BODY" ] || BODY=/dev/null
+            gh pr create --base main --head "$BR" --title "$TITLE" --body-file "$BODY" --label autowriter
+          fi
 
       - name: Job summary
         if: always()
