@@ -61,7 +61,7 @@ function assetPath(urlPath) {
 
 const AFFILIATE_NOTE_TEXT = "We may earn a commission if you buy through our links, at no extra cost to you.";
 const AFFILIATE_NOTE_HTML = `<p class="affiliate-note">${AFFILIATE_NOTE_TEXT}</p>\n`;
-const AFFILIATE_LINK_RE = /<a\b[^>]*?(?:class="[^"]*\baffiliate-link\b[^"]*"|href="https?:\/\/(?:www\.)?(?:clickrtrckr|clickomundo|treejammer|tricklyn)\.com[^"]*")[^>]*>/i;
+const AFFILIATE_LINK_RE = /<a\b[^>]*?(?:class="[^"]*\baffiliate-link\b[^"]*"|href="https?:\/\/(?:www\.)?(?:clickrtrckr|clickomundo|treejammer|tricklyn|flatmountains)\.com[^"]*")[^>]*>/i;
 
 function findAffiliateNoteInsertionPoint(before) {
   const blocks = [
@@ -122,7 +122,7 @@ export default function (eleventyConfig) {
       } catch {
         host = "";
       }
-      const ownTracking = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com"].includes(host);
+      const ownTracking = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com", "flatmountains.com"].includes(host);
       const ownSite = host === "dailyinsightdesk.com";
       const authority = host.endsWith(".gov") || host.endsWith(".edu") || host.endsWith(".gov.uk") || host.endsWith(".ac.uk");
       token.attrSet("target", "_blank");

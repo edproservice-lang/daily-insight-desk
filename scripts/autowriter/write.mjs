@@ -37,7 +37,7 @@ function loadPixabayKey() {
 const PIXABAY = loadPixabayKey();
 const PEXELS = (process.env.PEXELS_API_KEY || "").trim(); // dormant; Pexels paused new API keys
 const TODAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
-const AFFIL_HOSTS = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com"];
+const AFFIL_HOSTS = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com", "flatmountains.com"];
 
 if (!TEST_PIXABAY) {
   if (FORCE_PROVIDER === "groq" && !GROQ_KEY) { console.error("GROQ_API_KEY is missing"); process.exit(1); }
