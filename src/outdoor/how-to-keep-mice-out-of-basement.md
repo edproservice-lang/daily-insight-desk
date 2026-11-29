@@ -121,7 +121,7 @@ autowriter:
 
 ## The short answer
 
-To keep mice out of a basement, seal every opening larger than a quarter inch with copper mesh or steel wool and a durable sealant, fix leaks, and store food and nesting material in tight containers. Once the structure is closed up, poison-free repellent pouches along interior walls can add a scent barrier.
+To keep mice out of a basement, seal every opening larger than a quarter inch with copper mesh or steel wool and a durable sealant, fix leaks, and store food and nesting material in tight containers. Once the structure is closed up, poison-free [repellent pouches along interior walls](/outdoor/do-mice-repellent-pouches-work/) can add a scent barrier.
 
 ## Inspecting foundation gaps and entry points
 

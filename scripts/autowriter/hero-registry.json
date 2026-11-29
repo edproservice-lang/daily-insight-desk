@@ -11,6 +11,15 @@
       "role": "hero"
     },
     {
+      "slug": "clean-high-windows-without-ladder",
+      "file": "src/assets/images/guide-clean-high-windows-without-ladder-1600.webp",
+      "sha256": "c85df3f0b8b84f475d19ed1051afae56763f1b62ae6f2220331aba92d721efc7",
+      "dhash": "d8d8ececac6c6cec",
+      "sourceUrl": "https://pixabay.com/photos/woman-window-cleaning-person-5928694/",
+      "sourceId": "5928694",
+      "role": "hero"
+    },
+    {
       "slug": "do-cleaning-tablets-replace-spray-bottles",
       "file": "src/assets/images/guide-tablets-1600.webp",
       "sha256": "8ea00c0b291a5d466973ff038e77495fe82f7afbcce6aa0bfe53d7a336fdeb69",
@@ -209,12 +218,12 @@
       "role": "hero"
     },
     {
-      "slug": "clean-high-windows-without-ladder",
-      "file": "src/assets/images/guide-clean-high-windows-without-ladder-1600.webp",
-      "sha256": "c85df3f0b8b84f475d19ed1051afae56763f1b62ae6f2220331aba92d721efc7",
-      "dhash": "d8d8ececac6c6cec",
-      "sourceUrl": "https://pixabay.com/photos/woman-window-cleaning-person-5928694/",
-      "sourceId": "5928694",
+      "slug": "do-mice-repellent-pouches-work",
+      "file": "src/assets/images/guide-do-mice-repellent-pouches-work-1600.webp",
+      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
+      "dhash": "12121011111012a4",
+      "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
+      "sourceId": "2568755",
       "role": "hero"
     }
   ]
