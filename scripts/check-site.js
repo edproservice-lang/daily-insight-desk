@@ -199,7 +199,7 @@ for (const [urlPath, html] of pages) {
       continue;
     }
     const rel = attr(tag, "rel");
-    const tracking = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com"].includes(host);
+    const tracking = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com", "flatmountains.com"].includes(host);
     const ownSite = host === "dailyinsightdesk.com";
     const authority = host.endsWith(".gov") || host.endsWith(".mil") || host.endsWith(".edu") || host.endsWith(".gov.uk") || host.endsWith(".ac.uk");
     if (!tracking && bannedHost.some((pattern) => pattern.test(host))) {
@@ -243,7 +243,7 @@ for (const [urlPath, html] of pages) {
     } catch {
       host = "";
     }
-    if (!["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com"].includes(host)) {
+    if (!["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com", "flatmountains.com"].includes(host)) {
       fail(`${urlPath} product image links to ${host || href}, not an allowed affiliate host`);
     }
     for (const token of ["sponsored", "nofollow"]) {
@@ -370,7 +370,7 @@ if (!statSync(storyDir, { throwIfNoEntry: false })?.isDirectory()) {
 }
 
 const AFFILIATE_NOTE = "We may earn a commission if you buy through our links, at no extra cost to you.";
-const AFFILIATE_HOST_RE = /https?:\/\/(?:www\.)?(?:clickrtrckr|clickomundo|treejammer|tricklyn)\.com/i;
+const AFFILIATE_HOST_RE = /https?:\/\/(?:www\.)?(?:clickrtrckr|clickomundo|treejammer|tricklyn|flatmountains)\.com/i;
 for (const [urlPath, html] of pages) {
   if (urlPath.startsWith("/stories/")) continue;
   const firstOffer = html.search(AFFILIATE_HOST_RE);
@@ -388,7 +388,7 @@ for (const [urlPath, html] of pages) {
 
 for (const [urlPath, html] of pages) {
   if (!urlPath.startsWith("/stories/") || urlPath === "/stories/") continue;
-  if (/clickrtrckr\.com|clickomundo\.com|treejammer\.com|tricklyn\.com/i.test(html)) {
+  if (/clickrtrckr\.com|clickomundo\.com|treejammer\.com|tricklyn\.com|flatmountains\.com/i.test(html)) {
     fail(`${urlPath} contains an affiliate link`);
   }
   if (!html.includes('poster-portrait-src="') || !html.includes('publisher-logo-src="') || !html.includes("<amp-story")) {

@@ -170,6 +170,75 @@ const products = {
     height: 650,
     caption: "Seller photo. Appearance and included items can vary.",
   },
+
+  fuugu: {
+    name: "Fuugu Power Foamer",
+    summary:
+      "A pre-dosed foaming toilet-bowl cleaner in a pour-in bag. You tear one bag, pour it into the bowl, let the purple foam climb the sides and pack under the rim, then flush. It is designed for hard-water rings, limescale, and rust stains, and is free of chlorine bleach, ammonia, and quats.",
+    points: [
+      "Each bag is pre-dosed, so there is no measuring, and you pour it in without a brush or gloves.",
+      "The foam is designed to climb the bowl and hold under the rim. The pack lists a wait of about 20 minutes before you flush. One bag per toilet per week is the stated routine; each box holds two bags.",
+      "The same bag is also listed for bathtub rings, sink limescale, and garbage disposals. It is not for natural stone, marble, or unsealed surfaces. A 60-day money-back guarantee is stated on the offer. See pack options and directions on the seller’s page.",
+    ],
+    href: "https://www.flatmountains.com/J2D6CNH/9X464GS/",
+    cta: "See the current Fuugu offer",
+    image: "/assets/images/products/fuugu.webp",
+    alt: "Seller photo of a yellow Fuugu Power Foamer pouch with purple foam around the pack",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Package details can change.",
+  },
+  matsato: {
+    name: "Matsato Osuren chef’s knife",
+    summary:
+      "A stainless-steel santoku-style chef’s knife with a precision index-finger hole in the blade for control, and a pakka and acacia wood handle. The blade is ice-hardened; the product page describes cooling the steel below −100°C.",
+    points: [
+      "The index-finger hole is designed to give you a more secure, balanced grip as you cut.",
+      "The handle is pakka and acacia wood, a hard wood with a dark grain, shaped for a comfortable hold.",
+      "A 60-day return policy is stated on the seller’s page. See the current offer and care terms there.",
+    ],
+    href: "https://www.flatmountains.com/J2D6CNH/9WT7NRR/",
+    cta: "See the current Matsato offer",
+    image: "/assets/images/products/matsato.webp",
+    alt: "Seller photo of a Matsato Osuren chef’s knife with an index-finger hole, resting on a curved wooden stand",
+    width: 900,
+    height: 678,
+    caption: "Seller photo. Appearance and included items can vary.",
+  },
+  lidvio: {
+    name: "Lidvio UV-C toilet light",
+    summary:
+      "A compact unit that mounts under the toilet lid with a double-sided adhesive base. When the lid closes, a tilt sensor starts a UV-C lamp and an aroma mist; it shuts off after 90 seconds.",
+    points: [
+      "Installation is tool-free and designed to fit most standard toilet lids.",
+      "A tilt sensor turns it on when the lid is lowered (35–45°), a buzzer confirms, and it stops after 90 seconds. It has a built-in 1800 mAh rechargeable battery and charges by USB-C at 5V (use a 5V/1A adapter; charging current under 500mA). The unit is 3.42 × 3.42 × 1.5 in and weighs 0.65 lb.",
+      "A 30-day money-back guarantee is stated on the offer. See the current offer and safety directions on the seller’s page. As with any UV device, do not look directly at the light while it is on.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/9S23BT6/",
+    cta: "See the current Lidvio offer",
+    image: "/assets/images/products/lidvio.webp",
+    alt: "Seller photo of a white and purple Lidvio unit with a gold center, shown with UV-C light, lid sensor, aroma mist, and USB-C charging callouts",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Appearance and included items can vary.",
+  },
+  pestpulse: {
+    name: "PestPulse ultrasonic pest repellent",
+    summary:
+      "A plug-in ultrasonic pest repellent designed to emit sound pulses that mimic predator patterns and automatically adjust frequency over time, with no sprays or bait.",
+    points: [
+      "It is a silent, plug-and-play indoor unit: you plug it into an outlet and leave it running.",
+      "The sound is described as undetectable to humans and most household pets.",
+      "A 30-day money-back guarantee is stated on the offer. See the current pack options and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/8CCBXCB/",
+    cta: "See the current PestPulse offer",
+    image: "/assets/images/products/pestpulse.webp",
+    alt: "Seller photo of a white plug-in PestPulse unit with a front button and a small green indicator light",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Package details can change.",
+  },
 };
 
 export default products;
