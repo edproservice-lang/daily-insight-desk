@@ -7,6 +7,7 @@ description: Learn how to clean pollen off outdoor furniture safely. Step-by-ste
 dek: A yellow dusting of spring pollen ruins patio comfort fast. Here is how to rinse, wash, and protect every outdoor surface without harming the finish.
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-25
 updated: 2026-11-25
 readTime: 8 min read

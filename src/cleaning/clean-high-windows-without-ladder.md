@@ -7,6 +7,7 @@ description: Clean high indoor windows without a ladder using an extension pole,
 dek: A floor-level method for tall interior glass, from the right pole tools to a streak-free finish, plus the robot that does the reaching for you.
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-27
 updated: 2026-11-27
 readTime: 6 min read

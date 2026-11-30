@@ -7,6 +7,7 @@ description: "A poison-free plan to keep mice out of a garage: seal gaps, clear 
 dek: A clear, actionable guide to stop mice from invading your garage. Learn sealing, cleaning, and deterrent strategies, plus a poison‑free repellent pouch that fits into any storage space.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-26
 updated: 2026-11-26
 readTime: 7 min read

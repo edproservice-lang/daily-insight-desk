@@ -7,6 +7,7 @@ description: Learn how to sharpen knives without a whetstone using household ite
 dek: You do not need a traditional water stone to restore a dull kitchen blade. Here are the most effective ways to sharpen knives without a whetstone at home.
 silo: kitchen
 siloName: Kitchen
+authorId: emma-collins
 date: 2026-11-26
 updated: 2026-11-26
 readTime: 7 min read

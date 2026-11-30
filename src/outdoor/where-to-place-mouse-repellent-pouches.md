@@ -7,6 +7,7 @@ description: Learn where to place mouse repellent pouches in garages, attics, ba
 dek: Positioning repellent pouches in key zones creates an effective botanical scent barrier. Here is your step-by-step room layout and placement guide.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-30
 updated: 2026-11-30
 readTime: 7 min read

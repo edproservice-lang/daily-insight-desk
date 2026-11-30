@@ -7,6 +7,7 @@ description: Rolling knife sharpeners lock the angle with a magnet so you only h
 dek: A rolling sharpener takes the hardest part of sharpening, holding the angle, out of your hands. That makes it a real upgrade over a pull-through slot for most home cooks. It does not make it a whetstone, and it is not a fit for every knife in the block.
 silo: kitchen
 siloName: Kitchen
+authorId: emma-collins
 date: 2026-11-18
 updated: 2026-11-26
 readTime: 8 min read

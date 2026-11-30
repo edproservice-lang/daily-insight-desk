@@ -7,6 +7,7 @@ description: Learn how to remove moss from a shady patio without a pressure wash
 dek: Clear stubborn green growth from brick, concrete, or stone pavers using effective household cleaners, a stiff broom, and targeted rinsing.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-24
 updated: 2026-11-25
 readTime: 7 min read

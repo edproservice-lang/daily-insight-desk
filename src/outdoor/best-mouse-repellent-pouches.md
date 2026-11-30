@@ -7,6 +7,7 @@ description: Learn what to look for in the best mouse repellent pouches. Compare
 dek: Discover how botanical mouse repellent pouches work, what key features to look for, and where to place them for maximum rodent deterrence.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-29
 updated: 2026-11-29
 readTime: 6 min read

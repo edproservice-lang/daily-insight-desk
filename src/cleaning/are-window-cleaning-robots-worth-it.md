@@ -7,6 +7,7 @@ description: Window-cleaning robots are worth it for large, smooth glass you wou
 dek: These machines are a suction cup with a wipe. They can keep you off a ladder on a big, smooth pane. They cannot clean a house, and the Windobotz page we opened never says what the machine actually measures.
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-19
 updated: 2026-11-20
 readTime: 9 min read

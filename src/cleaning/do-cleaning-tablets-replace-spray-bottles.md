@@ -7,6 +7,7 @@ description: Cleaning tablets plus a reusable bottle can replace a row of pre-mi
 dek: A tablet and a bottle you refill is a real way to own fewer jugs. It is still one formula. The NuroClean page says any surface, any stain, and the bottle label says it kills bacteria. Those are claims. The page never showed us a price or a registration number.
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-19
 updated: 2026-11-20
 readTime: 9 min read

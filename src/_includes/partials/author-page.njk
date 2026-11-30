@@ -1,0 +1,66 @@
+<main id="main" class="wrap page-hero">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/authors/">Writers</a></li>
+      <li aria-current="page">{{ person.name }}</li>
+    </ol>
+  </nav>
+  <header class="author-profile">
+    <img class="author-photo" src="{{ person.photo }}" alt="{{ person.name }}" width="160" height="160">
+    <div>
+      <p class="eyebrow">Writer</p>
+      <h1>{{ person.name }}</h1>
+      <p class="dek">{{ person.bio }}</p>
+      <p class="author-links">
+        {% if person.facebook %}<a href="{{ person.facebook }}" rel="noopener" target="_blank">Facebook</a>{% endif %}
+        {% if person.instagram %}<a href="{{ person.instagram }}" rel="noopener" target="_blank">Instagram</a>{% endif %}
+      </p>
+    </div>
+  </header>
+  {% set posts = collections.guide | byAuthor(person.id) %}
+  <section aria-labelledby="author-guides-title">
+    <h2 id="author-guides-title">Guides by {{ person.name }}</h2>
+    {% if posts.length %}
+    <ul class="related-list">
+      {% for post in posts %}
+      <li>
+        <a href="{{ post.url }}">{{ post.data.title }}</a>
+        {% if post.data.dek %}<p>{{ post.data.dek }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p>Guides by {{ person.name }} will appear here as they are published.</p>
+    {% endif %}
+  </section>
+</main>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Writers", "item": "{{ site.url }}/authors/" },
+        { "@type": "ListItem", "position": 3, "name": {{ person.name | dump | safe }}, "item": "{{ site.url }}/authors/{{ person.id }}/" }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/authors/{{ person.id }}/#person",
+      "name": {{ person.name | dump | safe }},
+      "url": "{{ site.url }}/authors/{{ person.id }}/",
+      "image": "{{ site.url }}{{ person.photo }}",
+      "description": {{ person.bio | dump | safe }},
+      "sameAs": [
+        {% if person.facebook %}{{ person.facebook | dump | safe }}{% endif %}
+        {% if person.facebook and person.instagram %},{% endif %}
+        {% if person.instagram %}{{ person.instagram | dump | safe }}{% endif %}
+      ],
+      "worksFor": { "@id": "{{ site.url }}/#organization" }
+    }
+  ]
+}
+</script>

@@ -7,6 +7,7 @@ description: Discover how long mouse repellent pouches last in garages, basement
 dek: Learn how ambient airflow, humidity, and temperature dictate repellent pouch longevity, and discover practical steps to extend their protective barrier.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-30
 updated: 2026-11-30
 readTime: 7 min read

@@ -7,6 +7,7 @@ description: Learn how to keep mice out of car engine bays with simple steps, na
 dek: Protect your vehicle's wiring and engine bay from costly rodent damage using clean habits, simple blockers, and poison-free deterrents.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-30
 updated: 2026-11-30
 readTime: 6 min read

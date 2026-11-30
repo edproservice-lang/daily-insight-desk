@@ -7,6 +7,7 @@ description: Mix a reusable all-purpose cleaner with water, salt, and vinegar, t
 dek: A practical guide to mixing, applying, and storing a homemade all‑purpose cleaner. Follow clear steps, get safety tips, and see how the IonClear electric spray bottle can simplify the process.
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-26
 updated: 2026-11-26
 readTime: 7 min read

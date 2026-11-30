@@ -7,6 +7,7 @@ description: Keep mice out of a basement by sealing gaps larger than a quarter i
 dek: Seal foundation gaps, dry out the space, and add a poison-free scent barrier so mice have nowhere to enter or nest.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-27
 updated: 2026-11-27
 readTime: 9 min read

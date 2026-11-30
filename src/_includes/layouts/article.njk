@@ -13,9 +13,10 @@ ogType: article
   <p class="eyebrow">{{ siloName }}</p>
   <h1>{{ title }}</h1>
   <p class="dek">{{ dek }}</p>
+  {% set author = authors.byId[authorId] if authorId and authors.byId[authorId] else author %}
   {% set namedAuthor = author.name if author and author.name and "[" not in author.name else "" %}
   <p class="byline">
-    <span>By {{ namedAuthor or "Daily Insight Desk" }}</span>
+    <span>By {% if namedAuthor and author.id %}<a href="/authors/{{ author.id }}/">{{ namedAuthor }}</a>{% else %}{{ namedAuthor or "Daily Insight Desk" }}{% endif %}</span>
     <span>Published {{ date | prettyDate }}</span>
     {% if updated | isoDate != date | isoDate %}
       <span>Updated {{ updated | prettyDate }}</span>
@@ -59,12 +60,12 @@ ogType: article
           <div class="avatar" aria-hidden="true">{{ namedAuthor[0] }}</div>
           {% endif %}
           <div>
-            <h2>{{ namedAuthor }}</h2>
+            <h2>{% if author.id %}<a href="/authors/{{ author.id }}/">{{ namedAuthor }}</a>{% else %}{{ namedAuthor }}{% endif %}</h2>
             {% if author.bio and "[" not in author.bio %}<p>{{ author.bio }}</p>{% endif %}
             {% if (author.facebook and "[" not in author.facebook) or (author.instagram and "[" not in author.instagram) %}
             <p class="author-links">
-              {% if author.facebook and "[" not in author.facebook %}<a href="{{ author.facebook }}" rel="nofollow noopener" target="_blank">Facebook</a>{% endif %}
-              {% if author.instagram and "[" not in author.instagram %}<a href="{{ author.instagram }}" rel="nofollow noopener" target="_blank">Instagram</a>{% endif %}
+              {% if author.facebook and "[" not in author.facebook %}<a href="{{ author.facebook }}" rel="noopener" target="_blank">Facebook</a>{% endif %}
+              {% if author.instagram and "[" not in author.instagram %}<a href="{{ author.instagram }}" rel="noopener" target="_blank">Instagram</a>{% endif %}
             </p>
             {% endif %}
           </div>
@@ -164,7 +165,10 @@ ogType: article
       {% if namedAuthor %}
       "author": {
         "@type": "Person",
-        "name": {{ namedAuthor | dump | safe }}
+        "@id": "{{ site.url }}/authors/{{ author.id }}/#person",
+        "name": {{ namedAuthor | dump | safe }},
+        "url": "{{ site.url }}/authors/{{ author.id }}/"{% if author.photo and "[" not in author.photo %},
+        "image": "{{ site.url }}{{ author.photo }}"{% endif %}
         {% if (author.facebook and "[" not in author.facebook) or (author.instagram and "[" not in author.instagram) %}
         ,"sameAs": [
           {% if author.facebook and "[" not in author.facebook %}{{ author.facebook | dump | safe }}{% endif %}

@@ -7,6 +7,7 @@ description: "A hose, a stiff brush, and mild soap clean most patio pavers. How 
 dek: "Most paver patios are dirty, not damaged. That is a brush-and-rinse job, and the hose is the rinse. The pressure washer is for the few stains that have actually grabbed the stone."
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-19
 updated: 2026-11-21
 readTime: 7 min read

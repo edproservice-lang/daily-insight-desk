@@ -7,6 +7,7 @@ description: A hose nozzle only shapes the water you already have. It will not r
 dek: A nozzle can focus the water already in your hose. It cannot turn that hose into a pressure washer. Here is the difference, and what to do with it on a real patio.
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-18
 updated: 2026-11-18
 readTime: 8 min read

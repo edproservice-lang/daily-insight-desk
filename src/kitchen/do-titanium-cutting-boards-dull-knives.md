@@ -7,6 +7,7 @@ description: Titanium cutting boards are easy to rinse and non-porous, but they 
 dek: Easy to wash is a real reason to like a metal board. It is not a reason to chop on one. Serious Eats dulled a knife on titanium in minutes, and wood or plastic is still the better daily surface.
 silo: kitchen
 siloName: Kitchen
+authorId: emma-collins
 date: 2026-11-18
 updated: 2026-11-18
 readTime: 8 min read

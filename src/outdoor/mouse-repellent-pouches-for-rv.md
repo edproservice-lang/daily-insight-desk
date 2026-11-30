@@ -7,6 +7,7 @@ description: Learn how mouse repellent pouches for RV storage protect campers, w
 dek: Discover how botanical repellent pouches fit into your RV winterization routine to protect enclosed storage bays, cabinets, and cushions without traps or poisons.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-29
 updated: 2026-11-29
 readTime: 6 min read

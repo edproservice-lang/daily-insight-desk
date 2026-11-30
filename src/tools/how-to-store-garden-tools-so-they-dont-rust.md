@@ -7,6 +7,7 @@ description: "How to store garden tools so they don't rust: scrape off soil, dry
 dek: Rust needs wet soil and damp air sitting on bare steel. Take those away before the tools go on the wall.
 silo: tools
 siloName: Tools
+authorId: nate-brooks
 date: 2026-11-20
 updated: 2026-11-20
 readTime: 7 min read

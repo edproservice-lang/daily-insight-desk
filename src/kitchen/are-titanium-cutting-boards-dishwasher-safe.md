@@ -7,6 +7,7 @@ description: A titanium board can often go in the dishwasher if that board’s m
 dek: The metal is not afraid of hot water. That is not the same as a promise about the board you are holding. Read the care note on that board, not a review of a different one.
 silo: kitchen
 siloName: Kitchen
+authorId: emma-collins
 date: 2026-11-20
 updated: 2026-11-20
 readTime: 8 min read

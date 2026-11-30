@@ -7,6 +7,7 @@ description: Learn how to clean greasy kitchen counters safely using practical t
 dek: Remove tough cooking oil and sticky residues from kitchen countertops using efficient cleaning methods and simplified bottle setups.
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-27
 updated: 2026-11-27
 readTime: 7 min read

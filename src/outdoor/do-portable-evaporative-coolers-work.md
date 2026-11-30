@@ -7,6 +7,7 @@ description: A portable evaporative cooler cools air by adding water to it. It h
 dek: These little units are a fan blowing across wet material. In dry heat you can feel it. In a muggy room you get a breeze and wetter air. They are not air conditioners, and the HomePro page does not pretend to be a spec sheet.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-19
 updated: 2026-11-20
 readTime: 9 min read

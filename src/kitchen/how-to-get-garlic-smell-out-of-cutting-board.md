@@ -7,6 +7,7 @@ description: "How to get garlic smell out of a cutting board with salt, lemon, a
 dek: Garlic oils penetrate porous wood quickly and cling for days. Here is how to strip lingering odors using safe household staples without ruining your board.
 silo: kitchen
 siloName: Kitchen
+authorId: emma-collins
 date: 2026-11-21
 updated: 2026-11-21
 readTime: 9 min read
