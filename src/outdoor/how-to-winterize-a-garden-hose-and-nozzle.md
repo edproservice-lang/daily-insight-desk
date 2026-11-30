@@ -7,6 +7,7 @@ description: Disconnect and drain the hose and nozzle before the first freeze, t
 dek: The hose is the easy part. The risk is the water left in the faucet, and in the nozzle you forgot on the end of the line.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-20
 updated: 2026-11-20
 readTime: 7 min read

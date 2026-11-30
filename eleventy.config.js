@@ -157,6 +157,16 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("inSilo", (guides, slug) =>
     (guides || []).filter((post) => post.data.silo === slug)
   );
+  eleventyConfig.addFilter("byAuthor", (guides, authorId) => {
+    const list = (guides || []).filter((post) => post.data.authorId === authorId);
+    const byRecent = (a, b) => {
+      const ta = new Date(a.data.updated || a.data.date || 0).getTime();
+      const tb = new Date(b.data.updated || b.data.date || 0).getTime();
+      if (tb !== ta) return tb - ta;
+      return String(a.data.title || "").localeCompare(String(b.data.title || ""));
+    };
+    return list.sort(byRecent);
+  });
   eleventyConfig.addFilter("recommend", (guides, currentUrl, silo) => {
     const list = (guides || []).filter((post) => post.url !== currentUrl && post.data.hero);
     const byRecent = (a, b) => {

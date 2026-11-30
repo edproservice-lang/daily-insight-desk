@@ -7,6 +7,7 @@ description: Do mice repellent pouches work? Discover how botanical pouches dete
 dek: A practical look at botanical scent pouches, where they deter rodents effectively, and how to use them without poison or messy traps.
 silo: outdoor
 siloName: Outdoor
+authorId: nate-brooks
 date: 2026-11-29
 updated: 2026-11-29
 readTime: 7 min read

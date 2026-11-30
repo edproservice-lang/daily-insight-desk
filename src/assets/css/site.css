@@ -790,3 +790,54 @@ h3.recommend-title {
   body { background: #fff; }
   a { text-decoration: underline; }
 }
+
+.byline a { color: inherit; text-underline-offset: 0.15em; }
+.author h2 a { color: inherit; text-decoration: none; }
+.author h2 a:hover, .author h2 a:focus { text-decoration: underline; }
+
+.author-photo {
+  width: 7.5rem;
+  height: 7.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--moss-soft);
+}
+
+.author-profile {
+  display: grid;
+  gap: 1rem;
+  margin: 0 0 2.25rem;
+}
+@media (min-width: 640px) {
+  .author-profile { grid-template-columns: auto 1fr; align-items: start; }
+}
+.author-profile .dek { margin-bottom: 0.4rem; }
+
+.author-index {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  display: grid;
+  gap: 1rem;
+}
+.author-index-card a {
+  display: grid;
+  gap: 1rem;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+@media (min-width: 640px) {
+  .author-index-card a { grid-template-columns: auto 1fr; align-items: start; }
+}
+.author-index-card h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.author-index-card p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}

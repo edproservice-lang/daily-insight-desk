@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+title: Nate Brooks
+authorId: nate-brooks
+section: authors
+date: 2026-11-30
+updated: 2026-11-30
+permalink: /authors/nate-brooks/
+eleventyComputed:
+  metaTitle: "{{ title }}, writer at {{ site.name }}"
+  description: "{{ authors.byId[authorId].bio }}"
+  ogImage: "{{ authors.byId[authorId].photo }}"
+---
+{% set person = authors.byId[authorId] %}
+{% include "partials/author-page.njk" %}

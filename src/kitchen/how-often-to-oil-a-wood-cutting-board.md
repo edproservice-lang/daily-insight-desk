@@ -7,6 +7,7 @@ description: Learn how often to oil a wood cutting board, how to apply mineral o
 dek: Keep your wooden cutting board smooth, sanitary, and crack-free with proper oiling schedules, food-safe oil selection, and routine maintenance.
 silo: kitchen
 siloName: Kitchen
+authorId: emma-collins
 date: 2026-11-25
 updated: 2026-11-25
 readTime: 8 min read

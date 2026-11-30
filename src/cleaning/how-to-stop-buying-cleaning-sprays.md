@@ -7,6 +7,7 @@ description: Learn how to stop buying cleaning sprays with concentrates, reusabl
 dek: Replace single-use bottled cleaners with pantry formulas, refillable bottles, or an on-demand salt-and-water spray.
 silo: cleaning
 siloName: Cleaning
+authorId: emma-collins
 date: 2026-11-27
 updated: 2026-11-27
 readTime: 7 min read

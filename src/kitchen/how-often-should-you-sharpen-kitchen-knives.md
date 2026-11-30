@@ -7,6 +7,7 @@ description: Learn how often to sharpen kitchen knives, tell honing from sharpen
 dek: Watch the edge, not only the calendar. Here is how often to sharpen kitchen knives based on how you cook and what you cut on.
 silo: kitchen
 siloName: Kitchen
+authorId: emma-collins
 date: 2026-11-27
 updated: 2026-11-27
 readTime: 7 min read

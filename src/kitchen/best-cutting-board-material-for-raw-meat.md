@@ -7,6 +7,7 @@ description: Compare plastic, wood, and metal prep surfaces for raw chicken and 
 dek: Choosing the right kitchen board for raw meat requires balancing sanitation, knife care, and daily cleanup effort. Here is how plastic, wood, and metal compare.
 silo: kitchen
 siloName: Kitchen
+authorId: emma-collins
 date: 2026-11-24
 updated: 2026-11-25
 readTime: 7 min read
