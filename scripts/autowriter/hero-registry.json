@@ -191,6 +191,15 @@
       "role": "hero"
     },
     {
+      "slug": "does-peppermint-oil-repel-mice",
+      "file": "src/assets/images/guide-does-peppermint-oil-repel-mice-1600.webp",
+      "sha256": "16b91c1fd7f7fe0c0bae067422588842835801868d988932e79bc3d2768e479f",
+      "dhash": "caecf4eeccda1e03",
+      "sourceUrl": "https://pixabay.com/photos/olive-oil-oil-food-carafe-1596417/",
+      "sourceId": "1596417",
+      "role": "hero"
+    },
+    {
       "slug": "how-long-do-mouse-repellent-pouches-last",
       "file": "src/assets/images/guide-how-long-do-mouse-repellent-pouches-last-1600.webp",
       "sha256": "32726e3f1320c0d11ac3714d40698fc169768b35675abd002146ebbc01b3ce4e",
@@ -272,12 +281,12 @@
       "role": "hero"
     },
     {
-      "slug": "does-peppermint-oil-repel-mice",
-      "file": "src/assets/images/guide-does-peppermint-oil-repel-mice-1600.webp",
-      "sha256": "16b91c1fd7f7fe0c0bae067422588842835801868d988932e79bc3d2768e479f",
-      "dhash": "caecf4eeccda1e03",
-      "sourceUrl": "https://pixabay.com/photos/olive-oil-oil-food-carafe-1596417/",
-      "sourceId": "1596417",
+      "slug": "how-to-keep-mice-out-of-attic",
+      "file": "src/assets/images/guide-how-to-keep-mice-out-of-attic-1600.webp",
+      "sha256": "4b35f0123a2f398c5a1f487e6d654e6a7fd94764f8e9bc4f980f907b93c552cc",
+      "dhash": "9991c94800d34332",
+      "sourceUrl": "https://pixabay.com/photos/wooden-construction-wooden-beams-bar-4813315/",
+      "sourceId": "4813315",
       "role": "hero"
     }
   ]
