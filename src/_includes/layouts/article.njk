@@ -64,8 +64,8 @@ ogType: article
             {% if author.bio and "[" not in author.bio %}<p>{{ author.bio }}</p>{% endif %}
             {% if (author.facebook and "[" not in author.facebook) or (author.instagram and "[" not in author.instagram) %}
             <p class="author-links">
-              {% if author.facebook and "[" not in author.facebook %}<a href="{{ author.facebook }}" rel="noopener" target="_blank">Facebook</a>{% endif %}
-              {% if author.instagram and "[" not in author.instagram %}<a href="{{ author.instagram }}" rel="noopener" target="_blank">Instagram</a>{% endif %}
+              {% if author.facebook and "[" not in author.facebook %}<a href="{{ author.facebook }}" rel="nofollow noopener" target="_blank">Facebook</a>{% endif %}
+              {% if author.instagram and "[" not in author.instagram %}<a href="{{ author.instagram }}" rel="nofollow noopener" target="_blank">Instagram</a>{% endif %}
             </p>
             {% endif %}
           </div>
