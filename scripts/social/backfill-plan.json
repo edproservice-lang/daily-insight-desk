@@ -2,7 +2,8 @@
   "timezone": "America/Fortaleza",
   "start": "2026-12-01",
   "maxPerAuthorPerDay": 4,
-  "note": "Backfill of existing guides to the author's Facebook Page and Instagram only (not the site page). Quota is 4 articles per author per day across dailyinsightdesk.com and dispatchcove.com combined. Times are America/Fortaleza.",
+  "maxSitePostsPerDay": 4,
+  "note": "Backfill of existing guides. Author Facebook/Instagram posts are capped at 4 per author per day across dailyinsightdesk.com and dispatchcove.com combined. Daily Insight Desk site Page and Instagram also receive each Daily article, capped at 4 site posts per day, at varied America/Fortaleza times. Dispatch Cove has no site page yet and is author-only.",
   "slots": [
     {
       "id": 1,
@@ -27,67 +28,73 @@
   ],
   "days": {
     "2026-12-01": {
+      "1": [
+        "are-rolling-knife-sharpeners-good"
+      ],
       "2": [
-        "are-rolling-knife-sharpeners-good",
         "do-portable-evaporative-coolers-work"
       ],
       "3": [
-        "how-to-store-garden-tools-so-they-dont-rust"
+        "do-titanium-cutting-boards-dull-knives"
       ],
       "4": [
-        "do-titanium-cutting-boards-dull-knives",
-        "how-to-winterize-a-garden-hose-and-nozzle"
+        "how-to-store-garden-tools-so-they-dont-rust"
       ]
     },
     "2026-12-02": {
       "1": [
-        "remove-moss-from-patio-without-pressure-washer"
+        "garden-hose-pressure-nozzle"
       ],
       "2": [
-        "garden-hose-pressure-nozzle",
-        "keep-mice-out-of-garage"
+        "how-to-winterize-a-garden-hose-and-nozzle"
       ],
       "3": [
-        "how-to-keep-mice-out-of-basement"
+        "garment-steamer-vs-iron"
       ],
       "4": [
-        "garment-steamer-vs-iron",
-        "best-mouse-repellent-pouches"
+        "remove-moss-from-patio-without-pressure-washer"
       ]
     },
     "2026-12-03": {
       "1": [
-        "do-mice-repellent-pouches-work"
+        "are-window-cleaning-robots-worth-it"
       ],
       "2": [
-        "are-window-cleaning-robots-worth-it",
-        "mouse-repellent-pouches-for-rv"
+        "keep-mice-out-of-garage"
       ],
       "3": [
-        "how-long-do-mouse-repellent-pouches-last"
+        "do-cleaning-tablets-replace-spray-bottles"
       ],
       "4": [
-        "do-cleaning-tablets-replace-spray-bottles",
-        "how-to-keep-mice-out-of-car-engine"
+        "how-to-keep-mice-out-of-basement"
       ]
     },
     "2026-12-04": {
       "1": [
-        "where-to-place-mouse-repellent-pouches"
-      ],
-      "2": [
         "how-to-clean-patio-pavers-with-a-garden-hose"
       ],
-      "4": [
+      "2": [
+        "best-mouse-repellent-pouches"
+      ],
+      "3": [
         "are-titanium-cutting-boards-dishwasher-safe"
+      ],
+      "4": [
+        "do-mice-repellent-pouches-work"
       ]
     },
     "2026-12-05": {
-      "2": [
+      "1": [
         "best-cutting-board-material-for-raw-meat"
       ],
-      "4": [
+      "2": [
+        "mouse-repellent-pouches-for-rv"
+      ],
+      "3": [
         "how-often-to-oil-a-wood-cutting-board"
+      ],
+      "4": [
+        "how-long-do-mouse-repellent-pouches-last"
       ]
     },
     "2026-12-06": {
@@ -95,23 +102,31 @@
         "how-to-clean-pollen-off-outdoor-furniture"
       ],
       "2": [
-        "how-to-sharpen-knives-without-a-whetstone"
+        "how-to-keep-mice-out-of-car-engine"
       ],
       "3": [
-        "make-reusable-all-purpose-cleaner"
+        "how-to-sharpen-knives-without-a-whetstone"
       ],
       "4": [
-        "clean-high-windows-without-ladder"
+        "where-to-place-mouse-repellent-pouches"
       ]
     },
     "2026-12-07": {
       "1": [
-        "how-often-should-you-sharpen-kitchen-knives"
+        "make-reusable-all-purpose-cleaner"
       ],
       "2": [
-        "how-to-clean-greasy-kitchen-counters"
+        "clean-high-windows-without-ladder"
       ],
       "3": [
+        "how-often-should-you-sharpen-kitchen-knives"
+      ],
+      "4": [
+        "how-to-clean-greasy-kitchen-counters"
+      ]
+    },
+    "2026-12-08": {
+      "1": [
         "how-to-stop-buying-cleaning-sprays"
       ]
     }

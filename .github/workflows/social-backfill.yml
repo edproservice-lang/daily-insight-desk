@@ -64,10 +64,12 @@ jobs:
           META_NATE_PAGE_ID: ${{ secrets.META_NATE_PAGE_ID }}
           META_NATE_PAGE_TOKEN: ${{ secrets.META_NATE_PAGE_TOKEN }}
           META_NATE_IG_ID: ${{ secrets.META_NATE_IG_ID }}
+          META_SITE_PAGE_ID: ${{ secrets.META_SITE_PAGE_ID }}
+          META_SITE_PAGE_TOKEN: ${{ secrets.META_SITE_PAGE_TOKEN }}
+          META_SITE_IG_ID: ${{ secrets.META_SITE_IG_ID }}
           BACKFILL: "true"
           BACKFILL_SLOT: ${{ steps.slot.outputs.slot }}
           BACKFILL_DATE: ${{ github.event.inputs.date }}
-          SKIP_SITE_POSTS: "true"
           DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: node scripts/social/post-articles.mjs
 

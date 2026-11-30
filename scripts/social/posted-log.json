@@ -14,9 +14,16 @@
         "url": "https://www.instagram.com/p/DgYY0wqDUff/",
         "creationId": "17917518555514333"
       },
-      "siteFacebook": null,
-      "siteInstagram": null,
-      "postedAt": "2026-11-30T21:38:12.332Z"
+      "siteFacebook": {
+        "id": "1416991924835575_122103650745562026",
+        "url": "https://www.facebook.com/1416991924835575/posts/122103650745562026"
+      },
+      "siteInstagram": {
+        "id": "18377511106215211",
+        "url": "https://www.instagram.com/p/DgYjnAhjWDb/",
+        "creationId": "17995771550882000"
+      },
+      "postedAt": "2026-11-30T23:12:24.983Z"
     }
   ]
 }
