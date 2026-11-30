@@ -252,6 +252,15 @@
       "sourceUrl": "https://pixabay.com/photos/oil-engine-changing-the-oil-3964367/",
       "sourceId": "3964367",
       "role": "hero"
+    },
+    {
+      "slug": "how-long-do-mouse-repellent-pouches-last",
+      "file": "src/assets/images/guide-how-long-do-mouse-repellent-pouches-last-1600.webp",
+      "sha256": "32726e3f1320c0d11ac3714d40698fc169768b35675abd002146ebbc01b3ce4e",
+      "dhash": "c731c3c292d3c1e3",
+      "sourceUrl": "https://pixabay.com/photos/massage-therapy-essential-oils-1612308/",
+      "sourceId": "1612308",
+      "role": "hero"
     }
   ]
 }
