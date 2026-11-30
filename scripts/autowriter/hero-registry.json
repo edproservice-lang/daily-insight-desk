@@ -191,12 +191,30 @@
       "role": "hero"
     },
     {
+      "slug": "how-long-do-mouse-repellent-pouches-last",
+      "file": "src/assets/images/guide-how-long-do-mouse-repellent-pouches-last-1600.webp",
+      "sha256": "32726e3f1320c0d11ac3714d40698fc169768b35675abd002146ebbc01b3ce4e",
+      "dhash": "c731c3c292d3c1e3",
+      "sourceUrl": "https://pixabay.com/photos/massage-therapy-essential-oils-1612308/",
+      "sourceId": "1612308",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-keep-mice-out-of-basement",
       "file": "src/assets/images/guide-how-to-keep-mice-out-of-basement-1600.webp",
       "sha256": "a7708b902127d225b20d0c47d9ab1e81450e20f0e76401b274582020210d112b",
       "dhash": "c849b1c9c9c9c8c9",
       "sourceUrl": "https://pixabay.com/photos/base-plate-construction-site-2834507/",
       "sourceId": "2834507",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-keep-mice-out-of-car-engine",
+      "file": "src/assets/images/guide-how-to-keep-mice-out-of-car-engine-1600.webp",
+      "sha256": "cafb12faff9451a596eb6e7dd1bd546056f8d42e91e3431f0226088975a97029",
+      "dhash": "3cd0024c4474e268",
+      "sourceUrl": "https://pixabay.com/photos/oil-engine-changing-the-oil-3964367/",
+      "sourceId": "3964367",
       "role": "hero"
     },
     {
@@ -236,6 +254,15 @@
       "role": "hero"
     },
     {
+      "slug": "where-to-place-mouse-repellent-pouches",
+      "file": "src/assets/images/guide-where-to-place-mouse-repellent-pouches-1600.webp",
+      "sha256": "6d5b5660e805ba4cbb5af9940f862a61f2c429e8b9bd151f4de7bf6c3a42f234",
+      "dhash": "8c82c191c0c050e1",
+      "sourceUrl": "https://pixabay.com/photos/skincare-coconut-oil-therapy-exotic-2357980/",
+      "sourceId": "2357980",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-store-garden-tools-so-they-dont-rust",
       "file": "src/assets/images/guide-how-to-store-garden-tools-so-they-dont-rust-1600.webp",
       "sha256": "08b0f4277a5c4bd39c95bcbe25b68c5935828421938d90ebc2056ab1a1d0dca2",
@@ -245,30 +272,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-keep-mice-out-of-car-engine",
-      "file": "src/assets/images/guide-how-to-keep-mice-out-of-car-engine-1600.webp",
-      "sha256": "cafb12faff9451a596eb6e7dd1bd546056f8d42e91e3431f0226088975a97029",
-      "dhash": "3cd0024c4474e268",
-      "sourceUrl": "https://pixabay.com/photos/oil-engine-changing-the-oil-3964367/",
-      "sourceId": "3964367",
-      "role": "hero"
-    },
-    {
-      "slug": "how-long-do-mouse-repellent-pouches-last",
-      "file": "src/assets/images/guide-how-long-do-mouse-repellent-pouches-last-1600.webp",
-      "sha256": "32726e3f1320c0d11ac3714d40698fc169768b35675abd002146ebbc01b3ce4e",
-      "dhash": "c731c3c292d3c1e3",
-      "sourceUrl": "https://pixabay.com/photos/massage-therapy-essential-oils-1612308/",
-      "sourceId": "1612308",
-      "role": "hero"
-    },
-    {
-      "slug": "where-to-place-mouse-repellent-pouches",
-      "file": "src/assets/images/guide-where-to-place-mouse-repellent-pouches-1600.webp",
-      "sha256": "6d5b5660e805ba4cbb5af9940f862a61f2c429e8b9bd151f4de7bf6c3a42f234",
-      "dhash": "8c82c191c0c050e1",
-      "sourceUrl": "https://pixabay.com/photos/skincare-coconut-oil-therapy-exotic-2357980/",
-      "sourceId": "2357980",
+      "slug": "does-peppermint-oil-repel-mice",
+      "file": "src/assets/images/guide-does-peppermint-oil-repel-mice-1600.webp",
+      "sha256": "16b91c1fd7f7fe0c0bae067422588842835801868d988932e79bc3d2768e479f",
+      "dhash": "caecf4eeccda1e03",
+      "sourceUrl": "https://pixabay.com/photos/olive-oil-oil-food-carafe-1596417/",
+      "sourceId": "1596417",
       "role": "hero"
     }
   ]
