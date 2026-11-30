@@ -164,6 +164,24 @@
       "role": "hero"
     },
     {
+      "slug": "best-mouse-repellent-pouches",
+      "file": "src/assets/images/guide-best-mouse-repellent-pouches-1600.webp",
+      "sha256": "08b782ac2ce6414f54893f3aa457f48f37e60816d9c40be2ea2fac9c1da6aac2",
+      "dhash": "96f74d1db49d9c4e",
+      "sourceUrl": "https://pixabay.com/photos/glass-bottle-oil-wellness-flowers-4108085/",
+      "sourceId": "4108085",
+      "role": "hero"
+    },
+    {
+      "slug": "do-mice-repellent-pouches-work",
+      "file": "src/assets/images/guide-do-mice-repellent-pouches-work-1600.webp",
+      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
+      "dhash": "12121011111012a4",
+      "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
+      "sourceId": "2568755",
+      "role": "hero"
+    },
+    {
       "slug": "do-portable-evaporative-coolers-work",
       "file": "src/assets/images/guide-cooler-1600.webp",
       "sha256": "d7166791366f083544b981cdd441d868b6ab1723555e17eb2fc8669f96842779",
@@ -200,6 +218,15 @@
       "role": "hero"
     },
     {
+      "slug": "mouse-repellent-pouches-for-rv",
+      "file": "src/assets/images/guide-mouse-repellent-pouches-for-rv-1600.webp",
+      "sha256": "7ea0f46402f357411ff4e588989deabb40100691bfebdddfc1aada59fabd0275",
+      "dhash": "c664e2c6c6b0371e",
+      "sourceUrl": "https://pixabay.com/photos/vehicle-travel-outdoors-3307908/",
+      "sourceId": "3307908",
+      "role": "hero"
+    },
+    {
       "slug": "remove-moss-from-patio-without-pressure-washer",
       "file": "src/assets/images/guide-remove-moss-from-patio-without-pressure-washer-1600.webp",
       "sha256": "a66ee43ed1c4c2cc95b4fa429f3e2accfe6c4226666d5b2cb633f87a0d34448f",
@@ -218,30 +245,12 @@
       "role": "hero"
     },
     {
-      "slug": "do-mice-repellent-pouches-work",
-      "file": "src/assets/images/guide-do-mice-repellent-pouches-work-1600.webp",
-      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
-      "dhash": "12121011111012a4",
-      "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
-      "sourceId": "2568755",
-      "role": "hero"
-    },
-    {
-      "slug": "best-mouse-repellent-pouches",
-      "file": "src/assets/images/guide-best-mouse-repellent-pouches-1600.webp",
-      "sha256": "08b782ac2ce6414f54893f3aa457f48f37e60816d9c40be2ea2fac9c1da6aac2",
-      "dhash": "96f74d1db49d9c4e",
-      "sourceUrl": "https://pixabay.com/photos/glass-bottle-oil-wellness-flowers-4108085/",
-      "sourceId": "4108085",
-      "role": "hero"
-    },
-    {
-      "slug": "mouse-repellent-pouches-for-rv",
-      "file": "src/assets/images/guide-mouse-repellent-pouches-for-rv-1600.webp",
-      "sha256": "7ea0f46402f357411ff4e588989deabb40100691bfebdddfc1aada59fabd0275",
-      "dhash": "c664e2c6c6b0371e",
-      "sourceUrl": "https://pixabay.com/photos/vehicle-travel-outdoors-3307908/",
-      "sourceId": "3307908",
+      "slug": "how-to-keep-mice-out-of-car-engine",
+      "file": "src/assets/images/guide-how-to-keep-mice-out-of-car-engine-1600.webp",
+      "sha256": "cafb12faff9451a596eb6e7dd1bd546056f8d42e91e3431f0226088975a97029",
+      "dhash": "3cd0024c4474e268",
+      "sourceUrl": "https://pixabay.com/photos/oil-engine-changing-the-oil-3964367/",
+      "sourceId": "3964367",
       "role": "hero"
     }
   ]
