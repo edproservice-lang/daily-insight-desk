@@ -841,3 +841,9 @@ h3.recommend-title {
   margin: 0.35rem 0 0;
   color: var(--muted);
 }
+
+.footer-social {
+  display: flex;
+  gap: 0.9rem;
+  margin: 0.6rem 0 0;
+}
