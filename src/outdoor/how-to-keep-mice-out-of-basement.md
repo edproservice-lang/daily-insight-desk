@@ -3,7 +3,7 @@ layout: layouts/article.njk
 tags: guide
 title: "How to Keep Mice Out of a Basement"
 metaTitle: "How to Keep Mice Out of a Basement"
-description: Keep mice out of a basement by sealing gaps larger than a quarter inch, fixing leaks, and storing food in tight containers. A practical exclusion guide with poison-free pouch options.
+description: Keep mice out of a basement by sealing gaps larger than a quarter inch, fixing leaks, and storing food in tight containers.
 dek: Seal foundation gaps, dry out the space, and add a poison-free scent barrier so mice have nowhere to enter or nest.
 silo: outdoor
 siloName: Outdoor

@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 tags: guide
 title: Are Rolling Knife Sharpeners Good? An Honest Look at the Magnet-and-Disc Trend
-metaTitle: Are Rolling Knife Sharpeners Good? What They Do Well and Badly
+metaTitle: Are Rolling Knife Sharpeners Good? Pros and Limits
 description: Rolling knife sharpeners lock the angle with a magnet so you only have to roll. See how they compare with pull-through gadgets and whetstones.
 dek: A rolling sharpener takes the hardest part of sharpening, holding the angle, out of your hands. That makes it a real upgrade over a pull-through slot for most home cooks. It does not make it a whetstone, and it is not a fit for every knife in the block.
 silo: kitchen

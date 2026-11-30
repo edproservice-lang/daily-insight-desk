@@ -83,6 +83,12 @@ related:
   - href: /kitchen/are-rolling-knife-sharpeners-good/
     title: Are rolling knife sharpeners good?
     note: What to use when a hard board has already taken the edge off.
+  - href: /kitchen/are-titanium-cutting-boards-dishwasher-safe/
+    title: Are titanium cutting boards dishwasher safe?
+    note: Easy to rinse is one advantage. Dishwasher rules are a separate question.
+  - href: /kitchen/best-cutting-board-material-for-raw-meat/
+    title: Best cutting board material for raw meat
+    note: Why wood or plastic is the everyday surface for raw chicken and beef.
 toc:
   - id: the-short-answer
     label: The short answer

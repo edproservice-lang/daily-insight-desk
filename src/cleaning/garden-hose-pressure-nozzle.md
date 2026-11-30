@@ -80,6 +80,12 @@ story:
       alt: "A hose nozzle with a long metal wand and a trigger handle"
       tone: ink
 related:
+  - href: /outdoor/how-to-winterize-a-garden-hose-and-nozzle/
+    title: How to winterize a garden hose and nozzle
+    note: Drain the hose and the faucet before the first freeze, then store the nozzle dry.
+  - href: /cleaning/how-to-clean-patio-pavers-with-a-garden-hose/
+    title: How to clean patio pavers with a garden hose
+    note: The job a hose and a brush can do on a patio, without a pressure washer.
   - href: /cleaning/garment-steamer-vs-iron/
     title: Garment steamer vs. iron
     note: The same kind of question, with a shirt instead of a patio. A smaller tool, and the job it does not replace.
