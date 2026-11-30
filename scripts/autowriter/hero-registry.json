@@ -288,6 +288,15 @@
       "sourceUrl": "https://pixabay.com/photos/wooden-construction-wooden-beams-bar-4813315/",
       "sourceId": "4813315",
       "role": "hero"
+    },
+    {
+      "slug": "how-to-keep-mice-out-of-shed",
+      "file": "src/assets/images/guide-how-to-keep-mice-out-of-shed-1600.webp",
+      "sha256": "d61651dbf130195ccbf055e2f9a78c450677d1d0013b88b31fa94f8e055678d4",
+      "dhash": "447250f8ec8cecfc",
+      "sourceUrl": "https://pixabay.com/photos/chair-cottage-country-style-1840526/",
+      "sourceId": "1840526",
+      "role": "hero"
     }
   ]
 }
