@@ -31,7 +31,7 @@ story:
       tone: ink
     - id: card-2
       title: Target Wall Perimeters
-      text: Mice naturally navigate along vertical edges. Place pouches every 4 to 8 feet along perimeter walls.
+      text: Mice naturally navigate along vertical edges. Place pouches at regular intervals along perimeter walls so the scent stays continuous.
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p2.webp
       imageWidth: 720
       imageHeight: 960
@@ -108,15 +108,15 @@ toc:
     label: Sources
 faq:
   - q: Where is the best place to put mouse repellent pouches in a garage?
-    a: Place pouches along inner wall perimeters, near the corners of roll-up garage doors, and around trash storage or stored cardboard boxes. Spacing them every 6 to 8 feet creates a strong continuous scent barrier where mice naturally travel.
+    a: Place pouches along inner wall perimeters, near the corners of roll-up garage doors, and around trash storage or stored cardboard boxes. Spacing them at regular intervals along those routes creates a strong continuous scent barrier where mice naturally travel.
   - q: How many mouse repellent pouches do I need for a room?
-    a: For a standard single room or double garage, use 4 to 6 pouches placed at 4-to-8-foot intervals along perimeter walls. Enclosed small spaces like closet corners or vehicle engine bays require 1 to 2 pouches.
+    a: Follow the package directions for coverage, and place pouches at regular intervals along perimeter walls in a room or garage. Enclosed small spaces like closet corners or vehicle engine bays typically need only a pouch or two, tucked into stable, out-of-the-way spots.
   - q: Can you put mouse repellent pouches inside a vehicle engine bay?
     a: Yes, you can place pouches in the engine compartment of a parked vehicle to prevent rodents from chewing wires. Always place them on cool, stable surfaces and remove or secure them before driving the vehicle.
   - q: Do mouse repellent pouches work better on the floor or up high?
     a: They work best when placed along wall perimeters at floor level where mice travel most frequently. However, in attics or basements with overhead pipes and joists, placing additional pouches along elevated structural beams covers upper entry routes.
   - q: How often should mouse repellent pouches be replaced?
-    a: Most botanical repellent pouches remain effective for 30 to 90 days depending on temperature and airflow. Replace them when the fragrance dissipates or on a regular monthly maintenance schedule.
+    a: How long botanical repellent pouches stay effective depends on temperature and airflow. Replace them when the fragrance dissipates, or on a regular maintenance schedule.
 cluster: mouse-repellent-pouches
 clusterRole: support
 autowriter:
@@ -127,14 +127,14 @@ autowriter:
 
 ## The short answer
 
-To maximize effectiveness, determine where to place mouse repellent pouches by targeting wall perimeters, entry gaps, and enclosed spaces such as attics, basements, garages, RVs, and vehicle engine bays. Position individual pouches every 4 to 8 feet where subtle air currents spread the essential oils, building a concentrated scent barrier that discourages rodents from nesting.
+To maximize effectiveness, determine where to place mouse repellent pouches by targeting wall perimeters, entry gaps, and enclosed spaces such as attics, basements, garages, RVs, and vehicle engine bays. Position individual pouches at regular intervals where subtle air currents spread the essential oils, building a concentrated scent barrier that discourages rodents from nesting.
 
 | Location / Zone | Placement Target | Ideal Spacing | Key Advantage |
 | --- | --- | --- | --- |
-| **Garage & Workshop** | Baseboards, roll-up door corners, trash areas | Every 6 to 8 feet | Blocks ground-level entry and protects stored equipment |
-| **Basement & Crawl Space** | Sill plates, foundation corners, pipe penetrations | Every 4 to 6 feet | Concentrates scent in damp, quiet nesting spots |
-| **Attic & Roof Voids** | Eaves, soffit edges, access hatches | Every 4 to 8 feet | Deters rodents before they settle in insulation |
-| **RVs & Vehicles** | Engine bays, storage holds, interior corners | 2 to 4 pouches per vehicle | Protects wiring and upholstery during seasonal storage |
+| **Garage & Workshop** | Baseboards, roll-up door corners, trash areas | Regular intervals along walls and door tracks | Blocks ground-level entry and protects stored equipment |
+| **Basement & Crawl Space** | Sill plates, foundation corners, pipe penetrations | Closer intervals along corners and pipe entries | Concentrates scent in damp, quiet nesting spots |
+| **Attic & Roof Voids** | Eaves, soffit edges, access hatches | Regular intervals along eaves and hatches | Deters rodents before they settle in insulation |
+| **RVs & Vehicles** | Engine bays, storage holds, interior corners | A few pouches in engines, holds, and corners | Protects wiring and upholstery during seasonal storage |
 
 Knowing where to put your pouches ensures that aromatic compounds stay dense enough to disturb a rodent's sense of smell. You can explore poison-free rodent protection options to start setting up scent barriers in your storage spaces.
 
@@ -199,11 +199,11 @@ Inspect baseboards and foundations for gaps larger than one-quarter inch. Look f
 
 ### Step 3: Space Pouches for Optimal Coverage
 
-Set pouches at 4-to-8-foot intervals along perimeter walls. In small cabinets or storage bins, use one pouch per enclosed box. In large basements, space pouches closer along outer walls rather than open central floors. Integrated pest management guidelines confirm that perimeter barriers provide superior preventive control.
+Set pouches at regular intervals along perimeter walls, following the package directions for coverage. In small cabinets or storage bins, use one pouch per enclosed box. In large basements, space pouches more closely along outer walls rather than open central floors. Integrated pest management guidelines confirm that perimeter barriers provide superior preventive control.
 
 ### Step 4: Monitor Scent Levels and Replace
 
-Inspect repellent pouches monthly. As plant oils evaporate, visual volume and aroma intensity decrease. Replace pouches on a regular schedule or whenever fragrance dissipates. Review our lifespan guide to see [how long mouse repellent pouches last](/outdoor/how-long-do-mouse-repellent-pouches-last/) under different temperatures and airflow conditions.
+Inspect repellent pouches regularly. As plant oils evaporate, visual volume and aroma intensity decrease. Replace pouches on a regular schedule or whenever fragrance dissipates. Review our lifespan guide to see [how long mouse repellent pouches last](/outdoor/how-long-do-mouse-repellent-pouches-last/) under different temperatures and airflow conditions.
 
 ## Placement Mistakes to Avoid
 
@@ -211,7 +211,7 @@ Steer clear of these common placement mistakes to keep your botanical pouches wo
 
 * **Placing in Strong Drafts:** Setting pouches directly in front of open windows or exhaust vents carries essential oils away prematurely.
 * **Exposing to Heavy Rain:** Botanical pouches are meant for dry or sheltered zones. Direct moisture washes away active oils.
-* **Spacing Too Far Apart:** Placing only two pouches in a large basement leaves untreated gaps where mice travel freely.
+* **Spacing Too Far Apart:** Placing too few pouches in a large basement leaves untreated gaps where mice travel freely.
 * **Ignoring Elevated Paths:** Restricting pouches to floor level misses pests traveling along sill plates, pipes, and joists.
 * **Placing on Delicate Finishes:** Concentrated plant oils can stain bare wood or fine varnishes. Use protective coasters near delicate surfaces.
 

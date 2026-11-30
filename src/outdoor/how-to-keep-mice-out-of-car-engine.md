@@ -39,7 +39,7 @@ story:
       tone: moss
     - id: card-3
       title: Clear Away Debris
-      text: Lift your hood weekly to remove leaves, twigs, and acorns before nests form.
+      text: Lift your hood regularly to remove leaves, twigs, and acorns before nests form.
       image: /assets/images/stories/how-to-keep-mice-out-of-car-engine/p3.webp
       imageWidth: 720
       imageHeight: 960
@@ -110,7 +110,7 @@ faq:
   - q: Can mice get into the car cabin from the engine bay?
     a: Yes, mice easily move from the engine compartment into the passenger cabin through fresh air intake vents, cabin air filter housing, and steering column openings. Installing wire mesh over intake ducts stops this entry pathway.
   - q: How often should I check my engine for rodent signs?
-    a: Check your engine bay once a week if the vehicle is driven regularly, or twice a week if parked long-term. Look for leaf piles, chewed foam, small droppings, or food items stored near the battery and air intake box.
+    a: Check your engine bay regularly, and more often if the vehicle sits unused for long stretches. Look for leaf piles, chewed foam, small droppings, or food items stored near the battery and air intake box.
   - q: Do peppermint scent pouches really deter mice from cars?
     a: Yes, strong botanical scents like peppermint disrupt a mouse's sensitive olfactory system, making the engine compartment unappealing. Botanical pouches work best when combined with clean parking practices and physical debris removal.
 cluster: mouse-repellent-pouches
@@ -158,7 +158,7 @@ Avoid parking your vehicle over tall grass, leaf piles, mulch beds, or near fire
 
 ### Step 2: Open the hood and clean out debris
 
-Inspect the engine bay once a week. Lift the hood and clear away pine needles, leaves, twig piles, and stuffing materials that collect near the windshield cowl or battery tray. Mice use these debris piles as raw nesting material. Keeping the bay free of organic buildup makes the space far less appealing for nest construction.
+Inspect the engine bay regularly. Lift the hood and clear away pine needles, leaves, twig piles, and stuffing materials that collect near the windshield cowl or battery tray. Mice use these debris piles as raw nesting material. Keeping the bay free of organic buildup makes the space far less appealing for nest construction.
 
 ### Step 3: Apply strategic scent deterrents
 

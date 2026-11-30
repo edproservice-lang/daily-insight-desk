@@ -31,7 +31,7 @@ story:
       tone: ink
     - id: card-2
       title: Average Lifespan Overview
-      text: Most botanical pouches remain effective between 30 and 90 days depending on local airflow.
+      text: Most botanical pouches stay effective for a limited time, and local airflow has a big influence on how long the scent lasts.
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p2.webp
       imageWidth: 720
       imageHeight: 960
@@ -39,7 +39,7 @@ story:
       tone: moss
     - id: card-3
       title: Enclosed Space Performance
-      text: Tightly sealed closets and storage bins preserve essential oils longer, extending pouch utility up to 90 days.
+      text: Tightly sealed closets and storage bins preserve essential oils longer, so the scent holds up better in those spaces.
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p3.webp
       imageWidth: 720
       imageHeight: 960
@@ -47,7 +47,7 @@ story:
       tone: ink
     - id: card-4
       title: High Airflow Impact
-      text: Drafty garages and active vehicle engine bays exhaust volatile scent compounds in 14 to 30 days.
+      text: Drafty garages and active vehicle engine bays exhaust volatile scent compounds much faster than enclosed rooms.
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p4.webp
       imageWidth: 720
       imageHeight: 960
@@ -106,13 +106,13 @@ toc:
     label: Sources
 faq:
   - q: How can you tell when a mouse repellent pouch has stopped working?
-    a: A repellent pouch has lost its effectiveness when the distinct botanical aroma is no longer noticeable from two to three feet away. If you must hold the pouch right against your nose to detect scent, it is time to replace it.
+    a: A repellent pouch has lost its effectiveness when the distinct botanical aroma is no longer noticeable unless you are right next to it. If you must hold the pouch against your nose to detect scent, it is time to replace it.
   - q: Do mouse repellent pouches last longer indoors or outdoors?
-    a: Pouches last significantly longer indoors. Enclosed interior rooms shelter the pouch from constant air movement, temperature swings, and humidity, allowing essential oils to dissipate gradually over 60 to 90 days.
+    a: Pouches last significantly longer indoors. Enclosed interior rooms shelter the pouch from constant air movement, temperature swings, and humidity, allowing essential oils to dissipate more gradually.
   - q: Can you reactivate an old mouse repellent pouch with fresh essential oils?
     a: While adding a few drops of pure peppermint oil to a faded pouch can temporarily boost scent, commercial pouches use stabilized formulations for steady release. Replacing worn pouches yields more reliable results.
   - q: How should unused mouse repellent pouches be stored?
-    a: Store unused pouches in their original factory foil packaging or inside an airtight container in a cool, dark place. Proper storage preserves essential oil concentration for up to two years.
+    a: Store unused pouches in their original factory foil packaging or inside an airtight container in a cool, dark place. Proper storage helps preserve essential oil concentration until you are ready to use them.
 cluster: mouse-repellent-pouches
 clusterRole: support
 autowriter:
@@ -123,13 +123,13 @@ autowriter:
 
 ## The short answer
 
-Most mouse repellent pouches last between 30 and 90 days depending on airflow, humidity, and temperature. Enclosed spaces like closets preserve essential oils longer, while drafty garages or engine bays exhaust scents faster. Replacing pouches every 30 to 60 days maintains strong protection. Understanding how long do mouse repellent pouches last helps keep your space continuously protected.
+How long mouse repellent pouches last depends on airflow, humidity, and temperature. Enclosed spaces like closets preserve essential oils longer, while drafty garages or engine bays exhaust scents faster. Replacing pouches on a regular schedule, and whenever the fragrance fades, maintains strong protection. Understanding how long mouse repellent pouches last helps keep your space continuously protected.
 
 | Repellent Type | How it Works | Best For | Good to Know |
 | --- | --- | --- | --- |
-| Essential Oil Pouches | Emits botanical scents that disrupt rodent smell sensors | Enclosed rooms, RVs, car engines, storage totes | High airflow reduces scent duration to 30–60 days |
+| Essential Oil Pouches | Emits botanical scents that disrupt rodent smell sensors | Enclosed rooms, RVs, car engines, storage totes | High airflow reduces scent duration, so pouches need replacing sooner |
 | Granular Scent Packs | Distributes aroma-infused granules along perimeters | Garages, shed borders, outbuildings | Dust accumulation can damp down scent dispersion |
-| Liquid Scent Sprays | Applies immediate oil barrier onto entry surfaces | Spot treatment, tires, door sills | Requires reapplication every 7 to 14 days |
+| Liquid Scent Sprays | Applies immediate oil barrier onto entry surfaces | Spot treatment, tires, door sills | Requires frequent reapplication to keep the scent barrier active |
 | RepelNest Repellent Pouches | Poison-free scent pouches designed for clean placement without traps | Homes, garages, attics, warehouses, trucks, and RVs | Easy placement with no conventional bait or trap cleanup |
 
 If you want a simple scent-based barrier without setting messy traps, explore current pouch options and pack deals to secure your space before seasonal shifts bring pests indoors.
@@ -138,11 +138,11 @@ If you want a simple scent-based barrier without setting messy traps, explore cu
 
 The active lifespan of a mouse repellent pouch depends heavily on the microclimate of the room where it is installed. Essential oils such as peppermint, balsam fir, cedarwood, and clove evaporate gradually into the surrounding air. When volatile organic compounds evaporate at a steady rate, they create an olfactory zone that mice actively avoid. However, once those compounds dissipate below a critical concentration threshold, the deterrence effect declines.
 
-In completely enclosed, unventilated spaces—such as sealed plastic storage bins, trunk spaces, or tightly shut interior closets—a quality pouch can remain effective for 60 to 90 days. Because air movement is restricted, the essential oil vapors linger longer, preventing rapid depletion of the active scent profile.
+In completely enclosed, unventilated spaces—such as sealed plastic storage bins, trunk spaces, or tightly shut interior closets—a quality pouch can remain effective for longer. Because air movement is restricted, the essential oil vapors linger, preventing rapid depletion of the active scent profile.
 
-In moderate airflow environments—including typical basements, attached garages, and domestic attics—you can expect pouches to deliver optimal performance for 30 to 60 days. Ambient air exchange slowly draws the aromatic compounds out of the room, requiring routine replacement to maintain scent integrity. If you are managing subterranean entry points, read our comprehensive guide on [how to keep mice out of a basement](/outdoor/how-to-keep-mice-out-of-basement/) for structural sealing tactics that support scent barriers.
+In moderate airflow environments—including typical basements, attached garages, and domestic attics—pouches typically need more frequent replacement than they do in sealed rooms. Ambient air exchange slowly draws the aromatic compounds out of the room, so routine replacement helps maintain scent integrity. If you are managing subterranean entry points, read our comprehensive guide on [how to keep mice out of a basement](/outdoor/how-to-keep-mice-out-of-basement/) for structural sealing tactics that support scent barriers.
 
-In high airflow or high temperature zones—such as active vehicle engine bays, outdoor equipment sheds, or open carports—repellent pouches often exhaust their strongest scent within 14 to 30 days. Engine heat accelerates essential oil evaporation, while constant cross-breezes dilute the active vapors. For seasonal vehicle storage, specialized placement strategies are essential. Learn how to protect your camper in our guide on [mouse repellent pouches for RV storage](/outdoor/mouse-repellent-pouches-for-rv/), or see our step-by-step tutorial on [how to keep mice out of a car engine](/outdoor/how-to-keep-mice-out-of-car-engine/) bay.
+In high airflow or high temperature zones—such as active vehicle engine bays, outdoor equipment sheds, or open carports—repellent pouches often exhaust their strongest scent much faster. Engine heat accelerates essential oil evaporation, while constant cross-breezes dilute the active vapors. For seasonal vehicle storage, specialized placement strategies are essential. Learn how to protect your camper in our guide on [mouse repellent pouches for RV storage](/outdoor/mouse-repellent-pouches-for-rv/), or see our step-by-step tutorial on [how to keep mice out of a car engine](/outdoor/how-to-keep-mice-out-of-car-engine/) bay.
 
 To understand how botanical scent barriers function across different spaces, read our guide on [how mice repellent pouches work](/outdoor/do-mice-repellent-pouches-work/) to see where scent fit into a complete defense plan. Furthermore, if you are selecting specific formulations, review our guide to the [best mouse repellent pouches](/outdoor/best-mouse-repellent-pouches/) to evaluate carrier materials and active botanical profiles.
 
@@ -162,19 +162,19 @@ Before hanging or laying out fresh repellent pouches, clean the area thoroughly.
 
 ### 2. Block high-velocity drafts and entry gaps
 
-Direct air currents strip away essential oil vapors before they can build up a reliable repellent zone. Inspect garage doors, window frames, and foundation penetrations. Seal structural gaps larger than a quarter inch using expandable foam, steel wool, or heavy-duty weather stripping. Reducing excess draft slows down scent dissipation, extending pouch utility closer to the 60-day mark.
+Direct air currents strip away essential oil vapors before they can build up a reliable repellent zone. Inspect garage doors, window frames, and foundation penetrations. Seal structural gaps larger than a quarter inch using expandable foam, steel wool, or heavy-duty weather stripping. Reducing excess draft slows down scent dissipation and helps the pouch stay useful for longer.
 
 ### 3. Elevate pouches above direct moisture
 
 Excessive dampness or standing water can saturate the outer paper or fabric casing of a repellent pouch, causing the aromatic core to degrade prematurely. Place pouches on elevated dry surfaces, wooden rafters, shelf racks, or small trays rather than directly on damp concrete floors. Maintaining dry outer casings ensures consistent vapor diffusion.
 
-### 4. Space pouches according to square footage
+### 4. Space pouches to match the size of the area
 
-Over-concentrating pouches in a tiny closet wastes active oils, while placing a single pouch in a three-car garage renders it ineffective. Position one pouch every 40 to 80 square feet in enclosed zones, or place them directly at high-risk focal points like vehicle tires, battery trays, and utility pipe entries.
+Over-concentrating pouches in a tiny closet wastes active oils, while placing a single pouch in a large garage leaves untreated gaps. Follow the package directions for coverage, and place pouches at high-risk focal points like vehicle tires, battery trays, and utility pipe entries.
 
 ### 5. Establish a routine replacement calendar
 
-Do not wait until you spot fresh dropping evidence to replace your scent barriers. Mark replacement dates on a digital calendar or write the deployment date directly on the pouch fabric with a marker. Replacing pouches on a predictable 30- to 60-day cycle ensures unbroken protection across all seasons.
+Do not wait until you spot fresh dropping evidence to replace your scent barriers. Mark replacement dates on a digital calendar or write the deployment date directly on the pouch fabric with a marker. Replacing pouches on a predictable schedule, and whenever the fragrance fades, helps keep protection unbroken across all seasons.
 
 ## Common mistakes that shorten repellent lifespan
 
