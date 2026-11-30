@@ -1,0 +1,119 @@
+{
+  "timezone": "America/Fortaleza",
+  "start": "2026-12-01",
+  "maxPerAuthorPerDay": 4,
+  "note": "Backfill of existing guides to the author's Facebook Page and Instagram only (not the site page). Quota is 4 articles per author per day across dailyinsightdesk.com and dispatchcove.com combined. Times are America/Fortaleza.",
+  "slots": [
+    {
+      "id": 1,
+      "cron": "17 12 * * *",
+      "localTime": "09:17"
+    },
+    {
+      "id": 2,
+      "cron": "41 15 * * *",
+      "localTime": "12:41"
+    },
+    {
+      "id": 3,
+      "cron": "8 19 * * *",
+      "localTime": "16:08"
+    },
+    {
+      "id": 4,
+      "cron": "53 22 * * *",
+      "localTime": "19:53"
+    }
+  ],
+  "days": {
+    "2026-12-01": {
+      "2": [
+        "are-rolling-knife-sharpeners-good",
+        "do-portable-evaporative-coolers-work"
+      ],
+      "3": [
+        "how-to-store-garden-tools-so-they-dont-rust"
+      ],
+      "4": [
+        "do-titanium-cutting-boards-dull-knives",
+        "how-to-winterize-a-garden-hose-and-nozzle"
+      ]
+    },
+    "2026-12-02": {
+      "1": [
+        "remove-moss-from-patio-without-pressure-washer"
+      ],
+      "2": [
+        "garden-hose-pressure-nozzle",
+        "keep-mice-out-of-garage"
+      ],
+      "3": [
+        "how-to-keep-mice-out-of-basement"
+      ],
+      "4": [
+        "garment-steamer-vs-iron",
+        "best-mouse-repellent-pouches"
+      ]
+    },
+    "2026-12-03": {
+      "1": [
+        "do-mice-repellent-pouches-work"
+      ],
+      "2": [
+        "are-window-cleaning-robots-worth-it",
+        "mouse-repellent-pouches-for-rv"
+      ],
+      "3": [
+        "how-long-do-mouse-repellent-pouches-last"
+      ],
+      "4": [
+        "do-cleaning-tablets-replace-spray-bottles",
+        "how-to-keep-mice-out-of-car-engine"
+      ]
+    },
+    "2026-12-04": {
+      "1": [
+        "where-to-place-mouse-repellent-pouches"
+      ],
+      "2": [
+        "how-to-clean-patio-pavers-with-a-garden-hose"
+      ],
+      "4": [
+        "are-titanium-cutting-boards-dishwasher-safe"
+      ]
+    },
+    "2026-12-05": {
+      "2": [
+        "best-cutting-board-material-for-raw-meat"
+      ],
+      "4": [
+        "how-often-to-oil-a-wood-cutting-board"
+      ]
+    },
+    "2026-12-06": {
+      "1": [
+        "how-to-clean-pollen-off-outdoor-furniture"
+      ],
+      "2": [
+        "how-to-sharpen-knives-without-a-whetstone"
+      ],
+      "3": [
+        "make-reusable-all-purpose-cleaner"
+      ],
+      "4": [
+        "clean-high-windows-without-ladder"
+      ]
+    },
+    "2026-12-07": {
+      "1": [
+        "how-often-should-you-sharpen-kitchen-knives"
+      ],
+      "2": [
+        "how-to-clean-greasy-kitchen-counters"
+      ],
+      "3": [
+        "how-to-stop-buying-cleaning-sprays"
+      ]
+    }
+  }
+}

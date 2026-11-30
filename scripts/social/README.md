@@ -24,3 +24,7 @@ The workflow will start posting each new article to the site Page and Instagram 
 ## Manual run
 
 In Actions, run **Post new articles to Facebook and Instagram** and pass one or more slugs, for example `how-to-get-garlic-smell-out-of-cutting-board`.
+
+## Backfill of older guides
+
+Existing guides that were published before auto-posting are queued in `backfill-plan.json`. The **Backfill older articles to Facebook and Instagram** workflow posts them to the author’s Facebook Page and Instagram only (not the site Page), at four varied times per day in America/Fortaleza: 09:17, 12:41, 16:08, and 19:53. The cap is four articles per author per day across dailyinsightdesk.com and dispatchcove.com combined. The plan starts on 1 December 2026. Already-logged test posts are skipped.

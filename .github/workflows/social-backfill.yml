@@ -1,0 +1,86 @@
+name: Backfill older articles to Facebook and Instagram
+
+on:
+  schedule:
+    # Four varied times per day, America/Fortaleza (UTC-3): 09:17, 12:41, 16:08, 19:53
+    - cron: "17 12 * * *"
+    - cron: "41 15 * * *"
+    - cron: "8 19 * * *"
+    - cron: "53 22 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Backfill slot 1-4 (blank = slot 1)"
+        required: false
+        default: "1"
+      date:
+        description: "Plan date YYYY-MM-DD (blank = today in America/Fortaleza)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Set to true to skip posting"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-post
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Choose backfill slot
+        id: slot
+        run: |
+          SLOT="${{ github.event.inputs.slot }}"
+          case "${{ github.event.schedule }}" in
+            "17 12 * * *") SLOT=1 ;;
+            "41 15 * * *") SLOT=2 ;;
+            "8 19 * * *") SLOT=3 ;;
+            "53 22 * * *") SLOT=4 ;;
+          esac
+          [ -n "$SLOT" ] || SLOT=1
+          echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
+          echo "Using backfill slot $SLOT"
+
+      - name: Post backfill slot
+        env:
+          META_EMMA_PAGE_ID: ${{ secrets.META_EMMA_PAGE_ID }}
+          META_EMMA_PAGE_TOKEN: ${{ secrets.META_EMMA_PAGE_TOKEN }}
+          META_EMMA_IG_ID: ${{ secrets.META_EMMA_IG_ID }}
+          META_NATE_PAGE_ID: ${{ secrets.META_NATE_PAGE_ID }}
+          META_NATE_PAGE_TOKEN: ${{ secrets.META_NATE_PAGE_TOKEN }}
+          META_NATE_IG_ID: ${{ secrets.META_NATE_IG_ID }}
+          BACKFILL: "true"
+          BACKFILL_SLOT: ${{ steps.slot.outputs.slot }}
+          BACKFILL_DATE: ${{ github.event.inputs.date }}
+          SKIP_SITE_POSTS: "true"
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: node scripts/social/post-articles.mjs
+
+      - name: Commit posted log
+        if: always()
+        run: |
+          git config user.name "edproservice-lang"
+          git config user.email "edproservice@gmail.com"
+          git add scripts/social/posted-log.json
+          if git diff --cached --quiet; then
+            echo "Posted log unchanged"
+            exit 0
+          fi
+          git commit -m "Update social posted log [skip ci]"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

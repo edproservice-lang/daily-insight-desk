@@ -6,6 +6,7 @@
  * Default (push to main): only newly added guide markdown files under src/, and only if
  * they are not already in scripts/social/posted-log.json.
  * Manual: ONLY_SLUGS=slug-a,slug-b node scripts/social/post-articles.mjs
+ * Backfill slot: BACKFILL=true BACKFILL_SLOT=1 SKIP_SITE_POSTS=true node scripts/social/post-articles.mjs
  * Dry run: DRY_RUN=true ...
  *
  * Never prints access tokens.
@@ -378,8 +379,11 @@ async function postArticle(article, accounts, logData) {
     log(`Instagram already posted for ${article.slug}: ${result.instagram.id}`);
   }
 
-  const siteAcct = accounts.site;
-  if (siteAcct?.pageId && siteAcct?.token) {
+  const skipSite = /^(1|true|yes)$/i.test(String(process.env.SKIP_SITE_POSTS || ""));
+  const siteAcct = skipSite ? null : accounts.site;
+  if (skipSite) {
+    log("Site Facebook/Instagram skipped for this run (author pages only).");
+  } else if (siteAcct?.pageId && siteAcct?.token) {
     if (!result.siteFacebook?.id) {
       result.siteFacebook = await postFacebook(siteAcct, article, caption);
       log(`Site Facebook: ${result.siteFacebook.id} ${result.siteFacebook.url}`);
@@ -416,6 +420,23 @@ async function main() {
   const guides = listGuides();
   const slugs = requestedSlugs();
   let selected;
+  const backfill = /^(1|true|yes)$/i.test(String(process.env.BACKFILL || ""));
+  if (backfill && !slugs.length) {
+    const planPath = join(ROOT, "scripts/social/backfill-plan.json");
+    if (!existsSync(planPath)) throw new Error("BACKFILL is set but scripts/social/backfill-plan.json is missing");
+    const plan = JSON.parse(readFileSync(planPath, "utf8"));
+    const tz = plan.timezone || "America/Fortaleza";
+    const today = (process.env.BACKFILL_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()));
+    const slot = String(process.env.BACKFILL_SLOT || "").trim();
+    if (!slot) throw new Error("BACKFILL_SLOT is required (1-4)");
+    const slugsForSlot = ((plan.days || {})[today] || {})[slot] || [];
+    if (!slugsForSlot.length) {
+      log(`Backfill: no ${SITE_HOST} articles planned for ${today} slot ${slot}.`);
+      return;
+    }
+    slugs.push(...slugsForSlot);
+    log(`Backfill ${today} slot ${slot}: ${slugsForSlot.join(", ")}`);
+  }
   if (slugs.length) {
     selected = slugs.map((slug) => {
       const hit = guides.find((g) => g.slug === slug);
