@@ -261,6 +261,15 @@
       "sourceUrl": "https://pixabay.com/photos/massage-therapy-essential-oils-1612308/",
       "sourceId": "1612308",
       "role": "hero"
+    },
+    {
+      "slug": "where-to-place-mouse-repellent-pouches",
+      "file": "src/assets/images/guide-where-to-place-mouse-repellent-pouches-1600.webp",
+      "sha256": "6d5b5660e805ba4cbb5af9940f862a61f2c429e8b9bd151f4de7bf6c3a42f234",
+      "dhash": "8c82c191c0c050e1",
+      "sourceUrl": "https://pixabay.com/photos/skincare-coconut-oil-therapy-exotic-2357980/",
+      "sourceId": "2357980",
+      "role": "hero"
     }
   ]
 }

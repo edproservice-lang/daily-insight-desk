@@ -167,7 +167,7 @@ Mouse repellent pouches excel in static air environments. In large open rooms wi
 <figcaption>Seller photo. Appearance and included items can vary.</figcaption>
 </figure>
 ### High-Risk Zones in Garages and Basements
-Proper placement is just as important as selecting the right pouch. Mice rarely travel across open floors; they stick to wall edges, corners, and behind bulky equipment. Place repellent pouches along established runways, near entry points under garage doors, and close to exposed plumbing penetrations.
+[Proper placement](/outdoor/where-to-place-mouse-repellent-pouches/) is just as important as selecting the right pouch. Mice rarely travel across open floors; they stick to wall edges, corners, and behind bulky equipment. Place repellent pouches along established runways, near entry points under garage doors, and close to exposed plumbing penetrations.
 
 When addressing attached garages, combine pouch placement with thorough sanitation. If you are focusing on [preventing mice in your garage](/outdoor/keep-mice-out-of-garage/), store pet food in airtight glass or thick plastic containers and keep cardboard boxes elevated off the floor. Similarly, when [sealing mouse entry points in basements](/outdoor/how-to-keep-mice-out-of-basement/), tuck pouches near sill plates, basement windows, and sump pump basins where outdoor air drafts might draw mice inside.
 

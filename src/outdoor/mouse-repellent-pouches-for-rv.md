@@ -138,7 +138,7 @@ When preparing a rig for months of sitting idle in a driveway or storage yard, c
 
 Recreational vehicles present a unique challenge for rodent control. Campers contain hundreds of hidden pathways, including wheel wells, plumbing drop-outs, slide-out rubber seals, and subfloor wiring channels. Mice seek out stored RVs during colder months because these vehicles offer dry shelter, insulation materials, and quiet surroundings free from human activity.
 
-Pouch-based repellents excel in small, confined micro-environments. In quiet corners where air currents are low, botanical scents build up to a concentration that rodents find overwhelming. Understanding [how scent pouches deter rodents](/outdoor/do-mice-repellent-pouches-work/) in tight spots helps you position them effectively. Rather than placing a single pouch on the main floor where air movement dilutes the fragrance, target enclosed boxes, drawers, and under-sink cavities.
+Pouch-based repellents excel in small, confined micro-environments. In quiet corners where air currents are low, botanical scents build up to a concentration that rodents find overwhelming. Understanding [how scent pouches deter rodents](/outdoor/do-mice-repellent-pouches-work/) in tight spots helps you [position them effectively](/outdoor/where-to-place-mouse-repellent-pouches/). Rather than placing a single pouch on the main floor where air movement dilutes the fragrance, target enclosed boxes, drawers, and under-sink cavities.
 
 Key interior zones that benefit most include:
 * **Under-bed storage bays:** Rodents frequently target mattress foam and stored bedding for nesting material.
