@@ -53,7 +53,12 @@
         "@id": "{{ site.url }}/#organization",
         "name": "{{ site.name }}",
         "url": "{{ site.url }}/",
-        "logo": "{{ site.url }}/android-chrome-192x192.png",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "{{ site.url }}/android-chrome-192x192.png",
+          "width": 192,
+          "height": 192
+        },
         "email": "{{ site.email }}",
         "parentOrganization": {
           "@type": "Organization",

@@ -3,7 +3,7 @@ layout: layouts/article.njk
 tags: guide
 title: "How to Stop Buying Cleaning Sprays"
 metaTitle: "How to Stop Buying Cleaning Sprays"
-description: Learn how to stop buying cleaning sprays by using simple concentrates, reusable bottles, and home formulas that cover counters, glass, and bathrooms without a cabinet of single-use bottles.
+description: Learn how to stop buying cleaning sprays with concentrates, reusable bottles, and home formulas for counters, glass, and bathrooms.
 dek: Replace single-use bottled cleaners with pantry formulas, refillable bottles, or an on-demand salt-and-water spray.
 silo: cleaning
 siloName: Cleaning

@@ -81,10 +81,22 @@ updated: 2026-11-18
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
-    { "@type": "ListItem", "position": 2, "name": {{ shelf.name | dump | safe }}, "item": "{{ site.url }}/{{ shelf.slug }}/" }
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": {{ shelf.name | dump | safe }}, "item": "{{ site.url }}/{{ shelf.slug }}/" }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "name": {{ (shelf.name ~ " guides") | dump | safe }},
+      "description": {{ shelf.description | dump | safe }},
+      "url": "{{ site.url }}/{{ shelf.slug }}/",
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "publisher": { "@id": "{{ site.url }}/#organization" }
+    }
   ]
 }
 </script>
