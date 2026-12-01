@@ -202,6 +202,6 @@ By delivering continuous plant-based fragrance diffusion, RepelNest pouches prot
 
 ## Sources
 
-- [CDC, Prevent Rodent Infestations](https://www.cdc.gov/rodents/prevent_infestations/seal_up.html). Offers guidance on sealing entry gaps and sanitation to prevent indoor mouse access.
+- [CDC: How to Seal Up to Prevent Rodents](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html). Offers guidance on sealing entry gaps and sanitation to prevent indoor mouse access.
 
 Product details come from the seller's page and can change.

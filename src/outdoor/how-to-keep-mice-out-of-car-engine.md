@@ -221,6 +221,6 @@ To see how this poison-free solution can protect your vehicle and garage, view c
 
 ## Sources
 
-- [CDC, Prevent Rodent Infestations](https://www.cdc.gov/rodents/prevent_infestations/index.html). Outlines seal, trap, and clean protocols for managing indoor and outdoor rodent risks.
+- [CDC: How to Seal Up to Prevent Rodents](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html). Outlines seal, trap, and clean protocols for managing indoor and outdoor rodent risks.
 
 Product details come from the seller's page and can change.

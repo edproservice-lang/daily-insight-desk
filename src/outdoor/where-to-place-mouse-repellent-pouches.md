@@ -173,7 +173,7 @@ Basements offer dark, low-traffic environments ideal for nesting mice. Because b
 
 ### Attics and Roof Voids
 
-Attics attract rodents seeking warm insulation layer protection during colder seasons. Because accessing attics requires extra effort, strategic entry-point placement is vital for unattended defense.
+Attics attract rodents seeking warm insulation layer protection during colder seasons. Because accessing attics requires extra effort, strategic entry-point placement is vital for unattended defense, ideally after you have worked through the sealing steps in our [attic mouse-proofing guide](/outdoor/how-to-keep-mice-out-of-attic/).
 
 * **Soffits and Eaves:** Distribute pouches along outer floor joists where roof lines connect with exterior walls.
 * **Access Hatches:** Place a pouch beside drop-down attic stairs or scuttle panels to prevent rodents from invading living areas.
