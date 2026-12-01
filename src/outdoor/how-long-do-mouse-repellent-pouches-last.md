@@ -137,7 +137,7 @@ If you want a simple scent-based barrier without setting messy traps, explore cu
 
 ## How long do mouse repellent pouches last?
 
-The active lifespan of a mouse repellent pouch depends heavily on the microclimate of the room where it is installed. Essential oils such as peppermint, balsam fir, cedarwood, and clove evaporate gradually into the surrounding air. When volatile organic compounds evaporate at a steady rate, they create an olfactory zone that mice actively avoid. However, once those compounds dissipate below a critical concentration threshold, the deterrence effect declines.
+The active lifespan of a mouse repellent pouch depends heavily on the microclimate of the room where it is installed. Essential oils such as peppermint, balsam fir, cedarwood, and clove evaporate gradually into the surrounding air, which is also why [open peppermint oil fades faster than a pouch](/outdoor/does-peppermint-oil-repel-mice/). When volatile organic compounds evaporate at a steady rate, they create an olfactory zone that mice actively avoid. However, once those compounds dissipate below a critical concentration threshold, the deterrence effect declines.
 
 In completely enclosed, unventilated spaces—such as sealed plastic storage bins, trunk spaces, or tightly shut interior closets—a quality pouch can remain effective for longer. Because air movement is restricted, the essential oil vapors linger, preventing rapid depletion of the active scent profile.
 
@@ -215,6 +215,6 @@ The clean pouch design means no messy handling, while the multi-pouch pack lets 
 
 ## Sources
 
-- [Centers for Disease Control and Prevention, Rodent Control Guidelines](https://www.cdc.gov/rodents/prevent_infestations/index.html). Outlines safety protocols for sealing entry gaps and cleaning up rodent activity areas.
+- [CDC: How to Seal Up to Prevent Rodents](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html). Outlines safety protocols for sealing entry gaps and cleaning up rodent activity areas.
 
 Product details come from the seller's page and can change.

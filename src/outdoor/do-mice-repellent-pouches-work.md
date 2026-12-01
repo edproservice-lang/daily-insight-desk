@@ -160,14 +160,14 @@ Garages are prime targets for rodents in cooler weather because vehicles radiate
 Basements provide steady temperatures and numerous dark hiding spots behind insulation, ductwork, and stored containers. Place pouches near rim joists, close to perimeter foundation sills, and beside sump pump enclosures. Taking time to [keep mice out of a basement](/outdoor/how-to-keep-mice-out-of-basement/) by maintaining dry corners and deploying scent pouches keeps stored family keepsakes safe from gnawing.
 
 ### Storage Bins and Garden Sheds
-Sheds often house seasonal items like potting soil, grass seed, and lawn cushions. Mice chew through fabric and soft plastics to harvest nesting materials. Place pouches directly inside tool chests, cushion lockers, and shelving racks. When you [store garden tools so they don't rust](/tools/how-to-store-garden-tools-so-they-dont-rust/), tucking an aromatic pouch onto each shelf keeps mice from sheltering around your metal hand tools.
+Sheds often house seasonal items like potting soil, grass seed, and lawn cushions. Mice chew through fabric and soft plastics to harvest nesting materials, so start by [sealing and decluttering the shed itself](/outdoor/how-to-keep-mice-out-of-shed/). Then place pouches directly inside tool chests, cushion lockers, and shelving racks. When you [store garden tools so they don't rust](/tools/how-to-store-garden-tools-so-they-dont-rust/), tucking an aromatic pouch onto each shelf keeps mice from sheltering around your metal hand tools.
 
 ### Vehicles, Campers, and RVs
 Recreational vehicles sitting in seasonal storage frequently suffer rodent damage. Mice chew vehicle wiring harnesses, nesting behind dashboard panels and under seat cushions. Place pouches inside the engine bay (away from hot manifolds when parked), under front seats, inside camper storage compartments, and throughout interior cabinet corners before winterizing.
 
 ## Essential Steps to Maximize Scent Deterrents
 
-While botanical pouches work consistently in enclosed spaces, pest management improves dramatically when you combine scent deterrents with basic habitat management. The [Centers for Disease Control and Prevention](https://www.cdc.gov/rodents/prevent_infestations/seal_up.html) recommends a multi-step approach centered on sealing entry gaps and eliminating food sources to maintain a rodent-free structure.
+While botanical pouches work consistently in enclosed spaces, pest management improves dramatically when you combine scent deterrents with basic habitat management. The [Centers for Disease Control and Prevention](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html) recommends a multi-step approach centered on sealing entry gaps and eliminating food sources to maintain a rodent-free structure.
 
 ### 1. Seal Entry Points
 Mice can squeeze through gaps as small as a dime. Inspect foundation sills, gaps around utility conduits, dryer vent hoods, and garage door bottom seals. Pack small openings with stainless steel wool or copper mesh, then seal them with silicone caulk or expanding foam. Eliminating easy entrance routes forces rodents to move on rather than test indoor spaces.
@@ -215,7 +215,7 @@ Every order includes clear placement instructions right on the packaging so you 
 
 ## Sources
 
-- [CDC, How to Seal Up to Prevent Rodents](https://www.cdc.gov/rodents/prevent_infestations/seal_up.html). Details official recommendations for sealing structural gaps and managing rodent attractants.
+- [CDC, How to Seal Up to Prevent Rodents](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html). Details official recommendations for sealing structural gaps and managing rodent attractants.
 - [EPA, Controlling Rodents Safely](https://www.epa.gov/rodenticides). Overview of rodent management options, risks of chemical baits, and non-toxic approaches.
 
 Product details come from the seller's page and can change.

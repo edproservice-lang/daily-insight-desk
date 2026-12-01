@@ -215,6 +215,6 @@ To protect your camper investment during off-season storage, you can review the 
 ## Sources
 
 - [US EPA, Rodenticides and Deterrent Safety](https://www.epa.gov/rodenticides). Information on poison safety standards and non-toxic pest control alternatives.
-- [CDC, Seal Up Rodent Entry Points](https://www.cdc.gov/rodents/prevent_infestations/seal_up.html). Guidance on sealing gaps and small openings to prevent rodent entry.
+- [CDC: How to Seal Up to Prevent Rodents](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html). Guidance on sealing gaps and small openings to prevent rodent entry.
 
 Product details come from the seller's page and can change.
