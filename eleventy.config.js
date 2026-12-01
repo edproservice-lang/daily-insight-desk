@@ -65,7 +65,7 @@ const AFFILIATE_LINK_RE = /<a\b[^>]*?(?:class="[^"]*\baffiliate-link\b[^"]*"|hre
 
 function findAffiliateNoteInsertionPoint(before) {
   const blocks = [
-    { open: /<aside\b[^>]*\bclass="[^"]*\bproduct\b[^"]*"[^>]*>/gi, close: "</aside>" },
+    { open: /<aside\b[^>]*\bclass="[^"]*\b(?:product|affiliate-banner)\b[^"]*"[^>]*>/gi, close: "</aside>" },
     { open: /<ul\b[^>]*>/gi, close: "</ul>" },
     { open: /<ol\b[^>]*>/gi, close: "</ol>" },
     { open: /<blockquote\b[^>]*>/gi, close: "</blockquote>" },
@@ -218,6 +218,44 @@ export default function (eleventyConfig) {
       year: "numeric",
       timeZone: "UTC",
     }).format(new Date(Date.UTC(year, month - 1, day)));
+  });
+
+
+  const productBanners = {
+    katori: {
+      chef: {
+        src: "/assets/images/banners/katori-chef.webp",
+        width: 1000,
+        height: 1000,
+        alt: "Katori founder Kaito Mason beside the titanium cutting board, with the quote A Chef's Tool for Every Kitchen",
+      },
+      lander: {
+        src: "/assets/images/banners/katori-lander-hero.webp",
+        width: 1456,
+        height: 732,
+        alt: "Katori offer: 100% Pure Titanium Cutting Board, No More Microplastics, Bacteria Or Dull Knives, with a link to the current seller offer",
+      },
+      rinse: {
+        src: "/assets/images/banners/katori-rinse.webp",
+        width: 1456,
+        height: 640,
+        alt: "Hands rinsing a Katori titanium cutting board at the sink and loading it in a dishwasher, with the message that it rinses clean after garlic and onion",
+      },
+    },
+  };
+
+  eleventyConfig.addShortcode("affiliateBanner", (productId, variant) => {
+    const product = products[productId];
+    const banner = productBanners[productId] && productBanners[productId][variant];
+    if (!product || !banner) {
+      throw new Error(`Unknown affiliate banner "${productId}" "${variant}"`);
+    }
+    return `<aside class="affiliate-banner" aria-label="${esc(product.name)} offer">
+      <a class="affiliate-banner-link affiliate-link" data-product="${esc(product.name)}" href="${esc(product.href)}" rel="sponsored nofollow noopener" target="_blank">
+        <img src="${esc(banner.src)}" width="${banner.width}" height="${banner.height}" alt="${esc(banner.alt)}" loading="lazy" decoding="async">
+        <span class="affiliate-banner-cta">${esc(product.cta)}</span>
+      </a>
+    </aside>`;
   });
 
   eleventyConfig.addShortcode("product", (id) => {
