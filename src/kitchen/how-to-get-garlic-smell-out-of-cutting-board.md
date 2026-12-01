@@ -172,6 +172,8 @@ For stubborn smells combined with raw meat or garlic cross-contamination, a 3% f
 3. **Wait:** Allow the solution to foam and sit for roughly 5 minutes.
 4. **Rinse:** Scrub gently with a nylon brush, then rinse clean under warm tap water and dry completely.
 
+{% affiliateBanner "katori", "lander" %}
+
 ## How board maintenance prevents lingering odors
 
 Preventing garlic smell from soaking into cutting boards depends almost entirely on how well the wood is conditioned. Dry, un-oiled wood acts like a dry sponge, eagerly absorbing whatever liquid lands on its face.
@@ -234,8 +236,6 @@ A plastic or composite board usually comes clean with hot, soapy water. If a woo
 ## Where Katori fits
 
 A wood board holds garlic and onion smell because the juices soak into the grain. A titanium board is a smooth, non-porous metal face, so those juices stay on the surface and wash off with hot, soapy water. You can skip the coarse-salt scrub, the baking-soda paste, and the re-oiling that wood wants after citrus.
-
-{% affiliateBanner "katori", "lander" %}
 
 Katori is a titanium cutting board with a low-absorption surface for simple, repeatable cleanup. It rinses clean after pungent prep, stores in a slim profile, and does not need an oiling routine. The [guide on titanium cutting boards](/kitchen/do-titanium-cutting-boards-dull-knives/) covers why a smooth metal surface is so easy to wash. If leftover garlic smell is why you are here, [see the current Katori offer](https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home).
 
