@@ -486,6 +486,53 @@ h1 {
 
 .prose .affiliate-note { font-weight: 400; }
 
+
+.affiliate-banner {
+  margin: 1.75rem auto;
+  max-width: 728px;
+  width: 100%;
+}
+
+.affiliate-banner-link {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: inherit;
+}
+
+.affiliate-banner-link:hover { color: inherit; }
+
+.affiliate-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--card);
+}
+
+.affiliate-banner-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.65rem 1.15rem;
+  background: var(--moss);
+  color: #f7f3ea;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-align: center;
+}
+
+.affiliate-banner-link:hover .affiliate-banner-cta,
+.affiliate-banner-link:focus-visible .affiliate-banner-cta {
+  background: var(--moss-mid);
+  color: #fff;
+}
+
 .product {
   margin: 1.75rem 0;
   padding: 1rem;

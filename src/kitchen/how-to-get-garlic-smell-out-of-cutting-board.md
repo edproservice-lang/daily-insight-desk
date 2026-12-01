@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-01
 readTime: 9 min read
 hero: /assets/images/guide-how-to-get-garlic-smell-out-of-cutting-board
 heroHeight: 900
@@ -125,6 +125,8 @@ autowriter:
 
 To get garlic smell out of a cutting board, scrub the wood with coarse salt and half a fresh lemon. The salt lifts sulfur compounds from the pores, and the lemon juice helps neutralize what is left. Wash with mild soap, rinse thoroughly, and stand the board on edge until it is fully dry.
 
+{% affiliateBanner "katori", "chef" %}
+
 ## Why garlic odors cling to wood cutting boards
 
 Garlic contains volatile organic sulfur compounds, primarily sulfur-bearing molecules created when crushed garlic cells mix alliinase enzymes with alliin. These hydrophobic compounds do not simply sit on the surface of a board. When a chef chops garlic, juices are pressed into the natural cellular structure of wooden cutting boards under the force of the knife edge.
@@ -233,9 +235,13 @@ A plastic or composite board usually comes clean with hot, soapy water. If a woo
 
 A wood board holds garlic and onion smell because the juices soak into the grain. A titanium board is a smooth, non-porous metal face, so those juices stay on the surface and wash off with hot, soapy water. You can skip the coarse-salt scrub, the baking-soda paste, and the re-oiling that wood wants after citrus.
 
+{% affiliateBanner "katori", "lander" %}
+
 Katori is a titanium cutting board with a low-absorption surface for simple, repeatable cleanup. It rinses clean after pungent prep, stores in a slim profile, and does not need an oiling routine. The [guide on titanium cutting boards](/kitchen/do-titanium-cutting-boards-dull-knives/) covers why a smooth metal surface is so easy to wash. If leftover garlic smell is why you are here, [see the current Katori offer](https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home).
 
 {% product "katori" %}
+
+{% affiliateBanner "katori", "rinse" %}
 
 ## Sources
 
