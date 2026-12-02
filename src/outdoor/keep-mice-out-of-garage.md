@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A harvest mouse climbing on pine cones (Pixabay photo)
       tone: ink
     - id: inspect
       title: Spot Every Possible Entry

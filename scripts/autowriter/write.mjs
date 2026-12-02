@@ -1273,6 +1273,7 @@ async function writeArticle(item, existing) {
   });
   const imageReport = [`hero: ${hero.house ? "site illustration (no fitting stock photo)" : "stock photo"}`];
   const storyPages = [];
+  const storyKinds = [];
   const tones = ["ink", "moss"];
   for (const [i, card] of a.story.entries()) {
     const out = join(imgDir, "stories", a.slug, `p${i + 1}.webp`);
@@ -1280,14 +1281,17 @@ async function writeArticle(item, existing) {
     if (card.kind === "product" && productImgs.length) {
       await portrait(readFileSync(join(SRC, productImgs.shift())), out, true);
       alt = `Seller photo: ${product.name}. ${product.alt || ""}`.trim();
+      storyKinds[i] = "product";
       imageReport.push(`card ${i + 1}: seller photo`);
     } else if (chosen[`card${i + 1}`]) {
       await portrait(chosen[`card${i + 1}`].buf, out);
+      storyKinds[i] = "stock";
       imageReport.push(`card ${i + 1}: stock photo`);
     } else {
       const f = fallbacks[fb++ % fallbacks.length];
       await portrait(readFileSync(f), out, true);
       alt = "Illustration of home and garden tools";
+      storyKinds[i] = "fallback";
       imageReport.push(`card ${i + 1}: site illustration (no fitting stock photo)`);
     }
     storyPages.push({ id: slugify(card.id || `card-${i + 1}`) || `card-${i + 1}`, title: card.title, text: card.text, image: `/assets/images/stories/${a.slug}/p${i + 1}.webp`, imageWidth: 720, imageHeight: 960, alt, tone: tones[i % 2] });
@@ -1356,7 +1360,14 @@ async function writeArticle(item, existing) {
   }
   a._imageReport = imageReport;
   if (hero.house) a.heroAlt = silo?.alt || "Illustration of home and garden tools";
-  await sharp(join(imgDir, "stories", a.slug, "p1.webp")).toFile(join(imgDir, "stories", `${a.slug}.webp`));
+  // The story cover (listing card + poster-portrait-src + og:image) must be one of this story's OWN slide
+  // images. Never use a shared site-illustration fallback as the cover (that made many cards look identical):
+  // prefer the first real stock photo, then a seller photo, and only then fall back to slide 1.
+  let coverIdx = storyKinds.indexOf("stock");
+  if (coverIdx < 0) coverIdx = storyKinds.indexOf("product");
+  if (coverIdx < 0) coverIdx = 0;
+  imageReport.push(`story cover: card ${coverIdx + 1} (${storyKinds[coverIdx] || "unknown"})`);
+  await sharp(join(imgDir, "stories", a.slug, `p${coverIdx + 1}.webp`)).toFile(join(imgDir, "stories", `${a.slug}.webp`));
   // body + sources section
   const sourcesNote = item.product ? "\n\nProduct details come from the seller's page and can change.\n" : "\n";
   const sourcesMd = `## Sources\n\n${a.sources.map((s) => `- [${s.name}](${s.url}). ${s.note}`).join("\n")}${sourcesNote}`;

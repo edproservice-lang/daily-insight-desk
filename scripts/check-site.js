@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, dirname } from "node:path";
+import { createHash } from "node:crypto";
 import amphtmlValidator from "amphtml-validator";
 import site from "../src/_data/site.js";
 import indexnow from "../src/_data/indexnow.js";
@@ -361,10 +362,22 @@ const storyDir = join(root, "assets", "images", "stories");
 if (!statSync(storyDir, { throwIfNoEntry: false })?.isDirectory()) {
   fail("Story poster directory is missing");
 } else {
+  const coverOwners = new Map();
   for (const name of readdirSync(storyDir).filter((file) => file.endsWith(".webp"))) {
-    const size = webpSize(readFileSync(join(storyDir, name)));
+    const buf = readFileSync(join(storyDir, name));
+    const size = webpSize(buf);
     if (!size || size.width < 640 || size.height < 853) {
       fail(`Story poster ${name} must be at least 640 by 853 pixels`);
+    }
+    // Every story cover must be distinct, and must be one of that story's own slide images.
+    const hash = createHash("sha1").update(buf).digest("hex");
+    if (coverOwners.has(hash)) fail(`Story covers ${coverOwners.get(hash)} and ${name} are the same image`);
+    else coverOwners.set(hash, name);
+    const slideDir = join(storyDir, name.replace(/\.webp$/, ""));
+    const slides = statSync(slideDir, { throwIfNoEntry: false })?.isDirectory()
+      ? readdirSync(slideDir).filter((file) => file.endsWith(".webp")) : [];
+    if (slides.length && !slides.some((s) => readFileSync(join(slideDir, s)).equals(buf))) {
+      fail(`Story cover ${name} is not one of its own slide images`);
     }
   }
 }

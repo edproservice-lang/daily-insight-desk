@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A yellow spray bottle of homemade cleaning solution (Pixabay photo)
       tone: ink
     - id: ingredients
       title: Gather Simple Ingredients
