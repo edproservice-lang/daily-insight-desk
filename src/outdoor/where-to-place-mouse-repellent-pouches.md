@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-where-to-place-mouse-repellent-pouches
 heroHeight: 900
@@ -139,6 +139,8 @@ To maximize effectiveness, determine where to place mouse repellent pouches by t
 
 Knowing where to put your pouches ensures that aromatic compounds stay dense enough to disturb a rodent's sense of smell. You can explore poison-free rodent protection options to start setting up scent barriers in your storage spaces.
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## Understanding How Repellent Scents Travel
 
 Mouse repellent pouches rely on concentrated plant-based essential oils such as peppermint, spearmint, and cedarwood. These botanical compounds slowly vaporize into surrounding air, creating an aromatic envelope that rodents naturally avoid. Mice rely heavily on their olfactory system to navigate dark routes, forage for food, and detect potential predators. When an enclosed cavity fills with dense essential oil vapor, the strong scent input disrupts their ability to process environmental cues, driving them to leave the treated area.
@@ -185,6 +187,8 @@ Stored vehicles offer attractive shelter, and mice frequently gnaw on rubber hos
 
 * **Car Engine Bays:** Lay pouches on cool, flat surfaces within the engine compartment, such as battery trays or air filter covers, when parked. Always remove pouches before driving. Learn specific steps in our walkthrough on [how to keep mice out of a car engine](/outdoor/how-to-keep-mice-out-of-car-engine/).
 * **RV Interiors and Pass-Throughs:** Place pouches inside lower cabinets, under seat cushions, beneath beds, and in pass-through bays. For complete seasonal storage tips, explore our guide on [mouse repellent pouches for RV storage](/outdoor/mouse-repellent-pouches-for-rv/).
+
+{% affiliateBanner "repelnest", "mid" %}
 
 ## Step-by-Step Instructions for Installing Pouches
 
@@ -245,6 +249,8 @@ Because they contain no poison baits, RepelNest pouches fit seamlessly into livi
 To start protecting your garage, attic, or garaged vehicles today, see how RepelNest pouches fit your storage spaces and review recommended pack setups. If this sounds like what you need, [take a look at what RepelNest repellent pouches offers](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/).
 
 {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Sources
 

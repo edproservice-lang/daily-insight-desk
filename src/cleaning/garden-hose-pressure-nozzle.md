@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-02
 readTime: 8 min read
 hero: /assets/images/guide-hose
 heroHeight: 900
@@ -18,7 +18,6 @@ heroCaption: Original illustration of a hose rinse.
 ogImage: /assets/images/guide-hose-1600.webp
 ogAlt: Illustration of a hose nozzle rinsing brick pavers.
 permalink: /cleaning/garden-hose-pressure-nozzle/
-
 
 story:
   slug: garden-hose-pressure-nozzle
@@ -132,6 +131,8 @@ It does not work when the ad is selling you a pressure washer. A pressure washer
 
 The distinction does not require a brand-by-brand gauge test. One tool adds energy. The other only organizes the flow.
 
+{% affiliateBanner "jetterix", "intro" %}
+
 ## A nozzle shapes water. It does not make pressure.
 
 Open the spigot with no nozzle and the hose dumps a soft column. Thread a nozzle on and you ask the same water to leave through a smaller opening. The stream moves faster and it covers less ground. That is why it feels “stronger” in your hand, and why it knocks loose grit off a paver that an open hose only darkens.
@@ -170,6 +171,8 @@ Paint prep, gum, and decades of gray on a deck are pressure-washer jobs or sandp
 
 Be careful with force even when you stay with the hose. A tight stream driven into a lap of siding, under a door, or at a screen can push water where the house did not want it. Wood fibers fuzz. Soft mortar joints lose sand. If the surface is older than the rest of the patio, believe the surface.
 
+{% affiliateBanner "jetterix", "mid" %}
+
 ## How to rinse a patio without a machine
 
 This is the sequence that matches what a hose can do. It is not a product demo.
@@ -204,6 +207,8 @@ That is the job this guide is about: a tighter, more useful stream from the hose
 If you want the current package, price, and connector details, [see the current Jetterix offer](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402).
 
 {% product "jetterix" %}
+
+{% affiliateBanner "jetterix", "end" %}
 
 ## Pros and cons
 

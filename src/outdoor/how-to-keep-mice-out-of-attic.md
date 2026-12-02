@@ -8,7 +8,7 @@ dek: Seal the roofline, cut off climbing routes, clear out nesting clutter, and 
 silo: outdoor
 siloName: Outdoor
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-02
 readTime: 7 min read
 authorId: nate-brooks
 hero: /assets/images/guide-how-to-keep-mice-out-of-attic
@@ -134,6 +134,8 @@ The way to keep mice out of the attic is to seal every roofline gap of a quarter
 
 If you want a simple, trap-free way to guard the rafters and eaves once the gaps are sealed, [see RepelNest pouch options for your attic](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/).
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## Step-by-step guide on how to keep mice out of attic spaces
 
 Attics provide rodents with warm shelter, abundant insulation for nesting, and undisturbed quiet. Because a mouse can fit through a hole about the width of a pencil (1/4 inch), according to the [CDC](https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html), securing an attic requires a systematic approach combining structural exclusion, sanitation, and scent deterrents. Understanding [how botanical deterrents fit in attic pest control](/outdoor/do-mice-repellent-pouches-work/) will help you create a multi-layered defense system that keeps pests out without relying on heavy snap traps or toxic chemicals.
@@ -170,6 +172,8 @@ Reviewing a [strategic placement guide for mouse pouches](/outdoor/where-to-plac
 <a class="product-photo-link affiliate-link" data-product="RepelNest repellent pouches" href="https://www.tricklyn.com/J2D6CNH/B6XKNQQ/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-keep-mice-out-of-attic-mid-800.webp" srcset="/assets/images/guide-how-to-keep-mice-out-of-attic-mid-800.webp 800w, /assets/images/guide-how-to-keep-mice-out-of-attic-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a RepelNest box of repellent pouches beside several filled pouches on a garage floor" width="1600" height="900" loading="lazy" decoding="async"></a>
 <figcaption>Seller photo. Appearance and included items can vary.</figcaption>
 </figure>
+
+{% affiliateBanner "repelnest", "mid" %}
 
 ## Mistakes to avoid when rodent-proofing an attic
 
@@ -209,6 +213,8 @@ RepelNest repellent pouches provide a practical, poison-free, pouch-based way to
 The pre-measured design allows you to distribute pouches quickly across multiple high-risk areas, including attics, warehouses, trucks, RVs, and home storage units. Position them according to the label along wall plates and soffit lines, where they are designed to make those quiet edges unwelcoming to mice. Every pack is backed by a 30-day money-back guarantee, so you can set up your attic barrier with confidence. [Order RepelNest repellent pouches here](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/) and pick the pack size that covers your attic.
 
 {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Sources
 

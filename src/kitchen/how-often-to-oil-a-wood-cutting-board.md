@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-02
 readTime: 8 min read
 hero: /assets/images/guide-how-often-to-oil-a-wood-cutting-board
 heroHeight: 900
@@ -130,6 +130,8 @@ autowriter:
 
 You should oil a wood cutting board once a month for regular home use, or every two to three weeks if you wash it daily. Brand-new boards or freshly restored butcher blocks require weekly oiling for the first month. If the wood looks dry or water stops beading on the surface, oil it immediately.
 
+{% affiliateBanner "katusharp", "intro" %}
+
 ## Why regular board maintenance is essential
 
 Natural hardwood prep surfaces are made of organic fibers that react constantly to environmental moisture. When you wash a wooden board with soap and warm water, the soap removes surface oils alongside food particles. Over time, un-oiled wood dries out, leading to fine surface fissures, severe warping, and structural cracking along glue joints.
@@ -166,6 +168,8 @@ A combination of food-grade mineral oil and natural beeswax or carnauba wax prov
 
 ### Products you must never use on wood
 Never apply vegetable oil, olive oil, canola oil, avocado oil, or corn oil to a cutting board. Vegetable fats spoil quickly when exposed to air. Over time, they create a sticky, gummy residue on the board that smells rancid and contaminates food. Avoid varnish, polyurethane, boiled linseed oil, or general furniture polishes, as these chemical finishes are not food-safe.
+
+{% affiliateBanner "katusharp", "mid" %}
 
 ## Step-by-step instructions for oiling your cutting board
 
@@ -228,6 +232,8 @@ The KatuSharp rolling knife sharpener provides a modern, fast approach to restor
 Equipped with a two-sided diamond disc, it features a 400-grit side for restoring dull edges and a 1000-grit side for refining the blade to a smooth, polished finish. The diamond disc operates completely dry with no water or oil required, and the disc can be easily replaced when worn down after long-term use. If you want to elevate your prep routine, explore the magnetic base sharpener features to keep all your kitchen knives in top condition alongside your freshly oiled cutting board. Learning [how rolling knife sharpeners lock edge angles](/kitchen/are-rolling-knife-sharpeners-good/) shows how simple home edge maintenance can be. If this sounds like what you need, [take a look at what KatuSharp rolling knife sharpener offers](https://www.clickomundo.com/J2D6CNH/B7R6P93/).
 
 {% product "katusharp" %}
+
+{% affiliateBanner "katusharp", "end" %}
 
 ## Sources
 

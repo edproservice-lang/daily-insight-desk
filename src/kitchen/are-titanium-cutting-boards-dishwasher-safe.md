@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-02
 readTime: 8 min read
 hero: /assets/images/guide-are-titanium-cutting-boards-dishwasher-safe
 heroHeight: 900
@@ -132,6 +132,8 @@ Handles, silicone feet, coatings, and wood or plastic rims are not the same mate
 
 The ordinary wash is still the one the [USDA’s Food Safety and Inspection Service](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards) describes for cutting boards in general: hot, soapy water after each use, then a rinse and a dry. The machine is a convenience, not a substitute for that habit, and it does not settle the other titanium question. A hard metal face is still a poor everyday chopping surface if you care about the knife, which is the subject of the [titanium cutting board guide](/kitchen/do-titanium-cutting-boards-dull-knives/).
 
+{% affiliateBanner "katori", "intro" %}
+
 ## What “dishwasher safe” actually means
 
 The phrase is a care instruction, not a materials science diploma. It means the maker is willing to have that object run through the heat, the detergent, and the spray of a household dishwasher. It does not mean every board in the same aisle will come out the same way.
@@ -153,6 +155,8 @@ On the dishwasher, the sentence is specific. “Nonporous acrylic, plastic, or g
 FSIS also suggests using one board for produce and bread and another for raw meat, poultry, and seafood, so the first board is not asked to host food that will not be cooked. That is a layout habit for the counter, not a verdict on titanium.
 
 What we will take from the page, without embroidery, is the wash itself and the honesty about the list. If you want official language about dishwashers and cutting boards, that is the language. For a titanium board, the next document to read is the care note that came with the board.
+
+{% affiliateBanner "katori", "mid" %}
 
 ## What Serious Eats washed
 
@@ -187,6 +191,8 @@ Katori is a titanium cutting board with a smooth metal surface for people who wa
 If easy cleanup is the reason you are considering it, read the care instructions on the [current Katori offer](https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home) and follow those. Confirm the size and what is included before you order.
 
 {% product "katori" %}
+
+{% affiliateBanner "katori", "end" %}
 
 ## Wood and plastic still have their own rules
 

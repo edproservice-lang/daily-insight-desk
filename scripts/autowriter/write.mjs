@@ -8,6 +8,7 @@ import { tmpdir } from "node:os";
 import { createHash } from "node:crypto";
 import yaml from "js-yaml";
 import { assignAuthor } from "../../src/_data/authors.js";
+import { insertAffiliateBanners } from "./banner-insert.mjs";
 import sharp from "sharp";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -548,7 +549,8 @@ function checkArticle(a, ctx) {
       if (cons) errs.push(`sales section must be benefits-only (remove "${cons[0]}" from the paragraphs above the product box)`);
     }
   } else if (/\{%\s*product/.test(body)) errs.push("this article has no product; remove the product shortcode");
-  if (/\{%(?!\s*product\s+"[a-z0-9]+"\s*%\})/.test(body)) errs.push("no Nunjucks tags other than the product shortcode");
+  const bodyWithoutAllowedTags = body.replace(/\{%\s*(?:product\s+"[a-z0-9]+"|affiliateBanner\s+"[a-z0-9]+"\s*,\s*"[a-z0-9-]+")\s*%\}/g, "");
+  if (/\{%/.test(bodyWithoutAllowedTags)) errs.push("no Nunjucks tags other than the product shortcode and affiliate banners");
   const internal = mdLinks(body).filter((l) => l.href.startsWith("/"));
   const known = new Set(ctx.existing.map((g) => g.url));
   const targets = internal.map((l) => l.href.split("#")[0]);
@@ -635,6 +637,7 @@ facts: ${product.summary} ${product.points.join(" ")}
 State these facts confidently as what the product is designed to do or does. Do not hedge them with "according to the seller," "per the seller," "the manufacturer says," "the brand claims," "per the product page," "the seller presents," or "is marketed as."
 Write a short section near the end titled "Where ${product.name} fits" (or similar). In that section, and in every paragraph that sells the product, mention ONLY benefits and persuade the reader to look at the offer. Never mention cons, trade-offs, drawbacks, limitations, or what the product is not. Do not undercut the product there (no "but it won't...", no "treat it as a second surface", no "not a replacement for..."). Elsewhere in the article, keep the how-to honest, but do not undercut the product: the "## Pros and cons" section should lead with strong **Pros**, then a **Good to know** or **Best results when** list of constructive usage, care, or fit tips (not a drawback list). Frame the audience section as "## Who it's ideal for" (or similar), with a short positive fit note rather than a "who should skip it" or "it is not for" block.
 Place this exact line on its own line, once, at the end of that benefits-only sales section: {% product "${item.product}" %}
+Do not add affiliateBanner shortcodes; the writer inserts three product banners automatically.
 The product box already includes a button to the same offer. Still include in-sentence Markdown links to the affiliate URL: [natural, specific anchor](${product.href}). Write at least two of these CTAs in benefit-focused sentences, where a reader who is ready to look at the offer would naturally want them. Never use "click here", "buy now", or "this guide" as the anchor. Do not place a CTA immediately after a list of drawbacks.
 Do not write an affiliate disclosure, a commission notice, or a "we may earn" line; the site inserts a short note automatically before the first offer link.` : `
 This is a helpful guide with no product box. Do not include any product shortcode or affiliate URL.`;
@@ -1368,6 +1371,11 @@ async function writeArticle(item, existing) {
   if (coverIdx < 0) coverIdx = 0;
   imageReport.push(`story cover: card ${coverIdx + 1} (${storyKinds[coverIdx] || "unknown"})`);
   await sharp(join(imgDir, "stories", a.slug, `p${coverIdx + 1}.webp`)).toFile(join(imgDir, "stories", `${a.slug}.webp`));
+  // Place three product-specific affiliate banners (intro / mid / end) after images
+  // are in, and before the Sources section is appended.
+  if (item.product) {
+    a.body = insertAffiliateBanners(a.body, item.product);
+  }
   // body + sources section
   const sourcesNote = item.product ? "\n\nProduct details come from the seller's page and can change.\n" : "\n";
   const sourcesMd = `## Sources\n\n${a.sources.map((s) => `- [${s.name}](${s.url}). ${s.note}`).join("\n")}${sourcesNote}`;

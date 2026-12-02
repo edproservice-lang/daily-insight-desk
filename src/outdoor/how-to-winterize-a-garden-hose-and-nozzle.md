@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-how-to-winterize-a-garden-hose-and-nozzle
 heroHeight: 900
@@ -130,6 +130,8 @@ That is the job. It takes a few minutes. The hose is the obvious object, but it 
 
 A nozzle does not change any of this. It only shapes the water the spigot already supplies, which is the point of the [garden hose nozzle guide](/cleaning/garden-hose-pressure-nozzle/). In winter it is just another fitting with a little water inside it. Empty it the same way you empty the hose.
 
+{% affiliateBanner "jetterix", "intro" %}
+
 ## Why a connected hose is the real risk
 
 Water expands when it freezes. A garden hose can take that expansion once or twice and look fine, or it can split at a fitting the first night it is left full. That is an annoyance. The worse case is the water that cannot get out of the faucet because a hose is still screwed onto the end.
@@ -178,6 +180,8 @@ Coil the empty hose in loops large enough that it does not kink. Hang it or set 
 
 If you missed the freeze and the hose is stiff, leave it alone until it thaws. A frozen hose is brittle. Bending it is how you finish the split that the ice started. Thaw, drain, store.
 
+{% affiliateBanner "jetterix", "mid" %}
+
 ## The outdoor faucet still needs draining
 
 The hose can be perfect and the pipe in the wall can still freeze. Illinois Extension’s [page on water pipes](https://extension.illinois.edu/disasters/water-pipes) puts the two jobs together: disconnect garden hoses, and shut off and drain the water from pipes leading to outside faucets. That reduces the chance of freezing in the short span of pipe just inside the house.
@@ -203,6 +207,8 @@ Jetterix is a garden-hose attachment sold for a more focused rinse on patios, ve
 When you winterize, take it off with the other fittings, empty it, and store it dry. Put it back on in spring after you have flushed the hose. [See the current Jetterix offer](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402) for what is included and any care notes on the seller’s page.
 
 {% product "jetterix" %}
+
+{% affiliateBanner "jetterix", "end" %}
 
 ## Pros and cons
 

@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-02
 readTime: 9 min read
 hero: /assets/images/guide-cooler
 heroHeight: 900
@@ -18,7 +18,6 @@ heroCaption: Seller photo from the HomePro AirCooler checkout. The mark on the d
 ogImage: /assets/images/guide-cooler-1600.webp
 ogAlt: A small white portable evaporative cooler with a front water drawer.
 permalink: /outdoor/do-portable-evaporative-coolers-work/
-
 
 story:
   slug: do-portable-evaporative-coolers-work
@@ -128,6 +127,8 @@ A portable evaporative cooler works when the air is hot and dry, and you only ne
 
 HomePro AirCooler, on the checkout we opened November 19, 2026, is a small unit sold for a bedroom, an office, or a living room, with no installation. One unit was listed at $79.95, against a crossed-out $159.99. The page calls the air “humidified,” which is the honest part of the pitch. It does not list a tank size, a wattage, or a noise measurement. Two of the graphics on that checkout also promise “just cold air,” which is the part to ignore.
 
+{% affiliateBanner "aircooler", "intro" %}
+
 ## How evaporation cools, and why humidity wins
 
 Water needs heat to change from liquid to vapor. A cooler gives it a wet surface and a fan. Air passes the water, some of the water becomes vapor, and that air leaves a little cooler than it arrived. The vapor does not disappear. It is now part of the air. Relative humidity goes up.
@@ -155,6 +156,8 @@ The feature lines are short: powerful cooling, eco friendly, adjustable fan swit
 The return line is more concrete: 30 days from the date you receive it, and a 30-day money-back guarantee mentioned beside the policy link. Read the policy before you rely on it.
 
 The page also shows a review count in the thousands and a named one-line review. We are not repeating either. A checkout can print a number. That is not a survey we conducted.
+
+{% affiliateBanner "aircooler", "mid" %}
 
 ## The photos do not say HomePro
 
@@ -208,6 +211,8 @@ The HomePro AirCooler is a small portable evaporative cooler for a desk or a bed
 If you want a compact unit for a dry room, [see the current HomePro AirCooler offer](https://www.tricklyn.com/J2D6CNH/T82ZTW/) for the price and the stated 30-day return.
 
 {% product "aircooler" %}
+
+{% affiliateBanner "aircooler", "end" %}
 
 ## Sources
 

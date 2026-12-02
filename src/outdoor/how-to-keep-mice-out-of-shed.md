@@ -8,7 +8,7 @@ dek: Protect your storage shed from destructive pests with practical gap sealing
 silo: outdoor
 siloName: Outdoor
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-02
 readTime: 6 min read
 authorId: nate-brooks
 hero: /assets/images/guide-how-to-keep-mice-out-of-shed
@@ -139,6 +139,8 @@ To keep mice out of a shed, seal every gap of a quarter inch or more with steel 
 
 If you want an easy, trap-free way to guard your shed once it is sealed, [see the RepelNest 10-pack options](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/).
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## Why mice enter outdoor sheds
 
 Outdoor sheds offer rodents what they need: shelter from cold weather, protection from predators, and plenty of nesting material. During fall and winter, mice actively seek out dry cavities where human activity is minimal. Storage sheds filled with lawn gear, cardboard boxes, and garden supplies create ideal hiding spots.
@@ -200,6 +202,8 @@ After securing the structure and removing food attractants, establish an active 
 
 Maintain strong olfactory barriers throughout the year, especially during seasonal temperature shifts. Reviewing the expected [lifespan of botanical rodent pouches](/outdoor/how-long-do-mouse-repellent-pouches-last/) helps you replace active scent packs before their effectiveness fades.
 
+{% affiliateBanner "repelnest", "mid" %}
+
 ## Common mistakes to avoid when rodent-proofing a shed
 
 Even diligent homeowners sometimes make simple errors that invite rodents back into their storage spaces. Avoid these common pitfalls:
@@ -238,6 +242,8 @@ RepelNest repellent pouches offer a clean, poison-free way to shield outdoor she
 Whether you are winterizing a backyard shed, safeguarding stored garden gear, or protecting seasonal equipment, RepelNest pouches provide hassle-free application straight out of the package. Each pack includes 10 pouches and is backed by a 30-day money-back guarantee, so you can cover several corners of your outbuilding with confidence. [Get RepelNest repellent pouches here](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/) to see the pack options and setup guidance.
 
 {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Sources
 

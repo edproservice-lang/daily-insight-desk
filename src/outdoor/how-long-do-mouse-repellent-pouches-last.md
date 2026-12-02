@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-how-long-do-mouse-repellent-pouches-last
 heroHeight: 900
@@ -135,6 +135,8 @@ How long mouse repellent pouches last depends on airflow, humidity, and temperat
 
 If you want a simple scent-based barrier without setting messy traps, explore current pouch options and pack deals to secure your space before seasonal shifts bring pests indoors.
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## How long do mouse repellent pouches last?
 
 The active lifespan of a mouse repellent pouch depends heavily on the microclimate of the room where it is installed. Essential oils such as peppermint, balsam fir, cedarwood, and clove evaporate gradually into the surrounding air, which is also why [open peppermint oil fades faster than a pouch](/outdoor/does-peppermint-oil-repel-mice/). When volatile organic compounds evaporate at a steady rate, they create an olfactory zone that mice actively avoid. However, once those compounds dissipate below a critical concentration threshold, the deterrence effect declines.
@@ -177,6 +179,8 @@ Over-concentrating pouches in a tiny closet wastes active oils, while placing a 
 
 Do not wait until you spot fresh dropping evidence to replace your scent barriers. Mark replacement dates on a digital calendar or write the deployment date directly on the pouch fabric with a marker. Replacing pouches on a predictable schedule, and whenever the fragrance fades, helps keep protection unbroken across all seasons.
 
+{% affiliateBanner "repelnest", "mid" %}
+
 ## Common mistakes that shorten repellent lifespan
 
 Even high-quality botanical repellents fail early if installed improperly. Avoid these routine setup errors to get full value from your investment:
@@ -212,6 +216,8 @@ RepelNest repellent pouches offer a convenient, poison-free method to protect yo
 The clean pouch design means no messy handling, while the multi-pouch pack lets you cover multiple entry zones simultaneously. Intended placement areas marked on the packaging include residential rooms, garaging bays, attics, commercial warehouses, trucks, and recreational vehicles. Every order is backed by a 30-day money-back guarantee, allowing you to incorporate them confidently into your property defense strategy. You can view current pack options on the seller's page to select the right quantity for your space. If this sounds like what you need, [take a look at what RepelNest repellent pouches offers](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/).
 
 {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Sources
 

@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-02
 readTime: 6 min read
 hero: /assets/images/guide-how-to-keep-mice-out-of-car-engine
 heroHeight: 900
@@ -135,6 +135,8 @@ To learn how to keep mice out of car engine bays, park in clean areas, block nes
 
 If you park vehicles in a garage or driveway, taking immediate preventive action protects your wiring from expensive repairs. You can explore pouch options and placement guidelines to protect your vehicle engine compartment today.
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## Why mice nest in car engines
 
 Car engine bays offer everything a rodent seeks: warmth, shelter, protection from predators, and privacy. When a vehicle cools down after driving, the engine compartment retains ambient heat for hours. This creates an ideal microclimate during cold nights or rainy weather.
@@ -174,6 +176,8 @@ Mice often enter the interior cabin through the engine’s fresh air intake cowl
 ### Step 5: Exercise vehicles regularly
 
 Vehicles that sit idle for weeks are prime targets for infestation. Start parked vehicles every few days and let the engine run, or take short drives. Engine noise, vibration, and heat disruption break up rodent activity and force mice to seek quieter harborages elsewhere.
+
+{% affiliateBanner "repelnest", "mid" %}
 
 ## Common mistakes when protecting vehicle engines
 
@@ -218,6 +222,8 @@ Because they require no glue, snaps, or poison handling, RepelNest repellent pou
 To see how this poison-free solution can protect your vehicle and garage, view current pack options and placement details on the offer page. If this sounds like what you need, [take a look at what RepelNest repellent pouches offers](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/).
 
 {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Sources
 

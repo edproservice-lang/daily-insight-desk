@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-02
 readTime: 8 min read
 hero: /assets/images/guide-how-to-clean-pollen-off-outdoor-furniture
 heroHeight: 900
@@ -132,6 +132,8 @@ Tree, weed, and grass pollen sticks aggressively to tables, chairs, and cushions
 
 Cleaning outdoor living spaces does not require harsh chemical solvents. With the right technique, standard household supplies, and proper rinsing pressure, you can quickly restore your deck set to pristine condition.
 
+{% affiliateBanner "jetterix", "intro" %}
+
 ## Why pollen clings so stubbornly to patio surfaces
 
 Pollen grains are microscopic, jagged structures designed by nature to hook onto surfaces. When pine, oak, or birch trees shed their seasonal loads, the dust floats freely until it lands on horizontal patio planes. Morning humidity and evening dew then activate plant resins inside the grain, creating a sticky paste that resists light dusting.
@@ -190,6 +192,8 @@ For outdoor cushions, run the vacuum brush attachment over all seams, piping, an
 
 Blot the fabric with a clean, damp towel to lift residual suds. Stand the cushions on their edges in direct sunlight so water drains away from the bottom zipper seams.
 
+{% affiliateBanner "jetterix", "mid" %}
+
 ## Material-specific cleaning guidelines
 
 Different patio materials react differently to water and cleaning agents. Adjust your technique based on what your furniture is made from.
@@ -223,6 +227,8 @@ An integrated adjustable nozzle lets you switch smoothly from an expansive fan s
 Having an easy-to-use attachment handy makes weekly patio maintenance simple. Instead of letting layers of yellow dust bond to your outdoor sets, a brief two-minute pass keeps every chair inviting and clean. You can check the current Jetterix offer and delivery details to add this versatile rinsing tool to your outdoor cleaning routine. If this sounds like what you need, [take a look at what Jetterix offers](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402).
 
 {% product "jetterix" %}
+
+{% affiliateBanner "jetterix", "end" %}
 
 ## Pros and cons
 

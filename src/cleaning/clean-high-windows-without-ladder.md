@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-02
 readTime: 6 min read
 hero: /assets/images/guide-clean-high-windows-without-ladder
 heroHeight: 900
@@ -130,6 +130,8 @@ autowriter:
 
 To clean high indoor windows without a ladder, attach a microfiber washer and a squeegee to an extension pole, wet the glass with a mild cleaning solution, and squeegee from the top down in overlapping strokes. For large, smooth panes you clean often, a suction-mounted window-cleaning robot does the reaching for you while you stay on the floor.
 
+{% affiliateBanner "windobotz", "intro" %}
+
 ## Check the window before you start
 
 A few minutes of planning saves a lot of reaching. Stand back and look at the glass you need to clean:
@@ -172,6 +174,8 @@ Swap the washer for the squeegee. Start at the top corner, press the blade flat 
 
 Water tends to collect along the frame and bottom edge. Put a dry microfiber pad on the pole and press it along the edges and corners to lift the last line of water. Wipe the sill with a towel as you finish each window.
 
+{% affiliateBanner "windobotz", "mid" %}
+
 ## Getting a streak-free finish from the floor
 
 Most streaks come from three things: too much soap, a dirty blade, or glass that dries before you wipe it. Keep these habits and high windows look clear from any angle:
@@ -210,6 +214,8 @@ What makes it a great fit for high windows:
 If tall windows are the chore you keep putting off, [see the current Qinux Windobotz offer](https://www.treejammer.com/J2D6CNH/B98T7C9/) and make ladder-free cleaning part of your routine.
 
 {% product "windobotz" %}
+
+{% affiliateBanner "windobotz", "end" %}
 
 ## Who it's ideal for
 
