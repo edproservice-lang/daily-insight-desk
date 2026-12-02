@@ -209,6 +209,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-keep-mice-out-of-attic",
+      "file": "src/assets/images/guide-how-to-keep-mice-out-of-attic-1600.webp",
+      "sha256": "4b35f0123a2f398c5a1f487e6d654e6a7fd94764f8e9bc4f980f907b93c552cc",
+      "dhash": "9991c94800d34332",
+      "sourceUrl": "https://pixabay.com/photos/wooden-construction-wooden-beams-bar-4813315/",
+      "sourceId": "4813315",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-keep-mice-out-of-basement",
       "file": "src/assets/images/guide-how-to-keep-mice-out-of-basement-1600.webp",
       "sha256": "a7708b902127d225b20d0c47d9ab1e81450e20f0e76401b274582020210d112b",
@@ -224,6 +233,15 @@
       "dhash": "3cd0024c4474e268",
       "sourceUrl": "https://pixabay.com/photos/oil-engine-changing-the-oil-3964367/",
       "sourceId": "3964367",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-keep-mice-out-of-shed",
+      "file": "src/assets/images/guide-how-to-keep-mice-out-of-shed-1600.webp",
+      "sha256": "d61651dbf130195ccbf055e2f9a78c450677d1d0013b88b31fa94f8e055678d4",
+      "dhash": "447250f8ec8cecfc",
+      "sourceUrl": "https://pixabay.com/photos/chair-cottage-country-style-1840526/",
+      "sourceId": "1840526",
       "role": "hero"
     },
     {
@@ -281,21 +299,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-keep-mice-out-of-attic",
-      "file": "src/assets/images/guide-how-to-keep-mice-out-of-attic-1600.webp",
-      "sha256": "4b35f0123a2f398c5a1f487e6d654e6a7fd94764f8e9bc4f980f907b93c552cc",
-      "dhash": "9991c94800d34332",
-      "sourceUrl": "https://pixabay.com/photos/wooden-construction-wooden-beams-bar-4813315/",
-      "sourceId": "4813315",
-      "role": "hero"
-    },
-    {
-      "slug": "how-to-keep-mice-out-of-shed",
-      "file": "src/assets/images/guide-how-to-keep-mice-out-of-shed-1600.webp",
-      "sha256": "d61651dbf130195ccbf055e2f9a78c450677d1d0013b88b31fa94f8e055678d4",
-      "dhash": "447250f8ec8cecfc",
-      "sourceUrl": "https://pixabay.com/photos/chair-cottage-country-style-1840526/",
-      "sourceId": "1840526",
+      "slug": "mouse-repellent-pouches-for-attics",
+      "file": "src/assets/images/guide-mouse-repellent-pouches-for-attics-1600.webp",
+      "sha256": "06b16178314cd8c6afff4a23143010c4652a9502aa0f148ea36cbe72668bb309",
+      "dhash": "93b3f8edb1d0d3d1",
+      "sourceUrl": "https://pixabay.com/photos/ruin-lumber-decay-expired-540835/",
+      "sourceId": "540835",
       "role": "hero"
     }
   ]
