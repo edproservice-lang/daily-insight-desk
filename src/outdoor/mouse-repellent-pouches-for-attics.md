@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
 tags: guide
-title: "Mouse Repellent Pouches for Attics: Complete Placement Guide"
+title: "Mouse Repellent Pouches for Attics: Placement Guide"
 metaTitle: "Mouse Repellent Pouches for Attics: Attic Placement Guide"
 description: Learn how mouse repellent pouches for attics create a poison-free scent barrier to deter rodents. Discover placement tips, joist setup, and air flow advice.
 dek: Protect your attic from uninvited rodents using clean, botanical scent barriers placed along rafter lines and insulation edges.
@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Wooden crates stored in a dusty attic under the rafters
       tone: ink
     - id: why-attics
       title: Why Mice Nest in Attics
@@ -48,11 +48,11 @@ story:
       tone: ink
     - id: placement-tips
       title: Key Placement Areas
-      text: Place pouches every 6 to 8 feet along floor joists, roof eaves, and storage clusters.
+      text: Place pouches along floor joists, roof eaves, access hatches, and storage clusters.
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Wooden attic rafters meeting at the roof peak
       tone: moss
     - id: repelnest-product
       title: RepelNest Repellent Pouches
@@ -109,11 +109,11 @@ faq:
   - q: Do mouse repellent pouches work in unheated attics?
     a: Yes, mouse repellent pouches work in unheated attics by releasing botanical scents that disrupt rodent nesting behavior. Vapors remain concentrated in enclosed structural spaces even during colder months.
   - q: How many repellent pouches do I need for a standard attic?
-    a: A standard attic generally requires 8 to 10 pouches distributed along floor joists, entry points, and storage corners. Spacing pouches six to eight feet apart along perimeter walls ensures continuous scent coverage.
+    a: The number depends on your attic's size and layout. Distribute pouches along floor joists, entry points, eaves, and storage corners, and follow the pack's coverage guidance so the scent barrier runs continuously along perimeter walls.
   - q: Can I put mouse repellent pouches directly on attic insulation?
     a: It is best to place pouches on solid wood joists or floorboards rather than directly on loose fiberglass. Elevating the pouch allows air currents to carry scent vapors freely across the ceiling space.
   - q: How often should attic repellent pouches be replaced?
-    a: Attic repellent pouches should typically be replaced every 30 to 60 days, depending on temperature and air flow. Replacing them in early autumn prepares the space before peak winter nesting season.
+    a: Replace attic pouches on the schedule printed on the pack, and sooner if the scent fades in hot weather or strong air flow. Replacing them in early autumn prepares the space before peak winter nesting season.
   - q: Are mouse repellent pouches safe around attic heat sources?
     a: Repellent pouches should be kept away from direct heat sources such as uninsulated chimney pipes, halogen fixtures, and furnace flues. Place them safely along timber floor beams and exterior perimeter walls instead.
 cluster: mouse-repellent-pouches
@@ -143,7 +143,7 @@ Attics present a unique challenge when managing home pests. Because these upper 
 
 Understanding [how botanical deterrents fit into household pest control](/outdoor/do-mice-repellent-pouches-work/) helps homeowners determine proper coverage for large overhead spaces. Mouse repellent pouches release essential oils and plant extracts that overload a rodent's keen sense of smell. In an enclosed environment like an attic, these aromatic vapor plumes linger along floor joists and wall headers where mice prefer to travel.
 
-Before placing scent barriers, follow clear steps on [how to keep mice out of the attic](/outdoor/how-to-keep-mice-out-of-attic/) by sealing large physical openings along the roofline. Scent deterrents perform best when exterior gaps, loose soffit panels, and unscreened gable vents are repaired. According to the EPA rodent prevention guidelines, eliminating potential nesting harborage and food sources is essential before establishing deterrent barriers.
+Before placing scent barriers, follow clear steps on [how to keep mice out of the attic](/outdoor/how-to-keep-mice-out-of-attic/) by sealing large physical openings along the roofline. Scent deterrents perform best when exterior gaps, loose soffit panels, and unscreened gable vents are repaired. Removing nesting material and food sources first gives the scent barrier the best chance to work.
 
 ## Attic placement strategies for maximum scent coverage
 
@@ -156,7 +156,7 @@ To get the most out of each pouch, review our complete guide on [where to place 
 <figcaption>Seller photo. Appearance and included items can vary.</figcaption>
 </figure>
 ### Insulation borders and joist bays
-Mice frequently tunnel beneath blown-in or batt fiberglass insulation to build nests. Lay pouches directly on exposed wooden floor joists every six to eight feet along the perimeter walls. Positioning scent units right above insulation layers prevents rodents from establishing burrows in thermal pockets.
+Mice frequently tunnel beneath blown-in or batt fiberglass insulation to build nests. Lay pouches directly on exposed wooden floor joists at regular intervals along the perimeter walls. Positioning scent units right above insulation layers prevents rodents from establishing burrows in thermal pockets.
 
 ### Roof eaves and soffit corners
 Exterior air enters attics through soffit vents located under roof overhangs. These cool air intake points are primary entry channels for climbing rodents. Tuck pouches near the perimeter eaves where the roof pitch meets the floor line. As incoming air flows past the pouch, it distributes essential oil vapors across the outer floor zone.
@@ -165,7 +165,7 @@ Exterior air enters attics through soffit vents located under roof overhangs. Th
 Cardboard boxes, fabric storage bags, and old furniture provide quiet hiding spots. Place one pouch beside each major storage cluster or inside plastic storage trunks before snapping the lids shut. Scent barriers keep mice from chewing through cardboard containers to gather bedding material.
 
 ### Access hatches and chimney chases
-Vertical openings around chimney masonry, plumbing stacks, and pull-down attic stairs act as highways between living quarters and the roof space. Set pouches within two feet of any wall pass-through or hatch frame to stop mice from moving downward into living areas. As noted by Penn State Extension, mice prefer running along structural edges and wall studs rather than open center spaces.
+Vertical openings around chimney masonry, plumbing stacks, and pull-down attic stairs act as highways between living quarters and the roof space. Set pouches within two feet of any wall pass-through or hatch frame to stop mice from moving downward into living areas. Mice prefer running along structural edges and wall studs rather than open center spaces.
 
 ## How scent barriers fit into full attic rodent protection
 
