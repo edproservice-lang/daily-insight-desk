@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-keep-mice-out-of-garage
 heroHeight: 900
@@ -139,6 +139,8 @@ autowriter:
 ## The short answer
 Mice enter garages through tiny openings, food scraps, and clutter; to keep them out, seal every gap, remove attractants, store items in rodent‑proof containers, and add non‑toxic deterrents such as [RepelNest repellent pouches](/outdoor/do-mice-repellent-pouches-work/). Follow these steps and you will maintain a mouse‑free garage year‑round.
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## Identify entry points
 Mice can squeeze through holes the size of a dime. Walk the perimeter of your garage and inspect walls, foundation, doors, and windows. If the garage shares a wall with the house, continue that inspection along the foundation and into any [basement](/outdoor/how-to-keep-mice-out-of-basement/) on the same slab. Look for gnaw marks, shredded insulation, and small holes around utility lines. Pay special attention to the space under the garage door, as the weather‑strip can wear thin and create a gap. Use a flashlight at night to spot fresh droppings that often indicate hidden pathways.
 
@@ -166,6 +168,8 @@ Mice are opportunistic feeders. Remove any food source that could lure them into
 
 For a deeper clean, consider the method used to scrub outdoor surfaces in our article on [how to clean patio pavers with a garden hose](/cleaning/how-to-clean-patio-pavers-with-a-garden-hose/). The same principles of rinsing, scrubbing, and drying keep garage floors free of residue that might attract pests. If you need to protect adjacent outdoor fixtures, see our guide on [how to winterize a garden hose and nozzle](/outdoor/how-to-winterize-a-garden-hose-and-nozzle/). If this sounds like what you need, [take a look at what RepelNest repellent pouches offer](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/).
 
+{% affiliateBanner "repelnest", "mid" %}
+
 ## Organize storage strategically
 Clutter creates hiding places. Install shelving that keeps items off the concrete floor and away from walls. Use clear plastic bins with tight‑fitting lids rather than cardboard boxes. Label each bin so you can locate items quickly and avoid unnecessary rummaging that disturbs hidden nests. The article on [how to store garden tools so they don’t rust](/tools/how-to-store-garden-tools-so-they-dont-rust/) offers additional tips for keeping metal items dry and organized, which also reduces moisture that attracts insects and, indirectly, mice.
 
@@ -183,6 +187,8 @@ Traditional snap traps and live‑catch traps can reduce an existing population,
 
 ## Where RepelNest repellent pouches fit
 RepelNest repellent pouches offer a hands‑free, poison‑free way to protect a garage that is already sealed and clean. The small, discreet pouches can be tucked into toolboxes, placed on top of stored boxes, or hung from shelving brackets. Because they require no bait or trap setup, they are ideal for homeowners who want continuous protection with minimal maintenance. The 30‑day money‑back guarantee lets you try the solution risk‑free, and the natural formulation means it won’t contaminate tools or paint. For an easy, ongoing deterrent, consider adding these pouches to your garage routine. [See the current RepelNest offer](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/) and see how it complements sealing and sanitation steps. {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Pros and cons
 **Pros**

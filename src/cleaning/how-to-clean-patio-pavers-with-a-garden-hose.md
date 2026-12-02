@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-19
-updated: 2026-11-21
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-how-to-clean-patio-pavers-with-a-garden-hose
 heroHeight: 900
@@ -131,6 +131,8 @@ Sweep the patio dry. Wet it. Scrub it in sections with a stiff plastic brush and
 
 That handles [dust, pollen, mud](/cleaning/how-to-clean-pollen-off-outdoor-furniture/), and most of the gray film on a patio that gets used. It does not dissolve set-in oil, and it does not fix moss that keeps coming back because the spot is shady and damp. The hose is the rinse. The brush does the cleaning. Anyone selling the hose as the whole answer is selling the nozzle.
 
+{% affiliateBanner "jetterix", "intro" %}
+
 ## What a hose can and cannot do
 
 A garden hose brings whatever pressure your house has. A nozzle shapes that water into a fan or a narrower stream. It does not add a pump. The [garden hose nozzle guide](/cleaning/garden-hose-pressure-nozzle/) goes through what that means in practice: a nozzle aims the water you already have, which is plenty to carry loosened dirt off a patio and not enough to peel off anything that has gripped the surface.
@@ -185,6 +187,8 @@ Switch to the widest fan. Keep the nozzle low and pointed across the surface, no
 
 Check the patio the next day, not while it is wet. Wet concrete hides streaks and missed spots. CMHA suggests letting cleaned pavers dry at least 24 hours before judging the results of a cleaner.
 
+{% affiliateBanner "jetterix", "mid" %}
+
 ## Moss, oil, and the white haze
 
 ### Moss and algae
@@ -237,6 +241,8 @@ If you want a more focused rinse from the hose you already own, Jetterix is a ho
 [See the current Jetterix offer](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402) for the package, price, and return terms.
 
 {% product "jetterix" %}
+
+{% affiliateBanner "jetterix", "end" %}
 
 ## Sources
 

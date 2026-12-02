@@ -9,7 +9,7 @@ silo: tools
 siloName: Tools
 authorId: nate-brooks
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-how-to-store-garden-tools-so-they-dont-rust
 heroHeight: 900
@@ -129,6 +129,8 @@ To store garden tools so they don't rust, scrape or rinse off all soil, dry the 
 
 That is the whole routine. Extension guides from Oregon, North Carolina, Nevada, and California give the same four steps in slightly different words: clean, dry, oil, store dry. The rest of this guide is how to do each one quickly enough that you actually keep doing it.
 
+{% affiliateBanner "jetterix", "intro" %}
+
 ## Why garden tools rust in storage
 
 Rust is iron reacting with oxygen and water. A garden tool gives it both. Soil stuck to a shovel stays damp long after you stop digging, and it holds that moisture right against the steel. Sap left on pruner blades dries into a sticky film that traps grit and water around the pivot.
@@ -174,6 +176,8 @@ Store tools in a clean, dry place on shelves, racks, or hooks. The Oregon State 
 
 A pegboard, a wall rail with hooks, or a couple of long nails in a shed wall all work. Hang long-handled tools by the handle with the blade up or out, keep small hand tools in a dry bin or on a shelf, and leave a little space between them so air can move.
 
+{% affiliateBanner "jetterix", "mid" %}
+
 ## The oiled sand bucket for digging tools
 
 For shovels, hoes, and forks you use every week, the oiled sand bucket is the classic shortcut. The Oregon State handout describes it: a 5-gallon bucket about four-fifths full of sand, with about a quart of oil mixed in. After each day’s use, plunge the tool into the sand a few times. The sand scours off leftover dirt and the oil coats the blade. Wipe it with a lightly oiled rag and hang it up.
@@ -197,6 +201,8 @@ The slowest part of this routine is getting packed mud off a shovel before it dr
 You can [check the current Jetterix offer](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402) for what is included and the return terms.
 
 {% product "jetterix" %}
+
+{% affiliateBanner "jetterix", "end" %}
 
 The same nozzle is handy for the [hose-only patio paver routine](/cleaning/how-to-clean-patio-pavers-with-a-garden-hose/). After the rinse, dry the tools and oil them as described above. If that sounds like your weekend chore, [see Jetterix on the seller’s page](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402).
 

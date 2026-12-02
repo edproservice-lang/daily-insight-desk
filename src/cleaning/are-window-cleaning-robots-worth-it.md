@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-02
 readTime: 9 min read
 hero: /assets/images/guide-windobotz
 heroHeight: 900
@@ -18,7 +18,6 @@ heroCaption: Seller photo of the unit the page presents as Qinux Windobotz.
 ogImage: /assets/images/guide-windobotz-1600.webp
 ogAlt: A white two-pad window-cleaning robot.
 permalink: /cleaning/are-window-cleaning-robots-worth-it/
-
 
 story:
   slug: are-window-cleaning-robots-worth-it
@@ -128,6 +127,8 @@ A window-cleaning robot is worth it for large, smooth panes you would otherwise 
 
 It is not worth it as a leap of faith. The Qinux Windobotz page we opened on November 19, 2026 is written like a review of fourteen robots. It does not publish a price. It does not publish suction, runtime, tank size, cord length, or what comes in the box beyond the story it is telling. Anything on that page that sounds like a score is the page’s story, not a published spec sheet.
 
+{% affiliateBanner "windobotz", "intro" %}
+
 ## What the machine actually is
 
 Forget the word robot for a minute. The useful picture is a vacuum that has to stay on a vertical sheet of glass while a cloth moves.
@@ -155,6 +156,8 @@ What the page does say in plain language: a remote-controlled window robot that 
 The honest win is a large, smooth pane you can reach from inside and would rather not climb for. A patio door or a picture window gives the body room to sit and the seal a flat surface. Dust, pollen, and fingerprint haze are what a damp pad can take. Paint, sticker residue, and a summer of hard-water crust still want a hand and a scraper.
 
 You are trading the ladder for a cord and a run you stay to watch. For a person who should not be on a ladder, that trade can be the whole point. The machine is not safer because it is automatic. It is safer if it keeps you on the floor, and only if you still treat a fall as possible. Move the chair. Do not stand where the unit would land.
+
+{% affiliateBanner "windobotz", "mid" %}
 
 ## When you get the best results
 
@@ -197,6 +200,8 @@ Qinux Windobotz is a window-cleaning robot with suction, a dual water spray, wip
 If that is the job in your house, [see the current Windobotz offer](https://www.treejammer.com/J2D6CNH/B98T7C9/) for the price, what is in the box, and the return terms.
 
 {% product "windobotz" %}
+
+{% affiliateBanner "windobotz", "end" %}
 
 ## A sane way to use one
 

@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-how-to-sharpen-knives-without-a-whetstone
 heroHeight: 900
@@ -128,6 +128,8 @@ autowriter:
 
 You can sharpen knives without a whetstone by using the unglazed bottom rim of a ceramic mug, a honing steel for quick touch-ups, fine-grit sandpaper taped to a flat board, or a manual rolling sharpener that locks your blade at a consistent angle. The rolling sharpener is the easiest way to get a consistent, razor-sharp edge at home.
 
+{% affiliateBanner "cloedar", "intro" %}
+
 ## Why skipping traditional stones is easier than you think
 
 Traditional Japanese water stones and oil stones demand patience, hand-eye coordination, and a steady grip to hold a precise fifteen or twenty-degree angle for twenty minutes at a time. If your hand slips, you round off the bevel or scratch the flat of the blade. Many home cooks abandon the process because the setup and cleanup take longer than the actual cooking prep. 
@@ -155,6 +157,8 @@ Turn the ceramic vessel upside down. Look at the very bottom ring where the clay
 5. Rinse the blade under running water to wash away tiny steel particles before you cut any food.
 
 While this method works well in a pinch, keep in mind that ceramic rings are small. Take your time to avoid nicking the handle or your fingers. For a deeper look at kitchen prep tools, you can review how a [best cutting board material for raw meat](/kitchen/best-cutting-board-material-for-raw-meat/) choice impacts your edge retention over time.
+
+{% affiliateBanner "cloedar", "mid" %}
 
 ## Honing Rods Versus Sharpening Stones
 
@@ -189,6 +193,8 @@ Because the magnetic block locks your blade at a consistent angle automatically,
 The Cloedar Holkeem rolling knife sharpener fits kitchens where users want razor-sharp chef knives, utility knives, and paring blades without spending hours mastering traditional whetstone angles. Its compact footprint stores easily in a drawer, and the dual diamond discs handle both dull edge repair and mirror-finish polishing in a single setup. You can check out current availability for the rolling sharpener to upgrade your daily kitchen routine effortlessly. If this sounds like what you need, [take a look at what Cloedar Holkeem rolling knife sharpener offers](https://www.treejammer.com/J2D6CNH/B9B843W/).
 {% product "cloedar" %}
 
+{% affiliateBanner "cloedar", "end" %}
+
 ## Why it stands out
 
 * **Highlights**: Restores a razor-sharp edge without requiring manual angle balancing; includes dual-grit diamond discs for heavy repair and fine polishing; operates completely manually without cords or batteries; uses a magnetic base to secure blades safely during use.
@@ -197,7 +203,6 @@ The Cloedar Holkeem rolling knife sharpener fits kitchens where users want razor
 ## Who it's ideal for
 
 This sharpening approach is ideal for home cooks who love cooking with sharp chef knives but lack the time or desire to practice traditional whetstone techniques. It suits anyone who wants consistent, repeatable bevel angles across all kitchen cutlery without messy water baths or electric motor noise.
-
 
 ## Sources
 

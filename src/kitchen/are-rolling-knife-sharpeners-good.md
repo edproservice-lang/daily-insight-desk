@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-18
-updated: 2026-11-26
+updated: 2026-12-02
 readTime: 8 min read
 hero: /assets/images/guide-rolling-sharpener
 heroHeight: 900
@@ -18,7 +18,6 @@ heroCaption: Seller product photo of KatuSharp on a plain background.
 ogImage: /assets/images/guide-rolling-sharpener-1600.webp
 ogAlt: A rolling knife sharpener disc next to its angled magnetic base.
 permalink: /kitchen/are-rolling-knife-sharpeners-good/
-
 
 story:
   slug: are-rolling-knife-sharpeners-good
@@ -134,6 +133,8 @@ That makes a rolling sharpener a genuine step up from the pull-through slot in a
 
 This guide explains how the tool works, what an independent review of one actually found, and where rolling models we can link to, including KatuSharp and Cloedar Holkeem, sit in that picture. Everything we say about those offers comes from the makers’ specs and from how this type of tool works.
 
+{% affiliateBanner "katusharp", "intro" %}
+
 ## How a rolling sharpener works
 
 [Sharpening means grinding a little steel](/kitchen/how-often-should-you-sharpen-kitchen-knives/) off both sides of the edge until they meet in a clean, thin apex. The angle of each side, usually around 15 or 20 degrees, decides how keen and how durable that edge is. Keeping that angle the same on every stroke is the skill. It is why whetstones take practice.
@@ -162,6 +163,8 @@ A whetstone can do everything: any angle, any grit, any shape of blade. It is al
 ### Rolling sharpeners
 
 They sit in the middle. They take off less metal than a pull-through and need far less skill than a whetstone. They are less versatile than either in one way or another: slower than the slot, narrower than the stone. For a home cook with a block of ordinary stainless knives, that middle is often exactly the right place to be.
+
+{% affiliateBanner "katusharp", "mid" %}
 
 ## What the reporting found
 
@@ -206,6 +209,8 @@ Cloedar Holkeem is another rolling sharpener designed to hold the angle for you 
 [See the current Cloedar Holkeem offer](https://www.treejammer.com/J2D6CNH/B9B843W/) for the price, shipping, and guarantee terms.
 
 {% product "cloedar" %}
+
+{% affiliateBanner "katusharp", "end" %}
 
 ## Pros and cons
 

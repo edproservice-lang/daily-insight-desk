@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-02
 readTime: 8 min read
 hero: /assets/images/guide-boards
 heroHeight: 900
@@ -18,7 +18,6 @@ heroCaption: Original illustration of three board materials.
 ogImage: /assets/images/guide-boards-1600.webp
 ogAlt: Illustration of wood, plastic, and metal cutting boards on a kitchen counter.
 permalink: /kitchen/do-titanium-cutting-boards-dull-knives/
-
 
 story:
   slug: do-titanium-cutting-boards-dull-knives
@@ -132,6 +131,8 @@ The other half of the advertisement is also true, and it is why these boards sel
 
 For everyday chopping, use wood or plastic. Keep a hard board, if you want one at all, for the jobs that are mostly a platter: bread you are not sawing for long, or food you are arranging rather than cutting. That is the recommendation from the reporting below, and it is the recommendation of this desk. Serious Eats ran the knife test on a titanium board that is not the Katori board mentioned later. If the edge is already gone, the [rolling knife sharpener guide](/kitchen/are-rolling-knife-sharpeners-good/) is the next kitchen question, and the rest of these notes live on the [kitchen shelf](/kitchen/).
 
+{% affiliateBanner "katori", "intro" %}
+
 ## Why the board should give a little
 
 A knife stays sharp because the thin edge is supported by the steel behind it and is not asked to be the softer object in the collision. When you cut on a surface that yields a little, the board takes the dent. Wood does this. A decent plastic board does it too, until the grooves get deep enough that you should replace the board rather than keep sawing in the same trench.
@@ -152,6 +153,8 @@ They also wrote down the annoyances that do not show up in a sharpness number. F
 
 The verdict was no. Keep the wooden board.
 
+{% affiliateBanner "katori", "mid" %}
+
 ## Easy to clean is a real advantage
 
 It would be dishonest to pretend the only sentence in that review was the dulling. Murray is clear that the board was easy to clean and light. It did not absorb moisture, and it did not hold odors or stains the way a neglected wood board can. It went through a dishwasher without rusting. The surface scratched, but the scratches were cosmetic. Those are the reasons a person who hates hand-washing looks at titanium in the first place, and they are legitimate reasons.
@@ -167,6 +170,8 @@ Katori is a titanium cutting board with a smooth metal surface for people who wa
 If you hate hand-washing a scarred plastic board, or you are tired of oiling wood, [see the current Katori offer](https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home) for the size, what is included, and the care instructions. The [dishwasher guide](/kitchen/are-titanium-cutting-boards-dishwasher-safe/) walks through how to wash a metal board.
 
 {% product "katori" %}
+
+{% affiliateBanner "katori", "end" %}
 
 ## Wood, plastic, and the everyday board
 

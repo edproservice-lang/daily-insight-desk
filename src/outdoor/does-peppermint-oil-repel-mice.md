@@ -8,7 +8,7 @@ dek: Learn how peppermint oil deters mice, how liquid extracts compare to pre-me
 silo: outdoor
 siloName: Outdoor
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-02
 readTime: 8 min read
 authorId: nate-brooks
 hero: /assets/images/guide-does-peppermint-oil-repel-mice
@@ -140,6 +140,8 @@ Peppermint oil can make a small, enclosed space less inviting to mice, because i
 
 Choosing between pure liquid peppermint oil and pouch-based deterrents comes down to how much routine maintenance you want to manage. Liquid oil delivers an immediate burst of aromatic intensity across targeted entry points, while solid pouches deliver consistent scent release across larger enclosed areas without active mixing or oil spills. If you would rather skip the cotton balls, [see RepelNest pack options and placement directions](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/) for a ready-to-place botanical barrier.
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## Key differences: liquid oil vs. mouse repellent pouches
 
 While both options rely on natural aromatic plant extracts to disrupt rodent scent trails, their physical delivery systems change how they function over time. Liquid essential oil is highly volatile. When exposed to open room air, the volatile organic compounds that produce the intense mint aroma dissipate rapidly into the atmosphere. To keep a working scent barrier with pure oil, you have to keep refreshing the drops or soaked cotton balls.
@@ -180,6 +182,8 @@ Choose repellent pouches for unheated, infrequently visited storage environments
 ### Situation 3: Ongoing preventative protection without liquid mess
 
 Choose pouches when protecting sensitive interior surfaces like finished cabinetry, furniture upholstery, or hardwood floorboards. Liquid oil can migrate, stain, or leak, potentially damaging delicate wood stains. Pouches contain their aroma ingredients safely inside sealed fiber membranes, allowing you to position scent points in pantries or linen cabinets without worrying about greasy residue or chemical runoff. If you are securing lower architectural levels, learn [how to keep mice out of a basement](/outdoor/how-to-keep-mice-out-of-basement/) using structured sanitation and scent positioning.
+
+{% affiliateBanner "repelnest", "mid" %}
 
 ## How to apply peppermint deterrents for maximum effect
 
@@ -227,6 +231,8 @@ These pouches eliminate the need for dangerous chemical poisons, messy liquid mi
 If a clean, trap-free scent barrier is what you need, [get RepelNest repellent pouches here](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/) and see the current pack options and placement instructions.
 
 {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Sources
 

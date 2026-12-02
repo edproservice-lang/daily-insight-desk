@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-02
 readTime: 9 min read
 hero: /assets/images/guide-how-to-keep-mice-out-of-basement
 heroHeight: 900
@@ -124,6 +124,8 @@ autowriter:
 
 To keep mice out of a basement, seal every opening larger than a quarter inch with copper mesh or steel wool and a durable sealant, fix leaks, and store food and nesting material in tight containers. Once the structure is closed up, poison-free [repellent pouches along interior walls](/outdoor/do-mice-repellent-pouches-work/) can add a scent barrier.
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## Inspecting foundation gaps and entry points
 
 A mice problem in a subterranean space almost always begins outside. House mice can squeeze through gaps as small as a pencil eraser—roughly one-quarter of an inch. A careful foundation audit before winter is the starting point.
@@ -162,6 +164,8 @@ Take time to check interior foundation walls where mechanical conduits enter fro
 Inspect your basement bulkhead door or exterior entry door. Install a sturdy metal sweep along the bottom edge of wooden doors. Replace worn rubber weatherstripping along the sides and top frames. Ensure basement window wells have sturdy covers and that frame edges are caulked inside and out. Similar entry risks exist elsewhere; if you also store tools in an outbuilding, review steps on [how to keep mice out of a garage](/outdoor/keep-mice-out-of-garage/) to keep the whole perimeter secure.
 
 Rim joists are another common weak point where floor joists meet the foundation sill plate. In many homes, rim-joist bays remain unfinished, exposing raw wood edges and small gaps between the sill plate and the concrete wall. Inspect each bay around the ceiling perimeter of your basement. If you spot daylight or feel a draft, stuff the corners with copper mesh before sealing with rigid foam insulation panels held in place with polyurethane adhesive.
+
+{% affiliateBanner "repelnest", "mid" %}
 
 ## Removing basement food attractants and moisture
 
@@ -215,6 +219,8 @@ Each pack contains 10 individual pouches measuring approximately 2.44 × 3.62 in
 Adding these compact pouches along floor-wall junctions is a simple way to keep a scent barrier in place after the structure is sealed. If this sounds like what you need, [take a look at what RepelNest repellent pouches offer](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/).
 
 {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Sources
 

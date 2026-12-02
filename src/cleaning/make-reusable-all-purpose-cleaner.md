@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-make-reusable-all-purpose-cleaner
 heroHeight: 900
@@ -141,6 +141,8 @@ autowriter:
 ## The short answer
 To make a reusable all-purpose cleaner at home, mix white vinegar, table salt, and water in a labeled spray bottle, shake until the salt dissolves, then spray the surface and wipe it clean. You can refill the same bottle. A separate option is an electric bottle designed to work with only tap water and salt.
 
+{% affiliateBanner "ionclear", "intro" %}
+
 ## Why make your own cleaner
 Homemade cleaners reduce packaging waste, lower cost, and let you avoid synthetic fragrances that can irritate skin. By controlling ingredients you skip phosphates, ammonia, and petroleum-based solvents common in commercial sprays. The result is a greener, simpler routine that still handles grease, grime, and everyday spills. If you wonder whether cleaning tablets can replace spray bottles, see the comparison in [Do Cleaning Tablets Replace a Closet of Sprays](/cleaning/do-cleaning-tablets-replace-spray-bottles/).
 
@@ -158,6 +160,8 @@ New Mexico State University Extension’s green-cleaning guide includes a genera
 5. Spray the surface and wipe with a clean cloth.
 
 If you want a larger or smaller batch, keep the same 1:1 vinegar-to-water ratio and the same small amount of salt. Store the mixed solution in a labeled bottle and shake before each use if anything has settled. This pantry recipe is separate from the electric salt-and-water bottle described later; that unit has its own steps and does not call for vinegar.
+
+{% affiliateBanner "ionclear", "mid" %}
 
 ## Application tips
 Spray the solution onto countertops, stainless steel appliances, bathroom tiles, and sealed wood surfaces. Give it a minute to [loosen grease, then wipe](/cleaning/how-to-clean-greasy-kitchen-counters/) with a clean microfiber cloth. For a stubborn spot, let the spray sit for 3–5 minutes before wiping. Rinse with plain water on surfaces that contact food, such as kitchen counters, so no acidity remains.
@@ -187,6 +191,8 @@ Homeowners who want a simple cleaning routine, renters who prefer everyday pantr
 </figure>
 
 The IonClear Spray electric spray bottle is a different path to a reusable cleaner. You fill the 300 ml bottle with tap water, add table salt with the included scoop, press the power button, and wait about eight minutes while the unit generates a fresh solution. Three salt amounts are listed: low (7.5 g), standard (15 g), or high (22.5 g). The same bottle is reused for later batches, and a trigger nozzle handles the spraying. The offer lists a USB cable, a measuring spoon, and a 30-day money-back guarantee; see the current price and terms on the seller’s page. This process does not use vinegar, and it is not the same as shaking a pantry mix by hand. If you want that electric, salt-and-water option, [see the current IonClear Spray offer](https://www.tricklyn.com/J2D6CNH/B7GTDTF/). You can also compare a reusable bottle-and-refill habit with [cleaning tablets in a spray bottle](/cleaning/do-cleaning-tablets-replace-spray-bottles/). {% product "ionclear" %}
+
+{% affiliateBanner "ionclear", "end" %}
 
 ## Additional care and storage
 For a homemade vinegar-and-salt spray, rinse the bottle with plain water now and then so salt does not cake around the nozzle, and make a fresh batch if the mix looks cloudy or has been sitting for a couple of weeks. If you use the IonClear bottle, follow the seller’s care steps; the unit charges with the included USB cable.

@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-how-to-stop-buying-cleaning-sprays
 heroHeight: 900
@@ -126,6 +126,8 @@ autowriter:
 
 You can stop buying cleaning sprays by mixing a few pantry formulas, using a concentrate or tablet in a bottle you keep, or generating a fresh salt-and-water spray in a reusable electric bottle. Two or three well-chosen solutions usually cover counters, glass, and bathrooms without a cabinet of single-use bottles.
 
+{% affiliateBanner "ionclear", "intro" %}
+
 ## Why Moving Away From Single-Use Bottles Makes Sense
 
 Commercial cleaning aisles present an overwhelming array of specialized bottles. There are separate sprays for granite, glass, stainless steel, tile, laminate, and painted baseboards. Many of these liquid products are mostly water—often in the range of about 85 to 95 percent—paired with small amounts of surfactant, fragrance, and dye, as noted in a [RIVM fact sheet on spray cleaning products](https://www.ncbi.nlm.nih.gov/books/NBK561666/). Buying ready-made sprays repeatedly means paying primarily for water and single-use plastic packaging.
@@ -161,6 +163,8 @@ Mix 1/2 cup of baking soda with just enough liquid soap and warm water to form a
 
 ### 4. Heavy-Duty Degreaser
 Mix 2 cups of warm water with 1 tablespoon of washing soda and 1 teaspoon of dish soap. Spray it on greasy range hoods, oven doors, or workshop surfaces. Let it sit for a few minutes, then wipe with a microfiber cloth.
+
+{% affiliateBanner "ionclear", "mid" %}
 
 ## Tooling Up: Reusable Sprayers and Dispensing Systems
 
@@ -206,6 +210,8 @@ Using the system is straightforward. Fill the 300 ml (about 10 fl oz) bottle wit
 The reusable bottle has a trigger spray nozzle for use on kitchen counters, bathroom fixtures, tile, and glass. The package includes a USB charging cable and measuring scoop, and the offer lists a 30-day money-back guarantee. If this sounds like what you need, [take a look at what the IonClear Spray electric spray bottle offers](https://www.tricklyn.com/J2D6CNH/B7GTDTF/).
 
 {% product "ionclear" %}
+
+{% affiliateBanner "ionclear", "end" %}
 
 ## Sources
 

@@ -137,6 +137,8 @@ Peppermint mouse pouches do work in a shed when placed in enclosed zones like la
 
 For tight spaces inside outbuildings, you can explore the 10-pack options for storage sheds to protect lawn equipment and stored goods without mess.
 
+{% affiliateBanner "repelnest", "intro" %}
+
 ## Do peppermint mouse pouches work in a shed?
 
 Outdoor sheds are prime winter shelter for house mice and field mice. Sheds shield rodents from wind, rain, and predators while offering nesting materials like canvas cushions, grass clippings, and cardboard boxes. Mice rely heavily on their sense of smell to navigate, locate food, and detect danger. Concentrated botanical scents like peppermint irritate their nasal passages, creating an environment they actively avoid.
@@ -188,6 +190,8 @@ Unheated shed floors absorb groundwater and humidity during rain and snowmelts. 
 
 For more detailed setup advice across different structures, review our guide on [where to place mouse repellent pouches](/outdoor/where-to-place-mouse-repellent-pouches/) effectively.
 
+{% affiliateBanner "repelnest", "mid" %}
+
 ## How long peppermint scent lasts in outdoor sheds
 
 Scent longevity depends on ambient air movement and temperature fluctuations inside your shed. Warm summer temperatures increase vapor release, leading to faster oil consumption. Cold winter air slows evaporation, extending scent duration but lowering peak intensity.
@@ -224,6 +228,8 @@ RepelNest repellent pouches provide a dedicated, poison-free botanical scent bar
 The 10-pack layout makes it simple to protect multiple zones simultaneously, from outdoor sheds and garages to attics, trucks, warehouses, and RV storage compartments. Because the pouches use clean scent distribution rather than messy liquids, you can place them directly near gear and tools with total confidence. A 30-day money-back guarantee backs the offer, letting you establish seasonal protection with peace of mind. To secure scent protection for your outdoor shed, view current pack options and seller instructions today. If this sounds like what you need, [take a look at what RepelNest repellent pouches offers](https://www.tricklyn.com/J2D6CNH/B6XKNQQ/).
 
 {% product "repelnest" %}
+
+{% affiliateBanner "repelnest", "end" %}
 
 ## Sources
 

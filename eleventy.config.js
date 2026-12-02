@@ -3,6 +3,7 @@ import { join } from "node:path";
 import markdownIt from "markdown-it";
 import markdownItAnchor from "markdown-it-anchor";
 import products from "./src/_data/products.js";
+import banners from "./src/_data/banners.js";
 
 function slugify(value) {
   return String(value)
@@ -221,28 +222,7 @@ export default function (eleventyConfig) {
   });
 
 
-  const productBanners = {
-    katori: {
-      chef: {
-        src: "/assets/images/banners/katori-chef.webp",
-        width: 1000,
-        height: 1000,
-        alt: "Katori founder Kaito Mason beside the titanium cutting board, with the quote A Chef's Tool for Every Kitchen",
-      },
-      lander: {
-        src: "/assets/images/banners/katori-lander-hero.webp",
-        width: 1456,
-        height: 732,
-        alt: "Katori offer: 100% Pure Titanium Cutting Board, No More Microplastics, Bacteria Or Dull Knives, with a link to the current seller offer",
-      },
-      rinse: {
-        src: "/assets/images/banners/katori-rinse.webp",
-        width: 1456,
-        height: 640,
-        alt: "Hands rinsing a Katori titanium cutting board at the sink and loading it in a dishwasher, with the message that it rinses clean after garlic and onion",
-      },
-    },
-  };
+  const productBanners = banners;
 
   eleventyConfig.addShortcode("affiliateBanner", (productId, variant) => {
     const product = products[productId];

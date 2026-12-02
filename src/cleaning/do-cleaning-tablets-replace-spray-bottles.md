@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-02
 readTime: 9 min read
 hero: /assets/images/guide-tablets
 heroHeight: 900
@@ -18,7 +18,6 @@ heroCaption: Seller photo of the NuroClean bottle and tablets. The words on the 
 ogImage: /assets/images/guide-tablets-1600.webp
 ogAlt: A purple NuroClean spray bottle and cleaning tablets.
 permalink: /cleaning/do-cleaning-tablets-replace-spray-bottles/
-
 
 story:
   slug: do-cleaning-tablets-replace-spray-bottles
@@ -128,6 +127,8 @@ faq:
 
 NuroClean is that kind of kit. You fill a reusable spray bottle with water, drop in one tablet, let it dissolve, spray, and wipe. The kit includes multipurpose cleaning tablets and a universal spray bottle. You buy tablets again and keep the bottle. That format is coherent. The rest of the page is not a lab report, and it never showed us a price.
 
+{% affiliateBanner "nuroclean", "intro" %}
+
 ## What NuroClean is
 
 We followed the offer to the seller’s page and then to the checkout it points at.
@@ -161,6 +162,8 @@ The page says the tablets are natural and non-toxic, and safe around children an
 [Safer Choice](https://www.epa.gov/saferchoice) is a different EPA program. It “helps consumers, businesses, and purchasers find products that perform and contain ingredients that are safer for human health and the environment.” The NuroClean page did not show that mark. A leaf icon on a label is not it.
 
 The page also quotes customers, including a health story and a carpet-stain story. We are not reprinting those. “America’s #1” is on the banner with no ranking behind it. Ignore both.
+
+{% affiliateBanner "nuroclean", "mid" %}
 
 ## Best results with one bottle
 
@@ -199,6 +202,8 @@ NuroClean is a set of concentrated cleaning tablets sold with a reusable spray b
 If that is the clutter you want to solve, [see the current NuroClean offer](https://www.clickomundo.com/J2D6CNH/52B5LNB/) for what is included.
 
 {% product "nuroclean" %}
+
+{% affiliateBanner "nuroclean", "end" %}
 
 ## How to use a tablet without fooling yourself
 

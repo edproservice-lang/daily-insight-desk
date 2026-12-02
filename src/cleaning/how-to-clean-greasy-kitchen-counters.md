@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-02
 readTime: 7 min read
 hero: /assets/images/guide-how-to-clean-greasy-kitchen-counters
 heroHeight: 900
@@ -126,6 +126,8 @@ autowriter:
 
 To clean greasy kitchen counters without a cabinet full of sprays, apply a grease-cutting surfactant solution made from warm water, mild dish soap, or a dedicated degreasing cleaning tablet. Wipe the surface using a soft microfiber cloth, allow the soap to break down oils for two minutes, and rinse thoroughly with a clean, damp towel before drying.
 
+{% affiliateBanner "nuroclean", "intro" %}
+
 ## Why kitchen counters accumulate stubborn grease
 
 Cooking oils do not remain inside your pans. When food sizzles, tiny airborne oil droplets lift into the air and settle on surrounding surfaces. Over time, these fine micro-droplets collect on countertops, cabinet doors, and backsplashes. Dust particles attach to the fresh oil layer, creating a tacky film that ordinary water cannot wash away.
@@ -159,6 +161,8 @@ For stubborn, baked-on grease spots, apply a second light mist of cleaner direct
 ### Step 4: Rinse and buff dry
 
 Rinse your microfiber cloth thoroughly in warm, running water, wring out excess liquid, and wipe the entire counter again to lift remaining soap residue. Unrinsed soap leaves a hazy layer that attracts new dust rapidly. Dry the counter completely using a clean, lint-free towel to reveal a streak-free shine.
+
+{% affiliateBanner "nuroclean", "mid" %}
 
 ## Surface-specific care: quartz, granite, and laminate
 
@@ -196,6 +200,8 @@ Using the system is simple: fill the bottle with ordinary tap water, drop in one
 By keeping additional tablets stored flat in a drawer, you maintain an ongoing supply of grease-cutting cleaner while eliminating plastic bottle clutter under the sink. If a crowded under-sink cabinet is part of your grease problem, [get NuroClean cleaning tablets here](https://www.clickomundo.com/J2D6CNH/52B5LNB/) and switch to one bottle that handles your everyday counter wipe-downs.
 
 {% product "nuroclean" %}
+
+{% affiliateBanner "nuroclean", "end" %}
 
 ## NuroClean benefits at a glance
 
