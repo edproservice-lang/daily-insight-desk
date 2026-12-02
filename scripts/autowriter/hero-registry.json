@@ -306,6 +306,15 @@
       "sourceUrl": "https://pixabay.com/photos/ruin-lumber-decay-expired-540835/",
       "sourceId": "540835",
       "role": "hero"
+    },
+    {
+      "slug": "do-peppermint-mouse-pouches-work-in-a-shed",
+      "file": "src/assets/images/guide-do-peppermint-mouse-pouches-work-in-a-shed-1600.webp",
+      "sha256": "d4ed355af9d536642b086e3ba7598ef95749c62310870b6f484a8bc3ada424ed",
+      "dhash": "089a094286919333",
+      "sourceUrl": "https://pixabay.com/photos/vintage-abandoned-store-778084/",
+      "sourceId": "778084",
+      "role": "hero"
     }
   ]
 }
