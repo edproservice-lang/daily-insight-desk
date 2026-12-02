@@ -315,6 +315,15 @@
       "sourceUrl": "https://pixabay.com/photos/vintage-abandoned-store-778084/",
       "sourceId": "778084",
       "role": "hero"
+    },
+    {
+      "slug": "is-how-to-keep-mice-out-of-garage-worth-it",
+      "file": "src/assets/images/guide-is-how-to-keep-mice-out-of-garage-worth-it-1600.webp",
+      "sha256": "34211b26cd6c0d2829cfe6a412c5b3b208782e39e03202c60b4df964a35448c4",
+      "dhash": "ccdcd8f4b4e8e8d4",
+      "sourceUrl": "https://pixabay.com/photos/desk-office-space-workspace-tidy-2325627/",
+      "sourceId": "2325627",
+      "role": "hero"
     }
   ]
 }
