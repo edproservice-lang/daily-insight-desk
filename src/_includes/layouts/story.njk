@@ -9,17 +9,18 @@
   {% set coverTitle = guide.data.story.pages[0].title if guide.data.story.pages and guide.data.story.pages[0].title else guide.data.title %}
   {% set storyShareTitle = guide.data.story.metaTitle or coverTitle %}
   <title>{{ storyShareTitle }} — Web Story</title>
-  <meta name="description" content="{{ guide.data.description }}">
+  {% set storyDesc = ("Web Story: " + guide.data.description) | truncate(158, true, "…") %}
+  <meta name="description" content="{{ storyDesc }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <meta property="og:site_name" content="Daily Insight Desk">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{{ storyShareTitle }}">
-  <meta property="og:description" content="{{ guide.data.description }}">
+  <meta property="og:description" content="{{ storyDesc }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ site.url }}/assets/images/stories/{{ guide.data.story.slug }}.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ storyShareTitle }} — Web Story">
-  <meta name="twitter:description" content="{{ guide.data.description }}">
+  <meta name="twitter:description" content="{{ storyDesc }}">
   <meta name="twitter:image" content="{{ site.url }}/assets/images/stories/{{ guide.data.story.slug }}.webp">
   <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
   <style amp-custom>

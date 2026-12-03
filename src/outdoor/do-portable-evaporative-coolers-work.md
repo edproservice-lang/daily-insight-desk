@@ -119,6 +119,8 @@ faq:
     a: On November 19, 2026 the checkout listed one unit at $79.95, with $159.99 crossed out. The same page later offered $49.99 and an extra unit at $59.99. Shipping was not shown as a dollar amount in the page we saved. Prices on a sale checkout move.
   - q: How big is the tank, and how loud is it?
     a: The page did not say. It says the unit is quiet and that you should maintain it once a month. It does not give a decibel number, a tank volume, a wattage, or a list of what the monthly task is.
+  - q: "Are portable evaporative coolers any good?"
+    a: "They work best in dry air, where water evaporating into the airflow makes the air feel cooler. In humid weather the effect is much smaller. Use one in a well-ventilated space and match it to a small room, a garage, or a patio rather than a whole house."
 ---
 
 ## The short answer

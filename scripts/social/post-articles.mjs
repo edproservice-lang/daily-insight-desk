@@ -273,6 +273,23 @@ async function waitForUrl(url, timeoutMs = 180_000) {
   throw new Error(`Public image was not reachable as JPEG/PNG within timeout (last status ${last}): ${url}`);
 }
 
+async function waitForPage(url, timeoutMs = 600_000) {
+  // Facebook scrapes the link as soon as it is posted; wait until the article is live so nobody lands on the 404 page.
+  const started = Date.now();
+  let last = 0;
+  while (Date.now() - started < timeoutMs) {
+    try {
+      const response = await fetch(url, { redirect: "follow", headers: { "Cache-Control": "no-cache", Pragma: "no-cache" } });
+      last = response.status;
+      if (response.ok) return true;
+    } catch {
+      last = 0;
+    }
+    await new Promise((resolve) => setTimeout(resolve, 15000));
+  }
+  throw new Error(`Article page was not live within timeout (last status ${last}): ${url}`);
+}
+
 function captionFor(article) {
   const dek = article.dek.replace(/\s+/g, " ").trim();
   const title = article.title.replace(/\s+/g, " ").trim();
@@ -363,6 +380,10 @@ async function postArticle(article, accounts, logData) {
   if (DRY_RUN) {
     log(`DRY RUN ${article.slug} by ${author.name}: FB+IG caption, image ${imageUrl}`);
     return { changed: false, result, dry: true };
+  }
+
+  if (!result.facebook?.id || (!result.siteFacebook?.id && accounts.site?.pageId)) {
+    await waitForPage(article.url);
   }
 
   if (!result.facebook?.id) {

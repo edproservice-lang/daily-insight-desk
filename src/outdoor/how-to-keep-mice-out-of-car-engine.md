@@ -3,7 +3,7 @@ layout: layouts/article.njk
 tags: guide
 title: "How to Keep Mice Out of Car Engine: Step-by-Step Guide"
 metaTitle: "How to Keep Mice Out of Car Engine: Step-by-Step Guide"
-description: Learn how to keep mice out of car engine bays with simple steps, natural scent barriers, physical blockers, and practical storage advice to avoid vehicle damage.
+description: Learn how to keep mice out of a car engine bay with simple steps, scent barriers, physical blockers, and storage habits that protect wiring.
 dek: Protect your vehicle's wiring and engine bay from costly rodent damage using clean habits, simple blockers, and poison-free deterrents.
 silo: outdoor
 siloName: Outdoor

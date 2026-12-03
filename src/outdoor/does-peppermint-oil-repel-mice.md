@@ -118,6 +118,8 @@ faq:
     a: Undiluted essential oils can mark some finishes, plastics, and unfinished wood, so test a hidden spot first. Dry botanical pouches avoid direct liquid contact with surfaces.
   - q: Do peppermint pouches replace physical mouse traps?
     a: Pouches are a preventive scent barrier for quiet storage areas. If mice are already living inside, seal entry gaps and use traps to remove them, then use pouches to make those spaces less inviting afterward.
+  - q: "Does peppermint oil attract mice?"
+    a: "No. Peppermint's strong scent is what people use as a deterrent, and mice tend to avoid it. The catch is that a sprayed or dabbed scent fades quickly, so it has to be refreshed often. Pouches such as RepelNest are designed to hold a plant-based scent in a ready-to-place pouch for garages, sheds, attics, and RVs."
 cluster: mouse-repellent-pouches
 clusterRole: support
 autowriter:

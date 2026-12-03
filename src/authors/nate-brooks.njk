@@ -8,7 +8,7 @@ updated: 2026-11-30
 permalink: /authors/nate-brooks/
 eleventyComputed:
   metaTitle: "{{ title }}, writer at {{ site.name }}"
-  description: "{{ authors.byId[authorId].bio }}"
+  description: "{{ authors.byId[authorId].bio | truncate(155, true, '…') }}"
   ogImage: "{{ authors.byId[authorId].photo }}"
 ---
 {% set person = authors.byId[authorId] %}

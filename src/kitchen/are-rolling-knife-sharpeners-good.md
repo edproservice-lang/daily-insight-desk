@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 tags: guide
 title: Are Rolling Knife Sharpeners Good? An Honest Look at the Magnet-and-Disc Trend
-metaTitle: Are Rolling Knife Sharpeners Good? Pros and Limits
+metaTitle: "Are Rolling Knife Sharpeners Good? Holkeem vs KatuSharp"
 description: Rolling knife sharpeners lock the angle with a magnet so you only have to roll. See how they compare with pull-through gadgets and whetstones.
 dek: A rolling sharpener takes the hardest part of sharpening, holding the angle, out of your hands. That makes it a real upgrade over a pull-through slot for most home cooks. It does not make it a whetstone, and it is not a fit for every knife in the block.
 silo: kitchen
@@ -123,6 +123,10 @@ faq:
     a: 20 degrees is the sturdier, common default for Western-style kitchen knives. 15 degrees is a finer edge suited to thinner blades, often Japanese-style. Pick the angle that matches the knife and keep using it for that knife, so you are not regrinding the bevel every time.
   - q: Has Daily Insight Desk tested KatuSharp?
     a: No. What we say about KatuSharp comes from the maker’s product page. What we say about how rolling sharpeners perform comes from a published review of another brand, named in the sources. That review is a product page with shopping buttons, so this guide does not link it.
+  - q: "Is the Cloedar Holkeem knife sharpener worth it?"
+    a: "It is a good fit if you want a manual sharpener with no electricity. It pairs a magnetic angle base that holds the knife for you with two diamond discs, 400 grit to restore a worn edge and 10,000 grit to polish it, and it comes with a 14-day money-back guarantee. See the current offer on the seller's page."
+  - q: "Are rolling knife sharpeners worth it for home cooks?"
+    a: "For most home cooks, yes. The magnet holds the angle, so you roll the disc along the edge without learning whetstone technique, and the result is a sharper edge than a pull-through slot gives on most everyday kitchen knives."
 ---
 
 ## The short answer
