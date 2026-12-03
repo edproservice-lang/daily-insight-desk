@@ -6,23 +6,53 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdn.ampproject.org; style-src 'self' 'unsafe-inline' https://cdn.ampproject.org; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://region1.google-analytics.com https://stats.g.doubleclick.net https://www.google.com https://ampcid.google.com https://cdn.ampproject.org https://amp-error-reporting.appspot.com; frame-src 'self' https://www.googletagmanager.com https://www.google.com; worker-src 'self' blob: https://cdn.ampproject.org; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; media-src 'self'"
+        }
       ]
     }
   ],
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "facelessforge.dailyinsightdesk.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "facelessforge.dailyinsightdesk.com"
+        }
+      ],
       "destination": "https://dailyinsightdesk.com/$1",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "daily-insight-desk.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "daily-insight-desk.vercel.app"
+        }
+      ],
       "destination": "https://dailyinsightdesk.com/$1",
       "permanent": true
     },
