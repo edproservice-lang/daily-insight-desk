@@ -198,13 +198,13 @@ The hose belongs in the same end-of-season routine. Drain it and its fittings fi
 
 The slowest part of this routine is getting packed mud off a shovel before it dries hard. A focused stream from a hose nozzle does most of that work in seconds, and the same attachment rinses the patio when you are done. Jetterix is a garden-hose attachment sold for a more focused rinse on patios, vehicles, siding, furniture, and tools. It fits a standard hose and needs no electricity.
 
-You can [check the current Jetterix offer](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402) for what is included and the return terms.
+You can [check the current Jetterix offer](https://www.clickomundo.com/J2D6CNH/7L95GK9/) for what is included and the return terms.
 
 {% product "jetterix" %}
 
 {% affiliateBanner "jetterix", "end" %}
 
-The same nozzle is handy for the [hose-only patio paver routine](/cleaning/how-to-clean-patio-pavers-with-a-garden-hose/). After the rinse, dry the tools and oil them as described above. If that sounds like your weekend chore, [see Jetterix on the seller’s page](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402).
+The same nozzle is handy for the [hose-only patio paver routine](/cleaning/how-to-clean-patio-pavers-with-a-garden-hose/). After the rinse, dry the tools and oil them as described above. If that sounds like your weekend chore, [see Jetterix on the seller’s page](https://www.clickomundo.com/J2D6CNH/7L95GK9/).
 
 ## Pros and cons
 

@@ -3851,6 +3851,63 @@
       "pillar": "wall-ac-best-no-install"
     },
     {
+      "id": "mice-out-of-kitchen-cabinets",
+      "type": "guide",
+      "status": "todo",
+      "silo": "outdoor",
+      "topic": "How to keep mice out of kitchen cabinets",
+      "keyword": "how to keep mice out of kitchen cabinets",
+      "product": "repelnest",
+      "cluster": "mouse-repellent-pouches",
+      "role": "support",
+      "intent": "how-to",
+      "pillar": "mice-pouches-do-they-work",
+      "demand": {
+        "level": "ok",
+        "bing": 0,
+        "autocomplete": true,
+        "checkedAt": "2026-12-03T10:55:00.000-03:00"
+      }
+    },
+    {
+      "id": "mice-out-of-pantry",
+      "type": "guide",
+      "status": "todo",
+      "silo": "outdoor",
+      "topic": "How to keep mice out of a pantry",
+      "keyword": "how to keep mice out of a pantry",
+      "product": "repelnest",
+      "cluster": "mouse-repellent-pouches",
+      "role": "support",
+      "intent": "how-to",
+      "pillar": "mice-pouches-do-they-work",
+      "demand": {
+        "level": "ok",
+        "bing": 0,
+        "autocomplete": true,
+        "checkedAt": "2026-12-03T10:55:00.000-03:00"
+      }
+    },
+    {
+      "id": "mice-repellent-for-cabinets",
+      "type": "guide",
+      "status": "todo",
+      "silo": "outdoor",
+      "topic": "Mouse repellent for cabinets",
+      "keyword": "mouse repellent for cabinets",
+      "product": "repelnest",
+      "cluster": "mouse-repellent-pouches",
+      "role": "support",
+      "intent": "overview",
+      "pillar": "mice-pouches-do-they-work",
+      "demand": {
+        "level": "ok",
+        "bing": 0,
+        "autocomplete": true,
+        "checkedAt": "2026-12-03T10:55:00.000-03:00"
+      }
+    },
+    {
       "id": "steam-curtains",
       "type": "guide",
       "status": "todo",

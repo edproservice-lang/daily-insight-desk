@@ -161,7 +161,7 @@ Pat the board dry with a clean towel or paper towels, then stand it on edge or s
 Do not soak a wooden cutting board in the sink. Maine Extension notes that prolonged soaking can warp or crack the wood. Skip the dishwasher unless the manufacturer clearly says the board can take it: USDA notes that some solid wood boards can go in a dishwasher, while laminated boards may crack or split. When the care card says hand-wash only, follow that.
 
 <figure class="frame mid-figure">
-<a class="product-photo-link affiliate-link" data-product="Katori titanium cutting board" href="https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-clean-a-wooden-cutting-board-mid-800.webp" srcset="/assets/images/guide-how-to-clean-a-wooden-cutting-board-mid-800.webp 800w, /assets/images/guide-how-to-clean-a-wooden-cutting-board-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a rectangular brushed-metal cutting board with a handle slot." width="1600" height="900" loading="lazy" decoding="async"></a>
+<a class="product-photo-link affiliate-link" data-product="Katori titanium cutting board" href="https://www.clickomundo.com/J2D6CNH/546X6MD/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-clean-a-wooden-cutting-board-mid-800.webp" srcset="/assets/images/guide-how-to-clean-a-wooden-cutting-board-mid-800.webp 800w, /assets/images/guide-how-to-clean-a-wooden-cutting-board-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a rectangular brushed-metal cutting board with a handle slot." width="1600" height="900" loading="lazy" decoding="async"></a>
 <figcaption>Seller photo. Appearance and included items can vary.</figcaption>
 </figure>
 
@@ -203,7 +203,7 @@ This routine suits home cooks who use a maple, walnut, cherry, teak, or other wo
 
 A wooden board wants this wash-and-dry habit, and it wants oil when the grain looks thirsty. A titanium cutting board is a smooth, non-porous metal face, so juices stay on the surface and rinse off with hot, soapy water. There is no soaking risk and no oiling routine, which makes weeknight cleanup simple, especially after garlic or onion.
 
-Katori is a titanium cutting board designed for that easy wash-up. It has a low-absorption surface, a slim profile that stores easily, and a face you can rinse after everyday prep. The [guide to titanium cutting boards](/kitchen/do-titanium-cutting-boards-dull-knives/) explains how a smooth metal surface cleans up. If you want a board that rinses clean without an oiling schedule, [see the current Katori offer](https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home).
+Katori is a titanium cutting board designed for that easy wash-up. It has a low-absorption surface, a slim profile that stores easily, and a face you can rinse after everyday prep. The [guide to titanium cutting boards](/kitchen/do-titanium-cutting-boards-dull-knives/) explains how a smooth metal surface cleans up. If you want a board that rinses clean without an oiling schedule, [see the current Katori offer](https://www.clickomundo.com/J2D6CNH/546X6MD/).
 
 {% product "katori" %}
 

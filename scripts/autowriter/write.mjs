@@ -634,6 +634,8 @@ key: ${item.product}
 name: ${product.name}
 affiliate URL (use this exact URL for in-text calls to action): ${product.href}
 facts: ${product.summary} ${product.points.join(" ")}
+${product.rules ? `Offer rules: ${product.rules}` : ""}
+${product.geo ? `Geo: this offer is for ${product.geo} only. Do not promise shipping or availability outside ${product.geo}.` : ""}
 State these facts confidently as what the product is designed to do or does. Do not hedge them with "according to the seller," "per the seller," "the manufacturer says," "the brand claims," "per the product page," "the seller presents," or "is marketed as."
 Write a short section near the end titled "Where ${product.name} fits" (or similar). In that section, and in every paragraph that sells the product, mention ONLY benefits and persuade the reader to look at the offer. Never mention cons, trade-offs, drawbacks, limitations, or what the product is not. Do not undercut the product there (no "but it won't...", no "treat it as a second surface", no "not a replacement for..."). Elsewhere in the article, keep the how-to honest, but do not undercut the product: the "## Pros and cons" section should lead with strong **Pros**, then a **Good to know** or **Best results when** list of constructive usage, care, or fit tips (not a drawback list). Frame the audience section as "## Who it's ideal for" (or similar), with a short positive fit note rather than a "who should skip it" or "it is not for" block.
 Place this exact line on its own line, once, at the end of that benefits-only sales section: {% product "${item.product}" %}

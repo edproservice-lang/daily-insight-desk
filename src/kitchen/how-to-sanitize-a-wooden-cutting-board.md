@@ -155,7 +155,7 @@ Set the washed, rinsed board in an empty sink or on a surface you do not mind ge
 Rinse with clean water until the bleach smell is faint or gone, then pat dry and stand the board on edge until both faces are dry. Store it only after it is fully dry. If the wood looks thirsty once it has dried, a thin coat of [food-grade mineral oil](/kitchen/how-often-to-oil-a-wood-cutting-board/) puts a moisture barrier back on the grain.
 
 <figure class="frame mid-figure">
-<a class="product-photo-link affiliate-link" data-product="Katori titanium cutting board" href="https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-sanitize-a-wooden-cutting-board-mid-800.webp" srcset="/assets/images/guide-how-to-sanitize-a-wooden-cutting-board-mid-800.webp 800w, /assets/images/guide-how-to-sanitize-a-wooden-cutting-board-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a rectangular brushed-metal cutting board with a handle slot." width="1600" height="900" loading="lazy" decoding="async"></a>
+<a class="product-photo-link affiliate-link" data-product="Katori titanium cutting board" href="https://www.clickomundo.com/J2D6CNH/546X6MD/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-sanitize-a-wooden-cutting-board-mid-800.webp" srcset="/assets/images/guide-how-to-sanitize-a-wooden-cutting-board-mid-800.webp 800w, /assets/images/guide-how-to-sanitize-a-wooden-cutting-board-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a rectangular brushed-metal cutting board with a handle slot." width="1600" height="900" loading="lazy" decoding="async"></a>
 <figcaption>Seller photo. Appearance and included items can vary.</figcaption>
 </figure>
 
@@ -195,7 +195,7 @@ This method suits home cooks who use a wooden board for mixed prep and want a cl
 
 A wooden board can be sanitized with the USDA method once it is clean, then dried and oiled as needed. A titanium cutting board is a smooth, non-porous metal face, so juices stay on the surface and wash off with hot, soapy water. That straightforward rinse is useful on evenings when you want a dedicated board for raw protein or pungent prep, without an oiling routine.
 
-Katori is a titanium cutting board built for that easy cleanup. It has a low-absorption surface, a slim profile that stores easily, and a face designed to rinse after everyday prep. For more on how a metal board behaves under a knife, see the [titanium cutting board guide](/kitchen/do-titanium-cutting-boards-dull-knives/). If you want a board that rinses clean after protein or garlic, [see the current Katori offer](https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home).
+Katori is a titanium cutting board built for that easy cleanup. It has a low-absorption surface, a slim profile that stores easily, and a face designed to rinse after everyday prep. For more on how a metal board behaves under a knife, see the [titanium cutting board guide](/kitchen/do-titanium-cutting-boards-dull-knives/). If you want a board that rinses clean after protein or garlic, [see the current Katori offer](https://www.clickomundo.com/J2D6CNH/546X6MD/).
 
 {% product "katori" %}
 

@@ -150,7 +150,7 @@ Proper tool maintenance keeps equipment functional season after season. Taking t
 Clearing green growth by hand relies on a clear chemical-mechanical combination: loosening the moss bond, scrubbing the surface, and sweeping away residue.
 
 <figure class="frame mid-figure">
-<a class="product-photo-link affiliate-link" data-product="Jetterix" href="https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-800.webp" srcset="/assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-800.webp 800w, /assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="A person using a stiff push broom to remove moss from patio without pressure washer equipment." width="1600" height="900" loading="lazy" decoding="async"></a>
+<a class="product-photo-link affiliate-link" data-product="Jetterix" href="https://www.clickomundo.com/J2D6CNH/7L95GK9/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-800.webp" srcset="/assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-800.webp 800w, /assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="A person using a stiff push broom to remove moss from patio without pressure washer equipment." width="1600" height="900" loading="lazy" decoding="async"></a>
 <figcaption>Seller photo. Package details can change.</figcaption>
 </figure>
 ### Step 1: Prep and clear loose debris
@@ -191,7 +191,7 @@ For rinsing away heavy moss slurry, organic film, and loosened soil without drag
 
 The adjustable nozzle on Jetterix allows you to transition smoothly from a wide fan spray for sweeping away large areas of scrubbed debris to a tight stream for targeted line cleaning along paver joints. Using a focused attachment like Jetterix eliminates the need for expensive rental machines while giving you total control over water placement. Discover how this stream booster works by reviewing the Jetterix current offer and product features.
 
-Adding an easy-to-use hose stream tool streamlines seasonal patio prep, driveway rinses, vehicle washes, and lawn tool cleanup. To upgrade your outdoor routine without setting up bulky machinery, explore the Jetterix hose nozzle details for full ordering details and package options. If this sounds like what you need, [take a look at what Jetterix offers](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402).
+Adding an easy-to-use hose stream tool streamlines seasonal patio prep, driveway rinses, vehicle washes, and lawn tool cleanup. To upgrade your outdoor routine without setting up bulky machinery, explore the Jetterix hose nozzle details for full ordering details and package options. If this sounds like what you need, [take a look at what Jetterix offers](https://www.clickomundo.com/J2D6CNH/7L95GK9/).
 
 {% product "jetterix" %}
 

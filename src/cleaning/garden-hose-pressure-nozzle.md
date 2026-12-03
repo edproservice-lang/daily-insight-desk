@@ -204,7 +204,7 @@ Jetterix is a hose-end attachment designed for a more focused jet on routine out
 
 That is the job this guide is about: a tighter, more useful stream from the hose you already own. Fan for broad rinsing. A tighter stream for the spots that need it. Shut it off between tasks.
 
-If you want the current package, price, and connector details, [see the current Jetterix offer](https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402).
+If you want the current package, price, and connector details, [see the current Jetterix offer](https://www.clickomundo.com/J2D6CNH/7L95GK9/).
 
 {% product "jetterix" %}
 
