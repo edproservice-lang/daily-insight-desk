@@ -17,9 +17,9 @@ heroAlt: A person working under a vintage car in a home garage, photographed fro
 heroCaption: "Stock photo: Pixabay"
 ogImage: /assets/images/guide-is-how-to-keep-mice-out-of-garage-worth-it-1600.webp
 ogAlt: A person working under a vintage car in a home garage, photographed from floor level
-permalink: /outdoor/is-how-to-keep-mice-out-of-garage-worth-it/
+permalink: /outdoor/is-keeping-mice-out-of-your-garage-worth-it/
 story:
-  slug: is-how-to-keep-mice-out-of-garage-worth-it
+  slug: is-keeping-mice-out-of-your-garage-worth-it
   product: repelnest
   pages:
     - id: cover

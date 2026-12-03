@@ -118,6 +118,10 @@ faq:
     a: Follow the replacement schedule on the label, and check sooner in hot or drafty sheds, where scent fades faster.
   - q: Should I set traps in my shed too?
     a: If you see fresh droppings, gnaw marks, or nests, yes. UC IPM calls snap traps a good first step, placed along walls, behind objects, and in dark corners. Seal the shed afterward so new mice cannot move in.
+  - q: "How do I keep mice out of a shed naturally?"
+    a: "Seal gaps and holes with metal, store seed, feed, and pet food in tight bins, remove loose nesting material like paper and fabric, and add a poison-free botanical scent barrier near entry points. Refresh the scent on a schedule so the barrier stays active."
+  - q: "How do I keep mice out of a shed in winter?"
+    a: "Prepare before the cold: as temperatures drop, mice look for warm, sheltered spaces. Close gaps along the door and foundation, clear clutter off the floor, keep food in sealed containers, and place scent pouches such as RepelNest along walls and corners, then replace them as the label directs."
 cluster: mouse-repellent-pouches
 clusterRole: support
 autowriter:

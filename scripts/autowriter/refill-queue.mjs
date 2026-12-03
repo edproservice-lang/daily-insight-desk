@@ -65,6 +65,8 @@ function seedList(productKey, products, queue, seeds) {
     .filter((i) => i.product === productKey && i.keyword)
     .map((i) => i.keyword);
   for (const kw of existing) {
+    // Questions and "best ..." keywords cannot be prefixed again ("is how to keep mice out of garage worth it").
+    if (/^(how|is|are|do|does|what|can|where|when|why|should|best)\b/i.test(kw)) continue;
     out.push(`best ${kw}`);
     out.push(`is ${kw} worth it`);
     out.push(`how to choose a ${kw}`);

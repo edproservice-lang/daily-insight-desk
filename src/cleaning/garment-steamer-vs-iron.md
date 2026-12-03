@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 tags: guide
 title: "Handheld Steamer vs. Iron Comparison: When Each One Wins"
-metaTitle: "Handheld Steamer vs. Iron Comparison: When Each One Wins"
+metaTitle: "Handheld Steamer vs Iron: Which Wins for Which Job?"
 description: "Handheld steamer vs iron comparison: a steamer is faster for one shirt, knits, and travel. An iron still wins on crisp creases and dress shirts."
 dek: Most wrinkle emergencies are one shirt, five minutes before you leave. That is a steamer’s job. A crisp crease is still an iron’s job. A 2-in-1 handheld that does both covers more of the week, as long as you know what it should never touch.
 silo: cleaning
@@ -119,6 +119,10 @@ faq:
     a: Follow the manual. Most steamers use tap water, but some makers recommend distilled water if your tap water is very hard, because mineral buildup can clog the steam vents. Rowelle’s product page does not say which it recommends, so check the included manual.
   - q: Has Daily Insight Desk tested Rowelle?
     a: No. What we say about Rowelle comes from the maker’s product page. General advice on steaming comes from Good Housekeeping and Better Homes & Gardens, which we name in the sources. Those magazine pages recommend products, so this guide cites them without linking.
+  - q: "Is a handheld steamer better than an iron?"
+    a: "It depends on the job. A handheld steamer is faster for a single shirt, knits, and travel touch-ups. An iron still wins on crisp creases and dress-shirt collars. A 2-in-1 handheld such as Rowelle gives you steam and a dry pressing plate in one tool."
+  - q: "Can a garment steamer replace an iron?"
+    a: "For most everyday wrinkles, yes. Steam relaxes the fibers so fabric hangs smooth with no ironing board. Keep an iron or a 2-in-1 for sharp creases and pressed collars."
 ---
 
 ## The short answer

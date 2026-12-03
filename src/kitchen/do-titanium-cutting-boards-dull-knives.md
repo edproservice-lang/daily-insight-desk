@@ -121,6 +121,10 @@ faq:
     a: Wash any board between raw meat and food you will not cook. A metal surface does not skip that step. For raw meat, a plastic board you can wash hot and replace when the grooves get deep is the usual practical choice. This is a kitchen habit, not a medical claim.
   - q: What should I use if I want to keep an edge?
     a: A wood board or a plastic board. Serious Eats’ verdict on the titanium board was to keep the wooden one, and they pointed readers to wood and plastic instead. Use the metal board, if you own one, for jobs that are not really knife work.
+  - q: "Will a titanium cutting board dull my knives?"
+    a: "Yes. Titanium is harder than a knife edge, so the edge wears faster than it would on wood or plastic. Use wood or plastic for everyday chopping and keep a metal board for serving, plating, and light prep that does not involve much knife work."
+  - q: "Are titanium cutting boards hard on knives, and what are they good for?"
+    a: "They are hard on edges, which is why this desk recommends wood or plastic for daily cutting. Their strength is cleanup: the smooth, non-porous face rinses off with hot, soapy water and does not hold garlic or onion odors or need oiling."
 ---
 
 ## The short answer

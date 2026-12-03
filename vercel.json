@@ -27,6 +27,16 @@
       "permanent": true
     },
     {
+      "source": "/outdoor/is-how-to-keep-mice-out-of-garage-worth-it/",
+      "destination": "/outdoor/is-keeping-mice-out-of-your-garage-worth-it/",
+      "permanent": true
+    },
+    {
+      "source": "/stories/is-how-to-keep-mice-out-of-garage-worth-it/",
+      "destination": "/stories/is-keeping-mice-out-of-your-garage-worth-it/",
+      "permanent": true
+    },
+    {
       "source": "/feed",
       "destination": "/feed.xml",
       "permanent": true
