@@ -158,7 +158,7 @@ A leftover lemon half from cooking is enough; you do not need a fresh fruit just
 If a stain is still visible after the lemon pass, use a baking-soda paste. The Robinson Center's recipe is 2 tablespoons of baking soda, 1 tablespoon of salt, and 3 tablespoons of hot water. Scrub the surface, wipe it with a warm, wet cloth, and dry it. This is also a useful follow-up when a board still smells of onion or garlic after the lemon scrub; the site's [garlic-smell guide](/kitchen/how-to-get-garlic-smell-out-of-cutting-board/) uses the same pantry ingredients.
 
 <figure class="frame mid-figure">
-<a class="product-photo-link affiliate-link" data-product="Katori titanium cutting board" href="https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-mid-800.webp" srcset="/assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-mid-800.webp 800w, /assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a rectangular brushed-metal cutting board with a handle slot." width="1600" height="900" loading="lazy" decoding="async"></a>
+<a class="product-photo-link affiliate-link" data-product="Katori titanium cutting board" href="https://www.clickomundo.com/J2D6CNH/546X6MD/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-mid-800.webp" srcset="/assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-mid-800.webp 800w, /assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a rectangular brushed-metal cutting board with a handle slot." width="1600" height="900" loading="lazy" decoding="async"></a>
 <figcaption>Seller photo. Appearance and included items can vary.</figcaption>
 </figure>
 
@@ -196,7 +196,7 @@ This approach suits home cooks with maple, walnut, cherry, or other wooden board
 
 A wooden board can be brightened with salt, lemon, and a baking-soda paste, then dried and oiled. A titanium cutting board is a smooth, non-porous metal face, so beet juice, turmeric, and garlic stay on the surface and wash off with hot, soapy water. There is no grain for stains to settle into and no oiling routine after a citrus scrub.
 
-Katori is a titanium cutting board designed for that easy wash-up. It has a low-absorption surface, a slim profile that stores easily, and a face that rinses after everyday prep, including pungent or colorful ingredients. The [titanium cutting board guide](/kitchen/do-titanium-cutting-boards-dull-knives/) covers how a smooth metal surface cleans up. If you want a board that rinses clean without a stain-scrub, [see the current Katori offer](https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&home).
+Katori is a titanium cutting board designed for that easy wash-up. It has a low-absorption surface, a slim profile that stores easily, and a face that rinses after everyday prep, including pungent or colorful ingredients. The [titanium cutting board guide](/kitchen/do-titanium-cutting-boards-dull-knives/) covers how a smooth metal surface cleans up. If you want a board that rinses clean without a stain-scrub, [see the current Katori offer](https://www.clickomundo.com/J2D6CNH/546X6MD/).
 
 {% product "katori" %}
 

@@ -64,8 +64,8 @@ for (const file of htmlFiles) {
   if (soon && /<a[\s>]/i.test(soon[1])) fail(`${urlPath} links a coming-soon title`);
 }
 
-const jetterix = "https://www.clickrtrckr.com/J2D6CNH/7L95GK9/?uid=12402";
-const katori = "https://www.clickrtrckr.com/J2D6CNH/546X6MD/?uid=7536&amp;home";
+const jetterix = "https://www.clickomundo.com/J2D6CNH/7L95GK9/";
+const katori = "https://www.clickomundo.com/J2D6CNH/546X6MD/";
 const cleaning = pages.get("/cleaning/garden-hose-pressure-nozzle/");
 const kitchen = pages.get("/kitchen/do-titanium-cutting-boards-dull-knives/");
 if (!cleaning) fail("Missing the cleaning article");
