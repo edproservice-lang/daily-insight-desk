@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-25
-updated: 2026-12-02
+updated: 2026-12-03
 readTime: 8 min read
 hero: /assets/images/guide-how-often-to-oil-a-wood-cutting-board
 heroHeight: 900
@@ -134,9 +134,9 @@ You should oil a wood cutting board once a month for regular home use, or every 
 
 ## Why regular board maintenance is essential
 
-Natural hardwood prep surfaces are made of organic fibers that react constantly to environmental moisture. When you wash a wooden board with soap and warm water, the soap removes surface oils alongside food particles. Over time, un-oiled wood dries out, leading to fine surface fissures, severe warping, and structural cracking along glue joints.
+Natural hardwood prep surfaces are made of organic fibers that react constantly to environmental moisture. When you [wash a wooden board](/kitchen/how-to-clean-a-wooden-cutting-board/) with soap and warm water, the soap removes surface oils alongside food particles. Over time, un-oiled wood dries out, leading to fine surface fissures, severe warping, and structural cracking along glue joints.
 
-Conditioning the grain creates a water-resistant barrier inside the pores. This barrier prevents liquid from soaking deep into the board, reducing the absorption of raw meat juices, strong odors, and dark food stains. According to [USDA Food Safety and Inspection Service guidelines](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards-and-food-safety), maintaining a smooth, uncracked surface is critical because deep cracks in damaged wood can harbour debris and make thorough cleaning difficult.
+Conditioning the grain creates a water-resistant barrier inside the pores. This barrier prevents liquid from soaking deep into the board, reducing the absorption of raw meat juices, strong odors, and [dark food stains](/kitchen/how-to-remove-stains-from-a-wooden-cutting-board/). According to [USDA Food Safety and Inspection Service guidelines](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards-and-food-safety), maintaining a smooth, uncracked surface is critical because deep cracks in damaged wood can harbour debris and make thorough cleaning difficult.
 
 Beyond structural durability, regular oiling maintains the aesthetic appeal of maple, walnut, cherry, or teak. Dry wood appears dull and greyish, whereas hydrated wood displays rich grain contrast and a warm luster. Selecting proper materials when [choosing the best cutting board material for raw meat](/kitchen/best-cutting-board-material-for-raw-meat/) helps maintain a hygienic prep area, but wood specifically demands routine conditioning to remain functional and safe.
 

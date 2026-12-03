@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-21
-updated: 2026-12-01
+updated: 2026-12-03
 readTime: 9 min read
 hero: /assets/images/guide-how-to-get-garlic-smell-out-of-cutting-board
 heroHeight: 900
@@ -143,7 +143,7 @@ Removing pungent odors from wood requires a balance between mechanical friction 
 </figure>
 ### Method 1: The coarse salt and lemon scrub
 
-This classic combination remains the most effective natural remedy for wooden prep surfaces. Coarse kosher salt acts as a mild abrasive that reaches into shallow knife marks without scratching hardwoods like maple, walnut, or cherry. Fresh lemon juice supplies citric acid, which alters the pH environment and breaks down odorless precursors and pungent sulfur compounds.
+This classic combination remains the most effective natural remedy for wooden prep surfaces. Coarse kosher salt acts as a mild abrasive that reaches into shallow knife marks without scratching hardwoods like maple, walnut, or cherry, and the same [salt-and-lemon approach lifts many stains](/kitchen/how-to-remove-stains-from-a-wooden-cutting-board/). Fresh lemon juice supplies citric acid, which alters the pH environment and breaks down odorless precursors and pungent sulfur compounds.
 
 1. **Clear the surface:** Wash the board with warm water and mild dish soap to remove loose food debris and surface oils. Towel dry slightly so the board is damp, not soaking wet.
 2. **Apply the abrasive:** Generously sprinkle coarse kosher salt or sea salt across the entire surface. Avoid fine table salt, as its smaller granules dissolve too quickly when exposed to moisture.
