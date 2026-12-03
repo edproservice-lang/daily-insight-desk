@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-18
-updated: 2026-12-02
+updated: 2026-12-03
 readTime: 8 min read
 hero: /assets/images/guide-boards
 heroHeight: 900
@@ -193,7 +193,7 @@ Glass and marble belong in the same refusal pile as titanium. They photograph we
 
 Material is the big decision. A few habits matter on whatever you chose, and none of them are a secret technique.
 
-Wash the board after raw meat, and do not then slice herbs on the same wet smear. This is ordinary kitchen sense. It is not a claim that one material makes food safe.
+[Wash the board after raw meat](/kitchen/how-to-sanitize-a-wooden-cutting-board/), and do not then slice herbs on the same wet smear. This is ordinary kitchen sense. It is not a claim that one material makes food safe.
 
 Dry a wood board on its edge, not flat in a puddle. Standing water is how boards warp and how smells move in.
 
