@@ -387,6 +387,15 @@
       "sourceUrl": "https://pixabay.com/photos/living-room-pillows-sofa-room-8557308/",
       "sourceId": "8557308",
       "role": "hero"
+    },
+    {
+      "slug": "portable-heater-for-bedroom",
+      "file": "src/assets/images/guide-portable-heater-for-bedroom-1600.webp",
+      "sha256": "9bcdba0e2beeb0220f76546237398e418c314221df05665dfaaaf6fdd0006ecb",
+      "dhash": "7855d5b1b3f0e0c6",
+      "sourceUrl": "https://pixabay.com/photos/bedroom-bed-apartment-room-416062/",
+      "sourceId": "416062",
+      "role": "hero"
     }
   ]
 }

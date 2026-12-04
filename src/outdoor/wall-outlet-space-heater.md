@@ -119,7 +119,7 @@ Those rules are the reason a “wall outlet space heater” is a useful category
 
 ## How a compact unit fits a small room
 
-[A ceramic plug-in heater uses ceramic heating plates](/outdoor/ceramic-plug-in-heater/) in a compact frame. You plug it in; there is no installation and no vent to run. Warmmio is designed to heat rooms up to 12 square meters, about 129 square feet. That is a home office, a guest bedroom, or a similar enclosed room with a free wall outlet, not an open living area heated from one receptacle.
+[A ceramic plug-in heater uses ceramic heating plates](/outdoor/ceramic-plug-in-heater/) in a compact frame. You plug it in; there is no installation and no vent to run. Warmmio is designed to heat rooms up to 12 square meters, about 129 square feet. That is a home office, a [guest bedroom](/outdoor/portable-heater-for-bedroom/), or a similar enclosed room with a free wall outlet, not an open living area heated from one receptacle.
 
 The seller photo shows a compact gray-and-black unit that plugs into a wall outlet. Choose a receptacle where the heater will sit securely, the plug fits tightly, and you can keep official clearance around it. Soft furnishings, curtains, and stacks of paper need to stay at least three feet from the front, sides, and rear.
 

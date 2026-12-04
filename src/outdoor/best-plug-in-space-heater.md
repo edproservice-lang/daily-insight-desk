@@ -105,7 +105,7 @@ The best plug in space heater for a small room is a compact electric unit you pl
 
 ## Why a plug-in heater is useful in one room
 
-A plug-in space heater is built for a single room that feels colder than the rest of the house: a home office, a guest room, or a sitting area you use in the evening. Instead of turning the whole system up, you warm the room you are actually in. That is the job, and it is a good fit when the room is enclosed and you can follow official placement habits.
+A plug-in [space heater](/outdoor/portable-heater-for-bedroom/) is built for a single room that feels colder than the rest of the house: a home office, a guest room, or a sitting area you use in the evening. Instead of turning the whole system up, you warm the room you are actually in. That is the job, and it is a good fit when the room is enclosed and you can follow official placement habits.
 
 In warm, dry weather the counterpart is often a small evaporative cooler, which is a different machine for a different season. The site’s guide to [whether portable evaporative coolers work](/outdoor/do-portable-evaporative-coolers-work/) covers that side of room comfort. When the air is cold, a compact electric heater that plugs into the wall is the tool to compare.
 
