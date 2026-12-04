@@ -1,7 +1,7 @@
 // Daily Insight Desk autowriter: writes N guides with Gemini (primary) and Groq (fallback).
 // Usage: GEMINI_API_KEY=... GROQ_API_KEY=... node scripts/autowriter/write.mjs [count]
 // FORCE_PROVIDER=groq|gemini skips the other writer (for tests).
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, appendFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, copyFileSync, readdirSync, mkdirSync, appendFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { execSync, execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -1372,7 +1372,8 @@ async function writeArticle(item, existing) {
   if (coverIdx < 0) coverIdx = storyKinds.indexOf("product");
   if (coverIdx < 0) coverIdx = 0;
   imageReport.push(`story cover: card ${coverIdx + 1} (${storyKinds[coverIdx] || "unknown"})`);
-  await sharp(join(imgDir, "stories", a.slug, `p${coverIdx + 1}.webp`)).toFile(join(imgDir, "stories", `${a.slug}.webp`));
+  // Byte-for-byte copy: sharp().toFile() re-encodes WebP and fails check-site.js Buffer.equals.
+  copyFileSync(join(imgDir, "stories", a.slug, `p${coverIdx + 1}.webp`), join(imgDir, "stories", `${a.slug}.webp`));
   // Place three product-specific affiliate banners (intro / mid / end) after images
   // are in, and before the Sources section is appended.
   if (item.product) {
