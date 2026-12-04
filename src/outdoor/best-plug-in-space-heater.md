@@ -127,7 +127,7 @@ This is not optional equipment; it is official guidance. CPSC and the U.S. Fire 
 
 ## How a compact ceramic plug-in unit fits a small room
 
-Ceramic plug-in heaters use ceramic heating plates and a compact frame you plug in, with no vents or wiring to install. That form is designed for a small, enclosed room rather than an open floor plan. Warmmio, the compact ceramic heater in this guide, is designed to heat rooms up to 12 square meters, about 129 square feet. That is a home office, a guest bedroom, or a similar enclosed space, not a whole floor.
+[Ceramic plug-in heaters use ceramic heating plates](/outdoor/ceramic-plug-in-heater/) and a compact frame you plug in, with no vents or wiring to install. That form is designed for a small, enclosed room rather than an open floor plan. Warmmio, the compact ceramic heater in this guide, is designed to heat rooms up to 12 square meters, about 129 square feet. That is a home office, a guest bedroom, or a similar enclosed space, not a whole floor.
 
 The seller photo shows a compact gray-and-black unit that plugs into a wall outlet. Place it where the receptacle is solid, the plug fits tightly, and you can keep the official three-foot clearance around the heater. If the outlet or the plug feels hot, CPSC says to stop and have the outlet or the heater checked.
 
