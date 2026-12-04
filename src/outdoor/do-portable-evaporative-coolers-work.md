@@ -204,7 +204,7 @@ The seller’s text, as we read it, does not claim a medical benefit, and we are
 
 It is ideal for someone in a dry climate who wants a breeze at a desk or a bedside and can crack a window. A small evaporative cooler is a simple, no-install way to get that personal airflow, and the stated 30-day return is a useful backup.
 
-In already-humid rooms it is a milder match. This unit is at its best where the air is dry.
+In already-humid rooms it is a milder match. This unit is at its best where the air is dry. When you want to warm a small room instead, a [plug-in space heater](/outdoor/best-plug-in-space-heater/) is the cold-weather counterpart.
 
 ## Where the HomePro AirCooler fits
 
