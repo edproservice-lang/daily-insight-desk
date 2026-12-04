@@ -1,5 +1,5 @@
 {
-  "_readme": "Autowriter queue. Items run top to bottom; status 'todo' is picked, then set to 'done' by the workflow. type 'product' needs an existing key in src/_data/products.js (affiliate link lives there). type 'guide' is a helpful how-to; 'product' on a guide is optional and must also exist in products.js. Never add a product without João's own affiliate link. 'pending' items are skipped until someone adds the product to products.js (with producer images) and flips status to 'todo'. Cluster items (field 'cluster', 'role' pillar|support, 'pillar' id, 'intent') are written in file order, pillar first; keyword-check.mjs keeps their order and never rewrites their keyword. Clusters run in seasonal order for the US: mice, then winter heat and moisture (portable plug-in heaters, wall-mounted heaters, mini dehumidifiers), holiday kitchen (rolling sharpeners, cutting boards, chef knives), then winter indoor and pest topics (foaming toilet cleaner, toilet UV light, plug-in pest repellent, cleaning tablets, salt-water spray, garment steamer, window-cleaning robots), then mid-season pet fountains and mini leaf blowers; hose rinsing, hose wands, cooling without AC, and portable wall air conditioners stay later, ahead of spring and summer. Ultra Air Cooler is cataloged but held (landing page could not be read). Old non-cluster todos run after the clusters. Every catalog product must keep a pipeline of articles: coverage-check.mjs fails the build when a non-held product has zero published articles and zero todos; refill-queue.mjs adds autocomplete-verified long-tails when a product drops below about 3 todos and rotates a least-recently-covered product into the queue every few weeks.",
+  "_readme": "Autowriter queue. Items run top to bottom; status 'todo' is picked, then set to 'done' by the workflow. type 'product' needs an existing key in src/_data/products.js (affiliate link lives there). type 'guide' is a helpful how-to; 'product' on a guide is optional and must also exist in products.js. Never add a product without Jo\u00e3o's own affiliate link. 'pending' items are skipped until someone adds the product to products.js (with producer images) and flips status to 'todo'. Cluster items (field 'cluster', 'role' pillar|support, 'pillar' id, 'intent') are written in file order, pillar first; keyword-check.mjs keeps their order and never rewrites their keyword. Clusters run in seasonal order for the US: mice, then winter heat and moisture (portable plug-in heaters, wall-mounted heaters, mini dehumidifiers), holiday kitchen (rolling sharpeners, cutting boards, chef knives), then winter indoor and pest topics (foaming toilet cleaner, toilet UV light, plug-in pest repellent, cleaning tablets, salt-water spray, garment steamer, window-cleaning robots), then mid-season pet fountains and mini leaf blowers; hose rinsing, hose wands, cooling without AC, and portable wall air conditioners stay later, ahead of spring and summer. Ultra Air Cooler is cataloged but held (landing page could not be read). Old non-cluster todos run after the clusters. Every catalog product must keep a pipeline of articles: coverage-check.mjs fails the build when a non-held product has zero published articles and zero todos; refill-queue.mjs adds autocomplete-verified long-tails when a product drops below about 3 todos and rotates a least-recently-covered product into the queue every few weeks.",
   "items": [
     {
       "id": "pavers-hose",
@@ -42,7 +42,7 @@
       "type": "guide",
       "status": "done",
       "silo": "tools",
-      "topic": "How to store garden tools so they don’t rust",
+      "topic": "How to store garden tools so they don\u2019t rust",
       "keyword": "how to store garden tools so they don't rust",
       "product": "jetterix",
       "slug": "how-to-store-garden-tools-so-they-dont-rust",
@@ -552,7 +552,7 @@
     {
       "id": "heater-best-plug-in",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "outdoor",
       "topic": "Best plug in space heater",
       "keyword": "best plug in space heater",
@@ -565,12 +565,15 @@
         "bing": 0,
         "autocomplete": true,
         "checkedAt": "2026-12-02T05:03:19.624-03:00"
-      }
+      },
+      "slug": "best-plug-in-space-heater",
+      "url": "/outdoor/best-plug-in-space-heater/",
+      "date": "2026-12-04"
     },
     {
       "id": "heater-wall-outlet",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "outdoor",
       "topic": "Wall outlet space heaters: how a plug-in unit fits a small room",
       "keyword": "wall outlet space heater",
@@ -584,12 +587,15 @@
         "autocomplete": true,
         "checkedAt": "2026-12-02T05:03:22.238-03:00"
       },
-      "pillar": "heater-best-plug-in"
+      "pillar": "heater-best-plug-in",
+      "slug": "wall-outlet-space-heater",
+      "url": "/outdoor/wall-outlet-space-heater/",
+      "date": "2026-12-04"
     },
     {
       "id": "heater-plug-in-safe",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "outdoor",
       "topic": "Are plug in space heaters safe?",
       "keyword": "are plug in space heaters safe",
@@ -603,7 +609,10 @@
         "autocomplete": true,
         "checkedAt": "2026-12-02T05:03:24.668-03:00"
       },
-      "pillar": "heater-best-plug-in"
+      "pillar": "heater-best-plug-in",
+      "slug": "are-plug-in-space-heaters-safe",
+      "url": "/outdoor/are-plug-in-space-heaters-safe/",
+      "date": "2026-12-04"
     },
     {
       "id": "heater-ceramic-plug-in",

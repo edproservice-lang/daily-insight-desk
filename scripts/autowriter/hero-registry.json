@@ -351,6 +351,33 @@
       "sourceUrl": "https://pixabay.com/photos/food-lemon-chop-fruit-9059609/",
       "sourceId": "9059609",
       "role": "hero"
+    },
+    {
+      "slug": "best-plug-in-space-heater",
+      "file": "src/assets/images/guide-best-plug-in-space-heater-1600.webp",
+      "sha256": "560cc37b3b43438f2e5ec9665f3af33ea54adc6e3c43fa181c695de526136ae5",
+      "dhash": "8606968e8f8f0e88",
+      "sourceUrl": "https://pixabay.com/photos/fan-heater-portable-heater-cortex-6731333/",
+      "sourceId": "6731333",
+      "role": "hero"
+    },
+    {
+      "slug": "wall-outlet-space-heater",
+      "file": "src/assets/images/guide-wall-outlet-space-heater-1600.webp",
+      "sha256": "56375ff622ee7c61952c20d4d6ca7ad5c1402311acc57e9a46d39fa534304729",
+      "dhash": "68282828282828a8",
+      "sourceUrl": "https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/",
+      "sourceId": "4715347",
+      "role": "hero"
+    },
+    {
+      "slug": "are-plug-in-space-heaters-safe",
+      "file": "src/assets/images/guide-are-plug-in-space-heaters-safe-1600.webp",
+      "sha256": "a8240371ad9b6050a0af0c5df9e3b90ccbde60050daa8933f022ddfcaacbd1ef",
+      "dhash": "7171b070694d68a8",
+      "sourceUrl": "https://pixabay.com/photos/real-estate-living-room-sofa-6893060/",
+      "sourceId": "6893060",
+      "role": "hero"
     }
   ]
 }
