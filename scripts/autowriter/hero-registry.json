@@ -396,6 +396,15 @@
       "sourceUrl": "https://pixabay.com/photos/bedroom-bed-apartment-room-416062/",
       "sourceId": "416062",
       "role": "hero"
+    },
+    {
+      "slug": "plug-in-heater-for-bathroom",
+      "file": "src/assets/images/guide-plug-in-heater-for-bathroom-1600.webp",
+      "sha256": "9d841d0ebe315eb779d4564939a5c9d4b0b2a59ab15ccaebca1eb7dd62a47bd6",
+      "dhash": "60e263a3b5ad91e1",
+      "sourceUrl": "https://pixabay.com/photos/bathroom-interior-design-shower-1981999/",
+      "sourceId": "1981999",
+      "role": "hero"
     }
   ]
 }
