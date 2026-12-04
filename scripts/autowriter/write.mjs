@@ -1,7 +1,7 @@
 // Daily Insight Desk autowriter: writes N guides with Gemini (primary) and Groq (fallback).
 // Usage: GEMINI_API_KEY=... GROQ_API_KEY=... node scripts/autowriter/write.mjs [count]
 // FORCE_PROVIDER=groq|gemini skips the other writer (for tests).
-import { readFileSync, writeFileSync, copyFileSync, readdirSync, mkdirSync, appendFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, copyFileSync, readdirSync, mkdirSync, appendFileSync, mkdtempSync, rmSync, existsSync, statSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { execSync, execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -721,12 +721,20 @@ function insertMidImage(body, figure, headingHint) {
   if (lead) at += lead[0].length;
   return `${body.slice(0, at).replace(/\n*$/, "\n\n")}${figure}\n${body.slice(at).replace(/^\n*/, "")}`;
 }
+function resolveExistingFile(p) {
+  if (!p) return "";
+  const file = join(SRC, String(p).replace(/^\//, ""));
+  try {
+    if (statSync(file).isFile()) return file;
+  } catch {}
+  return "";
+}
+
 function producerMidPath(product) {
   if (!product) return "";
   for (const p of [...(product.storyImages || []), product.image]) {
-    if (!p) continue;
-    const file = join(SRC, String(p).replace(/^\//, ""));
-    if (existsSync(file)) return file;
+    const file = resolveExistingFile(p);
+    if (file) return file;
   }
   return "";
 }
@@ -1213,7 +1221,7 @@ async function writeArticle(item, existing) {
   // images
   const imgDir = join(SRC, "assets", "images");
   const product = item.product ? PRODUCTS[item.product] : null;
-  const productImgs = product ? [product.image, ...(product.storyImages || [])] : [];
+  const productImgs = product ? [resolveExistingFile(product.image), ...(product.storyImages || []).map(resolveExistingFile)].filter(Boolean) : [];
   const midProducerFile = producerMidPath(product);
   const midQuery = a.midImageQuery || a.heroQuery;
   let midPixabay = null;
@@ -1284,7 +1292,7 @@ async function writeArticle(item, existing) {
     const out = join(imgDir, "stories", a.slug, `p${i + 1}.webp`);
     let alt = card.alt;
     if (card.kind === "product" && productImgs.length) {
-      await portrait(readFileSync(join(SRC, productImgs.shift())), out, true);
+      await portrait(readFileSync(productImgs.shift()), out, true);
       alt = `Seller photo: ${product.name}. ${product.alt || ""}`.trim();
       storyKinds[i] = "product";
       imageReport.push(`card ${i + 1}: seller photo`);
