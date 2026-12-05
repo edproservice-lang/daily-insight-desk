@@ -423,6 +423,15 @@
       "sourceUrl": "https://pixabay.com/photos/room-interior-showpiece-design-1336497/",
       "sourceId": "1336497",
       "role": "hero"
+    },
+    {
+      "slug": "best-space-heater-for-small-room",
+      "file": "src/assets/images/guide-best-space-heater-for-small-room-1600.webp",
+      "sha256": "f788a006fb80e787f6da5991bd22dbf80c70b3aa5b5cd0c3e0f75ec0280770ff",
+      "dhash": "88183031383830f0",
+      "sourceUrl": "https://pixabay.com/photos/girl-asian-looking-up-model-555653/",
+      "sourceId": "555653",
+      "role": "hero"
     }
   ]
 }
