@@ -121,7 +121,7 @@ Keep beds, sofas, curtains, papers, clothes, and other things that can burn at l
 
 ## Set it where it stays put, and keep it dry
 
-Place the heater on a stable, level surface, or into a wall outlet that holds it securely, in a spot where it will not be knocked over. Inspect the heater, the cord, and the plug before you use it, and do not run a unit you think is damaged. Keep electric heaters away from water, and do not touch a heater if you are wet.
+Place the heater on a stable, level surface, or into a wall outlet that holds it securely, in a spot where it will not be knocked over. Inspect the heater, the cord, and the plug before you use it, and do not run a unit you think is damaged. Keep electric heaters away from water, and do not touch a heater if you are wet. If you want to warm a bathroom, the guide to using a [plug-in heater in a bathroom](/outdoor/plug-in-heater-for-bathroom/) covers outlet and moisture habits.
 
 CPSC also advises looking for a safety certification mark from a recognized testing laboratory. The U.S. Fire Administration says to use a portable heater with automatic shut-off if it tips over. Check [SaferProducts.gov](https://www.saferproducts.gov/) for recalls on a heater you already own.
 

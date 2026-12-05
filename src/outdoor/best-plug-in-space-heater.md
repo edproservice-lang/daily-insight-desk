@@ -105,7 +105,7 @@ The best plug in space heater for a small room is a compact electric unit you pl
 
 ## Why a plug-in heater is useful in one room
 
-A plug-in [space heater](/outdoor/portable-heater-for-bedroom/) is built for a single room that feels colder than the rest of the house: a home office, a guest room, or a sitting area you use in the evening. Instead of turning the whole system up, you warm the room you are actually in. That is the job, and it is a good fit when the room is enclosed and you can follow official placement habits.
+A plug-in space heater is built for a single room that feels colder than the rest of the house: a home office, a [guest room](/outdoor/portable-heater-for-bedroom/), or a sitting area you use in the evening. Instead of turning the whole system up, you warm the room you are actually in. That is the job, and it is a good fit when the room is enclosed and you can follow official placement habits.
 
 In warm, dry weather the counterpart is often a small evaporative cooler, which is a different machine for a different season. The site’s guide to [whether portable evaporative coolers work](/outdoor/do-portable-evaporative-coolers-work/) covers that side of room comfort. When the air is cold, a compact electric heater that plugs into the wall is the tool to compare.
 
@@ -127,7 +127,7 @@ This is not optional equipment; it is official guidance. CPSC and the U.S. Fire 
 
 ## How a compact ceramic plug-in unit fits a small room
 
-[Ceramic plug-in heaters use ceramic heating plates](/outdoor/ceramic-plug-in-heater/) and a compact frame you plug in, with no vents or wiring to install. That form is designed for a small, enclosed room rather than an open floor plan. Warmmio, the compact ceramic heater in this guide, is designed to heat rooms up to 12 square meters, about 129 square feet. That is a home office, a guest bedroom, or a similar enclosed space, not a whole floor.
+[Ceramic plug-in heaters](/outdoor/ceramic-plug-in-heater/) use ceramic heating plates and a compact frame you plug in, with no vents or wiring to install. That form is designed for a small, enclosed room rather than an open floor plan. Warmmio, the compact ceramic heater in this guide, is designed to heat rooms up to 12 square meters, about 129 square feet. That is a home office, a guest bedroom, or a similar enclosed space, not a whole floor.
 
 The seller photo shows a compact gray-and-black unit that plugs into a wall outlet. Place it where the receptacle is solid, the plug fits tightly, and you can keep the official three-foot clearance around the heater. If the outlet or the plug feels hot, CPSC says to stop and have the outlet or the heater checked.
 
