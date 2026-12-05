@@ -115,7 +115,7 @@ The right unit is less about a long feature list and more about controls you wil
 
 ### A thermostat, and a timer if you want one
 
-An adjustable thermostat lets the heater hold a setting instead of running flat out until you remember to turn it down. A timer is useful when you want the unit to stop after a set period. A remote or a touch screen is a convenience, not a substitute for turning the heater off when you leave the room.
+An adjustable thermostat lets the heater hold a setting instead of running flat out until you remember to turn it down. A timer is useful when you want the unit to stop after a set period. [A remote or a touch screen](/outdoor/space-heater-with-thermostat-and-remote/) is a convenience, not a substitute for turning the heater off when you leave the room.
 
 ### A certification mark and automatic shut-off
 
