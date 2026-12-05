@@ -2,37 +2,10 @@
   "_readme": "Hero images already used on the site. The autowriter skips these by source URL/ID and by file or perceptual hash when picking a new hero. Mid-article photos also skip any hero.",
   "heroes": [
     {
-      "slug": "are-titanium-cutting-boards-dishwasher-safe",
-      "file": "src/assets/images/guide-are-titanium-cutting-boards-dishwasher-safe-1600.webp",
-      "sha256": "1c43d64f47dc820c3f42897bda7900bf50cbc451267031ebf908b806043a4f85",
-      "dhash": "707078383fe7e763",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "best-cutting-board-material-for-raw-meat",
-      "file": "src/assets/images/guide-best-cutting-board-material-for-raw-meat-1600.webp",
-      "sha256": "e59a6c98d9f838e151fb59fea9fd85844697ecfcfbdefc4fb27a04814a2ac76c",
-      "dhash": "143c2c64e6f6f675",
-      "sourceUrl": "https://pixabay.com/photos/meat-beef-food-herbs-raw-fresh-6393399/",
-      "sourceId": "6393399",
-      "role": "hero"
-    },
-    {
-      "slug": "best-mouse-repellent-pouches",
-      "file": "src/assets/images/guide-best-mouse-repellent-pouches-1600.webp",
-      "sha256": "08b782ac2ce6414f54893f3aa457f48f37e60816d9c40be2ea2fac9c1da6aac2",
-      "dhash": "96f74d1db49d9c4e",
-      "sourceUrl": "https://pixabay.com/photos/glass-bottle-oil-wellness-flowers-4108085/",
-      "sourceId": "4108085",
-      "role": "hero"
-    },
-    {
-      "slug": "do-titanium-cutting-boards-dull-knives",
-      "file": "src/assets/images/guide-boards-1600.webp",
-      "sha256": "4be7310d4adf639ac4c61a0b2d72a424cdc7d1b22e7f5badc78f19fc7a97a225",
-      "dhash": "78c0b03131337082",
+      "slug": "are-window-cleaning-robots-worth-it",
+      "file": "src/assets/images/guide-windobotz-1600.webp",
+      "sha256": "98f1e5292b0e8ed41f5f2c23ce2f446cbd9eee83b2bfcacf892e5b3fe701f91c",
+      "dhash": "4a155c5c4c5c5d58",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
@@ -47,39 +20,12 @@
       "role": "hero"
     },
     {
-      "slug": "do-portable-evaporative-coolers-work",
-      "file": "src/assets/images/guide-cooler-1600.webp",
-      "sha256": "d7166791366f083544b981cdd441d868b6ab1723555e17eb2fc8669f96842779",
-      "dhash": "3838384c4c0c0c2c",
+      "slug": "do-cleaning-tablets-replace-spray-bottles",
+      "file": "src/assets/images/guide-tablets-1600.webp",
+      "sha256": "8ea00c0b291a5d466973ff038e77495fe82f7afbcce6aa0bfe53d7a336fdeb69",
+      "dhash": "0c0c4c4d4d4d0d8d",
       "sourceUrl": "",
       "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "do-mice-repellent-pouches-work",
-      "file": "src/assets/images/guide-do-mice-repellent-pouches-work-1600.webp",
-      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
-      "dhash": "12121011111012a4",
-      "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
-      "sourceId": "2568755",
-      "role": "hero"
-    },
-    {
-      "slug": "do-peppermint-mouse-pouches-work-in-a-shed",
-      "file": "src/assets/images/guide-do-peppermint-mouse-pouches-work-in-a-shed-1600.webp",
-      "sha256": "d4ed355af9d536642b086e3ba7598ef95749c62310870b6f484a8bc3ada424ed",
-      "dhash": "089a094286919333",
-      "sourceUrl": "https://pixabay.com/photos/vintage-abandoned-store-778084/",
-      "sourceId": "778084",
-      "role": "hero"
-    },
-    {
-      "slug": "does-peppermint-oil-repel-mice",
-      "file": "src/assets/images/guide-does-peppermint-oil-repel-mice-1600.webp",
-      "sha256": "97229b416724b1f4e775eff00b1b0d23d189a98712eb61ad7d24c00e2f5e0d52",
-      "dhash": "243424490909191b",
-      "sourceUrl": "https://pixabay.com/photos/leaf-mint-herb-healthy-food-oil-3070153/",
-      "sourceId": "3070153",
       "role": "hero"
     },
     {
@@ -92,30 +38,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-long-do-mouse-repellent-pouches-last",
-      "file": "src/assets/images/guide-how-long-do-mouse-repellent-pouches-last-1600.webp",
-      "sha256": "32726e3f1320c0d11ac3714d40698fc169768b35675abd002146ebbc01b3ce4e",
-      "dhash": "c731c3c292d3c1e3",
-      "sourceUrl": "https://pixabay.com/photos/massage-therapy-essential-oils-1612308/",
-      "sourceId": "1612308",
-      "role": "hero"
-    },
-    {
-      "slug": "how-often-should-you-sharpen-kitchen-knives",
-      "file": "src/assets/images/guide-how-often-should-you-sharpen-kitchen-knives-1600.webp",
-      "sha256": "85aa4cf38e535c9a1eafa2d0045f480adc2003f8cfe2c2589846289b9984902c",
-      "dhash": "d1ec1b173b2db0f8",
-      "sourceUrl": "https://pixabay.com/photos/knife-kitchen-cook-wooden-board-464879/",
-      "sourceId": "464879",
-      "role": "hero"
-    },
-    {
-      "slug": "how-often-to-oil-a-wood-cutting-board",
-      "file": "src/assets/images/guide-how-often-to-oil-a-wood-cutting-board-1600.webp",
-      "sha256": "f13ac305650eb8be53c2fe57ab91ebd0ee23166661800544a18ad1790b6c5166",
-      "dhash": "888c8498888948c8",
-      "sourceUrl": "https://pixabay.com/photos/wood-cuttingboard-grinder-spices-2631780/",
-      "sourceId": "2631780",
+      "slug": "garment-steamer-vs-iron",
+      "file": "src/assets/images/guide-steamer-1600.webp",
+      "sha256": "5b023830357b565284e21868a4afb62860475755a4a8d86aded026a07aadc578",
+      "dhash": "02269e8d8e9c9800",
+      "sourceUrl": "",
+      "sourceId": "",
       "role": "hero"
     },
     {
@@ -146,12 +74,192 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-stop-buying-cleaning-sprays",
+      "file": "src/assets/images/guide-how-to-stop-buying-cleaning-sprays-1600.webp",
+      "sha256": "00275182f775f1ac47505479b978b8beac1080ce4462f6b43aeee99651f7deed",
+      "dhash": "c098101828303030",
+      "sourceUrl": "https://pixabay.com/photos/spray-bottle-cleaning-supplies-2754171/",
+      "sourceId": "2754171",
+      "role": "hero"
+    },
+    {
+      "slug": "make-reusable-all-purpose-cleaner",
+      "file": "src/assets/images/guide-make-reusable-all-purpose-cleaner-1600.webp",
+      "sha256": "cf8e38fa9c456d608c6b835e2851cfe825f2d96dfe451b9365eb7e970b64159f",
+      "dhash": "cecedadbdbcbcbcd",
+      "sourceUrl": "https://pixabay.com/photos/sprayer-atomizer-water-clean-2356034/",
+      "sourceId": "2356034",
+      "role": "hero"
+    },
+    {
+      "slug": "are-rolling-knife-sharpeners-good",
+      "file": "src/assets/images/guide-rolling-sharpener-1600.webp",
+      "sha256": "29818b15181e56c8849bae42be8ffbcc2afd0e24527cb64ceff7adfe8e0aba7a",
+      "dhash": "00189a9a9e861800",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "are-titanium-cutting-boards-dishwasher-safe",
+      "file": "src/assets/images/guide-are-titanium-cutting-boards-dishwasher-safe-1600.webp",
+      "sha256": "1c43d64f47dc820c3f42897bda7900bf50cbc451267031ebf908b806043a4f85",
+      "dhash": "707078383fe7e763",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-cutting-board-material-for-raw-meat",
+      "file": "src/assets/images/guide-best-cutting-board-material-for-raw-meat-1600.webp",
+      "sha256": "e59a6c98d9f838e151fb59fea9fd85844697ecfcfbdefc4fb27a04814a2ac76c",
+      "dhash": "143c2c64e6f6f675",
+      "sourceUrl": "https://pixabay.com/photos/meat-beef-food-herbs-raw-fresh-6393399/",
+      "sourceId": "6393399",
+      "role": "hero"
+    },
+    {
+      "slug": "do-titanium-cutting-boards-dull-knives",
+      "file": "src/assets/images/guide-boards-1600.webp",
+      "sha256": "4be7310d4adf639ac4c61a0b2d72a424cdc7d1b22e7f5badc78f19fc7a97a225",
+      "dhash": "78c0b03131337082",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "how-often-should-you-sharpen-kitchen-knives",
+      "file": "src/assets/images/guide-how-often-should-you-sharpen-kitchen-knives-1600.webp",
+      "sha256": "85aa4cf38e535c9a1eafa2d0045f480adc2003f8cfe2c2589846289b9984902c",
+      "dhash": "d1ec1b173b2db0f8",
+      "sourceUrl": "https://pixabay.com/photos/knife-kitchen-cook-wooden-board-464879/",
+      "sourceId": "464879",
+      "role": "hero"
+    },
+    {
+      "slug": "how-often-to-oil-a-wood-cutting-board",
+      "file": "src/assets/images/guide-how-often-to-oil-a-wood-cutting-board-1600.webp",
+      "sha256": "f13ac305650eb8be53c2fe57ab91ebd0ee23166661800544a18ad1790b6c5166",
+      "dhash": "888c8498888948c8",
+      "sourceUrl": "https://pixabay.com/photos/wood-cuttingboard-grinder-spices-2631780/",
+      "sourceId": "2631780",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-clean-a-wooden-cutting-board",
+      "file": "src/assets/images/guide-how-to-clean-a-wooden-cutting-board-1600.webp",
+      "sha256": "9a5cfc113139b9296cf4ea370a2b5c54486956e863a40b4d63e1d1f24d82c3d4",
+      "dhash": "c19db3babe2c6c6c",
+      "sourceUrl": "https://pixabay.com/photos/kitchen-kitchen-utensils-sink-4785218/",
+      "sourceId": "4785218",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-get-garlic-smell-out-of-cutting-board",
       "file": "src/assets/images/guide-how-to-get-garlic-smell-out-of-cutting-board-1600.webp",
       "sha256": "c82b6d05cca5e7d114001e242f1ee1f1629ff307e1149f7fe8627a3b7b4e55b5",
       "dhash": "6564aca4b1646b3e",
       "sourceUrl": "https://pixabay.com/photos/onion-garlic-cutting-board-food-3089199/",
       "sourceId": "3089199",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-remove-stains-from-a-wooden-cutting-board",
+      "file": "src/assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-1600.webp",
+      "sha256": "9b19ce72cc975d80ea0b4cbf54ec0a21bad39fc2766c5cdf591949bdce99fbdd",
+      "dhash": "78f4bcb0e0e0e287",
+      "sourceUrl": "https://pixabay.com/photos/food-lemon-chop-fruit-9059609/",
+      "sourceId": "9059609",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-sanitize-a-wooden-cutting-board",
+      "file": "src/assets/images/guide-how-to-sanitize-a-wooden-cutting-board-1600.webp",
+      "sha256": "d81611d079140ed21ba062fe6c0b15fe61304037083dbf2dd804c8463516bc75",
+      "dhash": "e46d757d5d7d7d7d",
+      "sourceUrl": "https://pixabay.com/photos/cutting-board-wood-board-wooden-2693412/",
+      "sourceId": "2693412",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-sharpen-knives-without-a-whetstone",
+      "file": "src/assets/images/guide-how-to-sharpen-knives-without-a-whetstone-1600.webp",
+      "sha256": "c451a7db37bbe683833d2d7d1ef863e1581f2ae0014b5c1226b8c338850c22e4",
+      "dhash": "6e6c632210e02103",
+      "sourceUrl": "https://pixabay.com/photos/vintage-knife-sharpener-tool-retro-7858279/",
+      "sourceId": "7858279",
+      "role": "hero"
+    },
+    {
+      "slug": "are-plug-in-space-heaters-safe",
+      "file": "src/assets/images/guide-are-plug-in-space-heaters-safe-1600.webp",
+      "sha256": "a8240371ad9b6050a0af0c5df9e3b90ccbde60050daa8933f022ddfcaacbd1ef",
+      "dhash": "71717070494548ac",
+      "sourceUrl": "https://pixabay.com/photos/real-estate-living-room-sofa-6893060/",
+      "sourceId": "6893060",
+      "role": "hero"
+    },
+    {
+      "slug": "best-mouse-repellent-pouches",
+      "file": "src/assets/images/guide-best-mouse-repellent-pouches-1600.webp",
+      "sha256": "08b782ac2ce6414f54893f3aa457f48f37e60816d9c40be2ea2fac9c1da6aac2",
+      "dhash": "96f74d1db49d9c4e",
+      "sourceUrl": "https://pixabay.com/photos/glass-bottle-oil-wellness-flowers-4108085/",
+      "sourceId": "4108085",
+      "role": "hero"
+    },
+    {
+      "slug": "best-plug-in-space-heater",
+      "file": "src/assets/images/guide-best-plug-in-space-heater-1600.webp",
+      "sha256": "560cc37b3b43438f2e5ec9665f3af33ea54adc6e3c43fa181c695de526136ae5",
+      "dhash": "868e1e868f8f0e09",
+      "sourceUrl": "https://pixabay.com/photos/fan-heater-portable-heater-cortex-6731333/",
+      "sourceId": "6731333",
+      "role": "hero"
+    },
+    {
+      "slug": "do-mice-repellent-pouches-work",
+      "file": "src/assets/images/guide-do-mice-repellent-pouches-work-1600.webp",
+      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
+      "dhash": "12121011111012a4",
+      "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
+      "sourceId": "2568755",
+      "role": "hero"
+    },
+    {
+      "slug": "do-peppermint-mouse-pouches-work-in-a-shed",
+      "file": "src/assets/images/guide-do-peppermint-mouse-pouches-work-in-a-shed-1600.webp",
+      "sha256": "d4ed355af9d536642b086e3ba7598ef95749c62310870b6f484a8bc3ada424ed",
+      "dhash": "089a094286919333",
+      "sourceUrl": "https://pixabay.com/photos/vintage-abandoned-store-778084/",
+      "sourceId": "778084",
+      "role": "hero"
+    },
+    {
+      "slug": "do-portable-evaporative-coolers-work",
+      "file": "src/assets/images/guide-cooler-1600.webp",
+      "sha256": "d7166791366f083544b981cdd441d868b6ab1723555e17eb2fc8669f96842779",
+      "dhash": "3838384c4c0c0c2c",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "does-peppermint-oil-repel-mice",
+      "file": "src/assets/images/guide-does-peppermint-oil-repel-mice-1600.webp",
+      "sha256": "97229b416724b1f4e775eff00b1b0d23d189a98712eb61ad7d24c00e2f5e0d52",
+      "dhash": "243424490909191b",
+      "sourceUrl": "https://pixabay.com/photos/leaf-mint-herb-healthy-food-oil-3070153/",
+      "sourceId": "3070153",
+      "role": "hero"
+    },
+    {
+      "slug": "how-long-do-mouse-repellent-pouches-last",
+      "file": "src/assets/images/guide-how-long-do-mouse-repellent-pouches-last-1600.webp",
+      "sha256": "32726e3f1320c0d11ac3714d40698fc169768b35675abd002146ebbc01b3ce4e",
+      "dhash": "c731c3c292d3c1e3",
+      "sourceUrl": "https://pixabay.com/photos/massage-therapy-essential-oils-1612308/",
+      "sourceId": "1612308",
       "role": "hero"
     },
     {
@@ -191,33 +299,6 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-sharpen-knives-without-a-whetstone",
-      "file": "src/assets/images/guide-how-to-sharpen-knives-without-a-whetstone-1600.webp",
-      "sha256": "c451a7db37bbe683833d2d7d1ef863e1581f2ae0014b5c1226b8c338850c22e4",
-      "dhash": "6e6c632210e02103",
-      "sourceUrl": "https://pixabay.com/photos/vintage-knife-sharpener-tool-retro-7858279/",
-      "sourceId": "7858279",
-      "role": "hero"
-    },
-    {
-      "slug": "how-to-stop-buying-cleaning-sprays",
-      "file": "src/assets/images/guide-how-to-stop-buying-cleaning-sprays-1600.webp",
-      "sha256": "00275182f775f1ac47505479b978b8beac1080ce4462f6b43aeee99651f7deed",
-      "dhash": "c098101828303030",
-      "sourceUrl": "https://pixabay.com/photos/spray-bottle-cleaning-supplies-2754171/",
-      "sourceId": "2754171",
-      "role": "hero"
-    },
-    {
-      "slug": "how-to-store-garden-tools-so-they-dont-rust",
-      "file": "src/assets/images/guide-how-to-store-garden-tools-so-they-dont-rust-1600.webp",
-      "sha256": "08b0f4277a5c4bd39c95bcbe25b68c5935828421938d90ebc2056ab1a1d0dca2",
-      "dhash": "f068643471934857",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
       "slug": "how-to-winterize-a-garden-hose-and-nozzle",
       "file": "src/assets/images/guide-how-to-winterize-a-garden-hose-and-nozzle-1600.webp",
       "sha256": "b5773b79e58b2647bac1dac7536f68bb787425f1206c0e51304f535c992d5fc0",
@@ -227,7 +308,7 @@
       "role": "hero"
     },
     {
-      "slug": "is-how-to-keep-mice-out-of-garage-worth-it",
+      "slug": "is-keeping-mice-out-of-your-garage-worth-it",
       "file": "src/assets/images/guide-is-how-to-keep-mice-out-of-garage-worth-it-1600.webp",
       "sha256": "572a02408c487cbc088c0b4478807f200350f41510b6d6ffc53a013045be8f16",
       "dhash": "dcf8ecc4d3d5e0f0",
@@ -242,15 +323,6 @@
       "dhash": "dcf8ecc4d3d5e0e0",
       "sourceUrl": "https://pixabay.com/photos/man-car-repair-car-repair-362150/",
       "sourceId": "362150",
-      "role": "hero"
-    },
-    {
-      "slug": "make-reusable-all-purpose-cleaner",
-      "file": "src/assets/images/guide-make-reusable-all-purpose-cleaner-1600.webp",
-      "sha256": "cf8e38fa9c456d608c6b835e2851cfe825f2d96dfe451b9365eb7e970b64159f",
-      "dhash": "cecedadbdbcbcbcd",
-      "sourceUrl": "https://pixabay.com/photos/sprayer-atomizer-water-clean-2356034/",
-      "sourceId": "2356034",
       "role": "hero"
     },
     {
@@ -281,30 +353,12 @@
       "role": "hero"
     },
     {
-      "slug": "are-rolling-knife-sharpeners-good",
-      "file": "src/assets/images/guide-rolling-sharpener-1600.webp",
-      "sha256": "29818b15181e56c8849bae42be8ffbcc2afd0e24527cb64ceff7adfe8e0aba7a",
-      "dhash": "00189a9a9e861800",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "garment-steamer-vs-iron",
-      "file": "src/assets/images/guide-steamer-1600.webp",
-      "sha256": "5b023830357b565284e21868a4afb62860475755a4a8d86aded026a07aadc578",
-      "dhash": "02269e8d8e9c9800",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "do-cleaning-tablets-replace-spray-bottles",
-      "file": "src/assets/images/guide-tablets-1600.webp",
-      "sha256": "8ea00c0b291a5d466973ff038e77495fe82f7afbcce6aa0bfe53d7a336fdeb69",
-      "dhash": "0c0c4c4d4d4d0d8d",
-      "sourceUrl": "",
-      "sourceId": "",
+      "slug": "wall-outlet-space-heater",
+      "file": "src/assets/images/guide-wall-outlet-space-heater-1600.webp",
+      "sha256": "56375ff622ee7c61952c20d4d6ca7ad5c1402311acc57e9a46d39fa534304729",
+      "dhash": "6828286868696828",
+      "sourceUrl": "https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/",
+      "sourceId": "4715347",
       "role": "hero"
     },
     {
@@ -317,66 +371,39 @@
       "role": "hero"
     },
     {
-      "slug": "are-window-cleaning-robots-worth-it",
-      "file": "src/assets/images/guide-windobotz-1600.webp",
-      "sha256": "98f1e5292b0e8ed41f5f2c23ce2f446cbd9eee83b2bfcacf892e5b3fe701f91c",
-      "dhash": "4a155c5c4c5c5d58",
+      "slug": "how-to-store-garden-tools-so-they-dont-rust",
+      "file": "src/assets/images/guide-how-to-store-garden-tools-so-they-dont-rust-1600.webp",
+      "sha256": "08b0f4277a5c4bd39c95bcbe25b68c5935828421938d90ebc2056ab1a1d0dca2",
+      "dhash": "f068643471934857",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
     },
     {
-      "slug": "how-to-clean-a-wooden-cutting-board",
-      "file": "src/assets/images/guide-how-to-clean-a-wooden-cutting-board-1600.webp",
-      "sha256": "9a5cfc113139b9296cf4ea370a2b5c54486956e863a40b4d63e1d1f24d82c3d4",
-      "dhash": "c19db3babe2c6c6c",
-      "sourceUrl": "https://pixabay.com/photos/kitchen-kitchen-utensils-sink-4785218/",
-      "sourceId": "4785218",
+      "slug": "ceramic-plug-in-heater",
+      "file": "src/assets/images/guide-ceramic-plug-in-heater-1600.webp",
+      "sha256": "bc5a95de7f5c81807eb6a582a91bd18c6e8adfd5b0c37498756efbaf683b30f7",
+      "dhash": "a62728aca8e8d8f8",
+      "sourceUrl": "https://pixabay.com/photos/living-room-pillows-sofa-room-8557308/",
+      "sourceId": "8557308",
       "role": "hero"
     },
     {
-      "slug": "how-to-sanitize-a-wooden-cutting-board",
-      "file": "src/assets/images/guide-how-to-sanitize-a-wooden-cutting-board-1600.webp",
-      "sha256": "d81611d079140ed21ba062fe6c0b15fe61304037083dbf2dd804c8463516bc75",
-      "dhash": "e46d757d5d7d7d7d",
-      "sourceUrl": "https://pixabay.com/photos/cutting-board-wood-board-wooden-2693412/",
-      "sourceId": "2693412",
+      "slug": "portable-heater-for-bedroom",
+      "file": "src/assets/images/guide-portable-heater-for-bedroom-1600.webp",
+      "sha256": "9bcdba0e2beeb0220f76546237398e418c314221df05665dfaaaf6fdd0006ecb",
+      "dhash": "7855d5b1b3f0e0c6",
+      "sourceUrl": "https://pixabay.com/photos/bedroom-bed-apartment-room-416062/",
+      "sourceId": "416062",
       "role": "hero"
     },
     {
-      "slug": "how-to-remove-stains-from-a-wooden-cutting-board",
-      "file": "src/assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-1600.webp",
-      "sha256": "9b19ce72cc975d80ea0b4cbf54ec0a21bad39fc2766c5cdf591949bdce99fbdd",
-      "dhash": "78f4bcb0e0e0e287",
-      "sourceUrl": "https://pixabay.com/photos/food-lemon-chop-fruit-9059609/",
-      "sourceId": "9059609",
-      "role": "hero"
-    },
-    {
-      "slug": "best-plug-in-space-heater",
-      "file": "src/assets/images/guide-best-plug-in-space-heater-1600.webp",
-      "sha256": "560cc37b3b43438f2e5ec9665f3af33ea54adc6e3c43fa181c695de526136ae5",
-      "dhash": "8606968e8f8f0e88",
-      "sourceUrl": "https://pixabay.com/photos/fan-heater-portable-heater-cortex-6731333/",
-      "sourceId": "6731333",
-      "role": "hero"
-    },
-    {
-      "slug": "wall-outlet-space-heater",
-      "file": "src/assets/images/guide-wall-outlet-space-heater-1600.webp",
-      "sha256": "56375ff622ee7c61952c20d4d6ca7ad5c1402311acc57e9a46d39fa534304729",
-      "dhash": "68282828282828a8",
-      "sourceUrl": "https://pixabay.com/photos/power-socket-plug-electric-wall-4715347/",
-      "sourceId": "4715347",
-      "role": "hero"
-    },
-    {
-      "slug": "are-plug-in-space-heaters-safe",
-      "file": "src/assets/images/guide-are-plug-in-space-heaters-safe-1600.webp",
-      "sha256": "a8240371ad9b6050a0af0c5df9e3b90ccbde60050daa8933f022ddfcaacbd1ef",
-      "dhash": "7171b070694d68a8",
-      "sourceUrl": "https://pixabay.com/photos/real-estate-living-room-sofa-6893060/",
-      "sourceId": "6893060",
+      "slug": "plug-in-heater-for-bathroom",
+      "file": "src/assets/images/guide-plug-in-heater-for-bathroom-1600.webp",
+      "sha256": "9d841d0ebe315eb779d4564939a5c9d4b0b2a59ab15ccaebca1eb7dd62a47bd6",
+      "dhash": "60e263a3b5ad91e1",
+      "sourceUrl": "https://pixabay.com/photos/bathroom-interior-design-shower-1981999/",
+      "sourceId": "1981999",
       "role": "hero"
     }
   ]
