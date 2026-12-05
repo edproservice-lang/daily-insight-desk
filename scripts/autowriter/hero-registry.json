@@ -414,6 +414,15 @@
       "sourceUrl": "https://pixabay.com/photos/living-room-couch-interior-room-2732939/",
       "sourceId": "2732939",
       "role": "hero"
+    },
+    {
+      "slug": "do-ceramic-heaters-use-a-lot-of-electricity",
+      "file": "src/assets/images/guide-do-ceramic-heaters-use-a-lot-of-electricity-1600.webp",
+      "sha256": "fda1416e6b00492d3d9a41abd357423ab4862feb2371f07f4c2bcdfed464acdd",
+      "dhash": "4aaf7f6d694d474d",
+      "sourceUrl": "https://pixabay.com/photos/room-interior-showpiece-design-1336497/",
+      "sourceId": "1336497",
+      "role": "hero"
     }
   ]
 }
