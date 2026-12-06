@@ -217,7 +217,5 @@ Safety features are integrated throughout the unit's construction. Built with ad
 ## Sources
 
 - [U.S. Consumer Product Safety Commission, Space Heater Safety Center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Space-Heater-Safety-Information-Center). Outlines direct wall-plug safety and electrical operation guidelines.
-- [U.S. Environmental Protection Agency (home page)](https://www.epa.gov/). General energy conservation and home efficiency resources.
-- [University of Minnesota Extension (home page)](https://extension.umn.edu/). Home heating efficiency and energy management recommendations.
 
 Product details come from the seller's page and can change.

@@ -228,6 +228,5 @@ Safety is engineered into the design with comprehensive protective systems, incl
 
 - [U.S. Consumer Product Safety Commission, Home Heating Safety](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Home-Heating). Provides home heating statistics, clearance requirements, and operating guidance for portable electric heaters.
 - [U.S. Fire Administration, Heating Fire Safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/). Details safe distance rules and placement precautions for residential supplementary heaters.
-- [U.S. Environmental Protection Agency (home page)](https://www.epa.gov/). General authority candidate for indoor air quality and home efficiency guidelines.
 
 Product details come from the seller's page and can change.
