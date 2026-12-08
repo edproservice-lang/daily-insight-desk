@@ -441,6 +441,15 @@
       "sourceUrl": "https://pixabay.com/photos/rabbit-easter-bunny-easter-cute-1159211/",
       "sourceId": "1159211",
       "role": "hero"
+    },
+    {
+      "slug": "space-heater-with-timer-and-remote",
+      "file": "src/assets/images/guide-space-heater-with-timer-and-remote-1600.webp",
+      "sha256": "0822587b2f71f9aada1bcbb92c4867760b85d97a2b575dcc0d08726364d8550a",
+      "dhash": "92f0f0f0e0e4ec2b",
+      "sourceUrl": "https://pixabay.com/photos/controls-indoors-room-computer-1853330/",
+      "sourceId": "1853330",
+      "role": "hero"
     }
   ]
 }
