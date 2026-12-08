@@ -371,6 +371,15 @@
       "role": "hero"
     },
     {
+      "slug": "outlet-space-heater",
+      "file": "src/assets/images/guide-outlet-space-heater-1600.webp",
+      "sha256": "2241361ee25419d5479062e0300210c96c7029dfdca01cf5d7d5e1363ebf49fc",
+      "dhash": "91333b29d9eb6b23",
+      "sourceUrl": "https://pixabay.com/photos/rabbit-easter-bunny-easter-cute-1159211/",
+      "sourceId": "1159211",
+      "role": "hero"
+    },
+    {
       "slug": "plug-in-heater-for-bathroom",
       "file": "src/assets/images/guide-plug-in-heater-for-bathroom-1600.webp",
       "sha256": "9d841d0ebe315eb779d4564939a5c9d4b0b2a59ab15ccaebca1eb7dd62a47bd6",
@@ -407,6 +416,15 @@
       "role": "hero"
     },
     {
+      "slug": "space-heater-with-timer-and-remote",
+      "file": "src/assets/images/guide-space-heater-with-timer-and-remote-1600.webp",
+      "sha256": "0822587b2f71f9aada1bcbb92c4867760b85d97a2b575dcc0d08726364d8550a",
+      "dhash": "92f0f0f0e0e4ec2b",
+      "sourceUrl": "https://pixabay.com/photos/controls-indoors-room-computer-1853330/",
+      "sourceId": "1853330",
+      "role": "hero"
+    },
+    {
       "slug": "wall-outlet-space-heater",
       "file": "src/assets/images/guide-wall-outlet-space-heater-1600.webp",
       "sha256": "56375ff622ee7c61952c20d4d6ca7ad5c1402311acc57e9a46d39fa534304729",
@@ -434,21 +452,12 @@
       "role": "hero"
     },
     {
-      "slug": "outlet-space-heater",
-      "file": "src/assets/images/guide-outlet-space-heater-1600.webp",
-      "sha256": "2241361ee25419d5479062e0300210c96c7029dfdca01cf5d7d5e1363ebf49fc",
-      "dhash": "91333b29d9eb6b23",
-      "sourceUrl": "https://pixabay.com/photos/rabbit-easter-bunny-easter-cute-1159211/",
-      "sourceId": "1159211",
-      "role": "hero"
-    },
-    {
-      "slug": "space-heater-with-timer-and-remote",
-      "file": "src/assets/images/guide-space-heater-with-timer-and-remote-1600.webp",
-      "sha256": "0822587b2f71f9aada1bcbb92c4867760b85d97a2b575dcc0d08726364d8550a",
-      "dhash": "92f0f0f0e0e4ec2b",
-      "sourceUrl": "https://pixabay.com/photos/controls-indoors-room-computer-1853330/",
-      "sourceId": "1853330",
+      "slug": "portable-heater-with-adjustable-thermostat",
+      "file": "src/assets/images/guide-portable-heater-with-adjustable-thermostat-1600.webp",
+      "sha256": "79907f29103ec5d419b38d76e9271cbe4f9be84d8ebb6f70f813f3c490501d53",
+      "dhash": "ca819bb68f8fb3c6",
+      "sourceUrl": "https://pixabay.com/photos/woman-asleep-girl-sleep-bed-cozy-2197947/",
+      "sourceId": "2197947",
       "role": "hero"
     }
   ]
