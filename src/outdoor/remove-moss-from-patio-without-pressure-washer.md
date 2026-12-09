@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-24
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 7 min read
 hero: /assets/images/guide-remove-moss-from-patio-without-pressure-washer
 heroHeight: 900
@@ -20,7 +20,7 @@ ogAlt: Green moss growing in the joints of gray herringbone patio pavers
 permalink: /outdoor/remove-moss-from-patio-without-pressure-washer/
 story:
   slug: remove-moss-from-patio-without-pressure-washer
-  product: jetterix
+  product: jetstrike
   pages:
     - id: card-1
       title: Remove Patio Moss Without Power Washing
@@ -64,11 +64,11 @@ story:
       tone: ink
     - id: card-6
       title: Enhance Hose Performance
-      text: Attach Jetterix for a focused rinse stream using standard water pressure.
+      text: Attach JetStrike for a high-pressure rinse stream using standard water pressure.
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Jetterix. Seller photo of hands attaching a gray hose nozzle to a garden hose outdoors"
+      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
       tone: moss
     - id: card-7
       title: Read the Complete Guide
@@ -99,8 +99,8 @@ toc:
     label: Step-by-Step Removal
   - id: comparing-natural-and-chemical-cleaner-options
     label: Cleaner Options
-  - id: where-jetterix-fits
-    label: Where Jetterix Fits
+  - id: where-jetstrike-fits
+    label: Where JetStrike Fits
   - id: pros-and-cons
     label: Pros & Best Results
   - id: who-its-ideal-for
@@ -126,7 +126,7 @@ autowriter:
 ## The short answer
 To remove moss from patio without pressure washer setups, apply a mild killer solution like oxygen bleach or diluted vinegar, scrub the surface thoroughly with a stiff-bristle deck broom, and rinse away loosened growth using a standard garden hose. Scrubbing breaks moss root attachments, while targeted rinsing clears debris cleanly without blowing sand out from between pavers.
 
-{% affiliateBanner "jetterix", "intro" %}
+{% affiliateBanner "jetstrike", "intro" %}
 
 ## Why moss thrives on shady outdoor surfaces
 Moss grows where moisture accumulates and sunlight stays limited. Unlike vascular garden plants, moss lacks true roots and extracts moisture directly through small leaf structures. Damp, shaded patio pavers, concrete slabs, and brick walkways create ideal conditions for airborne spores to settle and form thick green carpets.
@@ -150,7 +150,7 @@ Proper tool maintenance keeps equipment functional season after season. Taking t
 Clearing green growth by hand relies on a clear chemical-mechanical combination: loosening the moss bond, scrubbing the surface, and sweeping away residue.
 
 <figure class="frame mid-figure">
-<a class="product-photo-link affiliate-link" data-product="Jetterix" href="https://www.clickomundo.com/J2D6CNH/7L95GK9/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-800.webp" srcset="/assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-800.webp 800w, /assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="A person using a stiff push broom to remove moss from patio without pressure washer equipment." width="1600" height="900" loading="lazy" decoding="async"></a>
+<a class="product-photo-link affiliate-link" data-product="JetStrike water hose wand" href="https://www.tricklyn.com/J2D6CNH/9HSXKF1/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-800.webp" srcset="/assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-800.webp 800w, /assets/images/guide-remove-moss-from-patio-without-pressure-washer-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip" width="1600" height="900" loading="lazy" decoding="async"></a>
 <figcaption>Seller photo. Package details can change.</figcaption>
 </figure>
 ### Step 1: Prep and clear loose debris
@@ -170,7 +170,7 @@ Rinse the scrubbed patio thoroughly from one end to the other. Direct the water 
 ### Step 5: Let the surface dry completely
 Allow the patio surface to dry fully under ambient air. Sunlight and drying conditions prevent surviving spores from taking root again immediately.
 
-{% affiliateBanner "jetterix", "mid" %}
+{% affiliateBanner "jetstrike", "mid" %}
 
 ## Comparing natural and chemical cleaner options
 Different patio materials respond best to specific cleaning agents. Choosing the right liquid match protects stone surfaces while neutralizing biological growth.
@@ -186,16 +186,16 @@ For light moss dusting or delicate decorative pavers, mix two tablespoons of liq
 
 For routine maintenance across various outdoor cleaning tasks, understanding how [garden hose pressure nozzles](/cleaning/garden-hose-pressure-nozzle/) direct water can improve rinsing efficiency after applying non-toxic soaps.
 
-## Where Jetterix fits
-For rinsing away heavy moss slurry, organic film, and loosened soil without dragging out heavy electrical equipment, the Jetterix hose attachment provides a powerful, convenient solution. The device attaches directly to any standard garden hose, instantly converting everyday household water supply into a focused, high-impact rinse stream. Because it relies entirely on existing water pressure and requires no power cords or gas tanks, you can clean remote patio corners, garden steps, outdoor furniture, and siding effortlessly.
+## Where JetStrike fits
+For rinsing away heavy moss slurry, organic film, and loosened soil without dragging out heavy electrical equipment, the JetStrike high-pressure hose wand provides a powerful, convenient solution. The device attaches directly to any standard garden hose, instantly converting everyday household water supply into a focused, high-impact rinse stream. Because it relies entirely on existing water pressure and requires no electricity, gas, or chemicals, you can clean driveways, patios, decks, fences, siding, cars, and outdoor furniture effortlessly.
 
-The adjustable nozzle on Jetterix allows you to transition smoothly from a wide fan spray for sweeping away large areas of scrubbed debris to a tight stream for targeted line cleaning along paver joints. Using a focused attachment like Jetterix eliminates the need for expensive rental machines while giving you total control over water placement. Discover how this stream booster works by reviewing the Jetterix current offer and product features.
+Its 17.09 in metal wand, 0.12 in brass tip, and squeeze trigger allow you to direct a powerful stream for targeted cleaning along paver joints and surfaces. Using a high-pressure wand like JetStrike eliminates the need for expensive rental machines while giving you total control over water placement. Discover how this stream booster works by reviewing the JetStrike current offer and product features.
 
-Adding an easy-to-use hose stream tool streamlines seasonal patio prep, driveway rinses, vehicle washes, and lawn tool cleanup. To upgrade your outdoor routine without setting up bulky machinery, explore the Jetterix hose nozzle details for full ordering details and package options. If this sounds like what you need, [take a look at what Jetterix offers](https://www.clickomundo.com/J2D6CNH/7L95GK9/).
+Adding an easy-to-use hose stream tool streamlines seasonal patio prep, driveway rinses, vehicle washes, and lawn tool cleanup. To upgrade your outdoor routine without setting up bulky machinery, explore the JetStrike hose nozzle details for full ordering details and package options. If this sounds like what you need, [take a look at what JetStrike offers](https://www.tricklyn.com/J2D6CNH/9HSXKF1/).
 
-{% product "jetterix" %}
+{% product "jetstrike" %}
 
-{% affiliateBanner "jetterix", "end" %}
+{% affiliateBanner "jetstrike", "end" %}
 
 ## Pros and cons
 **Pros**

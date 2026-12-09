@@ -64,13 +64,13 @@ for (const file of htmlFiles) {
   if (soon && /<a[\s>]/i.test(soon[1])) fail(`${urlPath} links a coming-soon title`);
 }
 
-const jetterix = "https://www.clickomundo.com/J2D6CNH/7L95GK9/";
+const jetstrike = "https://www.tricklyn.com/J2D6CNH/9HSXKF1/";  // replaced paused Jetterix offer 3736 on Dec 9, 2026
 const katori = "https://www.clickomundo.com/J2D6CNH/546X6MD/";
 const cleaning = pages.get("/cleaning/garden-hose-pressure-nozzle/");
 const kitchen = pages.get("/kitchen/do-titanium-cutting-boards-dull-knives/");
 if (!cleaning) fail("Missing the cleaning article");
 if (!kitchen) fail("Missing the kitchen article");
-if (cleaning && !cleaning.includes(`href="${jetterix}"`)) fail("Jetterix affiliate link changed");
+if (cleaning && !cleaning.includes(`href="${jetstrike}"`)) fail("JetStrike affiliate link changed (replaced paused Jetterix)");
 if (kitchen && !kitchen.includes(`href="${katori}"`)) fail("Katori affiliate link changed");
 if (cleaning && !cleaning.includes('rel="sponsored nofollow noopener"')) fail("Cleaning article affiliate rel is wrong");
 if (kitchen && !kitchen.includes('rel="sponsored nofollow noopener"')) fail("Kitchen article affiliate rel is wrong");

@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-18
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 8 min read
 hero: /assets/images/guide-hose
 heroHeight: 900
@@ -21,7 +21,7 @@ permalink: /cleaning/garden-hose-pressure-nozzle/
 
 story:
   slug: garden-hose-pressure-nozzle
-  product: jetterix
+  product: jetstrike
   pages:
     - id: cover
       title: "A hose nozzle is not a pressure washer"
@@ -58,10 +58,10 @@ story:
     - id: clog
       title: "A clogged tip spits sideways"
       text: "Hard-water scale is a common cause. Follow the maker’s care note."
-      image: /assets/images/products/jetterix.webp
-      imageWidth: 700
-      imageHeight: 698
-      alt: "Seller photo of a garden-hose nozzle"
+      image: /assets/images/products/jetstrike.webp
+      imageWidth: 800
+      imageHeight: 800
+      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
       tone: ink
     - id: method
       title: "Sweep, then use a fan"
@@ -102,8 +102,8 @@ toc:
     label: Rinsing a patio
   - id: when-hard-water-clogs-the-tip
     label: Hard-water clogs
-  - id: where-jetterix-fits
-    label: Where Jetterix fits
+  - id: where-jetstrike-fits
+    label: Where JetStrike fits
   - id: pros-and-cons
     label: Pros and cons
   - id: who-its-ideal-for
@@ -117,8 +117,8 @@ faq:
     a: Not by itself, if the growth or the stain has set. A rinse lifts loose dirt. Moss, algae stains, and oil usually need a cleaner labeled for that surface, a brush, and time. A tight stream can help you rinse the cleaner off. It is not a substitute for the scrub.
   - q: Why did my nozzle start spraying sideways?
     a: Mineral scale from hard water is a common reason a tip clogs or fans out in a ragged sheet. Sediment in an old hose does the same thing. Clearing the tip, and flushing the hose before you reattach it, is the first thing to try.
-  - q: Does Jetterix need electricity?
-    a: No. Jetterix is a hose attachment that uses your home’s water. Whatever the fitting, the spray still depends on the pressure you already have.
+  - q: Does JetStrike need electricity?
+    a: No. JetStrike is a hose wand that uses your home’s water, with no electricity, gas, or chemicals. The spray still depends on the pressure you already have.
   - q: Can I wash a car with only a hose nozzle?
     a: You can rinse loose dust and rinse soap off. A nozzle does not replace a wash mitt on stuck-on film, and a tight jet held close to paint or a decal is a good way to cause damage. Keep the stream moving, and save the brush for the dirty parts.
 ---
@@ -131,7 +131,7 @@ It does not work when the ad is selling you a pressure washer. A pressure washer
 
 The distinction does not require a brand-by-brand gauge test. One tool adds energy. The other only organizes the flow.
 
-{% affiliateBanner "jetterix", "intro" %}
+{% affiliateBanner "jetstrike", "intro" %}
 
 ## A nozzle shapes water. It does not make pressure.
 
@@ -171,7 +171,7 @@ Paint prep, gum, and decades of gray on a deck are pressure-washer jobs or sandp
 
 Be careful with force even when you stay with the hose. A tight stream driven into a lap of siding, under a door, or at a screen can push water where the house did not want it. Wood fibers fuzz. Soft mortar joints lose sand. If the surface is older than the rest of the patio, believe the surface.
 
-{% affiliateBanner "jetterix", "mid" %}
+{% affiliateBanner "jetstrike", "mid" %}
 
 ## How to rinse a patio without a machine
 
@@ -198,17 +198,17 @@ Before you blame the nozzle, flush the hose itself. Disconnect it, aim it at the
 
 If you are on a well, or you already know the house has low pressure indoors, a nozzle will not invent what the plumbing does not have. The honest shopping question is then “which pattern still rinses at the pressure I have,” not “which nozzle is really a washer.” That narrower guide is named on the [tools shelf](/tools/) and is not linked yet.
 
-## Where Jetterix fits
+## Where JetStrike fits
 
-Jetterix is a hose-end attachment designed for a more focused jet on routine outdoor rinsing, without electricity and without a separate machine. It fits a standard garden hose, has an adjustable nozzle, and is built for patios, vehicles, siding, outdoor furniture, and tools.
+JetStrike is a high-pressure hose wand with a 0.12 in brass tip and a 17.09 in metal wand featuring a squeeze trigger. It needs no electricity, gas, or chemicals, fits a garden hose, and is designed for outdoor rinsing on driveways, patios, decks, fences, siding, cars, and furniture.
 
 That is the job this guide is about: a tighter, more useful stream from the hose you already own. Fan for broad rinsing. A tighter stream for the spots that need it. Shut it off between tasks.
 
-If you want the current package, price, and connector details, [see the current Jetterix offer](https://www.clickomundo.com/J2D6CNH/7L95GK9/).
+If you want the current package, price, and connector details, [see the current JetStrike offer](https://www.tricklyn.com/J2D6CNH/9HSXKF1/).
 
-{% product "jetterix" %}
+{% product "jetstrike" %}
 
-{% affiliateBanner "jetterix", "end" %}
+{% affiliateBanner "jetstrike", "end" %}
 
 ## Pros and cons
 

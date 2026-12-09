@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-19
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 7 min read
 hero: /assets/images/guide-how-to-clean-patio-pavers-with-a-garden-hose
 heroHeight: 900
@@ -20,7 +20,7 @@ ogAlt: A garden path of light gray paving stones beside a lawn and a hedge
 permalink: /cleaning/how-to-clean-patio-pavers-with-a-garden-hose/
 story:
   slug: how-to-clean-patio-pavers-with-a-garden-hose
-  product: jetterix
+  product: jetstrike
   pages:
     - id: card-1
       title: A hose, a brush, and soap
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Jetterix. Seller photo of hands attaching a gray hose nozzle to a garden hose outdoors"
+      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
       tone: moss
     - id: card-7
       title: Read the full guide
@@ -105,8 +105,8 @@ toc:
     label: Pros and cons
   - id: who-its-ideal-for
     label: Who it’s ideal for
-  - id: where-jetterix-fits
-    label: Where Jetterix fits
+  - id: where-jetstrike-fits
+    label: Where JetStrike fits
   - id: sources
     label: Sources
 faq:
@@ -131,7 +131,7 @@ Sweep the patio dry. Wet it. Scrub it in sections with a stiff plastic brush and
 
 That handles [dust, pollen, mud](/cleaning/how-to-clean-pollen-off-outdoor-furniture/), and most of the gray film on a patio that gets used. It does not dissolve set-in oil, and it does not fix moss that keeps coming back because the spot is shady and damp. The hose is the rinse. The brush does the cleaning. Anyone selling the hose as the whole answer is selling the nozzle.
 
-{% affiliateBanner "jetterix", "intro" %}
+{% affiliateBanner "jetstrike", "intro" %}
 
 ## What a hose can and cannot do
 
@@ -187,7 +187,7 @@ Switch to the widest fan. Keep the nozzle low and pointed across the surface, no
 
 Check the patio the next day, not while it is wet. Wet concrete hides streaks and missed spots. CMHA suggests letting cleaned pavers dry at least 24 hours before judging the results of a cleaner.
 
-{% affiliateBanner "jetterix", "mid" %}
+{% affiliateBanner "jetstrike", "mid" %}
 
 ## Moss, oil, and the white haze
 
@@ -234,15 +234,15 @@ This is for a homeowner with an ordinary paver patio or walk that is dirty rathe
 
 If pavers are loose or the joints are already empty, fix that first, then clean. A focused hose rinse is still a good regular habit on a larger patio when you work in sections.
 
-## Where Jetterix fits
+## Where JetStrike fits
 
-If you want a more focused rinse from the hose you already own, Jetterix is a hose-end attachment designed for that job. It fits a standard garden hose, uses no electricity and no separate machine, and is built for patios, vehicles, siding, furniture, and tools. A tighter stream helps you finish the rinse faster after you have already brushed the pavers.
+If you want a more focused rinse from the hose you already own, JetStrike is a high-pressure hose wand with a 0.12 in brass tip and a 17.09 in metal wand designed for that job. It fits a standard garden hose, needs no electricity, gas, or chemicals, and is designed for outdoor rinsing on driveways, patios, decks, fences, siding, cars, and furniture. A powerful stream helps you finish the rinse faster after you have already brushed the pavers.
 
-[See the current Jetterix offer](https://www.clickomundo.com/J2D6CNH/7L95GK9/) for the package, price, and return terms.
+[See the current JetStrike offer](https://www.tricklyn.com/J2D6CNH/9HSXKF1/) for the package, price, and return terms.
 
-{% product "jetterix" %}
+{% product "jetstrike" %}
 
-{% affiliateBanner "jetterix", "end" %}
+{% affiliateBanner "jetstrike", "end" %}
 
 ## Sources
 
