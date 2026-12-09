@@ -20,6 +20,8 @@ ogAlt: A person working under a vintage car in a cluttered garage, photographed 
 permalink: /outdoor/keep-mice-out-of-garage/
 story:
   slug: keep-mice-out-of-garage
+  metaTitle: "Garage Mouse-Proofing in Quick Steps"
+  metaDescription: "A quick visual plan for a mouse-free garage: spot entry points, seal gaps, clear clutter and add non-toxic deterrents. Swipe through, then read the full guide."
   product: repelnest
   pages:
     - id: cover

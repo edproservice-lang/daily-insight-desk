@@ -20,6 +20,8 @@ ogAlt: Illustration of a wooden cutting board, a bowl of lemons, and a linen tow
 permalink: /kitchen/are-titanium-cutting-boards-dishwasher-safe/
 story:
   slug: are-titanium-cutting-boards-dishwasher-safe
+  metaTitle: "Titanium Board Care: Quick Visual Guide"
+  metaDescription: "Swipe through quick care tips for titanium cutting boards, from hand-washing with hot soapy water to reading the care label, then read the full guide."
   product: katori
   pages:
     - id: card-1

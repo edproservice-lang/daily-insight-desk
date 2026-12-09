@@ -9,7 +9,7 @@
   {% set coverTitle = guide.data.story.pages[0].title if guide.data.story.pages and guide.data.story.pages[0].title else guide.data.title %}
   {% set storyShareTitle = guide.data.story.metaTitle or coverTitle %}
   <title>{{ storyShareTitle }} — Web Story</title>
-  {% set storyDesc = ("Web Story: " + guide.data.description) | truncate(158, true, "…") %}
+  {% set storyDesc = guide.data.story.metaDescription or (("Web Story: " + guide.data.description) | truncate(158, true, "…")) %}
   <meta name="description" content="{{ storyDesc }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <meta property="og:site_name" content="Daily Insight Desk">

@@ -21,6 +21,8 @@ permalink: /outdoor/do-portable-evaporative-coolers-work/
 
 story:
   slug: do-portable-evaporative-coolers-work
+  metaTitle: "Evaporative Coolers in Dry Heat: Slides"
+  metaDescription: "A quick visual look at how portable evaporative coolers add moisture to cool the air in dry climates. Swipe through, then read the full guide."
   product: aircooler
   pages:
     - id: cover

@@ -20,6 +20,8 @@ ogAlt: Green moss growing in the joints of gray herringbone patio pavers
 permalink: /outdoor/remove-moss-from-patio-without-pressure-washer/
 story:
   slug: remove-moss-from-patio-without-pressure-washer
+  metaTitle: "Patio Moss Scrub-and-Rinse in 5 Steps"
+  metaDescription: "Swipe through a quick visual scrub-and-rinse routine for clearing moss from patio pavers with a solution, a broom and a hose. Then read the full guide."
   product: jetstrike
   pages:
     - id: card-1
