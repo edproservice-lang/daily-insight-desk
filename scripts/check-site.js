@@ -96,7 +96,7 @@ if (steamer && !steamer.includes("/cleaning/garden-hose-pressure-nozzle/")) {
 }
 const windobotz = "https://www.treejammer.com/J2D6CNH/B98T7C9/";
 const aircooler = "https://www.tricklyn.com/J2D6CNH/T82ZTW/";
-const nuroclean = "https://www.clickomundo.com/J2D6CNH/52B5LNB/";
+const ionclear = "https://www.tricklyn.com/J2D6CNH/B7GTDTF/";  // replaced paused NuroClean offer 2285 on Dec 9, 2026
 const windows = pages.get("/cleaning/are-window-cleaning-robots-worth-it/");
 const cooler = pages.get("/outdoor/do-portable-evaporative-coolers-work/");
 const tablets = pages.get("/cleaning/do-cleaning-tablets-replace-spray-bottles/");
@@ -105,7 +105,7 @@ if (!cooler) fail("Missing the evaporative-cooler article");
 if (!tablets) fail("Missing the cleaning-tablet article");
 if (windows && !windows.includes(`href="${windobotz}"`)) fail("Windobotz affiliate link changed");
 if (cooler && !cooler.includes(`href="${aircooler}"`)) fail("HomePro AirCooler affiliate link changed");
-if (tablets && !tablets.includes(`href="${nuroclean}"`)) fail("NuroClean affiliate link changed");
+if (tablets && !tablets.includes(`href="${ionclear}"`)) fail("IonClear affiliate link changed (replaced paused NuroClean)");
 for (const [urlPath, html] of pages) {
   if (/\[Author name\]|\[Short bio|\[fanpage|\[Instagram URL\]/i.test(html)) {
     fail(`${urlPath} still shows an author placeholder`);

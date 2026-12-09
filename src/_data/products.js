@@ -131,6 +131,9 @@ const products = {
     width: 616,
     height: 616,
     caption: "Seller photo. Package details can change.",
+    coverageHold: true,
+    coverageHoldReason:
+      "MediaScalers paused offer 2285 (NuroClean Cleaning Solution); the tracking link now redirects to google.com (checked Dec 9, 2026). Its articles and queued topics were moved to the IonClear Spray electric spray bottle (offer 5212).",
   },
 
   cloedar: {

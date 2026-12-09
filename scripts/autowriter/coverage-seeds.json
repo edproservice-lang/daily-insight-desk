@@ -129,14 +129,6 @@
       "portable evaporative cooler for garage"
     ]
   },
-  "nuroclean": {
-    "silo": "cleaning",
-    "cluster": "cleaning-tablets",
-    "stems": [
-      "are cleaning tablets better than spray bottles",
-      "how to make a reusable all purpose cleaner"
-    ]
-  },
   "repelnest": {
     "silo": "outdoor",
     "cluster": "mouse-repellent-pouches",
@@ -150,7 +142,9 @@
     "cluster": "salt-water-spray",
     "stems": [
       "is electrolyzed water safe on granite",
-      "hypochlorous acid spray for kitchen counters"
+      "hypochlorous acid spray for kitchen counters",
+      "are cleaning tablets better than spray bottles",
+      "how to make a reusable all purpose cleaner"
     ]
   },
   "fuugu": {
