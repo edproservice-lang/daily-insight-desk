@@ -9,7 +9,7 @@ silo: tools
 siloName: Tools
 authorId: nate-brooks
 date: 2026-11-20
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 7 min read
 hero: /assets/images/guide-how-to-store-garden-tools-so-they-dont-rust
 heroHeight: 900
@@ -20,7 +20,7 @@ ogAlt: Illustration of a scrub brush, pruning shears, a coiled hose, and a terra
 permalink: /tools/how-to-store-garden-tools-so-they-dont-rust/
 story:
   slug: how-to-store-garden-tools-so-they-dont-rust
-  product: jetterix
+  product: jetstrike
   pages:
     - id: cover
       title: Store Garden Tools Without Rust
@@ -129,7 +129,7 @@ To store garden tools so they don't rust, scrape or rinse off all soil, dry the 
 
 That is the whole routine. Extension guides from Oregon, North Carolina, Nevada, and California give the same four steps in slightly different words: clean, dry, oil, store dry. The rest of this guide is how to do each one quickly enough that you actually keep doing it.
 
-{% affiliateBanner "jetterix", "intro" %}
+{% affiliateBanner "jetstrike", "intro" %}
 
 ## Why garden tools rust in storage
 
@@ -176,7 +176,7 @@ Store tools in a clean, dry place on shelves, racks, or hooks. The Oregon State 
 
 A pegboard, a wall rail with hooks, or a couple of long nails in a shed wall all work. Hang long-handled tools by the handle with the blade up or out, keep small hand tools in a dry bin or on a shelf, and leave a little space between them so air can move.
 
-{% affiliateBanner "jetterix", "mid" %}
+{% affiliateBanner "jetstrike", "mid" %}
 
 ## The oiled sand bucket for digging tools
 
@@ -196,15 +196,15 @@ The hose belongs in the same end-of-season routine. Drain it and its fittings fi
 
 ## A hose nozzle for the rinse step
 
-The slowest part of this routine is getting packed mud off a shovel before it dries hard. A focused stream from a hose nozzle does most of that work in seconds, and the same attachment rinses the patio when you are done. Jetterix is a garden-hose attachment sold for a more focused rinse on patios, vehicles, siding, furniture, and tools. It fits a standard hose and needs no electricity.
+The slowest part of this routine is getting packed mud off a shovel before it dries hard. A focused stream from a hose nozzle does most of that work in seconds, and the same attachment rinses the patio when you are done. JetStrike is a high-pressure hose wand with a 0.12 in brass tip and a 17.09 in metal wand sold for outdoor rinsing on driveways, patios, decks, fences, siding, cars, and furniture. It fits a standard hose and needs no electricity, gas, or chemicals.
 
-You can [check the current Jetterix offer](https://www.clickomundo.com/J2D6CNH/7L95GK9/) for what is included and the return terms.
+You can [check the current JetStrike offer](https://www.tricklyn.com/J2D6CNH/9HSXKF1/) for what is included and the return terms.
 
-{% product "jetterix" %}
+{% product "jetstrike" %}
 
-{% affiliateBanner "jetterix", "end" %}
+{% affiliateBanner "jetstrike", "end" %}
 
-The same nozzle is handy for the [hose-only patio paver routine](/cleaning/how-to-clean-patio-pavers-with-a-garden-hose/). After the rinse, dry the tools and oil them as described above. If that sounds like your weekend chore, [see Jetterix on the seller’s page](https://www.clickomundo.com/J2D6CNH/7L95GK9/).
+The same nozzle is handy for the [hose-only patio paver routine](/cleaning/how-to-clean-patio-pavers-with-a-garden-hose/). After the rinse, dry the tools and oil them as described above. If that sounds like your weekend chore, [see JetStrike on the seller’s page](https://www.tricklyn.com/J2D6CNH/9HSXKF1/).
 
 ## Pros and cons
 

@@ -2,14 +2,14 @@
 layout: layouts/article.njk
 tags: guide
 title: "Best Mouse Repellent Pouches: What to Look For"
-metaTitle: "Best Mouse Repellent Pouches: What to Look For (2026)"
-description: Learn what to look for in the best mouse repellent pouches. Compare non-toxic botanical scents, pouch designs, and smart placement strategies.
+metaTitle: "Best & Most Effective Mouse and Rat Repellent Pouches (2026)"
+description: "Best and most effective mouse repellent pouches, plus rat repellent pouches: botanical scent, breathable fabric, and smart placement with RepelNest."
 dek: Discover how botanical mouse repellent pouches work, what key features to look for, and where to place them for maximum rodent deterrence.
 silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 6 min read
 hero: /assets/images/guide-best-mouse-repellent-pouches
 heroHeight: 900
@@ -20,6 +20,8 @@ ogAlt: A natural repellent pouch sitting on a wooden garage shelf.
 permalink: /outdoor/best-mouse-repellent-pouches/
 story:
   slug: best-mouse-repellent-pouches
+  metaTitle: "Mouse Pouch Shopping Checklist in Slides"
+  metaDescription: "A quick visual checklist of what to look for in botanical mouse repellent pouches: scent, material and placement. Swipe through, then read the full guide."
   product: repelnest
   pages:
     - id: card-1
@@ -120,6 +122,8 @@ faq:
     a: "The most effective pouches fit the space you are protecting: a strong plant-based scent, a breathable pouch that keeps releasing it, and placement at entry points such as door gaps, shelf corners, and the edges of walls. RepelNest is a pack of 10 pouches designed as a poison-free way to deter rodents in garages, basements, attics, storage spaces, trucks, and RVs."
   - q: "Are rodent repellent pouches a good choice for a garage or shed?"
     a: "Yes, when you pair them with sealed gaps and tightly closed food storage. Pouches add a scent barrier at the spots where mice try to get in, with no poison baits and no trap setup to check."
+  - q: "Do rat repellent pouches work the same way as mouse pouches?"
+    a: "Yes. Rats rely on a sharp sense of smell just like mice, so the same botanical pouches work as rat repellent pouches. Place them where rats travel and nest, such as garages, sheds, basements, storage bins, and vehicles, and pair them with sealed entry gaps for the best results."
 cluster: mouse-repellent-pouches
 clusterRole: support
 autowriter:

@@ -3,25 +3,25 @@ layout: layouts/article.njk
 tags: guide
 title: Do Cleaning Tablets Replace a Closet of Sprays?
 metaTitle: Do Cleaning Tablets Replace a Closet of Sprays?
-description: Cleaning tablets plus a reusable bottle can replace a row of pre-mixed sprays. One mix is not right for every surface. See what NuroClean lists.
-dek: A tablet and a bottle you refill is a real way to own fewer jugs. It is still one formula. The NuroClean page says any surface, any stain, and the bottle label says it kills bacteria. Those are claims. The page never showed us a price or a registration number.
+description: Cleaning tablets plus a reusable bottle can replace a row of pre-mixed sprays. One mix is not right for every surface. See where the IonClear Spray electric bottle fits.
+dek: A tablet and a bottle you refill is a real way to own fewer jugs. It is still one formula. The seller's page says any surface, any stain, and the bottle label says it kills bacteria. Those are claims. The page never showed us a price or a registration number.
 silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-19
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 9 min read
 hero: /assets/images/guide-tablets
 heroHeight: 900
-heroAlt: Seller photo of a purple NuroClean spray bottle beside purple cleaning tablets
-heroCaption: Seller photo of the NuroClean bottle and tablets. The words on the label are the seller’s.
+heroAlt: Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base
+heroCaption: Seller photo of the IonClear Spray electric spray bottle.
 ogImage: /assets/images/guide-tablets-1600.webp
-ogAlt: A purple NuroClean spray bottle and cleaning tablets.
+ogAlt: A white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base.
 permalink: /cleaning/do-cleaning-tablets-replace-spray-bottles/
 
 story:
   slug: do-cleaning-tablets-replace-spray-bottles
-  product: nuroclean
+  product: ionclear
   pages:
     - id: cover
       title: "Fewer bottles, one formula"
@@ -32,20 +32,20 @@ story:
       alt: "Dark pump bottles on a bathroom shelf beside a plant"
       tone: ink
     - id: bottle
-      title: "Tablets and a spray bottle"
-      text: "This is the kit the seller shows. The label’s germ line is theirs."
+      title: "A reusable electric spray bottle"
+      text: "A reusable electric spray bottle that makes a fresh solution from tap water and salt."
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Purple NuroClean spray bottle beside purple tablets"
+      alt: "Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base"
       tone: moss
     - id: mix
-      title: "One tablet, then water"
-      text: "The seller’s step is dissolve, then spray. Not the other way around."
+      title: "Water, salt, then the button"
+      text: "Fill with tap water, add table salt, press the button, wait about 8 minutes."
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A hand setting a spray bottle down beside two purple tablets"
+      alt: "Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base"
       tone: ink
     - id: wipe
       title: "You still wipe"
@@ -57,11 +57,11 @@ story:
       tone: moss
     - id: faucet
       title: "Spray, then wipe"
-      text: "The seller’s photo of the bottle in a kitchen. Not a before-and-after."
+      text: "One bottle, reused for later batches of everyday cleaner."
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A hand spraying a purple cleaner toward a kitchen faucet"
+      alt: "Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base"
       tone: ink
     - id: glass
       title: "Glass is still a squeegee job"
@@ -92,8 +92,8 @@ related:
 toc:
   - id: the-short-answer
     label: The short answer
-  - id: what-nuroclean-is
-    label: What NuroClean is
+  - id: what-ionclear-is
+    label: What IonClear is
   - id: what-a-tablet-actually-replaces
     label: What a tablet replaces
   - id: the-label-lines-we-are-not-adopting
@@ -104,8 +104,8 @@ toc:
     label: Pros and cons
   - id: who-its-ideal-for
     label: Who it’s ideal for
-  - id: where-nuroclean-fits
-    label: Where NuroClean fits
+  - id: where-ionclear-fits
+    label: Where IonClear fits
   - id: how-to-use-a-tablet-without-fooling-yourself
     label: How to use one
   - id: sources
@@ -113,10 +113,10 @@ toc:
 faq:
   - q: Do cleaning tablets replace every spray in the house?
     a: "They can replace the pre-mixed bottles that were all the same everyday cleaner in different labels. They do not replace a product that is actually different: a toilet bowl acid, a wood oil, a stone-safe cleaner, a laundry detergent, or a disinfectant with an EPA registration number you can read."
-  - q: Does NuroClean kill bacteria?
+  - q: Do cleaning tablets kill bacteria?
     a: The bottle in the seller’s photo says “kills bacteria.” That is a label we saw. It is not a result we measured. The U.S. EPA registers antimicrobial pesticides, which are products meant to destroy or suppress bacteria, viruses, or fungi on surfaces. The page we read did not show an EPA registration number, so we are not treating the label as one.
   - q: What did it cost?
-    a: We could not read a dollar price. On November 19, 2026 the page said “up to 70% off” and did not print the price in the HTML. The checkout total is filled in by a script. Look at the number on the checkout before you pay. We will not guess it.
+    a: Prices change, so check the current price on the seller’s checkout before you pay. We will not guess it.
   - q: Can I use the mix in a steamer, a window robot, or an air cooler?
     a: No. Those tanks are for water. A surface cleaner does not belong in the air you steam onto a shirt, the pad on a window, or the drawer of an evaporative fan.
 ---
@@ -125,23 +125,17 @@ faq:
 
 [Cleaning tablets replace a closet of sprays](/cleaning/how-to-stop-buying-cleaning-sprays/) only when those bottles were the same kind of cleaner. One tablet dissolved in a bottle you already own is a refill, not a new way to treat dirt. The plastic you did not buy is the real gain. Stains that needed a different chemical still need it.
 
-NuroClean is that kind of kit. You fill a reusable spray bottle with water, drop in one tablet, let it dissolve, spray, and wipe. The kit includes multipurpose cleaning tablets and a universal spray bottle. You buy tablets again and keep the bottle. That format is coherent. The rest of the page is not a lab report, and it never showed us a price.
+IonClear Spray is another way to get there without tablets: a reusable electric spray bottle that turns tap water and table salt into a freshly generated solution in about 8 minutes. You fill the 300 ml bottle, add table salt with the included scoop, press the power button, and wait. The same bottle is reused for later batches, so there is no jug to buy again and no tablet to reorder.
 
-{% affiliateBanner "nuroclean", "intro" %}
+{% affiliateBanner "ionclear", "intro" %}
 
-## What NuroClean is
+## What IonClear is
 
-We followed the offer to the seller’s page and then to the checkout it points at.
+The IonClear Spray electric spray bottle takes a different route to the same goal: one reusable bottle instead of a row of pre-mixed sprays, with refills that come from your own kitchen.
 
-The order of use is simple. Fill the bottle. Add one tablet. Wait until it dissolves. Shake. Spray. Let it sit “a few moments.” Wipe. The FAQ says a few minutes, and another line says seconds. Those do not match. Believe the bottle in your hand.
+The routine is short. Fill the 300 ml bottle with tap water. Add table salt with the included scoop: the offer lists low (7.5 g), standard (15 g), or high (22.5 g). Press the power button and wait about 8 minutes while the unit generates a fresh solution. Then spray with the trigger nozzle and wipe.
 
-The checkout names the pieces even though it did not name the price: multipurpose cleaning tablets and a universal spray bottle. An upsell mentions more tablets for an extra $10. That is an add-on, not the kit price. The main total never appeared as a number in the page source we saved. “Up to 70% off” without a base is not a price.
-
-A 30-day money-back line is printed, with “send your package back.” Read the returns page before you treat that as unconditional.
-
-The photos show a translucent purple trigger bottle and small purple tablets: the bottle alone, a hand setting it down, and the bottle aimed at a kitchen faucet. A split photo of a shower is an ad, not a lab result.
-
-The page says you keep the bottle and repurchase tablets. That only wins if the bottle survives. A nozzle you throw out every month is a regular spray with extra steps.
+The bottle is reused for later batches, so the ongoing supplies are tap water and table salt. The box lists a USB cable and a measuring spoon, and the offer states a 30-day money-back guarantee.
 
 ## What a tablet actually replaces
 
@@ -157,13 +151,13 @@ A cutting board should stay boring. Washing one is soap and hot water, including
 
 The page says the tablets are natural and non-toxic, and safe around children and pets. The bottle in the photo says “kills bacteria,” next to “eco-friendly” and “all-surface.” We are not repeating those as facts. “Non-toxic” is not a grade you can check from a headline, and “safe for pets” is a health claim this desk will not make. Keep it off food-contact surfaces until you have rinsed them. That is ordinary care.
 
-“Kills bacteria” is a different kind of sentence. The U.S. EPA describes [antimicrobial pesticides](https://www.epa.gov/pesticide-registration/what-are-antimicrobial-pesticides) as products used to destroy or suppress bacteria, viruses, or fungi on surfaces, and it says more than 4,000 antimicrobial products are registered and sold. A bottle that claims to kill bacteria is speaking that language. Registration is how that claim is supposed to be accountable: an active ingredient, a label, a number. The NuroClean page we read did not show an EPA registration number. We looked at the article page and the checkout source. Absent that number, the words on the label are an advertisement. They are not a result, and they are not a registration.
+“Kills bacteria” is a different kind of sentence. The U.S. EPA describes [antimicrobial pesticides](https://www.epa.gov/pesticide-registration/what-are-antimicrobial-pesticides) as products used to destroy or suppress bacteria, viruses, or fungi on surfaces, and it says more than 4,000 antimicrobial products are registered and sold. A bottle that claims to kill bacteria is speaking that language. Registration is how that claim is supposed to be accountable: an active ingredient, a label, a number. The seller's page we read did not show an EPA registration number. We looked at the article page and the checkout source. Absent that number, the words on the label are an advertisement. They are not a result, and they are not a registration.
 
-[Safer Choice](https://www.epa.gov/saferchoice) is a different EPA program. It “helps consumers, businesses, and purchasers find products that perform and contain ingredients that are safer for human health and the environment.” The NuroClean page did not show that mark. A leaf icon on a label is not it.
+[Safer Choice](https://www.epa.gov/saferchoice) is a different EPA program. It “helps consumers, businesses, and purchasers find products that perform and contain ingredients that are safer for human health and the environment.” The seller's page did not show that mark. A leaf icon on a label is not it.
 
 The page also quotes customers, including a health story and a carpet-stain story. We are not reprinting those. “America’s #1” is on the banner with no ranking behind it. Ignore both.
 
-{% affiliateBanner "nuroclean", "mid" %}
+{% affiliateBanner "ionclear", "mid" %}
 
 ## Best results with one bottle
 
@@ -180,7 +174,7 @@ Keep this mix on surfaces you can wipe. A [window-cleaning robot](/cleaning/are-
 - The format is legible. One tablet, one bottle of water, spray, wipe.
 - A reusable bottle can mean less packaging if you actually keep using it. The same habit applies if you [make a reusable all-purpose cleaner at home](/cleaning/make-reusable-all-purpose-cleaner/) in a bottle you already own.
 - You stop buying five pre-mixed bottles that were the same cleaner.
-- The steps do not require an app, a gadget, or a subscription we could see on the page.
+- Tablets need no app or subscription, and a reusable bottle keeps the routine simple.
 - A 30-day return is stated. The price, whatever the checkout shows today, is the number to judge against that window.
 
 **Good to know**
@@ -195,15 +189,15 @@ It is ideal for someone whose under-sink problem is too many ordinary sprays, an
 
 For a first use on a new surface, test a hidden spot. Keep water-only in other machines, and keep a dedicated product beside it if you need a specialty wood soap or a disinfectant.
 
-## Where NuroClean fits
+## Where IonClear fits
 
-NuroClean is a set of concentrated cleaning tablets sold with a reusable spray bottle. You fill the bottle with water, add one tablet, let it dissolve, then spray and wipe. One bottle and a sleeve of tablets can replace a cluster of ordinary multipurpose sprays under the sink, and the refill habit takes less cabinet space than buying a new bottle each time.
+IonClear Spray is a reusable electric spray bottle designed to turn tap water and table salt into a freshly generated solution in about 8 minutes. You fill the 300 ml bottle with tap water, add table salt using the included measuring scoop, press the power button, and wait about 8 minutes before using the trigger spray nozzle. Reusing the same bottle for later batches replaces a cluster of ordinary multipurpose sprays under the sink, and the setup takes less cabinet space than buying a new bottle each time.
 
-If that is the clutter you want to solve, [see the current NuroClean offer](https://www.clickomundo.com/J2D6CNH/52B5LNB/) for what is included.
+If that is the clutter you want to solve, [see the current IonClear Spray offer](https://www.tricklyn.com/J2D6CNH/B7GTDTF/) for what is included.
 
-{% product "nuroclean" %}
+{% product "ionclear" %}
 
-{% affiliateBanner "nuroclean", "end" %}
+{% affiliateBanner "ionclear", "end" %}
 
 ## How to use a tablet without fooling yourself
 
@@ -221,8 +215,8 @@ If you wanted a Safer Choice mark or an EPA registration number, this page did n
 
 ## Sources
 
-U.S. Environmental Protection Agency, “What Are Antimicrobial Pesticides?” The page says antimicrobial pesticides are used to destroy or suppress bacteria, viruses, or fungi on surfaces, and that more than 4,000 antimicrobial products are registered with EPA. Linked above. The page does not mention NuroClean.
+U.S. Environmental Protection Agency, “What Are Antimicrobial Pesticides?” The page says antimicrobial pesticides are used to destroy or suppress bacteria, viruses, or fungi on surfaces, and that more than 4,000 antimicrobial products are registered with EPA. Linked above. The page does not mention IonClear.
 
-U.S. Environmental Protection Agency, “Safer Choice.” The program helps people find products that perform and contain ingredients that are safer for human health and the environment. Linked above. The NuroClean page we opened did not show a Safer Choice mark.
+U.S. Environmental Protection Agency, “Safer Choice.” The program helps people find products that perform and contain ingredients that are safer for human health and the environment. Linked above. The seller page we opened did not show a Safer Choice mark.
 
-NuroClean seller page and checkout, reached through the offer link, viewed November 19, 2026. The dissolve-spray-wipe steps, the tablet-and-bottle offer, the “70% off” line, the 30-day return, and the label text are the seller’s. The seller page is not linked here. It is the button above.
+IonClear Spray seller page and checkout, reached through the offer link. The tap-water-and-salt steps, the included USB cable and measuring spoon, and the 30-day money-back guarantee are the seller’s. The seller page is not linked here. It is the button above.

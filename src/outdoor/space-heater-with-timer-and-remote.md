@@ -97,8 +97,8 @@ toc:
     label: Key Features
   - id: safe-placement-and-operation-habits
     label: Safety Guidelines
-  - id: pros-and-cons
-    label: Pros and Fit
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Ideal Uses
   - id: where-warmmio-portable-heater-fits
@@ -187,20 +187,13 @@ To ensure your home setup stays secure, check overall guidance on whether [are p
 
 Guidelines from the U.S. Department of Energy emphasize maintaining proper clearance around heating grates to maintain unrestricted airflow. Blocking heat discharge can cause internal thermal limit switches to trip unnecessarily, interrupting normal heating cycles.
 
-## Pros and cons
+## Why it's worth it
 
-- **Pros**
-  - Instant ceramic heat output warms personal zones quickly.
-  - Remote control and digital touch screen provide effortless adjustments.
-  - Built-in timer prevents accidental continuous operation.
-  - Direct wall plug design eliminates long trailing power cords.
-  - Overheat protection, automatic shut-off, and built-in kill switches enhance operational peace of mind.
-
-- **Best results when**
-  - Used in enclosed spaces up to 12 square meters for efficient spot heating.
-  - Plugged directly into grounded wall receptacles without power strips.
-  - Kept free from soft obstructions like curtains or bedding within three feet.
-  - Cleaned periodically on outer grates to prevent dust accumulation.
+- Instant ceramic heat output warms personal zones quickly.
+- Remote control and digital touch screen provide effortless adjustments.
+- Built-in timer prevents accidental continuous operation.
+- Direct wall plug design eliminates long trailing power cords.
+- Overheat protection, automatic shut-off, and built-in kill switches enhance operational peace of mind.
 
 ## Who it's ideal for
 

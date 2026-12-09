@@ -97,8 +97,8 @@ toc:
     label: Setup and placement
   - id: safety-essentials-when-heating-personal-zones
     label: Safety essentials
-  - id: pros-and-cons
-    label: Pros and cons
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Who it's ideal for
   - id: where-warmmio-portable-heater-fits
@@ -184,19 +184,13 @@ Reliable personal heaters feature built-in overheat sensors that cut power insta
 ### Use integrated timer functions
 Combining a digital thermostat with a countdown timer provides dual-layer control. Setting a timer allows the unit to run during morning routines or evening reading sessions, shutting down automatically once you leave the area. Units featuring a [space heater with timer and remote](/outdoor/space-heater-with-timer-and-remote/) let you adjust temperatures and operating schedules from across the room without approaching hot grates.
 
-## Pros and cons
+## Why it's worth it
 
-**Pros**
 * **Consistent warmth:** Regulates temperature automatically to eliminate sharp hot and cold spikes.
 * **Hands-off regulation:** Cycles off when target temperatures are achieved, minimizing wasted electricity.
 * **Targeted zone heating:** Warms specific rooms or workstations without altering central thermostat settings.
 * **Rapid ceramic heating:** Ceramic plates deliver comfortable thermal output within moments of activation.
 * **Digital accessibility:** Modern controls, touch displays, and wireless remotes simplify adjustments from across the room.
-
-**Good to know**
-* **Keep doors closed:** Ceramic heaters work most effectively in enclosed rooms where warm air remains contained.
-* **Wall outlet direct connection:** Dedicated wall receptacles provide the safest, most stable electrical current for heating elements.
-* **Regular intake inspection:** Check air grates periodically to keep lint and dust from obstructing internal fans.
 
 ## Who it's ideal for
 

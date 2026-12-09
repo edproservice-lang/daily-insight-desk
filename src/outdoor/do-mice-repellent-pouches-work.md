@@ -2,14 +2,14 @@
 layout: layouts/article.njk
 tags: guide
 title: Do Mice Repellent Pouches Work? How and Where They Fit
-metaTitle: Do Mice Repellent Pouches Work? Where They Help
+metaTitle: "Do Mouse Repellent Pouches Work? How & Where to Use Them"
 description: Do mice repellent pouches work? Discover how botanical pouches deter rodents in enclosed spaces, where to place them, and how RepelNest pouches fit your home.
 dek: A practical look at botanical scent pouches, where they deter rodents effectively, and how to use them without poison or messy traps.
 silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 7 min read
 hero: /assets/images/guide-do-mice-repellent-pouches-work
 heroHeight: 900
@@ -20,6 +20,8 @@ ogAlt: Clean, organized garage storage area free of rodent activity.
 permalink: /outdoor/do-mice-repellent-pouches-work/
 story:
   slug: do-mice-repellent-pouches-work
+  metaTitle: "How Scent Pouches Deter Mice, Visually"
+  metaDescription: "Swipe through a quick visual explainer of how botanical scent pouches work in enclosed spaces, plus sealing gaps and storing food. Then read the full guide."
   product: repelnest
   pages:
     - id: cover
@@ -116,6 +118,10 @@ faq:
     a: Unlike toxic rodenticides, plant-based repellent pouches do not contain anticoagulants or dangerous poisons. However, you should still position them out of direct reach of curious pets so the pouches remain undisturbed.
   - q: Do mice get used to the smell of repellent pouches?
     a: Mice can become habituated to mild background scents if competing food smells are extremely strong. Combining fresh pouches with airtight food storage ensures the sensory irritation remains high enough to keep them away.
+  - q: "Are mouse repellent pouches effective?"
+    a: "Yes, mouse repellent pouches are effective as a deterrent in enclosed, low-airflow spaces such as garages, attics, sheds, storage bins, and vehicles, where the botanical scent can build up. They work best alongside sealed entry points and clean, airtight food storage."
+  - q: "How do mouse repellent pouches work, and where should I place them?"
+    a: "The pouches release a steady botanical scent, such as peppermint, that mice prefer to avoid. Place them along wall edges, near door gaps and other entry points, inside storage totes, and in vehicle engine bays, and refresh them as the scent fades."
 cluster: mouse-repellent-pouches
 clusterRole: pillar
 autowriter:

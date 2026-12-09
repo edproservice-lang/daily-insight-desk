@@ -20,6 +20,8 @@ ogAlt: Flexible conduits rising through a freshly poured concrete slab, a common
 permalink: /outdoor/how-to-keep-mice-out-of-basement/
 story:
   slug: how-to-keep-mice-out-of-basement
+  metaTitle: "Basement Mouse-Proofing: 5 Quick Steps"
+  metaDescription: "Swipe through five quick visual steps to mouse-proof a basement: inspect gaps, seal with mesh, dry damp rooms and store smart. Then read the full guide."
   product: repelnest
   pages:
     - id: cover

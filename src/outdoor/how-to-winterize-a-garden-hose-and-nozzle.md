@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-20
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 7 min read
 hero: /assets/images/guide-how-to-winterize-a-garden-hose-and-nozzle
 heroHeight: 900
@@ -20,7 +20,7 @@ ogAlt: Illustration of a brass outdoor spigot and a hose nozzle rinsing damp bri
 permalink: /outdoor/how-to-winterize-a-garden-hose-and-nozzle/
 story:
   slug: how-to-winterize-a-garden-hose-and-nozzle
-  product: jetterix
+  product: jetstrike
   pages:
     - id: card-1
       title: Disconnect it before the freeze
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of hands attaching a gray hose nozzle to a garden hose outdoors
+      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
       tone: moss
     - id: card-7
       title: Read the full guide
@@ -98,8 +98,8 @@ toc:
     label: The faucet
   - id: where-to-store-the-hose
     label: Where to store it
-  - id: where-jetterix-fits
-    label: Where Jetterix fits
+  - id: where-jetstrike-fits
+    label: Where JetStrike fits
   - id: pros-and-cons
     label: Pros and cons
   - id: who-its-ideal-for
@@ -130,7 +130,7 @@ That is the job. It takes a few minutes. The hose is the obvious object, but it 
 
 A nozzle does not change any of this. It only shapes the water the spigot already supplies, which is the point of the [garden hose nozzle guide](/cleaning/garden-hose-pressure-nozzle/). In winter it is just another fitting with a little water inside it. Empty it the same way you empty the hose.
 
-{% affiliateBanner "jetterix", "intro" %}
+{% affiliateBanner "jetstrike", "intro" %}
 
 ## Why a connected hose is the real risk
 
@@ -180,7 +180,7 @@ Coil the empty hose in loops large enough that it does not kink. Hang it or set 
 
 If you missed the freeze and the hose is stiff, leave it alone until it thaws. A frozen hose is brittle. Bending it is how you finish the split that the ice started. Thaw, drain, store.
 
-{% affiliateBanner "jetterix", "mid" %}
+{% affiliateBanner "jetstrike", "mid" %}
 
 ## The outdoor faucet still needs draining
 
@@ -200,15 +200,15 @@ An unheated garage or shed still counts as outside for the purpose of freezing. 
 
 If you have more than one hose, label the one that already weeps at the coupling so you are not surprised in spring. The [outdoor shelf](/outdoor/) will hold later guides on hanging hoses so they dry. Until then, a hook and an empty coil are enough.
 
-## Where Jetterix fits
+## Where JetStrike fits
 
-Jetterix is a garden-hose attachment sold for a more focused rinse on patios, vehicles, siding, furniture, and tools. It fits a standard hose and needs no electricity, so in spring you are ready to rinse again without a separate machine.
+JetStrike is a high-pressure hose wand with a 0.12 in brass tip and a 17.09 in metal wand sold for outdoor rinsing on driveways, patios, decks, fences, siding, cars, and furniture. It fits a standard hose and needs no electricity, gas, or chemicals, so in spring you are ready to rinse again without a separate machine.
 
-When you winterize, take it off with the other fittings, empty it, and store it dry. Put it back on in spring after you have flushed the hose. [See the current Jetterix offer](https://www.clickomundo.com/J2D6CNH/7L95GK9/) for what is included and any care notes on the seller’s page.
+When you winterize, take it off with the other fittings, empty it, and store it dry. Put it back on in spring after you have flushed the hose. [See the current JetStrike offer](https://www.tricklyn.com/J2D6CNH/9HSXKF1/) for what is included and any care notes on the seller’s page.
 
-{% product "jetterix" %}
+{% product "jetstrike" %}
 
-{% affiliateBanner "jetterix", "end" %}
+{% affiliateBanner "jetstrike", "end" %}
 
 ## Pros and cons
 

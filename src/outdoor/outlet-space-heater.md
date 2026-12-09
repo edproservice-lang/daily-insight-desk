@@ -99,8 +99,8 @@ toc:
     label: Setup steps
   - id: comparing-outlet-heaters-with-standard-floor-units
     label: Outlet vs floor heaters
-  - id: pros-and-cons
-    label: Pros and cons
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Who it's for
   - id: where-warmmio-portable-heater-fits
@@ -183,19 +183,13 @@ Choosing between an outlet-mounted unit and a traditional floor heater depends l
 
 Outlet heaters occupy zero square footage on carpets or hardwood floors. They stay elevated off damp basements and eliminate the risk of pets chewing through flexible power cords. However, because they rely directly on wall socket placement, heat distribution centers around where your room receptacles are installed. In compact studies or small bedrooms, this placement provides focused warmth right where you sit. For room-specific setup tips, review our detailed guide on [wall outlet space heaters for small rooms](/outdoor/wall-outlet-space-heater/).
 
-## Pros and cons
+## Why it's worth it
 
-**Pros**
 * **Zero floor footprint:** Plugs directly into existing wall outlets without taking up floor space or requiring stands.
 * **Cord-free design:** Eliminates flexible cords that cause tripping hazards or create clutter.
 * **Rapid ceramic heating:** Ceramic heating plates generate convective warmth quickly across personal spaces.
 * **Integrated controls:** Digital touch screens, remotes, and adjustable thermostats offer straightforward temperature customization.
 * **Multi-stage safety:** Built-in overheat protection and automatic shut-off systems maintain stable, controlled operation.
-
-**Good to know**
-* **Best results in defined zones:** Designed for small rooms up to 12 square meters rather than open-concept floor plans.
-* **Direct receptacle requirement:** Functions best in firm, grounded wall sockets without power strips or adapters.
-* **Clearance maintenance:** Operates most effectively when surrounding furniture and fabrics stay at least three feet away.
 
 ## Who it's ideal for
 

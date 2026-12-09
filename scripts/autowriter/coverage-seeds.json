@@ -64,7 +64,10 @@
       "best hose spray wand",
       "jet wand for garden hose",
       "metal hose nozzle with trigger",
-      "hose attachment for cleaning driveway"
+      "hose attachment for cleaning driveway",
+      "best garden hose nozzle for low water pressure",
+      "how to wash a car with a garden hose",
+      "garden hose nozzle for vinyl siding"
     ]
   },
   "blizzair": {
@@ -76,15 +79,6 @@
       "do portable wall air conditioners work",
       "portable air conditioner for apartment no window",
       "room air conditioner no installation"
-    ]
-  },
-  "jetterix": {
-    "silo": "outdoor",
-    "cluster": "hose-rinsing",
-    "stems": [
-      "best garden hose nozzle for low water pressure",
-      "how to wash a car with a garden hose",
-      "garden hose nozzle for vinyl siding"
     ]
   },
   "katori": {
@@ -135,14 +129,6 @@
       "portable evaporative cooler for garage"
     ]
   },
-  "nuroclean": {
-    "silo": "cleaning",
-    "cluster": "cleaning-tablets",
-    "stems": [
-      "are cleaning tablets better than spray bottles",
-      "how to make a reusable all purpose cleaner"
-    ]
-  },
   "repelnest": {
     "silo": "outdoor",
     "cluster": "mouse-repellent-pouches",
@@ -156,7 +142,9 @@
     "cluster": "salt-water-spray",
     "stems": [
       "is electrolyzed water safe on granite",
-      "hypochlorous acid spray for kitchen counters"
+      "hypochlorous acid spray for kitchen counters",
+      "are cleaning tablets better than spray bottles",
+      "how to make a reusable all purpose cleaner"
     ]
   },
   "fuugu": {

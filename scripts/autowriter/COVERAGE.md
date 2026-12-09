@@ -57,6 +57,6 @@ The first run after a large seasonal splice often makes no rotation moves, becau
 
 ## Seasonal order (US, late 2026)
 
-Mice (in progress) → portable plug-in heaters (Warmmio) → wall-mounted heaters (Heatoor) → mini dehumidifiers (Drydon) → holiday kitchen (rolling sharpeners, cutting boards, chef knives) → winter indoor and pest topics (foaming toilet cleaner, toilet UV light, plug-in pest repellent, cleaning tablets, salt-water spray, garment steamer, window-cleaning robots) → mid-season pet fountains (FounTail) and mini leaf blowers (SEES ProX) → hose rinsing (Jetterix) → hose wands (JetStrike) → cooling without AC (AirCooler) → portable wall air conditioners (BlizzAir) → remaining loose todos.
+Mice (in progress) → portable plug-in heaters (Warmmio) → wall-mounted heaters (Heatoor) → mini dehumidifiers (Drydon) → holiday kitchen (rolling sharpeners, cutting boards, chef knives) → winter indoor and pest topics (foaming toilet cleaner, toilet UV light, plug-in pest repellent, cleaning tablets, salt-water spray, garment steamer, window-cleaning robots) → mid-season pet fountains (FounTail) and mini leaf blowers (SEES ProX) → hose rinsing and hose wands (JetStrike, which replaced the paused Jetterix offer on Dec 9, 2026) → cooling without AC (AirCooler) → portable wall air conditioners (BlizzAir) → remaining loose todos.
 
 Ultra Air Cooler stays cataloged and held until the official page can be read.

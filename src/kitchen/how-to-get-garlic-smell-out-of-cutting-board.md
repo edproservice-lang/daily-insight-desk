@@ -9,7 +9,7 @@ silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-21
-updated: 2026-12-03
+updated: 2026-12-09
 readTime: 9 min read
 hero: /assets/images/guide-how-to-get-garlic-smell-out-of-cutting-board
 heroHeight: 900
@@ -195,6 +195,8 @@ Once the wood is smooth and odor-free, building a moisture barrier keeps smelly 
 * **Apply food-grade mineral oil:** Pour heavy mineral oil generously over the board. Rub it into all surfaces, including edges and sides, using a paper towel or cotton rag. Continue adding oil until the wood stops absorbing it.
 * **Rest overnight:** Allow the oil to soak into the cellular structure of the wood overnight.
 * **Seal with wax:** Apply a commercial board cream or home mixture of melted beeswax and mineral oil. The wax hardens near the surface pores, creating a hydrophobic layer that repels water and aromatic oils.
+
+For the full routine, see [how often to oil a wood cutting board](/kitchen/how-often-to-oil-a-wood-cutting-board/) and our step-by-step guide on [how to clean a wooden cutting board](/kitchen/how-to-clean-a-wooden-cutting-board/) after everyday prep.
 
 Home cooks who are tired of wood maintenance sometimes look at metal boards instead. A titanium board will not absorb garlic juice, but [titanium cutting boards dull knives](/kitchen/do-titanium-cutting-boards-dull-knives/) faster than wood, and you should [check whether they are dishwasher safe](/kitchen/are-titanium-cutting-boards-dishwasher-safe/) before you switch. A dishwasher cycle will also ruin a wooden board.
 

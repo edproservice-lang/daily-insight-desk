@@ -2,14 +2,14 @@
 layout: layouts/article.njk
 tags: guide
 title: How to Clean High Indoor Windows Without a Ladder
-metaTitle: How to Clean High Indoor Windows Without a Ladder
-description: Clean high indoor windows without a ladder using an extension pole, a squeegee, and smart streak-free habits, or let a window-cleaning robot reach for you.
+metaTitle: "Clean High Windows Without a Ladder: Windobotz Robot"
+description: "How to clean high windows without a ladder: use an extension pole and squeegee, or let the Qinux Windobotz window-cleaning robot do the reaching."
 dek: A floor-level method for tall interior glass, from the right pole tools to a streak-free finish, plus the robot that does the reaching for you.
 silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-27
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 6 min read
 hero: /assets/images/guide-clean-high-windows-without-ladder
 heroHeight: 900
@@ -20,6 +20,8 @@ ogAlt: Hands spraying and wiping an indoor window with a white cloth
 permalink: /cleaning/clean-high-windows-without-ladder/
 story:
   slug: clean-high-windows-without-ladder
+  metaTitle: "High Windows, No Ladder: 5 Quick Steps"
+  metaDescription: "A quick visual walkthrough of cleaning tall indoor windows from the floor: tools, squeegee strokes and edges. Swipe through, then read the full guide."
   product: windobotz
   pages:
     - id: cover

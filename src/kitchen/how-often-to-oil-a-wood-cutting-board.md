@@ -20,6 +20,8 @@ ogAlt: Overhead photo of a light wooden cutting board on a dark rustic table, wi
 permalink: /kitchen/how-often-to-oil-a-wood-cutting-board/
 story:
   slug: how-often-to-oil-a-wood-cutting-board
+  metaTitle: "Oiling a Wood Board: 5 Quick Steps"
+  metaDescription: "A quick visual routine for oiling a wood cutting board with food-grade mineral oil, step by step in slides. Swipe through, then read the full guide."
   product: katusharp
   pages:
     - id: card-1

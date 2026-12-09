@@ -9,7 +9,7 @@ silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-25
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 8 min read
 hero: /assets/images/guide-how-to-clean-pollen-off-outdoor-furniture
 heroHeight: 900
@@ -20,7 +20,7 @@ ogAlt: A modern slatted outdoor armchair on a sunny stone terrace.
 permalink: /cleaning/how-to-clean-pollen-off-outdoor-furniture/
 story:
   slug: how-to-clean-pollen-off-outdoor-furniture
-  product: jetterix
+  product: jetstrike
   pages:
     - id: cover
       title: Clean Pollen Fast
@@ -54,13 +54,13 @@ story:
       imageHeight: 960
       alt: Cleaning synthetic wicker patio furniture with soapy water
       tone: moss
-    - id: jetterix-rinse
+    - id: jetstrike-rinse
       title: Focus Your Rinse
-      text: Jetterix turns any regular garden hose into a focused rinser with zero electricity required.
+      text: JetStrike turns any regular garden hose into a high-pressure rinser with zero electricity, gas, or chemicals required.
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Jetterix. Seller photo of hands attaching a gray hose nozzle to a garden hose outdoors"
+      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
       tone: ink
     - id: cushion-drying
       title: Sun-Dry Completely
@@ -101,8 +101,8 @@ toc:
     label: Material guide
   - id: how-to-keep-outdoor-furniture-clean-longer
     label: Prevention tips
-  - id: where-jetterix-fits
-    label: Where Jetterix fits
+  - id: where-jetstrike-fits
+    label: Where JetStrike fits
   - id: pros-and-cons
     label: Pros and tips
   - id: who-its-ideal-for
@@ -132,7 +132,7 @@ Tree, weed, and grass pollen sticks aggressively to tables, chairs, and cushions
 
 Cleaning outdoor living spaces does not require harsh chemical solvents. With the right technique, standard household supplies, and proper rinsing pressure, you can quickly restore your deck set to pristine condition.
 
-{% affiliateBanner "jetterix", "intro" %}
+{% affiliateBanner "jetstrike", "intro" %}
 
 ## Why pollen clings so stubbornly to patio surfaces
 
@@ -162,7 +162,7 @@ Avoid using stiff wire brushes, abrasive scouring powders, or straight bleach. H
 Follow these sequential stages to wash your furniture efficiently without pushing wet yellow paste deep into crevices.
 
 <figure class="frame mid-figure">
-<a class="product-photo-link affiliate-link" data-product="Jetterix" href="https://www.clickomundo.com/J2D6CNH/7L95GK9/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-clean-pollen-off-outdoor-furniture-mid-800.webp" srcset="/assets/images/guide-how-to-clean-pollen-off-outdoor-furniture-mid-800.webp 800w, /assets/images/guide-how-to-clean-pollen-off-outdoor-furniture-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Hands attaching a spray nozzle to a garden hose." width="1600" height="900" loading="lazy" decoding="async"></a>
+<a class="product-photo-link affiliate-link" data-product="JetStrike water hose wand" href="https://www.tricklyn.com/J2D6CNH/9HSXKF1/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-how-to-clean-pollen-off-outdoor-furniture-mid-800.webp" srcset="/assets/images/guide-how-to-clean-pollen-off-outdoor-furniture-mid-800.webp 800w, /assets/images/guide-how-to-clean-pollen-off-outdoor-furniture-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip" width="1600" height="900" loading="lazy" decoding="async"></a>
 <figcaption>Seller photo. Package details can change.</figcaption>
 </figure>
 ### Step 1: Remove cushions and dry-brush loose particles
@@ -192,7 +192,7 @@ For outdoor cushions, run the vacuum brush attachment over all seams, piping, an
 
 Blot the fabric with a clean, damp towel to lift residual suds. Stand the cushions on their edges in direct sunlight so water drains away from the bottom zipper seams.
 
-{% affiliateBanner "jetterix", "mid" %}
+{% affiliateBanner "jetstrike", "mid" %}
 
 ## Material-specific cleaning guidelines
 
@@ -216,19 +216,19 @@ You cannot stop trees from blooming, but you can minimize your daily cleaning ro
 - **Rinse furniture weekly:** A rapid water rinse every few days prevents pollen from baking into finishes under hot afternoon sun. Understanding how [garden hose pressure nozzles](/cleaning/garden-hose-pressure-nozzle/) direct spray helps you pick the right spray pattern for delicate furniture.
 - **Position seating away from heavy shedders:** Move tables and chairs away from the direct drip line of large oak, pine, or birch trees during peak pollination weeks.
 
-## Where Jetterix fits
+## Where JetStrike fits
 
 Keeping outdoor furniture free of sticky pollen often comes down to regular, efficient rinsing. Dragging out heavy machinery or setting up complex extension cords every time you want to sit on your patio takes too much time. This is where a dedicated spray attachment makes outdoor maintenance effortless.
 
-Jetterix attaches directly to your standard outdoor garden hose, requiring zero electricity to operate. You simply thread it onto your existing hose line and instantly gain a more focused, controlled rinse for cleaning tables, chairs, siding, patio pavers, vehicles, and yard tools. Because it runs purely on your domestic water pressure without a bulky motor, you can perform quick daily touch-ups on dusty patio chairs without any complicated preparation.
+JetStrike attaches directly to your standard outdoor garden hose, requiring zero electricity, gas, or chemicals to operate. You simply thread it onto your existing hose line and instantly gain a high-pressure, controlled rinse for cleaning tables, chairs, siding, patio pavers, vehicles, and yard tools. Because it runs purely on your domestic water pressure without a bulky motor, you can perform quick daily touch-ups on dusty patio chairs without any complicated preparation.
 
-An integrated adjustable nozzle lets you switch smoothly from an expansive fan spray—perfect for covering large glass tabletops and washing soft patio cushions—to a concentrated stream that flushes packed pollen out of tight wicker crevices and chair slats. If you want a quick, dependable way to blast away tree pollen and keep your patio ready for company, you can explore the Jetterix hose attachment on the official supplier portal.
+Its 17.09 in metal wand, 0.12 in brass tip, and squeeze trigger deliver a powerful, concentrated stream that flushes packed pollen out of tight wicker crevices and chair slats. If you want a quick, dependable way to blast away tree pollen and keep your patio ready for company, you can explore the JetStrike hose wand on the official supplier portal.
 
-Having an easy-to-use attachment handy makes weekly patio maintenance simple. Instead of letting layers of yellow dust bond to your outdoor sets, a brief two-minute pass keeps every chair inviting and clean. You can check the current Jetterix offer and delivery details to add this versatile rinsing tool to your outdoor cleaning routine. If this sounds like what you need, [take a look at what Jetterix offers](https://www.clickomundo.com/J2D6CNH/7L95GK9/).
+Having an easy-to-use high-pressure wand handy makes weekly patio maintenance simple. Instead of letting layers of yellow dust bond to your outdoor sets, a brief two-minute pass keeps every chair inviting and clean. You can check the current JetStrike offer and delivery details to add this versatile rinsing tool to your outdoor cleaning routine. If this sounds like what you need, [take a look at what JetStrike offers](https://www.tricklyn.com/J2D6CNH/9HSXKF1/).
 
-{% product "jetterix" %}
+{% product "jetstrike" %}
 
-{% affiliateBanner "jetterix", "end" %}
+{% affiliateBanner "jetstrike", "end" %}
 
 ## Pros and cons
 
