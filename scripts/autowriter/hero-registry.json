@@ -218,12 +218,30 @@
       "role": "hero"
     },
     {
+      "slug": "best-space-heater-for-small-room",
+      "file": "src/assets/images/guide-best-space-heater-for-small-room-1600.webp",
+      "sha256": "f788a006fb80e787f6da5991bd22dbf80c70b3aa5b5cd0c3e0f75ec0280770ff",
+      "dhash": "88183031383830f0",
+      "sourceUrl": "https://pixabay.com/photos/girl-asian-looking-up-model-555653/",
+      "sourceId": "555653",
+      "role": "hero"
+    },
+    {
       "slug": "ceramic-plug-in-heater",
       "file": "src/assets/images/guide-ceramic-plug-in-heater-1600.webp",
       "sha256": "bc5a95de7f5c81807eb6a582a91bd18c6e8adfd5b0c37498756efbaf683b30f7",
       "dhash": "a62728aca8e8d8f8",
       "sourceUrl": "https://pixabay.com/photos/living-room-pillows-sofa-room-8557308/",
       "sourceId": "8557308",
+      "role": "hero"
+    },
+    {
+      "slug": "do-ceramic-heaters-use-a-lot-of-electricity",
+      "file": "src/assets/images/guide-do-ceramic-heaters-use-a-lot-of-electricity-1600.webp",
+      "sha256": "fda1416e6b00492d3d9a41abd357423ab4862feb2371f07f4c2bcdfed464acdd",
+      "dhash": "4aaf7f6d694d474d",
+      "sourceUrl": "https://pixabay.com/photos/room-interior-showpiece-design-1336497/",
+      "sourceId": "1336497",
       "role": "hero"
     },
     {
@@ -353,6 +371,15 @@
       "role": "hero"
     },
     {
+      "slug": "outlet-space-heater",
+      "file": "src/assets/images/guide-outlet-space-heater-1600.webp",
+      "sha256": "2241361ee25419d5479062e0300210c96c7029dfdca01cf5d7d5e1363ebf49fc",
+      "dhash": "91333b29d9eb6b23",
+      "sourceUrl": "https://pixabay.com/photos/rabbit-easter-bunny-easter-cute-1159211/",
+      "sourceId": "1159211",
+      "role": "hero"
+    },
+    {
       "slug": "plug-in-heater-for-bathroom",
       "file": "src/assets/images/guide-plug-in-heater-for-bathroom-1600.webp",
       "sha256": "9d841d0ebe315eb779d4564939a5c9d4b0b2a59ab15ccaebca1eb7dd62a47bd6",
@@ -377,6 +404,24 @@
       "dhash": "6b66e1d8f1b46172",
       "sourceUrl": "https://pixabay.com/photos/pavement-paving-stones-moss-road-1856534/",
       "sourceId": "1856534",
+      "role": "hero"
+    },
+    {
+      "slug": "space-heater-with-thermostat-and-remote",
+      "file": "src/assets/images/guide-space-heater-with-thermostat-and-remote-1600.webp",
+      "sha256": "b3c2caba06270dd14e5481c92641a0aa2b9dff864720bf9bbbf591049107ff8c",
+      "dhash": "64643c5c5e67fef4",
+      "sourceUrl": "https://pixabay.com/photos/living-room-couch-interior-room-2732939/",
+      "sourceId": "2732939",
+      "role": "hero"
+    },
+    {
+      "slug": "space-heater-with-timer-and-remote",
+      "file": "src/assets/images/guide-space-heater-with-timer-and-remote-1600.webp",
+      "sha256": "0822587b2f71f9aada1bcbb92c4867760b85d97a2b575dcc0d08726364d8550a",
+      "dhash": "92f0f0f0e0e4ec2b",
+      "sourceUrl": "https://pixabay.com/photos/controls-indoors-room-computer-1853330/",
+      "sourceId": "1853330",
       "role": "hero"
     },
     {
@@ -407,30 +452,12 @@
       "role": "hero"
     },
     {
-      "slug": "space-heater-with-thermostat-and-remote",
-      "file": "src/assets/images/guide-space-heater-with-thermostat-and-remote-1600.webp",
-      "sha256": "b3c2caba06270dd14e5481c92641a0aa2b9dff864720bf9bbbf591049107ff8c",
-      "dhash": "64643c5c5e67fef4",
-      "sourceUrl": "https://pixabay.com/photos/living-room-couch-interior-room-2732939/",
-      "sourceId": "2732939",
-      "role": "hero"
-    },
-    {
-      "slug": "do-ceramic-heaters-use-a-lot-of-electricity",
-      "file": "src/assets/images/guide-do-ceramic-heaters-use-a-lot-of-electricity-1600.webp",
-      "sha256": "fda1416e6b00492d3d9a41abd357423ab4862feb2371f07f4c2bcdfed464acdd",
-      "dhash": "4aaf7f6d694d474d",
-      "sourceUrl": "https://pixabay.com/photos/room-interior-showpiece-design-1336497/",
-      "sourceId": "1336497",
-      "role": "hero"
-    },
-    {
-      "slug": "best-space-heater-for-small-room",
-      "file": "src/assets/images/guide-best-space-heater-for-small-room-1600.webp",
-      "sha256": "f788a006fb80e787f6da5991bd22dbf80c70b3aa5b5cd0c3e0f75ec0280770ff",
-      "dhash": "88183031383830f0",
-      "sourceUrl": "https://pixabay.com/photos/girl-asian-looking-up-model-555653/",
-      "sourceId": "555653",
+      "slug": "portable-heater-with-adjustable-thermostat",
+      "file": "src/assets/images/guide-portable-heater-with-adjustable-thermostat-1600.webp",
+      "sha256": "79907f29103ec5d419b38d76e9271cbe4f9be84d8ebb6f70f813f3c490501d53",
+      "dhash": "ca819bb68f8fb3c6",
+      "sourceUrl": "https://pixabay.com/photos/woman-asleep-girl-sleep-bed-cozy-2197947/",
+      "sourceId": "2197947",
       "role": "hero"
     }
   ]
