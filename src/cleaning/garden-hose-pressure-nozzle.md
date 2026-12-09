@@ -2,8 +2,8 @@
 layout: layouts/article.njk
 tags: guide
 title: Do Garden Hose “Pressure” Nozzles Actually Work?
-metaTitle: Do Garden Hose Pressure Nozzles Actually Work?
-description: A hose nozzle only shapes the water you already have. It will not replace a pressure washer. What it can rinse, what it cannot, and how to clear a clogged tip.
+metaTitle: "High Pressure Hose Nozzle & Attachment: Do They Work? (2026)"
+description: "High pressure hose nozzle and hose attachment guide: how a focused stream rinses patios, cars, and furniture, and what the JetStrike hose wand adds."
 dek: A nozzle can focus the water already in your hose. It cannot turn that hose into a pressure washer. Here is the difference, and what to do with it on a real patio.
 silo: cleaning
 siloName: Cleaning
@@ -121,6 +121,8 @@ faq:
     a: No. JetStrike is a hose wand that uses your home’s water, with no electricity, gas, or chemicals. The spray still depends on the pressure you already have.
   - q: Can I wash a car with only a hose nozzle?
     a: You can rinse loose dust and rinse soap off. A nozzle does not replace a wash mitt on stuck-on film, and a tight jet held close to paint or a decal is a good way to cause damage. Keep the stream moving, and save the brush for the dirty parts.
+  - q: "What is the best high pressure hose attachment for a garden hose?"
+    a: "The best high pressure hose attachment focuses your hose water into a tight, aimable stream and lets you switch patterns for each job. A wand-style attachment such as the JetStrike hose wand adds reach with a 17.09 in metal wand and a brass tip, uses a squeeze trigger, and needs no electricity, gas, or chemicals, so it is handy for rinsing patios, driveways, cars, and outdoor furniture."
 ---
 
 ## The short answer
