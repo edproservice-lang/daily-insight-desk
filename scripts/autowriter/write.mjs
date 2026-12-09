@@ -9,6 +9,7 @@ import { createHash } from "node:crypto";
 import yaml from "js-yaml";
 import { assignAuthor } from "../../src/_data/authors.js";
 import { insertAffiliateBanners } from "./banner-insert.mjs";
+import { storyAngle } from "./story-angle.mjs";
 import sharp from "sharp";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -671,12 +672,12 @@ ${list}
 4c. WHO IT'S FOR AND CALLS TO ACTION: in "## Who it's ideal for" use short bullets by situation ("If you ...: ..."). When a product is provided, put one natural affiliate CTA link in the paragraph right after the table (or the short answer, if there is no table), one in the "Who it's ideal for" section, and one in the benefits-only sales section; each anchor describes the benefit or the next step in 4-8 specific words (for example "see what's included and the current price"), and never "click here" or "buy now".
 5. FAQ: 4-6 real questions people search (phrase them like the People Also Ask box), answers 2-4 sentences, the first sentence answering directly.
 5b. STYLE: US spelling (color, not colour). No brand names except the product above. Do not copy the product facts word for word; paraphrase briefly and let the product box carry the details. Only attribute a claim to a source if that page is specifically about it; otherwise state general advice without attribution. Internal links must read naturally: if a target is only loosely related, write a short bridging sentence that gives the reader a real reason to click.
-6. Web Story: exactly 7 cards. Card 1 is a cover. The last card invites reading the full guide. Card titles 3-7 words, text max 18 words. For each card give a concrete stock-photo search query (2-4 plain words, a real scene, no brand names, no text) and alt text describing that scene. ${product ? 'Set "kind":"product" on exactly one card about the product itself; other cards "kind":"stock".' : 'All cards "kind":"stock".'}
+6. Web Story: exactly 7 cards. Card 1 is a cover. The last card invites reading the full guide. Card titles 3-7 words, text max 18 words. For each card give a concrete stock-photo search query (2-4 plain words, a real scene, no brand names, no text) and alt text describing that scene. ${product ? 'Set "kind":"product" on exactly one card about the product itself; other cards "kind":"stock".' : 'All cards "kind":"stock".'} Also give the Web Story its own SEO angle so it does not compete with the article in Google: "storyMetaTitle" is a short, visual Story title (max 48 chars; the page adds " — Web Story"), with a different phrasing from "title" and "metaTitle", for example "5 Quick Steps: ...", "... at a Glance", "... in Slides", "... Checklist in Slides". "storyMetaDescription" is a 110-155 char meta description for the Story that presents it as a quick visual story and ends with "Swipe through, then read the full guide." Benefits-only, no invented numbers, no testing claims.
 7. "related": choose the 3 most related existing articles (href from the list) with a one-sentence note on why.
 8. Mid-article photo: do not put any image, figure, or HTML in the body (the publisher inserts one photo later). Set "midImageSection" to the exact H2 text of a practical how-to section near the middle (not "The short answer", not pros/cons, not "who it's ideal for" or "who it is for"). Set "midImageQuery" to a 2-4 word stock-photo search for a real scene that illustrates that section (no brand names, no text in the scene). Set "midImageAlt" to one descriptive sentence for that photo that naturally includes the target keyword.
 
 Return ONLY JSON with this shape:
-{"title": "question or how-to headline, max 70 chars", "metaTitle": "max 60 chars", "description": "meta description 140-160 chars", "dek": "1-2 sentence standfirst", "slug": "lowercase-hyphen-slug", "readTimeNote": "", "heroQuery": "stock photo search for a wide hero image, 2-4 words", "heroAlt": "alt text for that hero", "midImageSection": "exact H2 text", "midImageQuery": "2-4 word photo search", "midImageAlt": "descriptive alt including the keyword", "body": "markdown", "toc": [{"heading": "exact H2 text", "label": "2-4 word label"}], "faq": [{"q": "", "a": ""}], "sources": [{"name": "Publisher, page title", "url": "https://...", "note": "one sentence on what it supports"}], "related": [{"href": "/path/", "title": "", "note": ""}], "story": [{"id": "short-id", "title": "", "text": "", "imageQuery": "", "alt": "", "kind": "stock"}]}
+{"title": "question or how-to headline, max 70 chars", "metaTitle": "max 60 chars", "description": "meta description 140-160 chars", "dek": "1-2 sentence standfirst", "slug": "lowercase-hyphen-slug", "readTimeNote": "", "heroQuery": "stock photo search for a wide hero image, 2-4 words", "heroAlt": "alt text for that hero", "midImageSection": "exact H2 text", "midImageQuery": "2-4 word photo search", "midImageAlt": "descriptive alt including the keyword", "body": "markdown", "toc": [{"heading": "exact H2 text", "label": "2-4 word label"}], "faq": [{"q": "", "a": ""}], "sources": [{"name": "Publisher, page title", "url": "https://...", "note": "one sentence on what it supports"}], "related": [{"href": "/path/", "title": "", "note": ""}], "storyMetaTitle": "short visual Web Story title, max 48 chars, different angle from the article title", "storyMetaDescription": "110-155 chars, quick visual story, ends: Swipe through, then read the full guide.", "story": [{"id": "short-id", "title": "", "text": "", "imageQuery": "", "alt": "", "kind": "stock"}]}
 ${feedback ? `\nYOUR PREVIOUS DRAFT FAILED THESE CHECKS. Fix every one:\n- ${feedback.join("\n- ")}\n` : ""}`;
 }
 
@@ -1082,6 +1083,20 @@ async function portrait(buf, out, contain = false) {
 }
 
 // ---------- writing an article ----------
+// Distinct visual SEO angle for the Web Story (story.metaTitle / story.metaDescription).
+function storyAngleFields(a, storyPages) {
+  const angle = storyAngle({
+    slug: a.slug,
+    articleTitle: a.title,
+    articleMetaTitle: a.metaTitle,
+    coverTitle: storyPages?.[0]?.title,
+    cards: storyPages || [],
+    proposed: { title: a.storyMetaTitle, description: a.storyMetaDescription },
+  });
+  return { metaTitle: angle.metaTitle, metaDescription: angle.metaDescription };
+}
+
+
 function frontMatter(a, item, wc, heroCredit, storyPages) {
   const silo = silos.find((s) => s.slug === item.silo);
   const tocMap = new Map((a.toc || []).map((t) => [t.heading.trim(), t.label]));
@@ -1093,7 +1108,12 @@ function frontMatter(a, item, wc, heroCredit, storyPages) {
     authorId: assignAuthor(item.silo, a.slug),
     hero: `/assets/images/guide-${a.slug}`, heroHeight: 900, heroAlt: a.heroAlt, heroCaption: heroCredit.startsWith("Daily Insight Desk") ? "Illustration by Daily Insight Desk." : `Stock photo: ${heroCredit}`,
     ogImage: `/assets/images/guide-${a.slug}-1600.webp`, ogAlt: a.heroAlt, permalink: `/${item.silo}/${a.slug}/`,
-    story: { slug: a.slug, ...(item.product ? { product: item.product } : {}), pages: storyPages },
+    story: {
+      slug: a.slug,
+      ...storyAngleFields(a, storyPages),
+      ...(item.product ? { product: item.product } : {}),
+      pages: storyPages,
+    },
     related: a.related.slice(0, 3), toc, faq: a.faq.map((f) => ({ q: f.q, a: f.a })),
     ...(item.cluster ? { cluster: item.cluster, clusterRole: item.role || "support" } : {}),
     autowriter: { provider: a._provider || "gemini", model: a._model, queueId: item.id },
@@ -1155,7 +1175,7 @@ async function repairDraft(a, errs, item, existing, provider) {
   const prompt = `You previously wrote a Daily Insight Desk article as JSON. It failed these quality checks:
 - ${errs.join("\n- ")}
 
-Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story).
+Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story, storyMetaTitle, storyMetaDescription).
 Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
 ${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
 

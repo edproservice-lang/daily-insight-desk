@@ -21,6 +21,8 @@ permalink: /cleaning/garment-steamer-vs-iron/
 
 story:
   slug: garment-steamer-vs-iron
+  metaTitle: "Steamer or Iron? A Quick Visual Pick"
+  metaDescription: "Swipe through a quick side-by-side of when a handheld steamer shines and when an iron wins, fabric by fabric, then read the full guide."
   product: rowelle
   pages:
     - id: cover

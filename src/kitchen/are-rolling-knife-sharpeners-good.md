@@ -21,6 +21,8 @@ permalink: /kitchen/are-rolling-knife-sharpeners-good/
 
 story:
   slug: are-rolling-knife-sharpeners-good
+  metaTitle: "Rolling Sharpeners in 5 Quick Slides"
+  metaDescription: "A quick visual look at how magnetic rolling knife sharpeners hold the angle, which knives they suit, and easy care. Swipe through, then read the full guide."
   product: katusharp
   pages:
     - id: cover

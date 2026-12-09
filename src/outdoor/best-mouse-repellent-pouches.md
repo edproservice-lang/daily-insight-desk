@@ -20,6 +20,8 @@ ogAlt: A natural repellent pouch sitting on a wooden garage shelf.
 permalink: /outdoor/best-mouse-repellent-pouches/
 story:
   slug: best-mouse-repellent-pouches
+  metaTitle: "Mouse Pouch Shopping Checklist in Slides"
+  metaDescription: "A quick visual checklist of what to look for in botanical mouse repellent pouches: scent, material and placement. Swipe through, then read the full guide."
   product: repelnest
   pages:
     - id: card-1

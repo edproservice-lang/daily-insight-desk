@@ -21,6 +21,8 @@ permalink: /cleaning/garden-hose-pressure-nozzle/
 
 story:
   slug: garden-hose-pressure-nozzle
+  metaTitle: "Hose Nozzle Spray Patterns, Visually"
+  metaDescription: "See how a garden hose nozzle shapes the water for rinsing, and which spray pattern suits each outdoor job. Swipe through, then read the full guide."
   product: jetstrike
   pages:
     - id: cover

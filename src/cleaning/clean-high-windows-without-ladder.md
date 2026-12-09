@@ -20,6 +20,8 @@ ogAlt: Hands spraying and wiping an indoor window with a white cloth
 permalink: /cleaning/clean-high-windows-without-ladder/
 story:
   slug: clean-high-windows-without-ladder
+  metaTitle: "High Windows, No Ladder: 5 Quick Steps"
+  metaDescription: "A quick visual walkthrough of cleaning tall indoor windows from the floor: tools, squeegee strokes and edges. Swipe through, then read the full guide."
   product: windobotz
   pages:
     - id: cover

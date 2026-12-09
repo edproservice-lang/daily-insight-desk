@@ -20,6 +20,8 @@ ogAlt: A kitchen knife resting on sliced leeks on a wooden cutting board.
 permalink: /kitchen/how-often-should-you-sharpen-kitchen-knives/
 story:
   slug: how-often-should-you-sharpen-kitchen-knives
+  metaTitle: "Signs Your Kitchen Knife Needs Sharpening"
+  metaDescription: "Swipe through quick visual signs that a kitchen knife is ready for sharpening, plus simple edge-care habits, then read the full guide."
   product: cloedar
   pages:
     - id: card-1

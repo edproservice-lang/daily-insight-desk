@@ -20,6 +20,8 @@ ogAlt: Clean, organized garage storage area free of rodent activity.
 permalink: /outdoor/do-mice-repellent-pouches-work/
 story:
   slug: do-mice-repellent-pouches-work
+  metaTitle: "How Scent Pouches Deter Mice, Visually"
+  metaDescription: "Swipe through a quick visual explainer of how botanical scent pouches work in enclosed spaces, plus sealing gaps and storing food. Then read the full guide."
   product: repelnest
   pages:
     - id: cover
