@@ -37,17 +37,21 @@ for (const file of htmlFiles) {
   if (!html.includes(site.ga)) fail(`${urlPath} is missing the Analytics tag`);
   if (!/<title>[^<]+<\/title>/.test(html)) fail(`${urlPath} is missing a title`);
   if (!/name="description" content="[^"]+"/.test(html)) fail(`${urlPath} is missing a meta description`);
-  const canonical = html.match(/rel="canonical" href="([^"]+)"/);
-  if (!canonical) fail(`${urlPath} is missing a canonical`);
-  else if (!canonical[1].startsWith("https://dailyinsightdesk.com")) {
-    fail(`${urlPath} canonical is not on https://dailyinsightdesk.com`);
-  } else if (!html.includes('name="robots" content="noindex"')) {
-    const expected = `https://dailyinsightdesk.com${urlPath}`;
-    if (canonical[1] !== expected) fail(`${urlPath} canonical is ${canonical[1]}, expected ${expected}`);
+
+  if (urlPath !== "/404.html") {
+    const canonical = html.match(/rel="canonical" href="([^"]+)"/);
+    if (!canonical) fail(`${urlPath} is missing a canonical`);
+    else if (!canonical[1].startsWith("https://dailyinsightdesk.com")) {
+      fail(`${urlPath} canonical is not on https://dailyinsightdesk.com`);
+    } else if (!html.includes('name="robots" content="noindex"')) {
+      const expected = `https://dailyinsightdesk.com${urlPath}`;
+      if (canonical[1] !== expected) fail(`${urlPath} canonical is ${canonical[1]}, expected ${expected}`);
+    }
+    if (!html.includes('property="og:url"')) fail(`${urlPath} is missing Open Graph URL`);
   }
+
   if (!html.includes('property="og:title"')) fail(`${urlPath} is missing Open Graph title`);
   if (!html.includes('property="og:description"')) fail(`${urlPath} is missing Open Graph description`);
-  if (!html.includes('property="og:url"')) fail(`${urlPath} is missing Open Graph URL`);
   if ((html.match(/<h1[\s>]/g) || []).length !== 1) fail(`${urlPath} should have exactly one h1`);
   if (/faceless|jvz4\.com|jvzoo/i.test(html)) fail(`${urlPath} still mentions Faceless Forge or JVZoo`);
   if (/<form[\s>]/i.test(html)) fail(`${urlPath} has a form; the newsletter must not pretend to collect email`);

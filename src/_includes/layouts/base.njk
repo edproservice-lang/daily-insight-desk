@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ metaTitle or (title ~ " · Daily Insight Desk") }}</title>
   <meta name="description" content="{{ description }}">
-  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {% if page.url != "/404.html" %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
   <link rel="alternate" type="application/rss+xml" title="Daily Insight Desk" href="{{ site.url }}/feed.xml">
   {% if robots %}<meta name="robots" content="{{ robots }}">{% endif %}
   {% if site.googleSiteVerification %}
@@ -20,7 +20,7 @@
   <meta property="og:type" content="{{ ogType or "website" }}">
   <meta property="og:title" content="{{ metaTitle or title }}">
   <meta property="og:description" content="{{ description }}">
-  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  {% if page.url != "/404.html" %}<meta property="og:url" content="{{ site.url }}{{ page.url }}">{% endif %}
   <meta property="og:image" content="{{ site.url }}{{ ogImage or "/assets/images/og.jpg" }}">
   <meta property="og:image:alt" content="{{ ogAlt or "A sunlit table by an open door, with a cutting board and a garden hose on the patio." }}">
   <meta name="twitter:card" content="summary_large_image">
@@ -42,7 +42,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', '{{ site.ga }}');
+    gtag('config', '{{ site.ga }}', { page_location: window.location.href, page_path: window.location.pathname + window.location.search });
   </script>
   <script type="application/ld+json">
   {
