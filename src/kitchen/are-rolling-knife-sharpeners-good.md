@@ -2,14 +2,14 @@
 layout: layouts/article.njk
 tags: guide
 title: Are Rolling Knife Sharpeners Good? An Honest Look at the Magnet-and-Disc Trend
-metaTitle: "Are Rolling Knife Sharpeners Good? Holkeem vs KatuSharp"
-description: Rolling knife sharpeners lock the angle with a magnet so you only have to roll. See how they compare with pull-through gadgets and whetstones.
+metaTitle: "Holkeem Knife Sharpener Review: Are Rolling Sharpeners Good?"
+description: "Holkeem knife sharpener review: a rolling sharpener with a magnetic angle base and two diamond discs, compared with pull-through gadgets and whetstones."
 dek: A rolling sharpener takes the hardest part of sharpening, holding the angle, out of your hands. That makes it a real upgrade over a pull-through slot for most home cooks. It does not make it a whetstone, and it is not a fit for every knife in the block.
 silo: kitchen
 siloName: Kitchen
 authorId: emma-collins
 date: 2026-11-18
-updated: 2026-12-02
+updated: 2026-12-09
 readTime: 8 min read
 hero: /assets/images/guide-rolling-sharpener
 heroHeight: 900
