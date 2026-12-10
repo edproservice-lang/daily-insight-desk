@@ -128,12 +128,12 @@ autowriter:
 
 An outlet space heater is a compact heating unit that plugs directly into an electrical wall receptacle without a power cord. It warms zones up to 12 square meters using ceramic heating plates and internal fans. For localized heating, the Warmmio portable heater offers an efficient plug-and-play solution with built-in digital controls and automatic safety shut-offs.
 
-| Option | How it works | Best for | Good to know |
-| --- | --- | --- | --- |
-| Outlet Space Heater (Warmmio) | Ceramic heating plates plug directly into wall | Spot heating rooms up to 12 sq meters | Built-in shut-off and thermostat controls |
-| Standard Tower Fan Heater | Forced-air wire element on floor cord | Medium-sized living rooms | Needs dedicated floor footprint and clearance |
-| Oil-Filled Radiator | Liquid reservoir radiates gentle passive heat | Whole-room overnight heating | Slower initial warmup; heavy floor unit |
-| Infrared Cabinet Heater | Quartz tubes emit direct radiant beam | Open drafty workshops | Heats objects directly rather than room air |
+| Option | How it works | Best for |
+| --- | --- | --- |
+| Outlet Space Heater (Warmmio) | Ceramic heating plates plug directly into wall | Spot heating rooms up to 12 sq meters |
+| Standard Tower Fan Heater | Forced-air wire element on floor cord | Medium-sized living rooms |
+| Oil-Filled Radiator | Liquid reservoir radiates gentle passive heat | Whole-room overnight heating |
+| Infrared Cabinet Heater | Quartz tubes emit direct radiant beam | Open drafty workshops |
 
 If you want supplemental warmth without floor clutter or trailing cords, you can review Warmmio portable heater availability and specifications to see how a direct-plug ceramic design fits your space.
 
