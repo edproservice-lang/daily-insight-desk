@@ -477,6 +477,15 @@
       "sourceUrl": "https://pixabay.com/photos/lantern-wooden-wall-lamp-lighting-1864627/",
       "sourceId": "1864627",
       "role": "hero"
+    },
+    {
+      "slug": "do-wall-mounted-space-heaters-work",
+      "file": "src/assets/images/guide-do-wall-mounted-space-heaters-work-1600.webp",
+      "sha256": "b34e078bcb86b758a2ae741b8cef974e130f26207bc6cf40f66af765451c506b",
+      "dhash": "f8dd9d9c5ceae0fc",
+      "sourceUrl": "https://pixabay.com/photos/furniture-living-room-modern-998265/",
+      "sourceId": "998265",
+      "role": "hero"
     }
   ]
 }
