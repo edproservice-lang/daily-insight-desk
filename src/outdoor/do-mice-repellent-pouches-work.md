@@ -9,7 +9,7 @@ silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-29
-updated: 2026-12-09
+updated: 2026-12-10
 readTime: 7 min read
 hero: /assets/images/guide-do-mice-repellent-pouches-work
 heroHeight: 900
@@ -122,6 +122,10 @@ faq:
     a: "Yes, mouse repellent pouches are effective as a deterrent in enclosed, low-airflow spaces such as garages, attics, sheds, storage bins, and vehicles, where the botanical scent can build up. They work best alongside sealed entry points and clean, airtight food storage."
   - q: "How do mouse repellent pouches work, and where should I place them?"
     a: "The pouches release a steady botanical scent, such as peppermint, that mice prefer to avoid. Place them along wall edges, near door gaps and other entry points, inside storage totes, and in vehicle engine bays, and refresh them as the scent fades."
+  - q: "Are mouse repellent pouches effective?"
+    a: "Botanical scent pouches provide a reliable and poison-free deterrent that keeps rodents out of enclosed spaces without messy cleanup. Discover top selections and property protection choices in [best mouse repellent pouches](/outdoor/best-mouse-repellent-pouches/)."
+  - q: "How long does mouse repellent last?"
+    a: "Repellent pouches deliver ongoing protection as long as they continuously emit active botanical oils to deter rodents. For complete details on pouch lifespan and replacement schedules, see [how long do mouse repellent pouches last](/outdoor/how-long-do-mouse-repellent-pouches-last/)."
 cluster: mouse-repellent-pouches
 clusterRole: pillar
 autowriter:
