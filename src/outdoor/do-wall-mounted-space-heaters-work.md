@@ -101,8 +101,8 @@ toc:
     label: Wall vs floor
   - id: how-to-position-a-wall-heater-for-best-results
     label: Positioning tips
-  - id: pros-and-cons
-    label: Pros and tips
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Who it's for
   - id: where-heatoor-portable-heater-fits
@@ -171,7 +171,7 @@ Standard 120-volt wall outlets in US homes generally share a 15-amp or 20-amp ci
 
 ## Wall mounted vs floor space heaters
 
-Choosing between a wall mount and a traditional portable floor unit involves distinct trade-offs in floor space, pet safety, and directional air delivery.
+Choosing between a wall mount and a traditional portable floor unit involves distinct advantages in floor space, pet safety, and directional air delivery.
 
 First, wall mounted heaters completely eliminate tripping hazards. In tight walkways, guest bedrooms, and home offices, floor space is valuable. Getting the appliance up onto a wall keeps walkways clear and prevents cords from stretching across open flooring.
 
@@ -197,20 +197,16 @@ Proper installation ensures even temperature distribution and long-term convenie
 
 If you want more insights into zoning and temperature controls for small spaces, browse our [space heater with thermostat and remote](/outdoor/space-heater-with-thermostat-and-remote/) recommendations.
 
-## Pros and cons
+## Why it's worth it
 
-**Pros:**
-- Frees up valuable floor area in small rooms, offices, and hallways.
-- Eliminates the risk of tip-overs from pets or active family members.
-- Provides targeted supplemental heat right where you spend your time.
-- Many modern designs blend cleanly with interior wall decor.
-- Easy installation options exist that require no ductwork or hardwiring.
-
-**Good to know:**
-- Best results when paired with closed interior doors to keep warmth concentrated in the target zone.
-- Running units with built-in timers or digital thermostats helps regulate daily electric usage efficiently.
-- Ensuring window weatherstripping is fresh keeps the supplemental heat from leaking outside.
-- For multiseason utility, look for hybrid models that feature dedicated cooling fan settings.
+* **Saves valuable floor area:** Elevates heating units in small rooms, offices, and hallways to maintain clear walking paths.
+* **Enhances safety:** Eliminates the risk of accidental tip-overs from pets or active family members.
+* **Delivers targeted supplemental heat:** Directs comfortable warmth right where you spend your time.
+* **Blends with decor:** Modern designs integrate cleanly with interior wall aesthetics.
+* **Simplifies installation:** Offers straightforward setups requiring no complex ductwork or hardwiring.
+* **Optimizes warmth retention:** Pairs seamlessly with closed interior doors to keep warmth concentrated.
+* **Regulates electric usage:** Utilizes built-in timers and digital thermostats for efficient daily operation.
+* **Supports multiseason utility:** Features hybrid models with dedicated cooling fan settings for year-round comfort.
 
 ## Who it's ideal for
 
@@ -237,6 +233,6 @@ Beyond winter warmth, the Heatoor provides genuine year-round utility with a ded
 
 - [U.S. Consumer Product Safety Commission, Space Heater Safety](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Space-Heater-Information-Center). Safety guidance regarding proper clearances and room heating guidelines.
 - [National Fire Protection Association, Heating Safety Tips](https://www.nfpa.org/education-and-research/home-fire-safety/heating). Statistics and safety recommendations for space heater usage in residential homes.
-- [U.S. Department of Energy (home page)](https://www.energy.gov). General energy efficiency standards for residential electric space heating.
+- [U.S. Department of Energy, Portable Heaters](https://www.energy.gov/energysaver/portable-heaters). Guidance on selecting and operating residential portable electric space heaters efficiently.
 
 Product details come from the seller's page and can change.

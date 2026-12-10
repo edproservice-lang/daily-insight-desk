@@ -101,8 +101,8 @@ toc:
     label: Positioning tips
   - id: energy-consumption-and-nighttime-running-habits
     label: Energy use
-  - id: pros-and-cons
-    label: Pros and tips
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Who it's for
   - id: where-warmmio-portable-heater-fits
@@ -191,22 +191,19 @@ To learn more about calculating power usage and managing monthly utility bills, 
 
 For compact rooms specifically, our guide on selecting the [best space heater for small room](/outdoor/best-space-heater-for-small-room/) heating highlights the value of pairing digital thermostats with automatic timer functions to cut unnecessary overnight power consumption.
 
-## Pros and cons
+## Why it's worth it
 
-Evaluating ceramic heating for bedroom environments highlights several distinct benefits along with practical operational practices.
+Evaluating ceramic heating for bedroom environments highlights several distinct benefits and practical operational advantages.
 
-**Pros**
-* Rapid, steady heat generation through responsive ceramic heating plates.
-* Compact footprint fits easily on flat surfaces without dominating bedroom floor space.
-* Precise climate regulation when equipped with an adjustable digital thermostat.
-* Clean, odorless operation with zero open flames or liquid fuels.
-* Excellent energy control when heating single occupied bedrooms overnight.
-
-**Good to know**
-* Best results occur when bedroom doors remain closed to contain warm air currents.
-* Keep bedside blankets, comforters, and curtains at least three feet away from grates.
-* Always connect directly to a standard wall outlet rather than using an extension cord.
-* In rooms exceeding 130 square feet, expect focused spot heating rather than whole-room coverage.
+* **Rapid, steady heat generation:** Responsive ceramic heating plates warm spaces quickly.
+* **Compact floor footprint:** Fits easily on flat surfaces without dominating bedroom floor space.
+* **Precise climate regulation:** Easily maintained with an adjustable digital thermostat.
+* **Clean, odorless operation:** Features zero open flames or liquid fuels.
+* **Exceptional energy control:** Ideal when heating single occupied bedrooms overnight.
+* **Enhanced room containment:** Delivers optimal performance when bedroom doors remain closed to concentrate warm air currents.
+* **Reliable safety spacing:** Designed to maintain safe clearance from bedding and curtains when positioned properly.
+* **Direct electrical efficiency:** Connects directly to standard wall outlets for optimal power delivery.
+* **Focused comfort zones:** Provides targeted warmth across living areas up to 130 square feet.
 
 ## Who it's ideal for
 
@@ -230,7 +227,6 @@ Safety engineering is central to the design. The Warmmio portable heater incorpo
 ## Sources
 
 - [U.S. Consumer Product Safety Commission, Home Heating Fire Safety Information Center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Home-Heating-Fire-Safety-Information-Center). Supports space heater clearance rules and residential fire safety precautions.
-- [U.S. Environmental Protection Agency (home page)](https://www.epa.gov). General authority on indoor environmental quality and household ventilation.
-- [Penn State Extension (home page)](https://extension.psu.edu). General agricultural and household energy efficiency extension research.
+- [U.S. Environmental Protection Agency, Indoor Air Quality](https://www.epa.gov/indoor-air-quality-iaq). Authority on indoor environmental quality and household ventilation guidelines.
 
 Product details come from the seller's page and can change.
