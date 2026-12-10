@@ -335,6 +335,15 @@
       "role": "hero"
     },
     {
+      "slug": "is-a-small-ceramic-heater-enough-for-a-bedroom",
+      "file": "src/assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-1600.webp",
+      "sha256": "40d5c9a5e1de433370de5552a0fd2f4de9da60b0fd0cd01d7ae2c7e78a9ca37e",
+      "dhash": "5d794842465b970f",
+      "sourceUrl": "https://pixabay.com/photos/bedroom-interior-design-house-room-5772286/",
+      "sourceId": "5772286",
+      "role": "hero"
+    },
+    {
       "slug": "is-keeping-mice-out-of-your-garage-worth-it",
       "file": "src/assets/images/guide-is-how-to-keep-mice-out-of-garage-worth-it-1600.webp",
       "sha256": "572a02408c487cbc088c0b4478807f200350f41510b6d6ffc53a013045be8f16",
@@ -461,12 +470,12 @@
       "role": "hero"
     },
     {
-      "slug": "is-a-small-ceramic-heater-enough-for-a-bedroom",
-      "file": "src/assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-1600.webp",
-      "sha256": "40d5c9a5e1de433370de5552a0fd2f4de9da60b0fd0cd01d7ae2c7e78a9ca37e",
-      "dhash": "5d794842465b970f",
-      "sourceUrl": "https://pixabay.com/photos/bedroom-interior-design-house-room-5772286/",
-      "sourceId": "5772286",
+      "slug": "best-wall-mounted-space-heater",
+      "file": "src/assets/images/guide-best-wall-mounted-space-heater-1600.webp",
+      "sha256": "c723f2d870aa7289fcf2d65f48bbf3bfa3929acccf8b408130fb658f22e52ebf",
+      "dhash": "f8b4b4ecece8f8f8",
+      "sourceUrl": "https://pixabay.com/photos/lantern-wooden-wall-lamp-lighting-1864627/",
+      "sourceId": "1864627",
       "role": "hero"
     }
   ]
