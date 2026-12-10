@@ -22,8 +22,8 @@
     {
       "slug": "do-cleaning-tablets-replace-spray-bottles",
       "file": "src/assets/images/guide-tablets-1600.webp",
-      "sha256": "8ea00c0b291a5d466973ff038e77495fe82f7afbcce6aa0bfe53d7a336fdeb69",
-      "dhash": "0c0c4c4d4d4d0d8d",
+      "sha256": "2a7d2635ef89c3f7a212aec6815a5c46bdf0f072381414359d6efdda15aa3fb6",
+      "dhash": "20080c0c4c4d4c48",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
@@ -335,6 +335,15 @@
       "role": "hero"
     },
     {
+      "slug": "is-a-small-ceramic-heater-enough-for-a-bedroom",
+      "file": "src/assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-1600.webp",
+      "sha256": "40d5c9a5e1de433370de5552a0fd2f4de9da60b0fd0cd01d7ae2c7e78a9ca37e",
+      "dhash": "5d794842465b970f",
+      "sourceUrl": "https://pixabay.com/photos/bedroom-interior-design-house-room-5772286/",
+      "sourceId": "5772286",
+      "role": "hero"
+    },
+    {
       "slug": "is-keeping-mice-out-of-your-garage-worth-it",
       "file": "src/assets/images/guide-is-how-to-keep-mice-out-of-garage-worth-it-1600.webp",
       "sha256": "572a02408c487cbc088c0b4478807f200350f41510b6d6ffc53a013045be8f16",
@@ -398,6 +407,15 @@
       "role": "hero"
     },
     {
+      "slug": "portable-heater-with-adjustable-thermostat",
+      "file": "src/assets/images/guide-portable-heater-with-adjustable-thermostat-1600.webp",
+      "sha256": "79907f29103ec5d419b38d76e9271cbe4f9be84d8ebb6f70f813f3c490501d53",
+      "dhash": "ca819bb68f8fb3c6",
+      "sourceUrl": "https://pixabay.com/photos/woman-asleep-girl-sleep-bed-cozy-2197947/",
+      "sourceId": "2197947",
+      "role": "hero"
+    },
+    {
       "slug": "remove-moss-from-patio-without-pressure-washer",
       "file": "src/assets/images/guide-remove-moss-from-patio-without-pressure-washer-1600.webp",
       "sha256": "a66ee43ed1c4c2cc95b4fa429f3e2accfe6c4226666d5b2cb633f87a0d34448f",
@@ -452,12 +470,21 @@
       "role": "hero"
     },
     {
-      "slug": "portable-heater-with-adjustable-thermostat",
-      "file": "src/assets/images/guide-portable-heater-with-adjustable-thermostat-1600.webp",
-      "sha256": "79907f29103ec5d419b38d76e9271cbe4f9be84d8ebb6f70f813f3c490501d53",
-      "dhash": "ca819bb68f8fb3c6",
-      "sourceUrl": "https://pixabay.com/photos/woman-asleep-girl-sleep-bed-cozy-2197947/",
-      "sourceId": "2197947",
+      "slug": "best-wall-mounted-space-heater",
+      "file": "src/assets/images/guide-best-wall-mounted-space-heater-1600.webp",
+      "sha256": "c723f2d870aa7289fcf2d65f48bbf3bfa3929acccf8b408130fb658f22e52ebf",
+      "dhash": "f8b4b4ecece8f8f8",
+      "sourceUrl": "https://pixabay.com/photos/lantern-wooden-wall-lamp-lighting-1864627/",
+      "sourceId": "1864627",
+      "role": "hero"
+    },
+    {
+      "slug": "do-wall-mounted-space-heaters-work",
+      "file": "src/assets/images/guide-do-wall-mounted-space-heaters-work-1600.webp",
+      "sha256": "b34e078bcb86b758a2ae741b8cef974e130f26207bc6cf40f66af765451c506b",
+      "dhash": "f8dd9d9c5ceae0fc",
+      "sourceUrl": "https://pixabay.com/photos/furniture-living-room-modern-998265/",
+      "sourceId": "998265",
       "role": "hero"
     }
   ]
