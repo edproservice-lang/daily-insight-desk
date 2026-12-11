@@ -15,7 +15,6 @@
   <meta name="msvalidate.01" content="{{ site.msValidate }}">
   {% endif %}
   <meta name="theme-color" content="#f3eee6">
-  <meta property="og:site_name" content="Daily Insight Desk">
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="{{ ogType or "website" }}">
   <meta property="og:title" content="{{ metaTitle or title }}">
@@ -36,9 +35,7 @@
   {% endif %}
   <link rel="preload" href="/assets/fonts/fraunces-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css">
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga }}"></script>
-<script>
+  <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     
@@ -54,7 +51,11 @@
     });
     
     // Check for previously saved consent preference
-    var storedConsent = localStorage.getItem('cookie_consent');
+    try {
+        var storedConsent = localStorage.getItem('cookie_consent');
+    } catch (e) {
+        var storedConsent = null;
+    }
     if (storedConsent === 'accept_all') {
         gtag('consent', 'update', {
             ad_storage: 'granted',
@@ -69,6 +70,8 @@
     gtag('js', new Date());
     gtag('config', '{{ site.ga }}');
 </script>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga }}"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -124,11 +127,11 @@
       var acceptAll = document.getElementById('accept-all');
       var essentialOnly = document.getElementById('essential-only');
       var privacyChoices = document.getElementById('privacy-choices');
-      var storedConsent = localStorage.getItem('cookie_consent');
+      try { var storedConsent = localStorage.getItem('cookie_consent'); } catch (e) { var storedConsent = null; }
 
       function showBanner() {
         banner.removeAttribute('hidden');
-        banner.focus();
+        banner.focus({preventScroll:true});
       }
 
       function hideBanner() {
@@ -136,7 +139,11 @@
       }
 
       function setConsent(consentKey) {
-        localStorage.setItem('cookie_consent', consentKey);
+        try {
+            localStorage.setItem('cookie_consent', consentKey);
+        } catch (e) {
+            // blocked storage
+        }
         if (consentKey === 'accept_all') {
           gtag('consent', 'update', {
             ad_storage: 'granted',
