@@ -894,3 +894,45 @@ h3.recommend-title {
   gap: 0.9rem;
   margin: 0.6rem 0 0;
 }
+
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--moss);
+  color: #f6f1e7;
+  padding: 0.75rem 1rem;
+  z-index: 9999;
+  font-size: 0.875rem;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cookie-banner[hidden] {
+  display: none;
+}
+
+.cookie-banner p {
+  margin: 0 0 0.5rem;
+}
+
+.cookie-banner a {
+  color: #f6f1e7;
+  text-decoration: underline;
+}
+
+.cookie-banner a:hover,
+.cookie-banner a:focus-visible {
+  color: #fff;
+}
+
+.cookie-banner .btn {
+  background: var(--brass);
+  color: #f7f3ea;
+}
+
+.cookie-banner .btn:hover,
+.cookie-banner .btn:focus-visible {
+  background: var(--moss-mid);
+  color: #fff;
+}
