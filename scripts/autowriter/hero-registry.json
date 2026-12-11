@@ -227,6 +227,15 @@
       "role": "hero"
     },
     {
+      "slug": "best-wall-mounted-space-heater",
+      "file": "src/assets/images/guide-best-wall-mounted-space-heater-1600.webp",
+      "sha256": "c723f2d870aa7289fcf2d65f48bbf3bfa3929acccf8b408130fb658f22e52ebf",
+      "dhash": "f8b4b4ecece8f8f8",
+      "sourceUrl": "https://pixabay.com/photos/lantern-wooden-wall-lamp-lighting-1864627/",
+      "sourceId": "1864627",
+      "role": "hero"
+    },
+    {
       "slug": "ceramic-plug-in-heater",
       "file": "src/assets/images/guide-ceramic-plug-in-heater-1600.webp",
       "sha256": "bc5a95de7f5c81807eb6a582a91bd18c6e8adfd5b0c37498756efbaf683b30f7",
@@ -269,6 +278,15 @@
       "dhash": "3838384c4c0c0c2c",
       "sourceUrl": "",
       "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "do-wall-mounted-space-heaters-work",
+      "file": "src/assets/images/guide-do-wall-mounted-space-heaters-work-1600.webp",
+      "sha256": "b34e078bcb86b758a2ae741b8cef974e130f26207bc6cf40f66af765451c506b",
+      "dhash": "f8dd9d9c5ceae0fc",
+      "sourceUrl": "https://pixabay.com/photos/furniture-living-room-modern-998265/",
+      "sourceId": "998265",
       "role": "hero"
     },
     {
@@ -470,21 +488,30 @@
       "role": "hero"
     },
     {
-      "slug": "best-wall-mounted-space-heater",
-      "file": "src/assets/images/guide-best-wall-mounted-space-heater-1600.webp",
-      "sha256": "c723f2d870aa7289fcf2d65f48bbf3bfa3929acccf8b408130fb658f22e52ebf",
-      "dhash": "f8b4b4ecece8f8f8",
-      "sourceUrl": "https://pixabay.com/photos/lantern-wooden-wall-lamp-lighting-1864627/",
-      "sourceId": "1864627",
+      "slug": "best-small-portable-heater",
+      "file": "src/assets/images/guide-best-small-portable-heater-1600.webp",
+      "sha256": "95e0a9fa29341f582536841bc8ada27f73254eb3ae320e526c858a368a0814d3",
+      "dhash": "ce42c12c0d430686",
+      "sourceUrl": "https://pixabay.com/photos/coffee-drink-caffeine-beverage-cup-6371149/",
+      "sourceId": "6371149",
       "role": "hero"
     },
     {
-      "slug": "do-wall-mounted-space-heaters-work",
-      "file": "src/assets/images/guide-do-wall-mounted-space-heaters-work-1600.webp",
-      "sha256": "b34e078bcb86b758a2ae741b8cef974e130f26207bc6cf40f66af765451c506b",
-      "dhash": "f8dd9d9c5ceae0fc",
-      "sourceUrl": "https://pixabay.com/photos/furniture-living-room-modern-998265/",
-      "sourceId": "998265",
+      "slug": "best-wall-outlet-space-heater",
+      "file": "src/assets/images/guide-best-wall-outlet-space-heater-1600.webp",
+      "sha256": "d7ef89d5d88362ee7baad392021f8de16aa3701d04abfeda348da5397c84f32a",
+      "dhash": "34305c54bcac2493",
+      "sourceUrl": "https://pixabay.com/photos/merry-christmas-man-woman-dog-pet-2425121/",
+      "sourceId": "2425121",
+      "role": "hero"
+    },
+    {
+      "slug": "is-wall-outlet-space-heater-worth-it",
+      "file": "src/assets/images/guide-is-wall-outlet-space-heater-worth-it-1600.webp",
+      "sha256": "efe571ffda4e2cb798ea8d164b8d5c0af2555fe78b896abe5698e23a245a906c",
+      "dhash": "fed8f2d3b0a989a6",
+      "sourceUrl": "https://pixabay.com/photos/baby-boy-interior-room-inside-lamp-3368017/",
+      "sourceId": "3368017",
       "role": "hero"
     }
   ]
