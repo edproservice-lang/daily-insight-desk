@@ -495,6 +495,15 @@
       "sourceUrl": "https://pixabay.com/photos/coffee-drink-caffeine-beverage-cup-6371149/",
       "sourceId": "6371149",
       "role": "hero"
+    },
+    {
+      "slug": "best-wall-outlet-space-heater",
+      "file": "src/assets/images/guide-best-wall-outlet-space-heater-1600.webp",
+      "sha256": "d7ef89d5d88362ee7baad392021f8de16aa3701d04abfeda348da5397c84f32a",
+      "dhash": "34305c54bcac2493",
+      "sourceUrl": "https://pixabay.com/photos/merry-christmas-man-woman-dog-pet-2425121/",
+      "sourceId": "2425121",
+      "role": "hero"
     }
   ]
 }
