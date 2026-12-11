@@ -28,8 +28,15 @@
         },
         {
           "key": "Content-Security-Policy-Report-Only",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdn.ampproject.org; style-src 'self' 'unsafe-inline' https://cdn.ampproject.org; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://region1.google-analytics.com https://stats.g.doubleclick.net https://www.google.com https://ampcid.google.com https://cdn.ampproject.org https://amp-error-reporting.appspot.com; frame-src 'self' https://www.googletagmanager.com https://www.google.com; worker-src 'self' blob: https://cdn.ampproject.org; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; media-src 'self'"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdn.ampproject.org; style-src 'self' 'unsafe-inline' https://cdn.ampproject.org; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://region1.google-analytics.com https://stats.g.doubleclick.net https://www.google.com https://ampcid.google.com https://cdn.ampproject.org https://amp-error-reporting.appspot.com https://push-worker.contatoeterndigital.workers.dev; frame-src 'self' https://www.googletagmanager.com https://www.google.com; worker-src 'self' blob: https://cdn.ampproject.org; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; media-src 'self'"
         }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" },
+        { "key": "Service-Worker-Allowed", "value": "/" }
       ]
     }
   ],

@@ -98,6 +98,8 @@ function withAffiliateNote(content) {
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ public: "." });
+  eleventyConfig.addPassthroughCopy({ "src/push-optin.js": "push-optin.js" });
+  eleventyConfig.addPassthroughCopy({ "sw.js": "sw.js" });
 
   const markdown = markdownIt({
     html: true,
