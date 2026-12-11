@@ -936,3 +936,21 @@ h3.recommend-title {
   background: var(--moss-mid);
   color: #fff;
 }
+
+#privacy-choices {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  color: var(--ink);
+  text-decoration: none;
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+#privacy-choices:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 3px;
+}
