@@ -504,6 +504,15 @@
       "sourceUrl": "https://pixabay.com/photos/merry-christmas-man-woman-dog-pet-2425121/",
       "sourceId": "2425121",
       "role": "hero"
+    },
+    {
+      "slug": "is-wall-outlet-space-heater-worth-it",
+      "file": "src/assets/images/guide-is-wall-outlet-space-heater-worth-it-1600.webp",
+      "sha256": "efe571ffda4e2cb798ea8d164b8d5c0af2555fe78b896abe5698e23a245a906c",
+      "dhash": "fed8f2d3b0a989a6",
+      "sourceUrl": "https://pixabay.com/photos/baby-boy-interior-room-inside-lamp-3368017/",
+      "sourceId": "3368017",
+      "role": "hero"
     }
   ]
 }
