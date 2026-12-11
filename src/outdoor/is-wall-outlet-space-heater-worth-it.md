@@ -1,8 +1,8 @@
 ---
 layout: layouts/article.njk
 tags: guide
-title: Is Wall Outlet Space Heater Worth It? What to Know
-metaTitle: Is Wall Outlet Space Heater Worth It? Buying Guide
+title: "Is a Wall Outlet Space Heater Worth It? What to Know"
+metaTitle: "Is a Wall Outlet Space Heater Worth It? Guide"
 description: Is a wall outlet space heater worth it? Discover when compact plug-in ceramic heaters make sense for small zones, how they work, and key safety steps.
 dek: Find out whether a direct plug-in wall heater makes sense for your drafty home office or small room, and how to choose the right setup.
 silo: outdoor
@@ -101,8 +101,8 @@ toc:
     label: Safety habits
   - id: comparing-wall-outlet-units-to-alternative-space-heaters
     label: Alternative comparisons
-  - id: pros-and-cons
-    label: Pros and tips
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Who it's for
   - id: where-warmmio-portable-heater-fits
@@ -187,22 +187,14 @@ To see if a wall outlet space heater is worth it compared to other portable heat
 * **Compared to Oil-Filled Radiators:** Oil radiators provide silent, steady radiant heat without blowing air, making them ideal for allergy sufferers who dislike moving dust. However, they are heavy, bulky, and take 20 to 30 minutes to warm up. A wall plug ceramic heater delivers instant convective warmth within seconds of being switched on.
 * **Compared to Radiant Infrared Panels:** Wall-mounted infrared panels warm surfaces and bodies rather than the air. While effective, they require wall mounting brackets, screws, and dedicated installation. A plug-in ceramic heater requires zero installation tools; you simply plug it into an existing wall socket and start heating.
 
-## Pros and cons
+## Why it's worth it
 
-**Pros**
-* Cord-free design completely eliminates trailing electrical cords and floor clutter
-* Advanced PTC ceramic plates deliver rapid, responsive thermal output within seconds
-* Compact footprint preserves walking space in cramped home offices, dens, and bedrooms
-* Lower wattage draw (typically 400W–800W) provides personal warmth while using less power than 1,500W floor models
-* Digital controls, programmable timers, and remote controls provide effortless temperature adjustments
-* True plug-and-play operation requires no brackets, tools, or complicated wall-mounting hardware
-
-**Good to know**
-* Peak heating performance is limited to closed rooms up to 12 square meters rather than large open-concept layouts
-* Requires a dedicated, firmly seated wall receptacle with a three-foot perimeter clear of combustibles
-* Must never be paired with extension cords, power strips, or multi-plug cube adapters
-* Keeps air moving via an internal fan, creating a mild background hum during operation
-* Designed primarily for supplementary personal comfort rather than whole-home structural heating
+- Cord-free design completely eliminates trailing electrical cords and floor clutter
+- Advanced PTC ceramic plates deliver rapid, responsive thermal output within seconds
+- Compact footprint preserves walking space in cramped home offices, dens, and bedrooms
+- Lower wattage draw provides personal warmth while using less power than floor models
+- Digital controls, programmable timers, and remote controls provide effortless temperature adjustments
+- True plug-and-play operation requires no brackets, tools, or complicated wall-mounting hardware
 
 ## Who it's ideal for
 

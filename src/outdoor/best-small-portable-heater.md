@@ -99,8 +99,8 @@ toc:
     label: Buyer criteria
   - id: proper-placement-and-safe-electrical-habits
     label: Safety and setup
-  - id: pros-and-cons
-    label: Pros and tips
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Ideal users
   - id: where-warmmio-portable-heater-fits
@@ -130,12 +130,12 @@ autowriter:
 
 The best small portable heater balances fast radiant warmth, reliable digital temperature controls, and essential automatic safety shut-offs. For enclosed zones up to 12 square meters, a compact plug-in ceramic unit offers instant spot heating without taking up valuable floor space. It delivers targeted comfort right where you sit while keeping energy consumption manageable.
 
-| Option type | Heating mechanism | Best for | Good to know |
-| --- | --- | --- | --- |
-| Plug-and-play ceramic | Internal ceramic plates with fan | Personal desks and small enclosed rooms | Plugs straight into an outlet without cables |
-| Floor ceramic tower | Ceramic element with wide oscillation | Medium bedrooms or home offices | Requires steady floor clearance around the base |
-| Radiant personal dish | Infrared directional warmth | Instant spot warmth directly facing you | Heats nearby objects rather than the ambient air |
-| Oil-filled radiator | Sealed thermal oil reservoir | Long, silent overnight heating | Takes longer to warm up and weighs noticeably more |
+| Option type | Heating mechanism | Best for |
+| --- | --- | --- |
+| Plug-and-play ceramic | Internal ceramic plates with fan | Personal desks and small enclosed rooms |
+| Floor ceramic tower | Ceramic element with wide oscillation | Medium bedrooms or home offices |
+| Radiant personal dish | Infrared directional warmth | Instant spot warmth directly facing you |
+| Oil-filled radiator | Sealed thermal oil reservoir | Long, silent overnight heating |
 
 If you need immediate warmth in a tight space without running floor cables, you can view the Warmmio portable heater specifications and offer to see how a direct plug-in design fits your room.
 
@@ -185,20 +185,16 @@ Second, observe the standard three-foot safety perimeter endorsed by the [U.S. F
 
 Finally, position floor or wall units away from high-traffic doorways where pets or household members might brush against them. In work offices, ensure wastebaskets and cords stay well outside the operational warm zone.
 
-## Pros and cons
+## Why it's worth it
 
-**Pros**
 - Delivers rapid, targeted warmth within minutes through ceramic plates.
 - Compact footprint eliminates clutter on floors, countertops, and desks.
 - Adjustable digital thermostats maintain selected temperatures automatically.
 - Built-in timers allow predictable, set-and-forget heating sessions.
 - Integrated safety features like overheating protection shut off power if needed.
-
-**Good to know**
-- Best results occur when used in closed, draft-free spaces up to 12 square meters.
-- Always connect the device directly into an approved wall outlet rather than a power bar.
+- Works best in closed, draft-free spaces up to 12 square meters.
+- Always connect directly into an approved wall outlet rather than a power bar.
 - Keep furniture, curtains, and bedding at least three feet away from the warm front grate.
-- Unplug the unit when cleaning dust from the exterior grates.
 
 ## Who it's ideal for
 

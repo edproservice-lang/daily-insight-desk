@@ -101,8 +101,8 @@ toc:
     label: Setup steps
   - id: maximizing-heating-efficiency-in-small-rooms
     label: Energy efficiency
-  - id: pros-and-cons
-    label: Pros and tips
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Ideal users
   - id: where-warmmio-portable-heater-fits
@@ -130,12 +130,12 @@ autowriter:
 
 The best wall outlet space heater provides fast ceramic warmth, plugs directly into a standard receptacle without cords, and includes essential auto-shutoff features. For heating compact spaces up to 12 square meters, a ceramic model with digital temperature settings, a timer, and remote control offers the most dependable balance of convenience and spot comfort.
 
-| Option Type | Heating Method | Best For | Good to Know |
-| --- | --- | --- | --- |
-| Plug-in ceramic heater | Internal ceramic heating plates with small fan | Spot warming rooms, home offices, and dens | Keeps floor completely clear of cables |
-| Baseboard plug-in unit | Convection air circulation along the baseboard | Low, steady background warmth across wide walls | Requires continuous floor clearance along bottom base |
-| Compact tabletop unit | Radiant wire or ceramic element with power cord | Desktops, workbenches, and temporary tables | Cord must remain flat and uncoiled on the floor |
-| Wall-mounted panel | Radiant flat surface heating element | Long-term semi-permanent wall warmth | Involves mounting hardware and wall anchors |
+| Option Type | Heating Method | Best For |
+| --- | --- | --- |
+| Plug-in ceramic heater | Internal ceramic heating plates with small fan | Spot warming rooms, home offices, and dens |
+| Baseboard plug-in unit | Convection air circulation along the baseboard | Low, steady background warmth across wide walls |
+| Compact tabletop unit | Radiant wire or ceramic element with power cord | Desktops, workbenches, and temporary tables |
+| Wall-mounted panel | Radiant flat surface heating element | Long-term semi-permanent wall warmth |
 
 If you want direct warmth without wires tangling your floor space, explore the Warmmio portable heater offer to see how a plug-and-play design simplifies home comfort.
 
@@ -165,7 +165,7 @@ Because direct-plug units draw substantial current directly at the receptacle, s
 
 ### The three-foot clearance rule
 
-Every supplemental heating appliance requires adequate breathing room. The [U.S. Consumer Product Safety Commission](https://www.cpsc.gov/) recommends maintaining at least three feet of open clearance around space heaters. Ensure curtains, bedspreads, upholstered chairs, papers, and hanging clothes are kept well away from the front grates and air intakes of your wall-mounted unit.
+Every supplemental heating appliance requires adequate breathing room. The [U.S. Consumer Product Safety Commission](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Space-Heater-Safety-Information-Center) recommends maintaining at least three feet of open clearance around space heaters. Ensure curtains, bedspreads, upholstered chairs, papers, and hanging clothes are kept well away from the front grates and air intakes of your wall-mounted unit.
 
 ### Dedicated receptacle usage
 
@@ -212,19 +212,14 @@ Supplemental heating functions most efficiently in enclosed spaces where heat lo
 
 To maximize the warmth from your outlet heater, keep interior room doors closed to contain thermal air. Seal drafts around nearby window frames with simple weatherstripping, and close window blinds after dark to block radiant heat loss through cold glass panes. Placing the unit closer to where you sit ensures you feel immediate warmth without needing to overheat the entire room.
 
-## Pros and cons
+## Why it's worth it
 
-**Pros**
-
-- **Zero cord clutter:** Plugs straight into the wall receptacle, keeping floors clean and eliminating tripping hazards.
-- **Instant ceramic warmth:** Ceramic heating plates heat up within moments to provide rapid spot comfort.
-- **Compact and portable:** Easy to unplug, carry between rooms, or pack for winter trips and office use.
-- **Precise controls:** Digital touch screens, adjustable thermostats, and remotes make temperature adjustments simple.
-- **Built-in safety features:** Equipped with automatic shut-off switches and overheating protection sensors.
-
-**Best results when**
-
-- Used in enclosed areas up to 12 square meters for optimal thermal retention.
+- Zero cord clutter: plugs straight into the wall receptacle, keeping floors clean and eliminating tripping hazards.
+- Instant ceramic warmth: ceramic heating plates heat up within moments to provide rapid spot comfort.
+- Compact and portable: easy to unplug, carry between rooms, or pack for winter trips and office use.
+- Precise controls: digital touch screens, adjustable thermostats, and remotes make temperature adjustments simple.
+- Built-in safety features: equipped with automatic shut-off switches and overheating protection sensors.
+- Works best in enclosed areas up to 12 square meters for optimal thermal retention.
 - Kept plugged directly into a sound, well-fitted duplex receptacle rather than loose sockets.
 - Surrounding space is kept clear of curtains, papers, and hanging fabrics to maintain open airflow.
 
@@ -249,8 +244,7 @@ Everyday operation is completely effortless thanks to an integrated touch screen
 
 ## Sources
 
-- [U.S. Consumer Product Safety Commission (home page)](https://www.cpsc.gov/). Supports space heater clearance rules and basic home fire safety recommendations.
-- [U.S. Fire Administration (home page)](https://www.usfa.fema.gov/). Provides guidance on clear floor spacing and direct wall receptacle practices.
-- [Penn State Extension (home page)](https://extension.psu.edu/). Details seasonal home thermal efficiency and supplemental heat placement.
+- [U.S. Consumer Product Safety Commission, Space Heater Safety Information Center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Space-Heater-Safety-Information-Center). Supports space heater clearance rules and basic home fire safety recommendations.
+- [U.S. Fire Administration, Heating fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/). Provides guidance on clear floor spacing and direct wall receptacle practices.
 
 Product details come from the seller's page and can change.
