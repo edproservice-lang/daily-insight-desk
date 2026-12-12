@@ -99,8 +99,8 @@ toc:
     label: Safety standards
   - id: how-to-choose-the-right-plug-in-model-for-your-space
     label: Selection criteria
-  - id: pros-and-cons
-    label: Pros and tips
+  - id: why-its-worth-it
+    label: Why it's worth it
   - id: who-its-ideal-for
     label: Ideal users
   - id: where-warmmio-portable-heater-fits
@@ -130,12 +130,12 @@ autowriter:
 
 The best ceramic plug in heater delivers rapid, focused warmth directly from an electrical receptacle without cluttering floors with trailing power cords. For compact spaces up to 12 square meters, a dedicated wall-mounted design like the Warmmio portable heater offers built-in digital controls, ceramic heating plates, and active safety shut-offs.
 
-| Option | How it works | Best for | Good to know |
-| --- | --- | --- | --- |
-| Compact ceramic plug-in (Warmmio) | Internal ceramic heating plates with digital touch controls and remote | Small rooms up to 12 square meters and personal zones | Plugs directly into standard wall receptacle without cords |
-| Radiant floor heater | Quartz or ribbon heating elements that project directional warmth | Spot heating drafty workbenches or open garages | Heats surfaces in line of sight rather than ambient air |
-| Oil-filled radiator | Internal thermal fluid circulating heat through heavy metal fins | Prolonged heating across larger enclosed bedrooms | Slowest to warm up initially but retains gentle residual warmth |
-| Wire-element fan heater | High-temperature metallic coils forced by an internal blower | Fast emergency spot heat across utility spaces | Coils operate hot to the touch and cool down instantly when switched off |
+| Option | How it works | Best for |
+| --- | --- | --- |
+| Compact ceramic plug-in (Warmmio) | Internal ceramic heating plates with digital touch controls and remote | Small rooms up to 12 square meters and personal zones |
+| Radiant floor heater | Quartz or ribbon heating elements that project directional warmth | Spot heating drafty workbenches or open garages |
+| Oil-filled radiator | Internal thermal fluid circulating heat through heavy metal fins | Prolonged heating across larger enclosed bedrooms |
+| Wire-element fan heater | High-temperature metallic coils forced by an internal blower | Fast emergency spot heat across utility spaces |
 
 A ceramic unit provides smooth, consistent thermal delivery because ceramic plates self-regulate surface temperature while internal blowers push heated air evenly across personal spaces. If you want a clutter-free option that plugs straight into a vertical receptacle, explore the current offer and directions to see how a compact unit fits your layout.
 
@@ -192,18 +192,12 @@ A built-in countdown timer allows you to warm a home office or bedroom zone for 
 
 Reliable wall units incorporate multi-layered internal safety cut-offs. An internal overheating sensor monitors temperature around the ceramic element and cuts electrical current if intake vents become blocked. Furthermore, built-in safety shut-off switches ensure that if the device experiences abnormal electrical feedback or physical displacement, power terminates immediately.
 
-## Pros and cons
+## Why it's worth it
 
-**Pros:**
 * **Cord-free convenience:** Plugs directly into the wall outlet, eliminating tripping hazards and unsightly floor clutter.
 * **Fast ceramic warmth:** PTC ceramic plates produce steady convective heat almost instantly.
 * **Compact profile:** Portable enough to move easily between a home office, hobby room, or guest area.
 * **Precise digital controls:** Adjustable thermostats and automated timers prevent overheating occupied spaces.
-
-**Good to know:**
-* **Dedicated outlet pairing:** Best results occur when plugged into a dedicated wall outlet that does not share heavy electrical loads with microwaves or hair dryers.
-* **Enclosed area sizing:** Engineered for focused spot warmth and enclosed rooms up to 12 square meters rather than multi-room open floorplans.
-* **Airflow space:** Maintain three full feet of perimeter clearance around the heater grates for optimal convective air circulation.
 
 ## Who it's ideal for
 
