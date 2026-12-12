@@ -4,6 +4,7 @@
   const PUSH_WORKER_URL = 'https://push-worker.contatoeterndigital.workers.dev';
   const SUBSCRIBE_URL = PUSH_WORKER_URL + '/subscribe';
   const SITE_KEY = 'daily';
+  let publicKey = null;
 
   function isSupported() {
     return 'serviceWorker' in navigator && 'PushManager' in navigator && 'Notification' in navigator;
@@ -160,7 +161,7 @@
       const registration = await navigator.serviceWorker.register('/sw.js', { scope: '/' });
       const subscription = await registration.pushManager.subscribe({
         userVisibleOnly: true,
-        applicationServerKey: await fetchPublicKey()
+        applicationServerKey: publicKey
       });
 
       const response = await fetch(SUBSCRIBE_URL, {
@@ -183,47 +184,51 @@
     }
   }
 
-  async function fetchPublicKey() {
+  async function fetchAndCachePublicKey() {
     try {
       const response = await fetch(PUSH_WORKER_URL + '/vapid-public-key');
       const data = await response.json();
-      return data.publicKey;
+      const b64 = data.publicKey.replace(/-/g, '+').replace(/_/g, '/');
+      const raw = window.atob(b64);
+      publicKey = new Uint8Array(raw.length);
+      for (let i = 0; i < raw.length; i++) {
+        publicKey[i] = raw.charCodeAt(i);
+      }
     } catch (e) {
       console.error('Failed to fetch VAPID key:', e);
-      return null;
+      publicKey = null;
     }
-  }
-
-  function checkScrollThreshold() {
-    if (!document.querySelector('article')) return false;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-    return scrollTop / docHeight >= 0.5;
-  }
-
-  function checkPageViewThreshold() {
-    const minViews = 2;
-    const key = 'push_page_views';
-    let views = parseInt(localStorage.getItem(key) || '0', 10);
-    views++;
-    localStorage.setItem(key, String(views));
-    return views >= minViews;
   }
 
   function init() {
     if (!isSupported()) return;
 
-    if (!cookieConsentGiven()) return;
     if (isDismissed() || isSubscribed()) return;
 
-    const onContent = setTimeout(function() {
-      const hasArticle = document.querySelector('article') !== null;
-      if (hasArticle && checkScrollThreshold()) {
+    if (!cookieConsentGiven()) {
+      const consentCheck = setInterval(() => {
+        if (cookieConsentGiven()) {
+          clearInterval(consentCheck);
+          startTimer();
+        }
+      }, 100);
+      return;
+    }
+
+    startTimer();
+  }
+
+  function startTimer() {
+    const startTime = Date.now();
+    const timerCheck = setInterval(() => {
+      if (Date.now() - startTime >= 3000) {
+        clearInterval(timerCheck);
         showButton();
-      } else if (checkPageViewThreshold()) {
-        showButton();
+        showModal();
+        bindEvents();
+        fetchAndCachePublicKey();
       }
-    }, 1000);
+    }, 100);
   }
 
   init();
