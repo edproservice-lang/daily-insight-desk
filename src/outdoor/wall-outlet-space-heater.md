@@ -99,7 +99,7 @@ autowriter:
 
 ## The short answer
 
-A wall outlet space heater is a compact electric heater you plug directly into a wall receptacle, not into an extension cord or a power strip. CPSC and the U.S. Fire Administration recommend that direct connection. A compact ceramic unit is designed for a small room, with three feet of clearance around the heater.
+A wall outlet space heater is a compact electric heater you plug directly into a wall receptacle, not into an extension cord or a power strip. CPSC and the U.S. Fire Administration recommend that direct connection. A [compact ceramic unit](/outdoor/best-ceramic-plug-in-heater/) is designed for a small room, with three feet of clearance around the heater.
 
 {% affiliateBanner "warmmio", "intro" %}
 

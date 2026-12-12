@@ -522,6 +522,15 @@
       "sourceUrl": "https://pixabay.com/photos/plant-succulent-potted-white-space-2004483/",
       "sourceId": "2004483",
       "role": "hero"
+    },
+    {
+      "slug": "best-ceramic-plug-in-heater",
+      "file": "src/assets/images/guide-best-ceramic-plug-in-heater-1600.webp",
+      "sha256": "315f3444c0dc07b2e410720061de6999849ea53993baa74c99a1d43a933017a7",
+      "dhash": "f3e3c3f3f3f4f1f3",
+      "sourceUrl": "https://pixabay.com/photos/tea-drink-beverage-tea-time-2356770/",
+      "sourceId": "2356770",
+      "role": "hero"
     }
   ]
 }
