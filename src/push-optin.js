@@ -59,6 +59,12 @@
     }
   }
 
+  function cookieBannerIsVisible() {
+    const banner = document.querySelector('.cookie-banner');
+    if (!banner) return false;
+    return !banner.hasAttribute('hidden');
+  }
+
   function showButton() {
     const existing = document.getElementById('push-optin-button');
     if (existing) return;
@@ -100,6 +106,31 @@
           </button>
         </div>
       </div>
+    `;
+    document.body.insertAdjacentHTML('beforeend', html);
+  }
+
+  function positionButtonAwayFromBanner() {
+    const banner = document.querySelector('.cookie-banner');
+    if (!banner || banner.hasAttribute('hidden')) {
+      showButton();
+      return;
+    }
+    showButtonAtTopRight();
+  }
+
+  function showButtonAtTopRight() {
+    const existing = document.getElementById('push-optin-button');
+    if (existing) return;
+    const html = `
+      <button id="push-optin-button" role="button" aria-label="Receive push notifications" style="
+        position: fixed; top: 1.5rem; right: 1.5rem;
+        background: #f3eee6; border: 1px solid #d1d1d4; border-radius: 50%;
+        width: 44px; height: 44px; font-size: 1.2rem; display: flex;
+        align-items: center; justify-content: center; z-index: 9999;
+        cursor: pointer; transition: background 0.2s;">
+        <span style="font-size: 1.3rem;">🔔</span>
+      </button>
     `;
     document.body.insertAdjacentHTML('beforeend', html);
   }
@@ -205,28 +236,47 @@
 
     if (isDismissed() || isSubscribed()) return;
 
-    if (!cookieConsentGiven()) {
-      const consentCheck = setInterval(() => {
-        if (cookieConsentGiven()) {
-          clearInterval(consentCheck);
-          startTimer();
-        }
-      }, 100);
-      return;
-    }
-
-    startTimer();
-  }
-
-  function startTimer() {
     const startTime = Date.now();
+    const optimalTime = 3000;
+    const maxWait = 10000;
+
+    const cookieBanner = document.querySelector('.cookie-banner');
+    const bannerInitiallyVisible = cookieBanner && !cookieBanner.hasAttribute('hidden');
+
     const timerCheck = setInterval(() => {
-      if (Date.now() - startTime >= 3000) {
+      const elapsed = Date.now() - startTime;
+
+      const bannerVisible = cookieBannerIsVisible();
+
+      if (!bannerVisible) {
         clearInterval(timerCheck);
-        showButton();
+        if (elapsed >= optimalTime) {
+          showButton();
+        } else {
+          setTimeout(() => showButton(), optimalTime - elapsed);
+        }
         showModal();
         bindEvents();
         fetchAndCachePublicKey();
+        return;
+      }
+
+      if (elapsed >= maxWait) {
+        clearInterval(timerCheck);
+        positionButtonAwayFromBanner();
+        showModal();
+        bindEvents();
+        fetchAndCachePublicKey();
+        return;
+      }
+
+      if (elapsed >= optimalTime && bannerInitiallyVisible) {
+        clearInterval(timerCheck);
+        positionButtonAwayFromBanner();
+        showModal();
+        bindEvents();
+        fetchAndCachePublicKey();
+        return;
       }
     }, 100);
   }
