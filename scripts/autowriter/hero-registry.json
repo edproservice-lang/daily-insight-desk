@@ -531,6 +531,15 @@
       "sourceUrl": "https://pixabay.com/photos/tea-drink-beverage-tea-time-2356770/",
       "sourceId": "2356770",
       "role": "hero"
+    },
+    {
+      "slug": "is-ceramic-plug-in-heater-worth-it",
+      "file": "src/assets/images/guide-is-ceramic-plug-in-heater-worth-it-1600.webp",
+      "sha256": "b8b30df6dc64c0e84c972f584ae641547665add8756c7f40e2cce27bca23e9cb",
+      "dhash": "fbfbf3e3e3f37bfb",
+      "sourceUrl": "https://pixabay.com/photos/reside-bedroom-architecture-modern-3104077/",
+      "sourceId": "3104077",
+      "role": "hero"
     }
   ]
 }
