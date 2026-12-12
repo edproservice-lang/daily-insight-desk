@@ -539,6 +539,29 @@ function checkArticle(a, ctx) {
       errs.push(`opening answer is ${openingWords} words; it must be a 40-60 word direct answer to the title`);
     }
   }
+  const h2Matches = body.match(/^## .+$/gm);
+  if (!h2Matches) errs.push('body must contain at least one H2 section');
+  else {
+    const lastH2 = h2Matches[h2Matches.length - 1].trim();
+    if (lastH2 !== '## Bottom line') errs.push('body must end with a "## Bottom line" section (2-3 sentences verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested")');
+    else {
+      const idx = body.indexOf("\n## Bottom line");
+      if (idx >= 0) {
+        const after = body.substring(idx + "\n## Bottom line".length);
+        const content = after.replace(/\n*$/, "").trim();
+        const wc = words(content);
+        if (wc < 25 || wc > 80) errs.push(`"## Bottom line" has ${wc} words; it must be roughly 25-80 words`);
+      } else {
+        const idx2 = body.indexOf("## Bottom line");
+        if (idx2 >= 0) {
+          const after = body.substring(idx2 + "## Bottom line".length);
+          const content = after.replace(/\n*$/, "").trim();
+          const wc = words(content);
+          if (wc < 25 || wc > 80) errs.push(`"## Bottom line" has ${wc} words; it must be roughly 25-80 words`);
+        }
+      }
+    }
+  }
   if (ctx.product) {
     const n = (body.match(new RegExp(`\\{%\\s*product\\s+"${ctx.product}"\\s*%\\}`, "g")) || []).length;
     if (n !== 1) errs.push(`body must contain the line {% product "${ctx.product}" %} exactly once`);
@@ -661,7 +684,7 @@ ${clusterBlock(item, existing)}
 ${productBlock}
 
 HARD RULES
-1. Body: 1,300-1,700 words of Markdown. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English and, for a best/vs/worth-it question, states the clear recommendation or verdict (the right type of option for the reader's situation, or the featured product when it matches the query) in that same paragraph. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body.
+1. Body: 1,300-1,700 words of Markdown. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English and, for a best/vs/worth-it question, states the clear recommendation or verdict (the right type of option for the reader's situation, or the featured product when it matches the query) in that same paragraph. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). This must be the last section in the body; Sources and FAQ are separate JSON fields.
 2. Never claim we tested, tried, used, measured, or reviewed anything. Also never state or imply that we did not test or use a product. Do not write phrases such as "we haven't tested", "we have not used", "we did not use", "not hands-on", "this desk has not tested", or "not a test by Daily Insight Desk." No testimonials, quotes from customers, review counts, star ratings, or invented statistics. No medical or health claims. No prices or specs unless given above. Attribute official publications (.gov, .edu, or a care/manual page) clearly. For the featured product, state the given benefits confidently as what the product is designed to do or does (for example, "RepelNest pouches are a poison-free deterrent you place without bait," not "according to the seller, RepelNest..."). Never write hedging phrases such as "according to the seller," "the manufacturer says," "the brand claims," "per the product page," "per the seller," "per the maker," "the seller says," "the seller presents," or "is marketed as." You may still point readers to the current offer, price, or care instructions on the seller's page.
 2b. PRODUCT SALES SECTION: when a product is provided, the "Where X fits" section (or equivalent) and any paragraph that sells the product must be benefits-only and should persuade the reader to look at the offer. Write those benefits as facts about what the product is designed to do, not as attributed claims. Never mention cons, trade-offs, drawbacks, or what the product cannot do in that section.
 2c. PROS AND AUDIENCE: do not undercut the product in "## Pros and cons" or the audience section either. Lead with strong benefits. Turn any limitations into gentle, constructive "good to know" / "best results when" tips (usage, care, or fit). Frame the audience as "who it's ideal for," not "who should skip it." Stay honest: no false claims, no medical claims, no fake testimonials, and never say or imply that we did not test or use the product.
@@ -700,7 +723,7 @@ function midFigureHtml({ src, src800, src1600, alt, width, height, caption, capt
 }
 function insertMidImage(body, figure, headingHint) {
   const headings = [...body.matchAll(/^## .+$/gm)];
-  const skip = /the short answer|who (it|this) is for|who it.?s ideal for|pros and cons|good to know|best results/i;
+  const skip = /the short answer|who (it|this) is for|who it.?s ideal for|pros and cons|good to know|best results|bottom line/i;
   const usable = headings.filter((h) => !skip.test(h[0]));
   const pool = usable.length ? usable : headings.slice(1);
   if (!pool.length) {
@@ -1130,6 +1153,7 @@ CRITICAL FOR THIS DRAFT:
 - "description" must be 140-160 characters.
 - If a product is provided, include the exact {% product "..." %} line once and at least two in-sentence affiliate Markdown CTAs.
 - Include 3-6 in-sentence internal links to existing article URLs from the list.
+- End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested").
 `;
 
 async function draft(item, existing, feedback, provider) {
@@ -1176,7 +1200,7 @@ async function repairDraft(a, errs, item, existing, provider) {
 - ${errs.join("\n- ")}
 
 Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story, storyMetaTitle, storyMetaDescription).
-Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
+Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
 ${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
 
 PREVIOUS JSON:
