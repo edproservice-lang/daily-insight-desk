@@ -24,7 +24,7 @@
   }
 
   function isSupported() {
-    return 'serviceWorker' in navigator && 'PushManager' in navigator && 'Notification' in window;
+    return 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
   }
 
   function getNotificationPermission() {
