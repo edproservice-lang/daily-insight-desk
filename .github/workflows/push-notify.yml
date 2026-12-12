@@ -51,7 +51,9 @@ jobs:
         run: |
           git config user.name "edproservice-lang"
           git config user.email "edproservice@gmail.com"
-          git add scripts/push-log.json
+          if [ -f scripts/push-log.json ]; then
+            git add scripts/push-log.json
+          fi
           if git diff --cached --quiet; then
             echo "Push log unchanged"
             exit 0

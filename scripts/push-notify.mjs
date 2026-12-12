@@ -245,10 +245,8 @@ async function main() {
         sentAt: new Date().toISOString(),
       });
 
-      if (!DRY_RUN) {
-        mkdirSync(dirname(LOG_PATH), { recursive: true });
-        writeFileSync(LOG_PATH, JSON.stringify(sentLog, null, 2) + "\n");
-      }
+mkdirSync(dirname(LOG_PATH), { recursive: true });
+      writeFileSync(LOG_PATH, JSON.stringify(sentLog, null, 2) + "\n");
       log(`Sent: ${article.title}`);
     } else {
       log(`Failed to send: ${article.title} (worker may be down)`);
@@ -260,7 +258,7 @@ async function main() {
     }
   }
 
-  if (!DRY_RUN && sentLog.posts.length > 0) {
+  if (sentLog.posts.length > 0) {
     writeFileSync(LOG_PATH, JSON.stringify(sentLog, null, 2) + "\n");
   }
 
