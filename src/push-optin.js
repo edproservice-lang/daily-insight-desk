@@ -3,30 +3,42 @@
 
   const PUSH_WORKER_URL = 'https://push-worker.contatoeterndigital.workers.dev';
   const SUBSCRIBE_URL = PUSH_WORKER_URL + '/subscribe';
+  const VAPID_KEY_URL = PUSH_WORKER_URL + '/vapid-public-key';
   const SITE_KEY = 'daily';
-  let publicKey = null;
+  const CARD_ID = 'push-optin-card';
+  const DISMISSED_KEY = 'push_dismissed_at';
+  const SUBSCRIBED_KEY = 'push_subscribed';
 
-  function isSupported() {
-    return 'serviceWorker' in navigator && 'PushManager' in navigator && 'Notification' in navigator;
+  let publicKey = null;
+  let card = null;
+
+  function urlBase64ToUint8Array(base64String) {
+    const padding = '='.repeat((4 - (base64String.length % 4)) % 4);
+    const base64 = (base64String + padding).replace(/-/g, '+').replace(/_/g, '/');
+    const rawData = window.atob(base64);
+    const outputArray = new Uint8Array(rawData.length);
+    for (let i = 0; i < rawData.length; i++) {
+      outputArray[i] = rawData.charCodeAt(i);
+    }
+    return outputArray;
   }
 
-  function cookieConsentGiven() {
-    try {
-      var storedConsent = localStorage.getItem('cookie_consent');
-      return storedConsent === 'accept_all' || storedConsent === 'essential_only';
-    } catch (e) {
-      return false;
-    }
+  function isSupported() {
+    return 'serviceWorker' in navigator && 'PushManager' in navigator && 'Notification' in window;
+  }
+
+  function getNotificationPermission() {
+    return Notification.permission;
   }
 
   function isDismissed() {
     try {
-      const dismissedAt = localStorage.getItem('push_dismissed_at');
+      const dismissedAt = localStorage.getItem(DISMISSED_KEY);
       if (!dismissedAt) return false;
       const fourteenDays = 14 * 24 * 60 * 60 * 1000;
-      if (Date.now() - parseInt(dismissedAt) > fourteenDays) {
-        localStorage.removeItem('push_dismissed_at');
-        localStorage.removeItem('push_subscribed');
+      if (Date.now() - parseInt(dismissedAt, 10) > fourteenDays) {
+        localStorage.removeItem(DISMISSED_KEY);
+        localStorage.removeItem(SUBSCRIBED_KEY);
         return false;
       }
       return true;
@@ -37,7 +49,7 @@
 
   function setDismissed() {
     try {
-      localStorage.setItem('push_dismissed_at', Date.now().toString());
+      localStorage.setItem(DISMISSED_KEY, Date.now().toString());
     } catch (e) {
       // blocked storage
     }
@@ -45,7 +57,7 @@
 
   function isSubscribed() {
     try {
-      return localStorage.getItem('push_subscribed') === '1';
+      return localStorage.getItem(SUBSCRIBED_KEY) === '1';
     } catch (e) {
       return false;
     }
@@ -53,7 +65,7 @@
 
   function setSubscribed() {
     try {
-      localStorage.setItem('push_subscribed', '1');
+      localStorage.setItem(SUBSCRIBED_KEY, '1');
     } catch (e) {
       // blocked storage
     }
@@ -65,131 +77,159 @@
     return !banner.hasAttribute('hidden');
   }
 
-  function showButton() {
-    const existing = document.getElementById('push-optin-button');
-    if (existing) return;
-    const html = `
-      <button id="push-optin-button" role="button" aria-label="Receive push notifications" style="
-        position: fixed; bottom: 1rem; right: 1rem;
-        background: #f3eee6; border: 1px solid #d1d1d4; border-radius: 50%;
-        width: 44px; height: 44px; font-size: 1.2rem; display: flex;
-        align-items: center; justify-content: center; z-index: 9999;
-        cursor: pointer; transition: background 0.2s;">
-        <span style="font-size: 1.3rem;">🔔</span>
-      </button>
-    `;
-    document.body.insertAdjacentHTML('beforeend', html);
+  function updateCardPosition() {
+    if (!card) return;
+    if (cookieBannerIsVisible()) {
+      card.style.bottom = '110px';
+    } else {
+      card.style.bottom = '20px';
+    }
   }
 
-  function showModal() {
-    const existing = document.getElementById('push-optin-modal');
-    if (existing) return;
+  function createCard() {
+    if (document.getElementById(CARD_ID)) {
+      return null;
+    }
+
     const html = `
-      <div id="push-optin-modal" role="dialog" aria-modal="false" aria-labelledby="push-optin-title" style="
-        position: fixed; top: 1.5rem; right: 1.5rem; background: #fff; border-radius: 8px;
-        padding: 1.5rem 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        z-index: 10000; font-family: system-ui, sans-serif; min-width: 280px; max-width: 90%;">
-        <h2 id="push-optin-title" style="margin: 0 0 1rem; font-size: 1rem;">Stay updated</h2>
-        <p style="margin: 0 0 1rem; font-size: 0.85rem; color: #5f5f67;">
-          Receive a weekly digest of our new guides.
-        </p>
-        <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
-          <button id="push-optin-subscribe" style="
-            flex: 1; background: #f3eee6; border: 1px solid #d1d1d4; border-radius: 4px;
-            padding: 0.5rem 1rem; font-size: 0.85rem; cursor: pointer; color: #1d1d1f;">
-            Subscribe
-          </button>
-          <button id="push-optin-dismiss" style="
-            flex: 1; background: transparent; border: none; padding: 0.5rem;
-            font-size: 0.85rem; cursor: pointer; color: #86868b;">
-            ×
-          </button>
+      <div id="${CARD_ID}" role="dialog" aria-modal="false" aria-labelledby="push-optin-title" style="
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 99999;
+        background: #111827;
+        color: #ffffff;
+        border-radius: 12px;
+        padding: 16px 20px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        min-width: 280px;
+        max-width: 360px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        animation: push-optin-slide-in 0.3s ease-out;
+      ">
+        <style>
+          @keyframes push-optin-slide-in {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+          }
+        </style>
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;">
+          <div style="flex: 1;">
+            <h3 id="push-optin-title" style="margin: 0 0 4px; font-size: 15px; font-weight: 600; line-height: 1.3;">
+              Get weekly guides
+            </h3>
+            <p style="margin: 0; font-size: 13px; color: #d1d5db; line-height: 1.4;">
+              Receive a digest of new home &amp; garden guides every week.
+            </p>
+          </div>
+          <button id="push-optin-close" type="button" aria-label="Dismiss" style="
+            background: transparent;
+            border: none;
+            color: #9ca3af;
+            font-size: 20px;
+            line-height: 1;
+            cursor: pointer;
+            padding: 0 4px;
+            flex-shrink: 0;
+          ">&times;</button>
+        </div>
+        <div style="display: flex; gap: 8px;">
+          <button id="push-optin-enable" type="button" style="
+            flex: 1;
+            background: #2563eb;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 16px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.1s;
+          ">Enable Notifications</button>
+          <button id="push-optin-not-now" type="button" style="
+            flex: 1;
+            background: #374151;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s;
+          ">Not now</button>
         </div>
       </div>
     `;
+
     document.body.insertAdjacentHTML('beforeend', html);
+    card = document.getElementById(CARD_ID);
+
+    const enableBtn = card.querySelector('#push-optin-enable');
+    const notNowBtn = card.querySelector('#push-optin-not-now');
+    const closeBtn = card.querySelector('#push-optin-close');
+
+    enableBtn.addEventListener('click', handleEnableClick);
+    notNowBtn.addEventListener('click', handleNotNowClick);
+    closeBtn.addEventListener('click', handleNotNowClick);
+
+    enableBtn.addEventListener('mouseenter', () => { enableBtn.style.background = '#1d4ed8'; });
+    enableBtn.addEventListener('mouseleave', () => { enableBtn.style.background = '#2563eb'; });
+    enableBtn.addEventListener('mousedown', () => { enableBtn.style.transform = 'scale(0.98)'; });
+    enableBtn.addEventListener('mouseup', () => { enableBtn.style.transform = 'scale(1)'; });
+    notNowBtn.addEventListener('mouseenter', () => { notNowBtn.style.background = '#4b5563'; });
+    notNowBtn.addEventListener('mouseleave', () => { notNowBtn.style.background = '#374151'; });
+
+    updateCardPosition();
+
+    return card;
   }
 
-  function positionButtonAwayFromBanner() {
-    const banner = document.querySelector('.cookie-banner');
-    if (!banner || banner.hasAttribute('hidden')) {
-      showButton();
-      return;
-    }
-    showButtonAtTopRight();
-  }
-
-  function showButtonAtTopRight() {
-    const existing = document.getElementById('push-optin-button');
-    if (existing) return;
-    const html = `
-      <button id="push-optin-button" role="button" aria-label="Receive push notifications" style="
-        position: fixed; top: 1.5rem; right: 1.5rem;
-        background: #f3eee6; border: 1px solid #d1d1d4; border-radius: 50%;
-        width: 44px; height: 44px; font-size: 1.2rem; display: flex;
-        align-items: center; justify-content: center; z-index: 9999;
-        cursor: pointer; transition: background 0.2s;">
-        <span style="font-size: 1.3rem;">🔔</span>
-      </button>
-    `;
-    document.body.insertAdjacentHTML('beforeend', html);
-  }
-
-  function bindEvents() {
-    const subBtn = document.getElementById('push-optin-subscribe');
-    const dismissBtn = document.getElementById('push-optin-dismiss');
-    const modal = document.getElementById('push-optin-modal');
-    const button = document.getElementById('push-optin-button');
-
-    if (subBtn) {
-      subBtn.addEventListener('click', function() {
-        subscribeUser();
-      });
-    }
-    if (dismissBtn) {
-      dismissBtn.addEventListener('click', function() {
-        setDismissed();
-        if (modal) modal.remove();
-      });
-    }
-    if (modal) {
-      modal.addEventListener('click', function(e) {
-        if (e.target === modal) {
-          setDismissed();
-          modal.remove();
-        }
-      });
-    }
-    if (button) {
-      button.addEventListener('click', function() {
-        showModal();
-      });
+  function removeCard() {
+    if (card) {
+      card.remove();
+      card = null;
     }
   }
 
-  async function subscribeUser() {
-    if (isSubscribed()) return;
+  async function fetchPublicKey() {
+    try {
+      const response = await fetch(VAPID_KEY_URL);
+      if (!response.ok) throw new Error('Failed to fetch VAPID key');
+      const data = await response.json();
+      if (data.publicKey) {
+        publicKey = urlBase64ToUint8Array(data.publicKey);
+      }
+    } catch (e) {
+      console.error('Failed to fetch VAPID key:', e);
+      publicKey = null;
+    }
+  }
 
-    if (!('Notification' in window)) {
-      console.log('Notifications not supported');
-      return;
+  async function handleEnableClick() {
+    const enableBtn = card?.querySelector('#push-optin-enable');
+    if (enableBtn) {
+      enableBtn.disabled = true;
+      enableBtn.textContent = 'Enabling...';
+      enableBtn.style.background = '#1e40af';
     }
 
     try {
       const permission = await Notification.requestPermission();
-      if (permission !== 'granted') return;
-    } catch (e) {
-      console.error('Notification permission error:', e);
-      return;
-    }
+      if (permission !== 'granted') {
+        throw new Error('Permission not granted');
+      }
 
-    if (!('PushManager' in navigator)) {
-      console.log('PushManager not supported');
-      return;
-    }
-
-    try {
       const registration = await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+      await navigator.serviceWorker.ready;
+
+      if (!publicKey) {
+        await fetchPublicKey();
+      }
+
       const subscription = await registration.pushManager.subscribe({
         userVisibleOnly: true,
         applicationServerKey: publicKey
@@ -203,83 +243,64 @@
 
       if (response.ok) {
         setSubscribed();
-        const modal = document.getElementById('push-optin-modal');
-        if (modal) modal.remove();
-        const button = document.getElementById('push-optin-button');
-        if (button) button.remove();
+        removeCard();
       } else {
-        console.error('Subscribe failed');
+        throw new Error('Subscribe failed');
       }
     } catch (err) {
       console.error('Subscription error:', err);
-    }
-  }
-
-  async function fetchAndCachePublicKey() {
-    try {
-      const response = await fetch(PUSH_WORKER_URL + '/vapid-public-key');
-      const data = await response.json();
-      const b64 = data.publicKey.replace(/-/g, '+').replace(/_/g, '/');
-      const raw = window.atob(b64);
-      publicKey = new Uint8Array(raw.length);
-      for (let i = 0; i < raw.length; i++) {
-        publicKey[i] = raw.charCodeAt(i);
+      if (enableBtn) {
+        enableBtn.disabled = false;
+        enableBtn.textContent = 'Enable Notifications';
+        enableBtn.style.background = '#2563eb';
       }
-    } catch (e) {
-      console.error('Failed to fetch VAPID key:', e);
-      publicKey = null;
     }
   }
 
-  function init() {
+  function handleNotNowClick() {
+    setDismissed();
+    removeCard();
+  }
+
+  function observeCookieBanner() {
+    const banner = document.querySelector('.cookie-banner');
+    if (!banner) return;
+
+    const observer = new MutationObserver((mutations) => {
+      for (const mutation of mutations) {
+        if (mutation.type === 'attributes' && mutation.attributeName === 'hidden') {
+          updateCardPosition();
+        }
+      }
+    });
+
+    observer.observe(banner, { attributes: true, attributeFilter: ['hidden'] });
+  }
+
+  async function init() {
     if (!isSupported()) return;
+
+    const permission = getNotificationPermission();
+    if (permission !== 'default') return;
 
     if (isDismissed() || isSubscribed()) return;
 
-    const startTime = Date.now();
-    const optimalTime = 3000;
-    const maxWait = 10000;
+    if (document.getElementById(CARD_ID)) return;
 
-    const cookieBanner = document.querySelector('.cookie-banner');
-    const bannerInitiallyVisible = cookieBanner && !cookieBanner.hasAttribute('hidden');
+    await fetchPublicKey();
 
-    const timerCheck = setInterval(() => {
-      const elapsed = Date.now() - startTime;
+    setTimeout(() => {
+      if (isDismissed() || isSubscribed()) return;
+      if (document.getElementById(CARD_ID)) return;
 
-      const bannerVisible = cookieBannerIsVisible();
-
-      if (!bannerVisible) {
-        clearInterval(timerCheck);
-        if (elapsed >= optimalTime) {
-          showButton();
-        } else {
-          setTimeout(() => showButton(), optimalTime - elapsed);
-        }
-        showModal();
-        bindEvents();
-        fetchAndCachePublicKey();
-        return;
-      }
-
-      if (elapsed >= maxWait) {
-        clearInterval(timerCheck);
-        positionButtonAwayFromBanner();
-        showModal();
-        bindEvents();
-        fetchAndCachePublicKey();
-        return;
-      }
-
-      if (elapsed >= optimalTime && bannerInitiallyVisible) {
-        clearInterval(timerCheck);
-        positionButtonAwayFromBanner();
-        showModal();
-        bindEvents();
-        fetchAndCachePublicKey();
-        return;
-      }
-    }, 100);
+      createCard();
+      observeCookieBanner();
+    }, 2500);
   }
 
-  init();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
