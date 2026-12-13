@@ -549,6 +549,15 @@
       "sourceUrl": "https://pixabay.com/photos/baby-portrait-motherhood-smile-4116187/",
       "sourceId": "4116187",
       "role": "hero"
+    },
+    {
+      "slug": "best-portable-heater-for-bedroom",
+      "file": "src/assets/images/guide-best-portable-heater-for-bedroom-1600.webp",
+      "sha256": "6ca4e90d441dfb06a47b15375418870a0b237867775bc06be09f9c7d87faa377",
+      "dhash": "25262424c4e4a70b",
+      "sourceUrl": "https://pixabay.com/photos/christmas-xmas-holiday-season-7656026/",
+      "sourceId": "7656026",
+      "role": "hero"
     }
   ]
 }
