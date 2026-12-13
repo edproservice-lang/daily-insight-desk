@@ -200,6 +200,15 @@
       "role": "hero"
     },
     {
+      "slug": "best-ceramic-plug-in-heater",
+      "file": "src/assets/images/guide-best-ceramic-plug-in-heater-1600.webp",
+      "sha256": "315f3444c0dc07b2e410720061de6999849ea53993baa74c99a1d43a933017a7",
+      "dhash": "f3e3c3f3f3f4f1f3",
+      "sourceUrl": "https://pixabay.com/photos/tea-drink-beverage-tea-time-2356770/",
+      "sourceId": "2356770",
+      "role": "hero"
+    },
+    {
       "slug": "best-mouse-repellent-pouches",
       "file": "src/assets/images/guide-best-mouse-repellent-pouches-1600.webp",
       "sha256": "08b782ac2ce6414f54893f3aa457f48f37e60816d9c40be2ea2fac9c1da6aac2",
@@ -326,6 +335,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-choose-a-wall-outlet-space-heaters",
+      "file": "src/assets/images/guide-how-to-choose-a-wall-outlet-space-heaters-1600.webp",
+      "sha256": "c018bef547dbf48ef841a484633183140adb9d5fe897d4bfadbe98d7098da901",
+      "dhash": "01818880200020a0",
+      "sourceUrl": "https://pixabay.com/photos/plant-succulent-potted-white-space-2004483/",
+      "sourceId": "2004483",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-keep-mice-out-of-attic",
       "file": "src/assets/images/guide-how-to-keep-mice-out-of-attic-1600.webp",
       "sha256": "4b35f0123a2f398c5a1f487e6d654e6a7fd94764f8e9bc4f980f907b93c552cc",
@@ -377,6 +395,15 @@
       "dhash": "5d794842465b970f",
       "sourceUrl": "https://pixabay.com/photos/bedroom-interior-design-house-room-5772286/",
       "sourceId": "5772286",
+      "role": "hero"
+    },
+    {
+      "slug": "is-ceramic-plug-in-heater-worth-it",
+      "file": "src/assets/images/guide-is-ceramic-plug-in-heater-worth-it-1600.webp",
+      "sha256": "b8b30df6dc64c0e84c972f584ae641547665add8756c7f40e2cce27bca23e9cb",
+      "dhash": "fbfbf3e3e3f37bfb",
+      "sourceUrl": "https://pixabay.com/photos/reside-bedroom-architecture-modern-3104077/",
+      "sourceId": "3104077",
       "role": "hero"
     },
     {
@@ -515,30 +542,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-choose-a-wall-outlet-space-heaters",
-      "file": "src/assets/images/guide-how-to-choose-a-wall-outlet-space-heaters-1600.webp",
-      "sha256": "c018bef547dbf48ef841a484633183140adb9d5fe897d4bfadbe98d7098da901",
-      "dhash": "01818880200020a0",
-      "sourceUrl": "https://pixabay.com/photos/plant-succulent-potted-white-space-2004483/",
-      "sourceId": "2004483",
-      "role": "hero"
-    },
-    {
-      "slug": "best-ceramic-plug-in-heater",
-      "file": "src/assets/images/guide-best-ceramic-plug-in-heater-1600.webp",
-      "sha256": "315f3444c0dc07b2e410720061de6999849ea53993baa74c99a1d43a933017a7",
-      "dhash": "f3e3c3f3f3f4f1f3",
-      "sourceUrl": "https://pixabay.com/photos/tea-drink-beverage-tea-time-2356770/",
-      "sourceId": "2356770",
-      "role": "hero"
-    },
-    {
-      "slug": "is-ceramic-plug-in-heater-worth-it",
-      "file": "src/assets/images/guide-is-ceramic-plug-in-heater-worth-it-1600.webp",
-      "sha256": "b8b30df6dc64c0e84c972f584ae641547665add8756c7f40e2cce27bca23e9cb",
-      "dhash": "fbfbf3e3e3f37bfb",
-      "sourceUrl": "https://pixabay.com/photos/reside-bedroom-architecture-modern-3104077/",
-      "sourceId": "3104077",
+      "slug": "how-to-choose-a-ceramic-plug-in-heater-for-home",
+      "file": "src/assets/images/guide-how-to-choose-a-ceramic-plug-in-heater-for-home-1600.webp",
+      "sha256": "718b60ca2f87fb9b3499c34f0da18c3c2cb7b4523217fc87f2c658f9ffe49b1c",
+      "dhash": "d44c78706c6cc801",
+      "sourceUrl": "https://pixabay.com/photos/baby-portrait-motherhood-smile-4116187/",
+      "sourceId": "4116187",
       "role": "hero"
     }
   ]
