@@ -277,8 +277,32 @@
     observer.observe(banner, { attributes: true, attributeFilter: ['hidden'] });
   }
 
+  async function resyncSubscription() {
+    // If the VAPID key changed, silently re-subscribe with the current key.
+    try {
+      if (Notification.permission !== 'granted') return;
+      await fetchPublicKey();
+      if (!publicKey) return;
+      const registration = await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+      const existing = await registration.pushManager.getSubscription();
+      const currentKey = existing && existing.options && existing.options.applicationServerKey
+        ? btoa(String.fromCharCode(...new Uint8Array(existing.options.applicationServerKey))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '')
+        : null;
+      const wantedKey = btoa(String.fromCharCode(...new Uint8Array(publicKey))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
+      if (existing && currentKey === wantedKey) return;
+      if (existing) await existing.unsubscribe();
+      const subscription = await registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: publicKey });
+      const response = await fetch(SUBSCRIBE_URL, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ site: SITE_KEY, subscription: subscription.toJSON() })
+      });
+      if (response.ok) setSubscribed();
+    } catch (e) { /* silent */ }
+  }
+
   async function init() {
     if (!isSupported()) return;
+    resyncSubscription();
 
     const permission = getNotificationPermission();
     if (permission !== 'default') return;
