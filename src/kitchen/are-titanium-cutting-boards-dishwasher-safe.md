@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a wooden board and lemons on a kitchen counter
+      alt: Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter
       tone: ink
 related:
   - href: /kitchen/do-titanium-cutting-boards-dull-knives/

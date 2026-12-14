@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A person working under a vintage car in a cluttered garage, photographed from floor level
       tone: moss
     - id: seal
       title: Seal Gaps Like a Pro
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor
       tone: ink
     - id: clean
       title: Remove Food and Clutter
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A person working under a vintage car in a cluttered garage, photographed from floor level
       tone: moss
     - id: deterrent
       title: Add Non‑Toxic Deterrents
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A person working under a vintage car in a cluttered garage, photographed from floor level
       tone: ink
     - id: product
       title: Try RepelNest Pouches
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A person working under a vintage car in a cluttered garage, photographed from floor level
       tone: ink
 related:
   - href: /cleaning/how-to-clean-patio-pavers-with-a-garden-hose/

@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A warm and inviting modern living room kept comfortable with supplemental heating
       tone: ink
     - id: ceramic-power
       title: Instant Ceramic Heat
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
       tone: ink
     - id: safety-first
       title: Essential Safety Features
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A warm and inviting modern living room kept comfortable with supplemental heating
       tone: moss
     - id: clearance-rules
       title: Keep Clear Space

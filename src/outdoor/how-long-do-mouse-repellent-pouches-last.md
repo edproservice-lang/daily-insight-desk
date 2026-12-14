@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent scent pouch sitting on a wooden storage shelf in an organized home garage.
       tone: ink
     - id: card-2
       title: Average Lifespan Overview
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor
       tone: ink
     - id: card-4
       title: High Airflow Impact
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent scent pouch sitting on a wooden storage shelf in an organized home garage.
       tone: moss
     - id: card-5
       title: Steps to Extend Duration
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent scent pouch sitting on a wooden storage shelf in an organized home garage.
       tone: ink
     - id: card-6
       title: RepelNest Repellent Pouches
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent scent pouch sitting on a wooden storage shelf in an organized home garage.
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

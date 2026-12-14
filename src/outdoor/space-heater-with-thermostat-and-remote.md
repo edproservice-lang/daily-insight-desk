@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A modern living room with a space heater providing supplemental warmth on a side table.
       tone: ink
     - id: featured-product
       title: Warmmio Ceramic Heater

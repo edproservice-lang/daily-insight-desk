@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room.
       tone: ink
     - id: card-2
       title: Zero Floor Footprint
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
       tone: ink
     - id: card-4
       title: Smart Zone Heating
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room.
       tone: moss
     - id: card-5
       title: Essential Safety Steps
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room.
       tone: ink
     - id: card-6
       title: Warmmio Portable Heater

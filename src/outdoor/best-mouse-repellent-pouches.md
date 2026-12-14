@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A natural repellent pouch sitting on a wooden garage shelf.
       tone: ink
     - id: card-2
       title: Target Scent Power
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A natural repellent pouch sitting on a wooden garage shelf.
       tone: moss
     - id: card-3
       title: Check Material Permeability

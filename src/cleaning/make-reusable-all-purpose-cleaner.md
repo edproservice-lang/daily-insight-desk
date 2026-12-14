@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A reusable spray bottle silhouetted on a table in front of a sunlit window
       tone: moss
     - id: mix
       title: Mix the Solution
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller photo of a white electric spray bottle with a clear reservoir and a faceted power base
       tone: ink
     - id: apply
       title: Apply to Surfaces
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A reusable spray bottle silhouetted on a table in front of a sunlit window
       tone: moss
     - id: product
       title: IonClear Electric Spray Bottle
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller photo of a white electric spray bottle with a clear reservoir and a faceted power base
       tone: moss
     - id: readmore
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A reusable spray bottle silhouetted on a table in front of a sunlit window
       tone: ink
 related:
   - href: /cleaning/do-cleaning-tablets-replace-spray-bottles/

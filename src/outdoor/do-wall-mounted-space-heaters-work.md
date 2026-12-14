@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Modern wall mounted space heater warming an open living room wall
       tone: ink
     - id: how-they-heat
       title: Even Convection Heating
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Modern wall mounted space heater warming an open living room wall
       tone: moss
     - id: space-saving
       title: Zero Floor Clutter
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Modern wall mounted space heater warming an open living room wall
       tone: moss
     - id: safety-first
       title: Safe Direct Plug-In
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Modern wall mounted space heater warming an open living room wall
       tone: ink
     - id: heatoor-spotlight
       title: Heatoor Ceramic Power

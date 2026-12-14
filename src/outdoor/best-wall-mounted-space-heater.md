@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Modern electric wall heater mounted neatly on an interior living room wall
       tone: moss
     - id: product-card
       title: Heatoor Plug-In Heater
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Modern electric wall heater mounted neatly on an interior living room wall
       tone: ink
 related:
   - href: /outdoor/space-heater-with-timer-and-remote/

@@ -68,10 +68,10 @@ story:
     - id: after
       title: "Then cut on wood or plastic"
       text: "A hard board gives that fresh edge back to the sharpener."
-      image: /assets/images/guide-boards-1600.webp
+      image: /assets/images/stories/are-rolling-knife-sharpeners-good/p6.webp
       imageWidth: 1600
       imageHeight: 900
-      alt: "Illustration of wood, plastic, and metal cutting boards"
+      alt: Seller photo of a wood-wrapped rolling sharpener disc beside a magnetic angle base marked 20 degrees
       tone: moss
     - id: read
       title: "Read the full guide"

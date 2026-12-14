@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Green moss growing in the joints of gray herringbone patio pavers
       tone: ink
     - id: card-6
       title: Enhance Hose Performance

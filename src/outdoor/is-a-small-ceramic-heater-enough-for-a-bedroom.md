@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Warm and cozy modern bedroom with a tidy nightstand and natural light
       tone: ink
     - id: warmmio-spotlight
       title: Warmmio Plug-and-Play

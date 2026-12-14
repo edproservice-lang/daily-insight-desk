@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A modern slatted outdoor armchair on a sunny stone terrace.
       tone: ink
     - id: dry-brush
       title: Dry-Brush First

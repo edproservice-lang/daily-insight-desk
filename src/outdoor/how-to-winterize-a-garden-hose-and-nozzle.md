@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a garden hose, a watering can, and a plant on a table by a window
+      alt: Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers
       tone: ink
     - id: card-2
       title: Drain the hose completely
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of garden tools and a coiled hose on a wooden bench
+      alt: Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip
       tone: moss
     - id: card-3
       title: Empty the nozzle too
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a coiled garden hose on a brick patio
+      alt: Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers
       tone: ink
     - id: card-6
       title: A nozzle only shapes the water

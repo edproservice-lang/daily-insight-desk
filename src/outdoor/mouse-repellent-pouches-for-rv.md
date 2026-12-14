@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A travel trailer camper parked in a quiet wooded spot during autumn prep.
       tone: ink
     - id: card-2
       title: Target Enclosed Spaces
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A travel trailer camper parked in a quiet wooded spot during autumn prep.
       tone: moss
     - id: card-5
       title: Seal Subfloor Gaps
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A travel trailer camper parked in a quiet wooded spot during autumn prep.
       tone: ink
     - id: card-6
       title: RepelNest 10-Pack Deterrent

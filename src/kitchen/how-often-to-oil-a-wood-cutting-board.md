@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller photo of a wood-wrapped rolling sharpener disc beside a magnetic angle base marked 20 degrees
       tone: ink
     - id: card-4
       title: Use Food-Grade Mineral Oil
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange.
       tone: ink
     - id: card-6
       title: Sharpen Cutlery Effortlessly
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange.
       tone: ink
 related:
   - href: /kitchen/best-cutting-board-material-for-raw-meat/
