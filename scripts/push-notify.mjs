@@ -156,7 +156,7 @@ async function postNotify(article, cursor) {
     });
 
     const data = await response.json().catch(() => ({}));
-    log(`Worker /notify HTTP ${response.status}: sent=${data.sent ?? "?"} failed=${data.failed ?? "?"} removed=${data.removed ?? "?"}${data.error ? " error=" + data.error : ""}`);
+    log(`Worker /notify HTTP ${response.status}: sent=${data.sent ?? "?"} failed=${data.failed ?? "?"} removed=${data.removed ?? "?"}${data.error ? " error=" + data.error : ""}${Array.isArray(data.errors) && data.errors.length ? " errors=" + JSON.stringify(data.errors) : ""}`);
     return {
       sent: data.sent || 0,
       failed: data.failed || 0,
