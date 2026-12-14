@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean house attic with exposed wooden roof rafters
+      alt: "Clean attic framing with wooden rafters and insulation"
       tone: ink
     - id: step1
       title: Inspect Rooflines & Vents
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Close-up of wooden house soffit and roofline eave
+      alt: "A roll of galvanized wire mesh ready for sealing gaps"
       tone: moss
     - id: step2
       title: Seal Gaps With Steel Mesh
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A roll of galvanized wire mesh ready for sealing gaps
+      alt: "A gardener trimming branches with hand pruning shears"
       tone: ink
     - id: step3
       title: Trim Overhanging Branches
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A gardener trimming branches with hand pruning shears
+      alt: "Close-up of wooden house soffit and roofline eave"
       tone: moss
     - id: step4
       title: Clear Nesting Clutter
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Stacked white plastic storage bins
+      alt: "Clean house attic with exposed wooden roof rafters"
       tone: ink
     - id: step5
       title: Deploy Botanical Pouches
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Exterior view of a clean home roofline
+      alt: "Compact white mini dehumidifier on a shelf in a small, bright bathroom"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

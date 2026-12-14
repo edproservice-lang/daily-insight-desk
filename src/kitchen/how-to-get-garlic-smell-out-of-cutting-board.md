@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-get-garlic-smell-out-of-cutting-board/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Garlic bulbs and cloves on a light wooden cutting board
+      alt: "Garlic bulbs, cloves, and onions on a dark wooden cutting board"
       tone: ink
     - id: card-2
       title: Why Smell Clings
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-get-garlic-smell-out-of-cutting-board/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Broken garlic bulbs and loose cloves on a wooden board
+      alt: "Garlic bulbs, cloves, and onions on a dark wooden cutting board"
       tone: moss
     - id: card-3
       title: Salt and Lemon Scrub
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-get-garlic-smell-out-of-cutting-board/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A fresh lemon cut in half next to coarse sea salt crystals.
+      alt: "Garlic bulbs and cloves on a light wooden cutting board"
       tone: ink
     - id: card-4
       title: Baking Soda Paste
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-get-garlic-smell-out-of-cutting-board/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A well-used wooden cutting board on a dark kitchen table
+      alt: "Raw beef on a round wooden cutting board with a bunch of fresh herbs"
       tone: moss
     - id: card-5
       title: Avoid Harsh Bleach
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-get-garlic-smell-out-of-cutting-board/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A cut lemon on a wooden surface, a gentler option than bleach
+      alt: "A baguette on a round wooden cutting board"
       tone: ink
     - id: card-6
       title: Re-Oil Your Board
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-get-garlic-smell-out-of-cutting-board/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Lemon slices arranged on a small wooden cutting board
+      alt: "Seller photo: Katori titanium cutting board. Seller photo of a rectangular brushed-metal cutting board with a handle slot"
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-get-garlic-smell-out-of-cutting-board/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A baguette on a round wooden cutting board
+      alt: "Gloved hands clearing dry leaves out of an engine bay"
       tone: ink
 related:
   - href: /kitchen/do-titanium-cutting-boards-dull-knives/

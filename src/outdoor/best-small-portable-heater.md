@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A compact personal space heater warming a tidy wooden desk and home office chair.
+      alt: "A compact personal space heater warming a tidy wooden desk and home office chair."
       tone: ink
     - id: ceramic-tech
       title: Rapid Ceramic Heating
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean and warm interior room during cold winter months.
+      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
       tone: moss
     - id: clearance-rules
       title: Three-Foot Safe Zone
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Tidy home living area showing open clearance around furniture.
+      alt: "A compact portable heater on a table"
       tone: ink
     - id: outlet-habits
       title: Direct Wall Outlets
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A compact personal space heater warming a tidy wooden desk and home office chair.
+      alt: "A compact personal space heater warming a tidy wooden desk and home office chair."
       tone: moss
     - id: product-highlight
       title: Meet Warmmio Heater
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "A compact personal space heater warming a tidy wooden desk and home office chair."
       tone: ink
     - id: thermostat-control
       title: Precise Temperature
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
+      alt: "Compact white wall outlet space heater warming a modern room"
       tone: moss
     - id: next-steps
       title: Choose Your Heater
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Comfortable reading nook warmed by a personal space heater.
+      alt: "A compact modern space heater warming a tidy home office space"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

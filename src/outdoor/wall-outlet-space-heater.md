@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A compact blue portable electric heater with a handle and power cord"
+      alt: "Seller photo of a compact gray-and-black Warmmio heater plugged into a wall outlet"
       tone: moss
     - id: room
       title: Pick a Nearby Outlet
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A small sitting nook beside a window, with a sofa and built-in shelves"
+      alt: "A warm, brightly lit living room corner"
       tone: ink
     - id: clearance
       title: Leave Clear Space
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sofa against a textured wall with space beside a side table"
+      alt: "A person reading comfortably in an armchair with warm lighting."
       tone: moss
     - id: warmmio
       title: Warmmio Portable Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a compact gray-and-black Warmmio heater plugged into a wall outlet
+      alt: "Water pouring into a small steamer tank"
       tone: ink
     - id: living
       title: Warm the Room You Use
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bright living room with a sofa, a rug, and open floor space"
+      alt: "A kitchen faucet running a clear rinse of water"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A close view of a standard US wall outlet on a textured wall"
+      alt: "A white plastic storage box with a locking lid"
       tone: ink
 faq:
   - q: "What is a wall outlet space heater?"

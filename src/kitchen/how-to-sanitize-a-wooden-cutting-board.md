@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A clean, empty wooden cutting board"
+      alt: "A clean wooden cutting board with light knife marks on the face"
       tone: ink
     - id: sequence
       title: Clean, Then Sanitize
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A soapy sponge at the sink, ready for a wash"
+      alt: "Chef knife, utility knife, and paring knife on a cutting board"
       tone: moss
     - id: bleach
       title: The USDA Bleach Recipe
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A measuring cup on a kitchen counter, ready to mix a sanitizing solution"
+      alt: "Seller photo of a rectangular brushed-metal cutting board with a handle slot"
       tone: ink
     - id: wait
       title: Stand, Rinse, and Dry
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A kitchen faucet running a clear rinse of water"
+      alt: "A spacious home kitchen counter set up for dinner preparation"
       tone: moss
     - id: katori
       title: Katori Titanium Cutting Board
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a rectangular brushed-metal cutting board with a handle slot
+      alt: "A thick wooden butcher block board on a kitchen island"
       tone: ink
     - id: replace
       title: Replace a Worn Board
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A worn, rustic wooden cutting board standing on a weathered table"
+      alt: "A cut lemon on a wooden surface, a gentler option than bleach"
       tone: moss
     - id: full-guide
       title: Read the Full Sanitizing Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Kitchen knives resting on a wooden cutting board"
+      alt: "A close-up view of a kitchen knife being sharpened on a counter."
       tone: ink
 related:
   - href: /kitchen/how-to-clean-a-wooden-cutting-board/

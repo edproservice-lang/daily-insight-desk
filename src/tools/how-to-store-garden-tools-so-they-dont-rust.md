@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-store-garden-tools-so-they-dont-rust/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Shovels, rakes, and a coiled hose hanging on the outside wall of a wooden shed
+      alt: "Illustration of a scrub brush, pruning shears, a coiled hose, and a terracotta pot on a wooden bench"
       tone: ink
     - id: clean-dirt
       title: Clean Off All Soil
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-store-garden-tools-so-they-dont-rust/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A spade with a blade caked in dried mud, leaning beside a rake on straw
+      alt: "Seller photo of a rectangular brushed-metal cutting board with a handle slot"
       tone: moss
     - id: dry-thoroughly
       title: Dry Metal Completely
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-store-garden-tools-so-they-dont-rust/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Red-handled pruning shears and a knife on a dusty potting bench
+      alt: "A serrated bread knife slicing a loaf"
       tone: ink
     - id: apply-oil
       title: Wipe On a Light Oil
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-store-garden-tools-so-they-dont-rust/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Green-handled bypass pruners resting on a weathered log
+      alt: "Seller photo of a white electric spray bottle with a clear reservoir and a faceted power base"
       tone: moss
     - id: sand-bucket
       title: Try an Oiled Sand Bucket
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-store-garden-tools-so-they-dont-rust/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An old shovel with its blade in the dirt beside a stone wall
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: ink
     - id: hang-tools
       title: Hang Tools Off the Floor
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-store-garden-tools-so-they-dont-rust/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Hand trowels hanging by their handles from a wooden post
+      alt: "Well-lit and organized shed interior with garden tools on wall pegs"
       tone: moss
     - id: read-more
       title: Read the Full Storage Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-store-garden-tools-so-they-dont-rust/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Pruners and garden snips hanging in a row on a wall rack
+      alt: "Windobotz banner: seller photo of the product beside the headline “Clean indoor windows without a ladder”"
       tone: ink
 related:
   - href: /outdoor/how-to-winterize-a-garden-hose-and-nozzle/

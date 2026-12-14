@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
     - id: card-2
       title: Drain the hose completely
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip
+      alt: "A person working under a vintage car in a cluttered garage, photographed from floor level"
       tone: moss
     - id: card-3
       title: Empty the nozzle too
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
     - id: card-4
       title: Shut off the indoor valve
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a wooden patio chair, a coiled garden hose, and a terracotta pot against a brick wall
+      alt: "Measuring cup of clear water next to a small dehumidifier tank"
       tone: moss
     - id: card-5
       title: Store the hose under shelter
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers
+      alt: "A person working under a vintage car in a home garage, photographed from floor level"
       tone: ink
     - id: card-6
       title: A nozzle only shapes the water
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
+      alt: "A person working under a vintage car in a cluttered garage, photographed from floor level"
       tone: moss
     - id: card-7
       title: Read the full guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-winterize-a-garden-hose-and-nozzle/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a scrub brush, pruning shears, a coiled hose, and a terracotta pot on a wooden bench
+      alt: "A white garden shed with a wheelbarrow of flowers by the door"
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

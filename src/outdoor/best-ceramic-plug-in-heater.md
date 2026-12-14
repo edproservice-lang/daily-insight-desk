@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A compact ceramic heater plugged securely into an indoor wall outlet.
+      alt: "A compact ceramic heater plugged securely into an indoor wall outlet."
       tone: ink
     - id: ceramic-tech
       title: Ceramic Heat Plates
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A compact ceramic heater plugged securely into an indoor wall outlet.
+      alt: "A compact ceramic heater plugged securely into an indoor wall outlet."
       tone: moss
     - id: direct-outlet
       title: Direct Wall Outlets
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
+      alt: "A compact ceramic heater plugged securely into an indoor wall outlet."
       tone: ink
     - id: clearance-rules
       title: Three-Foot Buffer
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A well-organized bedroom with ample space around wall outlets.
+      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
       tone: moss
     - id: digital-controls
       title: Smart Digital Comfort
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A modern digital thermostat control display.
+      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
       tone: ink
     - id: warmmio-spotlight
       title: Warmmio Portable Heater
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "Compact white ceramic space heater plugged directly into an indoor electrical wall outlet."
       tone: moss
     - id: summary
       title: Find Your Fit
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A warm and inviting home office workspace.
+      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

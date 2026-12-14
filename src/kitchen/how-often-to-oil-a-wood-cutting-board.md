@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A wooden cutting board resting on a clean kitchen counter.
+      alt: "Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange."
       tone: ink
     - id: card-2
       title: Why Board Oiling Matters
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Pouring mineral oil onto a hardwood cutting board.
+      alt: "Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange."
       tone: moss
     - id: card-3
       title: Recommended Oiling Schedule
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a wood-wrapped rolling sharpener disc beside a magnetic angle base marked 20 degrees
+      alt: "Pouring mineral oil onto a hardwood cutting board."
       tone: ink
     - id: card-4
       title: Use Food-Grade Mineral Oil
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A bottle of food-grade mineral oil next to a wooden board.
+      alt: "Hands chopping scallions on a wooden cutting board"
       tone: moss
     - id: card-5
       title: Simple Step-by-Step Process
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange.
+      alt: "A clean, empty wooden cutting board"
       tone: ink
     - id: card-6
       title: Sharpen Cutlery Effortlessly
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: KatuSharp rolling knife sharpener. Seller photo of a wood-wrapped rolling sharpener disc beside a magnetic angle base marked 20 degrees"
+      alt: "A metal cutting board rinsed under a kitchen faucet"
       tone: moss
     - id: card-7
       title: Read the Full Care Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange.
+      alt: "A cleaver cutting a lemon on a wooden cutting board"
       tone: ink
 related:
   - href: /kitchen/best-cutting-board-material-for-raw-meat/

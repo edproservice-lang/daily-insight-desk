@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A fresh piece of raw beef resting on a clean kitchen board
+      alt: "Raw beef on a round wooden cutting board with a bunch of fresh herbs"
       tone: ink
     - id: card-2
       title: Plastic and Polyethylene
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Raw beef on a round wooden cutting board with a bunch of fresh herbs
+      alt: "Raw beef on a round wooden cutting board with a bunch of fresh herbs"
       tone: moss
     - id: card-3
       title: Hardwood Elegance
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A thick wooden butcher block board on a kitchen island
+      alt: "Lemon slices arranged on a small wooden cutting board"
       tone: ink
     - id: card-4
       title: Non-Porous Metal Options
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Raw beef on a round wooden cutting board with a bunch of fresh herbs
+      alt: "Katori founder Kaito Mason beside the titanium cutting board, with the quote A Chef's Tool for Every Kitchen"
       tone: moss
     - id: card-5
       title: Katori Titanium Board
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Katori titanium cutting board. Seller photo of a rectangular brushed-metal cutting board with a handle slot"
+      alt: "Raw beef on a round wooden cutting board with a bunch of fresh herbs"
       tone: ink
     - id: card-6
       title: Prevent Cross-Contamination
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Fresh vegetables being chopped on a separate clean cutting board
+      alt: "A clean kitchen knife cutting vegetables on a cutting board."
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A spacious home kitchen counter set up for dinner preparation
+      alt: "A kitchen knife resting on sliced leeks on a wooden cutting board."
       tone: ink
 related:
   - href: /kitchen/are-titanium-cutting-boards-dishwasher-safe/

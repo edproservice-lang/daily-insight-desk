@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Cracked, unfinished basement wall and floor where mice can find gaps and nest sites.
+      alt: "Flexible conduits rising through a freshly poured concrete slab, a common rodent entry point around utility penetrations."
       tone: ink
     - id: inspect
       title: Inspect Foundation Gaps
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Flexible conduits passing through a concrete slab, a typical gap that needs to be packed and sealed.
+      alt: "Clean garage storage area with plastic containers."
       tone: moss
     - id: seal
       title: Seal With Copper Mesh
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A close-up of a crack in a concrete wall that should be packed with mesh and sealed.
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
     - id: moisture
       title: Dry Out Damp Rooms
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A household dehumidifier against a brick wall. Photo by V.B.Speranza, Wikimedia Commons, CC BY-SA 4.0."
+      alt: "Homeowner enjoying comfortable indoor heating during chilly winter weather"
       tone: moss
     - id: storage
       title: Upgrade Storage
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Stacked open white plastic storage bins; tight-lidded totes are a better choice than cardboard for rodent prevention.
+      alt: "Clean, organized garage storage area free of rodent activity."
       tone: ink
     - id: repelnest-pouch
       title: Add Poison-Free Pouches
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: moss
     - id: action
       title: Read the Complete Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A finished lower-level living room, the kind of basement space exclusion work is meant to protect.
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
 related:
   - href: /outdoor/keep-mice-out-of-garage/

@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Compact white ceramic space heater plugged directly into an indoor electrical wall outlet.
+      alt: "Compact white ceramic space heater plugged directly into an indoor electrical wall outlet."
       tone: ink
     - id: ceramic-tech
       title: Ceramic Plate Power
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Close-up of ceramic heating elements inside an electric room heater.
+      alt: "Compact white ceramic space heater plugged directly into an indoor electrical wall outlet."
       tone: moss
     - id: safe-outlets
       title: Direct Wall Outlets Only
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean white grounded duplex electrical outlet on a drywall surface.
+      alt: "Clean, organized garage storage area free of rodent activity."
       tone: ink
     - id: three-foot-rule
       title: Keep Clear Space
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Compact white ceramic space heater plugged directly into an indoor electrical wall outlet.
+      alt: "Botanical aromatic oils and natural herbs."
       tone: moss
     - id: digital-controls
       title: Simple Thermostat Control
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Hand pointing a small digital remote control toward an appliance.
+      alt: "Suburban home roofline and gable vents"
       tone: ink
     - id: warmmio-spotlight
       title: Warmmio Portable Heater
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "Green moss growing in the joints of gray herringbone patio pavers"
       tone: moss
     - id: read-guide
       title: Find Your Fit
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Comfortable armchair in a warm, gently lit room during winter.
+      alt: "A comfortable home office workspace with warm illumination"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Mint leaves in a mortar beside small bottles of essential oil
+      alt: "Fresh mint leaves beside small glass bottles of essential oil on a white table"
       tone: ink
     - id: card-2
       title: How Menthol Deters Mice
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A small mouse peeking out of a hole at floor level
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: moss
     - id: card-3
       title: Liquid Peppermint Oil
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A glass dropper bottle applying liquid essential oil.
+      alt: "A garden pump sprayer applying liquid cleaner to stone pavers."
       tone: ink
     - id: card-4
       title: Slow-Release Botanical Pouches
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A potted peppermint plant against a brick wall
+      alt: "A roll of galvanized wire mesh used for sealing gaps"
       tone: moss
     - id: card-5
       title: RepelNest Repellent Pouches
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Mint leaves in a mortar beside small bottles of essential oil"
       tone: ink
     - id: card-6
       title: Seal Entry Points First
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A roll of galvanized wire mesh used for sealing gaps
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: moss
     - id: card-7
       title: Read the Full Comparison
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Fresh peppermint leaves growing in a garden bed
+      alt: "Fresh green peppermint leaves growing in sunlight"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

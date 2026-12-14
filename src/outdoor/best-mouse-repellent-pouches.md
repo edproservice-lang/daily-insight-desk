@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A natural repellent pouch sitting on a wooden garage shelf.
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: ink
     - id: card-2
       title: Target Scent Power
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A natural repellent pouch sitting on a wooden garage shelf.
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: moss
     - id: card-3
       title: Check Material Permeability
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Close-up of permeable non-woven fabric material.
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: ink
     - id: card-4
       title: Focus on Enclosed Spaces
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean garage storage area with plastic containers.
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: moss
     - id: card-5
       title: Protect Stored Vehicles
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean truck engine compartment ready for pouch placement.
+      alt: "Clean truck engine compartment ready for pouch placement."
       tone: ink
     - id: card-6
       title: RepelNest Pouches
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A clean, well-maintained garage interior.
+      alt: "Clean bedroom floor with no clutter or tangled power cords."
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

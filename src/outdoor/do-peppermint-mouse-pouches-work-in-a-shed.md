@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/do-peppermint-mouse-pouches-work-in-a-shed/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Exterior of a wooden garden shed in a sunny backyard
+      alt: "Organized interior of a garden shed with tools hanging on wood walls"
       tone: ink
     - id: card-2
       title: How Peppermint Deterrents Work
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/do-peppermint-mouse-pouches-work-in-a-shed/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Fresh green peppermint leaves growing in sunlight
+      alt: "A riding lawn mower parked neatly inside a garden shed"
       tone: moss
     - id: card-3
       title: Protect Lawn Mower Engines
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/do-peppermint-mouse-pouches-work-in-a-shed/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A riding lawn mower parked neatly inside a garden shed
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: ink
     - id: card-4
       title: Shield Storage Bins
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/do-peppermint-mouse-pouches-work-in-a-shed/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Stacked plastic storage totes inside an organized utility shed
+      alt: "Stacked plastic storage totes inside an organized utility shed"
       tone: moss
     - id: card-5
       title: Target Wall Corners
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/do-peppermint-mouse-pouches-work-in-a-shed/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Wood framing and floor corner inside a rustic garden shed
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: ink
     - id: card-6
       title: RepelNest Pouch Solution
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/do-peppermint-mouse-pouches-work-in-a-shed/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: moss
     - id: card-7
       title: Read the Complete Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/do-peppermint-mouse-pouches-work-in-a-shed/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Well-lit and organized shed interior with garden tools on wall pegs
+      alt: "A finished lower-level living room, the kind of basement space exclusion work is meant to protect."
       tone: ink
 related:
   - href: /outdoor/how-to-keep-mice-out-of-shed/

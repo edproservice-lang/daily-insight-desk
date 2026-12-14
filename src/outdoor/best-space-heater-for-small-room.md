@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A compact modern space heater warming a tidy home office space
+      alt: "A compact modern space heater warming a tidy home office space"
       tone: ink
     - id: ceramic-tech
       title: Fast Ceramic Heating
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Close-up of ceramic heating grates emitting warmth
+      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
       tone: moss
     - id: product-highlight
       title: Warmmio Portable Heater
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Power cord plugged directly into a grounded wall receptacle
+      alt: "A sofa against a textured wall with space beside a side table"
       tone: moss
     - id: clearance
       title: Maintain Safe Clearance
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A well-organized small bedroom with open floor space
+      alt: "Ceramic space heater in a modern room"
       tone: ink
     - id: zone-control
       title: Smart Zone Heating
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Comfortable person working in a warm home office
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: moss
     - id: read-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Warm and inviting small living room interior
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

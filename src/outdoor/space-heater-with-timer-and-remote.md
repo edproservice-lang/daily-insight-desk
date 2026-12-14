@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A modern plug-in space heater with timer and remote sitting in a warm, cozy room.
+      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
       tone: ink
     - id: card-2
       title: Instant Ceramic Heat
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A modern plug-in space heater with timer and remote sitting in a warm, cozy room.
+      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
       tone: moss
     - id: card-3
       title: Remote and Touch Control
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
+      alt: "Comfortable living space ready for cold weather"
       tone: ink
     - id: card-4
       title: Programmable Off-Timers
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A digital display showing timer countdown numbers.
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: moss
     - id: card-5
       title: Essential Safety Features
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A clean modern living room highlighting safe home heating equipment.
+      alt: "A soapy sponge at the sink, ready for a wash"
       tone: ink
     - id: card-6
       title: Warmmio Portable Heater
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "A stack of kitchen sponges and dish soap for washing a board"
       tone: moss
     - id: card-7
       title: Read Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A person reading a practical home heating guide on a laptop.
+      alt: "A spade with a blade caked in dried mud, leaning beside a rake on straw"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

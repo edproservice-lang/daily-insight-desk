@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Wooden crates stored in a dusty attic under the rafters
+      alt: "Clean home attic space with wooden floor joists and fiberglass insulation"
       tone: ink
     - id: why-attics
       title: Why Mice Nest in Attics
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Fiberglass insulation on attic floor joists
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: moss
     - id: scent-barrier
       title: How Scent Vapors Work
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Natural botanical scent ingredients
+      alt: "Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: ink
     - id: placement-tips
       title: Key Placement Areas
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Wooden attic rafters meeting at the roof peak
+      alt: "An outdoor air-conditioner condenser beside a house"
       tone: moss
     - id: repelnest-product
       title: RepelNest Repellent Pouches
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "A clean, well-maintained garage interior."
       tone: ink
     - id: seasonal-timing
       title: Timing Your Protection
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Suburban home exterior during autumn season
+      alt: "Bathroom exhaust fan and an open window clearing steam after a shower"
       tone: moss
     - id: full-guide
       title: Read the Complete Attic Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Suburban home roofline and gable vents
+      alt: "A shaded stone patio covered in light green moss patches."
       tone: ink
 related:
   - href: /outdoor/how-to-keep-mice-out-of-attic/

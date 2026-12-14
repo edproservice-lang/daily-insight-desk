@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Bright modern kitchen with a clean marble countertop and island
+      alt: "Gloved hand wiping a kitchen countertop and cooktop with a microfiber cloth"
       tone: ink
     - id: grease-buildup
       title: Why Oil Settles on Counters
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Kitchen counter beside the stove and sink where cooking grease settles
+      alt: "Gloved hand wiping a kitchen countertop and cooktop with a microfiber cloth"
       tone: moss
     - id: step-apply
       title: Use Warm Surfactant Solutions
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Gloved hand with a microfiber cloth beside a kitchen sink and spray bottle
+      alt: "Gloved hand wiping a kitchen countertop and cooktop with a microfiber cloth"
       tone: ink
     - id: step-wipe
       title: Wipe With Microfiber Cloths
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Microfiber towel wiping kitchen surface
+      alt: "A clean dry outdoor brick patio surrounded by green foliage."
       tone: moss
     - id: surface-care
       title: Protect Stone and Laminate
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Spotless granite countertop in bright kitchen
+      alt: "A bottle of food-grade mineral oil next to a wooden board."
       tone: ink
     - id: ionclear-solution
       title: Streamline Your Cabinet Storage
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base"
+      alt: "Gloved hand wiping a window pane with a cloth"
       tone: moss
     - id: conclusion
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Rubber gloves, sponges and cleaning supplies on a white counter
+      alt: "Purple cleaning foam rising inside a white porcelain toilet bowl in a bright bathroom"
       tone: ink
 related:
   - href: /cleaning/how-to-stop-buying-cleaning-sprays/

@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A classic car parked in a home garage with shelving behind it
+      alt: "A person working under a vintage car in a home garage, photographed from floor level"
       tone: ink
     - id: wiring-damage
       title: Protect Vehicle Wiring
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean car engine bay free of debris
+      alt: "A mouse repellent scent pouch sitting on a wooden storage shelf in an organized home garage."
       tone: moss
     - id: seal-gaps
       title: Seal Small Entry Gaps
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Hand applying sealing tape to close a small gap
+      alt: "RepelNest banner: seller photo of the product beside the headline “Poison-free rodent pouches”"
       tone: ink
     - id: food-storage
       title: Store Food Tightly
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Stack of plastic storage containers in garage
+      alt: "Airtight plastic containers storing bulk food."
       tone: moss
     - id: repelnest-fit
       title: Poison-Free Protection
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: ink
     - id: no-traps
       title: Skip Trap Setup
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Person working on a car inside a garage
+      alt: "Close-up of permeable non-woven fabric material."
       tone: moss
     - id: read-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Tidy garage workbench with tools on wall
+      alt: "Removable dehumidifier water tank being carried to a sink"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

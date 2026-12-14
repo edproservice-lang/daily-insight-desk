@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Cozy bedroom interior ready for supplemental winter heating
+      alt: "Warm and cozy modern bedroom with a tidy nightstand and natural light"
       tone: ink
     - id: room-size
       title: Room Size Limits
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Compact modern bedroom showing tidy floor layout
+      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
       tone: moss
     - id: ceramic-plates
       title: Ceramic Plate Power
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Heating elements generating warm air across a room
+      alt: "Illustration of a wooden patio chair, a coiled garden hose, and a terracotta pot against a brick wall"
       tone: ink
     - id: clearance-safety
       title: Three-Foot Clearance
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean bedroom floor with clear space around electrical outlets
+      alt: "A mouse squeezing through a small hole at the base of a wall"
       tone: moss
     - id: direct-wall-plug
       title: Direct Wall Outlets
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Warm and cozy modern bedroom with a tidy nightstand and natural light
+      alt: "A small sitting nook beside a window, with a sofa and built-in shelves"
       tone: ink
     - id: warmmio-spotlight
       title: Warmmio Plug-and-Play
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "A modern, warm bedroom nightstand with ambient lighting and clean interior decor."
       tone: moss
     - id: learn-more
       title: Optimize Your Comfort
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Comfortable bedroom illuminated with warm night lighting
+      alt: "A neatly made bed in a warm, softly lit bedroom"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

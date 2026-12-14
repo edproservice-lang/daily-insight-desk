@@ -28,26 +28,26 @@ story:
     - id: cover
       title: "A hose nozzle is not a pressure washer"
       text: "It only shapes the water already in the hose."
-      image: /assets/images/guide-hose-1600.webp
+      image: /assets/images/stories/garden-hose-pressure-nozzle/p1.webp
       imageWidth: 1600
       imageHeight: 900
-      alt: "Illustration of a hose nozzle rinsing brick pavers"
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
     - id: shape
       title: "Same water, smaller opening"
       text: "The stream feels stronger because it covers less ground."
-      image: /assets/images/still-patio-1600.webp
+      image: /assets/images/stories/garden-hose-pressure-nozzle/p2.webp
       imageWidth: 1600
       imageHeight: 1200
-      alt: "Illustration of a coiled garden hose on a brick patio"
+      alt: "JetStrike banner: seller photo of the product beside the headline “A hose wand with a squeeze trigger”"
       tone: ink
     - id: rinse
       title: "It is good at a rinse"
       text: "Loose dirt, pollen, and mud. Not stains that have set."
-      image: /assets/images/still-tools-1600.webp
+      image: /assets/images/stories/garden-hose-pressure-nozzle/p3.webp
       imageWidth: 1600
       imageHeight: 1200
-      alt: "Illustration of garden tools and a coiled hose on a bench"
+      alt: "A garden hose nozzle spraying a wide fan of water"
       tone: moss
     - id: limit
       title: "Moss and oil stay put"
@@ -55,15 +55,15 @@ story:
       image: /assets/images/stories/garden-hose-pressure-nozzle/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Moss growing in the joints of concrete pavers"
+      alt: "A garden hose nozzle spraying a wide fan of water onto clean pavers."
       tone: clay
     - id: clog
       title: "A clogged tip spits sideways"
       text: "Hard-water scale is a common cause. Follow the maker’s care note."
-      image: /assets/images/products/jetstrike.webp
+      image: /assets/images/stories/garden-hose-pressure-nozzle/p5.webp
       imageWidth: 800
       imageHeight: 800
-      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
+      alt: "A garden path of light gray paving stones beside a lawn and a hedge"
       tone: ink
     - id: method
       title: "Sweep, then use a fan"
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/garden-hose-pressure-nozzle/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A garden hose nozzle spraying a wide fan of water"
+      alt: "A garden path of light gray paving stones beside a lawn and a hedge"
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/garden-hose-pressure-nozzle/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A hose nozzle with a long metal wand and a trigger handle"
+      alt: "Purple cleaning foam rising inside a white porcelain toilet bowl in a bright bathroom"
       tone: ink
 related:
   - href: /outdoor/how-to-winterize-a-garden-hose-and-nozzle/

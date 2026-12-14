@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean bathroom interior with warm morning light.
+      alt: "A bright, clean modern bathroom with tile floor and a vanity counter."
       tone: ink
     - id: gfci-safety
       title: Use GFCI Outlets
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A standard wall outlet on a light wall
+      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
       tone: moss
     - id: clearance-rules
       title: Keep Three Feet Clear
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Stack of clean towels in a bathroom setting.
+      alt: "Clean bathroom interior with warm morning light."
       tone: ink
     - id: preheat-habit
       title: Preheat Before Showers
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A compact portable heater on a table
+      alt: "Comfortable warmly lit bathroom interior."
       tone: moss
     - id: ceramic-tech
       title: Fast Ceramic Warmth
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Comfortable warmly lit bathroom interior.
+      alt: "Stack of clean towels in a bathroom setting."
       tone: ink
     - id: featured-warmmio
       title: Compact Ceramic Power
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "A motorhome parked in a scenic autumn location."
       tone: moss
     - id: read-more
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Spacious modern bathroom vanity and mirror.
+      alt: "Wet brick patio surface in a shady backyard."
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

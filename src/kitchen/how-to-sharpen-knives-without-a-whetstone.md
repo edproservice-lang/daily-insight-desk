@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/how-to-sharpen-knives-without-a-whetstone/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A close-up view of a kitchen knife blade on a countertop.
+      alt: "A close-up view of a kitchen knife being sharpened on a counter."
       tone: ink
     - id: card-2
       title: The Ceramic Mug Trick
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/how-to-sharpen-knives-without-a-whetstone/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Two ceramic mugs, the kind whose unglazed base ring can touch up a knife edge.
+      alt: "Cloedar Holkeem banner: seller photo of the product beside the headline “A rolling knife sharpener”"
       tone: moss
     - id: card-3
       title: Honing Versus Sharpening
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-to-sharpen-knives-without-a-whetstone/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A chef knife resting on a honing steel over a wooden cutting board.
+      alt: "A rolling knife sharpener disc beside a magnetic angle base on a kitchen counter"
       tone: ink
     - id: card-4
       title: Sandpaper and Flat Glass
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/how-to-sharpen-knives-without-a-whetstone/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Close-up of fine-grit sandpaper texture.
+      alt: "Broken garlic bulbs and loose cloves on a wooden board"
       tone: moss
     - id: card-5
       title: Meet the Rolling Sharpener
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-to-sharpen-knives-without-a-whetstone/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Cloedar Holkeem rolling knife sharpener. Seller photo of a wood-wrapped rolling sharpener disc beside a magnetic angle base marked 20 degrees"
+      alt: "Clean kitchen tools neatly organized inside a drawer."
       tone: ink
     - id: card-6
       title: Easy Maintenance Tips
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/how-to-sharpen-knives-without-a-whetstone/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean kitchen tools neatly organized inside a drawer.
+      alt: "A gloved hand pulling a squeegee down wet glass"
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-to-sharpen-knives-without-a-whetstone/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A chef slicing fresh vegetables with a sharp knife.
+      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
       tone: ink
 related:
   - href: /kitchen/are-rolling-knife-sharpeners-good/

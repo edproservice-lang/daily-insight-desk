@@ -31,15 +31,15 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p1.webp
       imageWidth: 1600
       imageHeight: 900
-      alt: Illustration of a wood cutting board, a white plastic board, and a metal board on a stone counter beside a chef’s knife
+      alt: "Illustration of a wood cutting board, a white plastic board, and a metal board on a stone counter beside a chef’s knife"
       tone: ink
     - id: give
       title: "The board should give a little"
       text: "Wood and plastic do. Metal does not."
-      image: /assets/images/still-kitchen-1600.webp
+      image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p2.webp
       imageWidth: 1600
       imageHeight: 1200
-      alt: "Illustration of a wooden board and lemons on a kitchen counter"
+      alt: "Lemons and a knife on a wooden cutting board"
       tone: ink
     - id: test
       title: "A published test dulled a new knife"
@@ -47,15 +47,15 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A chef’s knife on a wooden board beside chopped garlic"
+      alt: "A clean wooden cutting board with light knife marks on the face"
       tone: clay
     - id: clean
       title: "Easy to clean is real"
       text: "No oiling. You still wash the board between foods."
-      image: /assets/images/products/katori.webp
+      image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p4.webp
       imageWidth: 600
       imageHeight: 635
-      alt: "Seller photo of a metal cutting board"
+      alt: "Fresh vegetables being chopped on a separate clean cutting board"
       tone: ink
     - id: daily
       title: "Chop on wood or plastic"
@@ -63,7 +63,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hands chopping scallions on a wooden cutting board"
+      alt: "Chopped vegetables and a knife on a wooden cutting board"
       tone: moss
     - id: next
       title: "A dull edge is the next question"
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A knife held against a small wooden sharpening block"
+      alt: "A kitchen knife resting on sliced leeks on a wooden cutting board."
       tone: ink
     - id: read
       title: "Read the full guide"
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A metal cutting board rinsed under a kitchen faucet"
+      alt: "A fresh piece of raw beef resting on a clean kitchen board"
       tone: moss
 related:
   - href: /kitchen/are-rolling-knife-sharpeners-good/

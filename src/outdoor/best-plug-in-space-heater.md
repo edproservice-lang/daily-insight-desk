@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/best-plug-in-space-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A compact blue portable electric heater with a handle and power cord"
+      alt: "A compact blue portable electric heater with a handle and power cord on a marble surface"
       tone: ink
     - id: why
       title: Warm One Room
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/best-plug-in-space-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bright living room with a sofa, a rug, and open floor space"
+      alt: "Warmmio banner: seller photo of the product beside the headline “A compact plug-in ceramic heater”"
       tone: moss
     - id: outlet
       title: Use a Wall Outlet
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/best-plug-in-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A standard US wall outlet on a textured white wall"
+      alt: "Compact white wall outlet space heater warming a modern room"
       tone: ink
     - id: clearance
       title: Leave Three Feet
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/best-plug-in-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sofa against a textured wall with space beside a side table"
+      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
       tone: moss
     - id: warmmio
       title: Warmmio Portable Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/best-plug-in-space-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a compact gray-and-black Warmmio heater plugged into a wall outlet
+      alt: "Modern wall mounted space heater warming an open living room wall"
       tone: ink
     - id: small-room
       title: A Small Room Job
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/best-plug-in-space-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A small sitting nook beside a window, with a sofa and built-in shelves"
+      alt: "Compact white ceramic space heater plugged directly into an indoor electrical wall outlet."
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/best-plug-in-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Sunlight on a living-room sofa with open floor space in front of it"
+      alt: "Warm and inviting small living room interior"
       tone: ink
 faq:
   - q: "What should you look for in the best plug in space heater?"

@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A travel trailer camper parked in a quiet wooded spot during autumn prep.
+      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
       tone: ink
     - id: card-2
       title: Target Enclosed Spaces
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An open interior camper storage compartment.
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: moss
     - id: card-3
       title: Olfactory Deterrence
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean interior wooden cabinets in a camper.
+      alt: "A classic car parked in a home garage with shelving behind it"
       tone: ink
     - id: card-4
       title: Clean Before Storage
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A travel trailer camper parked in a quiet wooded spot during autumn prep.
+      alt: "An uncluttered home office with clean floor clearance around appliances."
       tone: moss
     - id: card-5
       title: Seal Subfloor Gaps
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A travel trailer camper parked in a quiet wooded spot during autumn prep.
+      alt: "A warm, comfortable reading corner in a quiet home"
       tone: ink
     - id: card-6
       title: RepelNest 10-Pack Deterrent
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "A comfortable reading chair with a warm throw blanket"
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A motorhome parked in a scenic autumn location.
+      alt: "A modern slatted outdoor armchair on a sunny stone terrace."
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/
