@@ -549,6 +549,15 @@
       "sourceUrl": "https://pixabay.com/photos/bed-bedroom-closet-furniture-lamp-1839184/",
       "sourceId": "1839184",
       "role": "hero"
+    },
+    {
+      "slug": "is-wall-outlet-space-heater-worth-it-reddit",
+      "file": "src/assets/images/guide-is-wall-outlet-space-heater-worth-it-reddit-1600.webp",
+      "sha256": "fedb0811c5ff5f5cede5da5bef1cfc76cf7fdeb770c862b3db9f2a7297c2b481",
+      "dhash": "5c587c6c5cbc99b0",
+      "sourceUrl": "https://pixabay.com/photos/architecture-building-infrastructure-2560300/",
+      "sourceId": "2560300",
+      "role": "hero"
     }
   ]
 }
