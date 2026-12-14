@@ -11,7 +11,7 @@
   <title>{{ storyShareTitle }} — Web Story</title>
   {% set storyDesc = guide.data.story.metaDescription or (("Web Story: " + guide.data.description) | truncate(158, true, "…")) %}
   <meta name="description" content="{{ storyDesc }}">
-  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="canonical" href="{{ site.url }}{{ guide.url }}">
   <meta property="og:site_name" content="Daily Insight Desk">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{{ storyShareTitle }}">
