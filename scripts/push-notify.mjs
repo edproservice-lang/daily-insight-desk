@@ -71,6 +71,7 @@ function parseFrontMatter(file) {
   const block = text.slice(4, end);
   const fields = {};
   for (const line of block.split("\n")) {
+    if (/^\s/.test(line)) continue; // nested keys (story pages etc.) must not overwrite top-level fields
     const colonIdx = line.indexOf(":");
     if (colonIdx < 0) continue;
     const key = line.slice(0, colonIdx).trim();
@@ -78,7 +79,7 @@ function parseFrontMatter(file) {
     if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
       value = value.slice(1, -1);
     }
-    fields[key] = value;
+    if (!(key in fields)) fields[key] = value;
   }
   return fields;
 }
@@ -154,7 +155,8 @@ async function postNotify(article, cursor) {
       body: JSON.stringify(payload),
     });
 
-    const data = await response.json();
+    const data = await response.json().catch(() => ({}));
+    log(`Worker /notify HTTP ${response.status}: sent=${data.sent ?? "?"} failed=${data.failed ?? "?"} removed=${data.removed ?? "?"}${data.error ? " error=" + data.error : ""}`);
     return {
       sent: data.sent || 0,
       failed: data.failed || 0,
