@@ -224,6 +224,7 @@
       }
 
       const registration = await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+      if (registration.update) registration.update().catch(() => {});
       await navigator.serviceWorker.ready;
 
       if (!publicKey) {
@@ -284,6 +285,7 @@
       await fetchPublicKey();
       if (!publicKey) return;
       const registration = await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+      if (registration.update) registration.update().catch(() => {});
       const existing = await registration.pushManager.getSubscription();
       const currentKey = existing && existing.options && existing.options.applicationServerKey
         ? btoa(String.fromCharCode(...new Uint8Array(existing.options.applicationServerKey))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '')

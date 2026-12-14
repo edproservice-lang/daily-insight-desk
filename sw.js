@@ -1,3 +1,6 @@
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
+
 self.addEventListener('push', function (event) {
   const payload = event.data.json();
   const title = payload.title || 'Daily Insight Desk';
