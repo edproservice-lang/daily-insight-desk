@@ -389,6 +389,15 @@
       "role": "hero"
     },
     {
+      "slug": "is-a-small-ceramic-heater-enough-for-a-bedroom-heater",
+      "file": "src/assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-heater-1600.webp",
+      "sha256": "7190024f85f09f15d185e2b6d8ef51c967bd4618adf4d6b746dbbb8ad62b776d",
+      "dhash": "1e0c0c4c4c6c2c3e",
+      "sourceUrl": "https://pixabay.com/photos/bed-bedroom-closet-furniture-lamp-1839184/",
+      "sourceId": "1839184",
+      "role": "hero"
+    },
+    {
       "slug": "is-a-small-ceramic-heater-enough-for-a-bedroom",
       "file": "src/assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-1600.webp",
       "sha256": "40d5c9a5e1de433370de5552a0fd2f4de9da60b0fd0cd01d7ae2c7e78a9ca37e",
@@ -413,6 +422,15 @@
       "dhash": "dcf8ecc4d3d5e0f0",
       "sourceUrl": "https://pixabay.com/photos/desk-office-space-workspace-tidy-2325627/",
       "sourceId": "2325627",
+      "role": "hero"
+    },
+    {
+      "slug": "is-wall-outlet-space-heater-worth-it-reddit",
+      "file": "src/assets/images/guide-is-wall-outlet-space-heater-worth-it-reddit-1600.webp",
+      "sha256": "fedb0811c5ff5f5cede5da5bef1cfc76cf7fdeb770c862b3db9f2a7297c2b481",
+      "dhash": "5c587c6c5cbc99b0",
+      "sourceUrl": "https://pixabay.com/photos/architecture-building-infrastructure-2560300/",
+      "sourceId": "2560300",
       "role": "hero"
     },
     {
@@ -542,21 +560,12 @@
       "role": "hero"
     },
     {
-      "slug": "is-a-small-ceramic-heater-enough-for-a-bedroom-heater",
-      "file": "src/assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-heater-1600.webp",
-      "sha256": "7190024f85f09f15d185e2b6d8ef51c967bd4618adf4d6b746dbbb8ad62b776d",
-      "dhash": "1e0c0c4c4c6c2c3e",
-      "sourceUrl": "https://pixabay.com/photos/bed-bedroom-closet-furniture-lamp-1839184/",
-      "sourceId": "1839184",
-      "role": "hero"
-    },
-    {
-      "slug": "is-wall-outlet-space-heater-worth-it-reddit",
-      "file": "src/assets/images/guide-is-wall-outlet-space-heater-worth-it-reddit-1600.webp",
-      "sha256": "fedb0811c5ff5f5cede5da5bef1cfc76cf7fdeb770c862b3db9f2a7297c2b481",
-      "dhash": "5c587c6c5cbc99b0",
-      "sourceUrl": "https://pixabay.com/photos/architecture-building-infrastructure-2560300/",
-      "sourceId": "2560300",
+      "slug": "is-ceramic-plug-in-heater-worth-it-reddit",
+      "file": "src/assets/images/guide-is-ceramic-plug-in-heater-worth-it-reddit-1600.webp",
+      "sha256": "7ba1e58c822897979bb05e44ff588761c62891fba30326adf438c8d0d3f8a2c4",
+      "dhash": "f3e4e5a97771d95c",
+      "sourceUrl": "https://pixabay.com/photos/workplace-workspace-home-office-5517744/",
+      "sourceId": "5517744",
       "role": "hero"
     }
   ]
