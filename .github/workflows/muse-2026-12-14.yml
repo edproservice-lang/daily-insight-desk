@@ -2,7 +2,7 @@ name: Muse images 2026-12-14
 
 on:
   push:
-    branches: ["muse/2026-12-14"]
+    branches: ['muse/**']
   workflow_dispatch:
 
 permissions:
@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: muse/2026-12-14
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
