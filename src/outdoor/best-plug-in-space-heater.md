@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/best-plug-in-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sofa and side table against a textured wall, with open space in the room"
+      alt: "Warm and inviting small living room interior"
       tone: ink
 faq:
   - q: "What should you look for in the best plug in space heater?"

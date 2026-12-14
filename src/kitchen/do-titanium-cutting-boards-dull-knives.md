@@ -39,7 +39,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p2.webp
       imageWidth: 1600
       imageHeight: 1200
-      alt: "Seller photo of a metal cutting board"
+      alt: "Lemons and a knife on a wooden cutting board"
       tone: ink
     - id: test
       title: "A published test dulled a new knife"
@@ -47,7 +47,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean kitchen knife stored safely beside a wooden cutting board"
+      alt: "A clean wooden cutting board with light knife marks on the face"
       tone: clay
     - id: clean
       title: "Easy to clean is real"
@@ -55,7 +55,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p4.webp
       imageWidth: 600
       imageHeight: 635
-      alt: "A knife held against a small wooden sharpening block"
+      alt: "Fresh vegetables being chopped on a separate clean cutting board"
       tone: ink
     - id: daily
       title: "Chop on wood or plastic"
@@ -63,7 +63,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A row of clean wooden cutting boards, ready to dry and oil"
+      alt: "Chopped vegetables and a knife on a wooden cutting board"
       tone: moss
     - id: next
       title: "A dull edge is the next question"
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Lemons and a knife on a wooden cutting board"
+      alt: "A kitchen knife resting on sliced leeks on a wooden cutting board."
       tone: ink
     - id: read
       title: "Read the full guide"
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A clean, empty wooden cutting board"
+      alt: "A fresh piece of raw beef resting on a clean kitchen board"
       tone: moss
 related:
   - href: /kitchen/are-rolling-knife-sharpeners-good/

@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Close up of digital controls on a space heater."
+      alt: "A compact blue portable electric heater with a handle and power cord"
       tone: ink
     - id: safety-first
       title: Essential Safety Features
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clear space around a standard wall outlet in a home"
+      alt: "A compact modern space heater warming a tidy home office space"
       tone: moss
     - id: clearance-rules
       title: Keep Clear Space
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A compact modern space heater warming a tidy home office space"
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: moss
     - id: learn-more
       title: Explore the Complete Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A modern ceramic space heater operating in a cozy home room setting"
+      alt: "A modern living room with a space heater providing supplemental warmth on a side table."
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

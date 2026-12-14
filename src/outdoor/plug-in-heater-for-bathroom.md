@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A natural repellent pouch sitting on a wooden garage shelf."
+      alt: "Comfortable warmly lit bathroom interior."
       tone: moss
     - id: ceramic-tech
       title: Fast Ceramic Warmth
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A white garden shed with a wheelbarrow of flowers by the door"
+      alt: "Stack of clean towels in a bathroom setting."
       tone: ink
     - id: featured-warmmio
       title: Compact Ceramic Power
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Natural botanical scent ingredients"
+      alt: "A motorhome parked in a scenic autumn location."
       tone: moss
     - id: read-more
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/plug-in-heater-for-bathroom/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
+      alt: "Wet brick patio surface in a shady backyard."
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

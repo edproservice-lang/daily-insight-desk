@@ -45,7 +45,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Amber glass bottles suitable for reusable homemade cleaning sprays."
+      alt: "Dark pump bottles on a bathroom shelf beside a plant"
       tone: ink
     - id: wipe
       title: "You still wipe"
@@ -53,7 +53,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Dark pump bottles on a bathroom shelf beside a plant"
+      alt: "A yellow spray bottle of homemade cleaning solution (Pixabay photo)"
       tone: moss
     - id: faucet
       title: "Spray, then wipe"
@@ -61,7 +61,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clear plastic bottles, a reminder that most of a ready-made spray is water in disposable packaging."
+      alt: "An unbranded pink reusable spray bottle against a white background."
       tone: ink
     - id: glass
       title: "Glass is still a squeegee job"
@@ -69,7 +69,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "An unbranded trigger spray bottle filled with a yellow cleaning solution."
+      alt: "An unbranded pink reusable spray bottle against a white background."
       tone: moss
     - id: read
       title: "Read the full guide"

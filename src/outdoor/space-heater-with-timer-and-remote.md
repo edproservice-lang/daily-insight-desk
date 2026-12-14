@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Comfortable armchair with blanket in a warm winter room"
+      alt: "Comfortable living space ready for cold weather"
       tone: ink
     - id: card-4
       title: Programmable Off-Timers
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A person scrubbing outdoor stone pavers with a stiff-bristle broom."
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: moss
     - id: card-5
       title: Essential Safety Features
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand working soapy glass with a sponge"
+      alt: "A soapy sponge at the sink, ready for a wash"
       tone: ink
     - id: card-6
       title: Warmmio Portable Heater
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A chef slicing fresh vegetables with a sharp knife."
+      alt: "A stack of kitchen sponges and dish soap for washing a board"
       tone: moss
     - id: card-7
       title: Read Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A neatly made bed in a warm, softly lit bedroom"
+      alt: "A spade with a blade caked in dried mud, leaning beside a rake on straw"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

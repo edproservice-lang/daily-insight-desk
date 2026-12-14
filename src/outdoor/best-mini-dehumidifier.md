@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A small sitting nook beside a window, with a sofa and built-in shelves"
+      alt: "Small bedroom corner with a compact dehumidifier on a side table"
       tone: ink
     - id: tank-rhythm
       title: Tank Size Sets the Rhythm
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Warm and inviting small living room interior"
+      alt: "Small hygrometer on a bedroom wall showing indoor humidity"
       tone: moss
     - id: product-card
       title: Drydon Mini Dehumidifier
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bedroom with a dresser and a windowless blue wall"
+      alt: "Compact mini dehumidifier beside folded towels in a bright closet"
       tone: ink
     - id: ventilation
       title: Pair It With Ventilation
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Mint leaves in a mortar beside small bottles of essential oil"
+      alt: "A well-organized small bedroom with open floor space"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A household dehumidifier against a brick wall. Photo by V.B.Speranza, Wikimedia Commons, CC BY-SA 4.0."
+      alt: "A spacious and uncluttered bedroom walkway"
       tone: ink
 related:
   - href: /outdoor/plug-in-heater-for-bathroom/

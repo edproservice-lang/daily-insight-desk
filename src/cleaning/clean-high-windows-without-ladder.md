@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A high band of window glass seen from below"
+      alt: "Illustration of garden tools and a coiled hose on a bench"
       tone: ink
     - id: step2
       title: Apply Cleaner and Squeegee
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand pulling a squeegee down wet glass"
+      alt: "Bright modern kitchen with a clean marble countertop and island"
       tone: moss
     - id: step3
       title: Detail the Edges
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of garden tools and a coiled hose on a bench"
+      alt: "Squeegee on a pole held against a window pane"
       tone: ink
     - id: product
       title: Qinux Windobotz Robot
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Bright modern kitchen with a clean marble countertop and island"
+      alt: "Two cleaners washing tall floor-to-ceiling indoor windows"
       tone: moss
     - id: cta
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Rubber gloves, sponges and cleaning supplies on a white counter"
+      alt: "Cleaning synthetic wicker patio furniture with soapy water"
       tone: ink
 related:
   - href: /cleaning/are-window-cleaning-robots-worth-it/

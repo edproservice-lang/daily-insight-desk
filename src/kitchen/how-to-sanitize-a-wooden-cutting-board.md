@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a rectangular brushed-metal cutting board with a handle slot"
+      alt: "Chef knife, utility knife, and paring knife on a cutting board"
       tone: moss
     - id: bleach
       title: The USDA Bleach Recipe
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A well-used wooden cutting board on a dark kitchen table"
+      alt: "Seller photo of a rectangular brushed-metal cutting board with a handle slot"
       tone: ink
     - id: wait
       title: Stand, Rinse, and Dry
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A soapy sponge at the sink, ready for a wash"
+      alt: "A spacious home kitchen counter set up for dinner preparation"
       tone: moss
     - id: katori
       title: Katori Titanium Cutting Board
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Chef knife, utility knife, and paring knife on a cutting board"
+      alt: "A thick wooden butcher block board on a kitchen island"
       tone: ink
     - id: replace
       title: Replace a Worn Board
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A spacious home kitchen counter set up for dinner preparation"
+      alt: "A cut lemon on a wooden surface, a gentler option than bleach"
       tone: moss
     - id: full-guide
       title: Read the Full Sanitizing Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A clean kitchen counter showing a minimalist setup."
+      alt: "A close-up view of a kitchen knife being sharpened on a counter."
       tone: ink
 related:
   - href: /kitchen/how-to-clean-a-wooden-cutting-board/

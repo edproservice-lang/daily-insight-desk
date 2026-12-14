@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Close-up of wooden house soffit and roofline eave"
       tone: moss
     - id: step4
       title: Clear Nesting Clutter
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Close-up of wooden house soffit and roofline eave"
+      alt: "Clean house attic with exposed wooden roof rafters"
       tone: ink
     - id: step5
       title: Deploy Botanical Pouches
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Exterior view of a clean home roofline"
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: moss
     - id: conclusion
       title: Read the Full Attic Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-attic/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Gloved hands clearing dry leaves out of an engine bay"
+      alt: "Compact white mini dehumidifier on a shelf in a small, bright bathroom"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

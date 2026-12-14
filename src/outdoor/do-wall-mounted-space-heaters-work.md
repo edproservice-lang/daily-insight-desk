@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Cracked, unfinished basement wall and floor where mice can find gaps and nest sites."
+      alt: "Clean home attic space with wooden floor joists and fiberglass insulation"
       tone: moss
     - id: safety-first
       title: Safe Direct Plug-In
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bright living room with a sofa, a rug, and open floor space"
+      alt: "A household dehumidifier against a brick wall. Photo by V.B.Speranza, Wikimedia Commons, CC BY-SA 4.0."
       tone: ink
     - id: heatoor-spotlight
       title: Heatoor Ceramic Power
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sofa against a textured wall with space beside a side table"
+      alt: "A potted peppermint plant against a brick wall"
       tone: moss
     - id: read-more
       title: Find Your Fit
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A warm and inviting modern living room kept comfortable with supplemental heating"
+      alt: "Garden tools hung neatly on a weathered wooden shed wall"
       tone: ink
 related:
   - href: /outdoor/best-wall-mounted-space-heater/

@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A warm, sunlit bedroom with a cozy atmosphere."
+      alt: "Exterior view of a clean home roofline"
       tone: ink
     - id: card-4
       title: Safety Clearance Rules
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Comfortable living space ready for cold weather"
+      alt: "Red-handled pruning shears and a knife on a dusty potting bench"
       tone: moss
     - id: card-5
       title: Warmmio Ceramic Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Stack of plastic storage containers in garage"
+      alt: "A person scrubbing outdoor stone pavers with a stiff-bristle broom."
       tone: ink
     - id: card-6
       title: Convenient Smart Features
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Wooden attic rafters meeting at the roof peak"
+      alt: "Clear plastic bottles, a reminder that most of a ready-made spray is water in disposable packaging."
       tone: moss
     - id: card-7
       title: Read the Full Fit Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
+      alt: "A worn kitchen knife held over a granite counter"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

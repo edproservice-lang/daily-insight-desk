@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A white house with windows, seen from the yard"
+      alt: "Rubber gloves, sponges and cleaning supplies on a white counter"
       tone: moss
     - id: durable-hardware
       title: Use Durable Sprayers
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Bright bathroom with a spotless white toilet and folded towels"
+      alt: "A measuring cup on a kitchen counter, ready to mix a sanitizing solution"
       tone: ink
     - id: ionclear-tech
       title: On-Demand Electrolysis
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hands holding a knife against a sharpening stone"
+      alt: "Rolling knife sharpener beside a chef knife on a wooden counter"
       tone: moss
     - id: wrap-up
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A serrated bread knife slicing a loaf"
+      alt: "Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter"
       tone: ink
 related:
   - href: /cleaning/make-reusable-all-purpose-cleaner/

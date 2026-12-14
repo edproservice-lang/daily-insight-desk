@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
+      alt: "Standard electric wall receptacle in modern home"
       tone: ink
     - id: safe-placement
       title: Three-Foot Clearance Rule
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Shovels, rakes, and a coiled hose hanging on the outside wall of a wooden shed"
+      alt: "Hands chopping scallions on a wooden cutting board"
       tone: moss
     - id: direct-outlet
       title: Plug Directly Into Wall
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand wiping soapy glass with a sponge"
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: ink
     - id: featured-product
       title: Warmmio Ceramic Heater
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Knife blade held against a magnetic angle guide"
+      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
       tone: moss
     - id: read-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Red-handled pruning shears and a knife on a dusty potting bench"
+      alt: "Kitchen counter beside the stove and sink where cooking grease settles"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

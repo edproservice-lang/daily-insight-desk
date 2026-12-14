@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A warm and organized modern desk area with soft lighting"
+      alt: "A cozy home office desk area with warm ambient lighting"
       tone: ink
     - id: safety-rules
       title: Keep Three Feet Clearance
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Cozy bedroom interior ready for supplemental winter heating"
+      alt: "Person reading a heating guide online"
       tone: moss
     - id: ceramic-plates
       title: Fast Ceramic Warmth
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A person working under a vintage car in a cluttered garage, photographed from floor level"
+      alt: "An old shovel with its blade in the dirt beside a stone wall"
       tone: ink
     - id: product-spotlight
       title: Warmmio Plug-In Heater
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean white grounded duplex electrical outlet on a drywall surface."
+      alt: "Comfortable bedroom illuminated with warm night lighting"
       tone: moss
     - id: conclusion
       title: Plan Your Heating Setup
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A warm, brightly lit living room corner"
+      alt: "Exterior of a wooden garden shed in a sunny backyard"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

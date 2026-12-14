@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Kitchen counter beside the stove and sink where cooking grease settles"
+      alt: "Gloved hand wiping a kitchen countertop and cooktop with a microfiber cloth"
       tone: ink
     - id: step-wipe
       title: Wipe With Microfiber Cloths
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Microfiber towel wiping kitchen surface"
+      alt: "A clean dry outdoor brick patio surrounded by green foliage."
       tone: moss
     - id: surface-care
       title: Protect Stone and Laminate
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Sunny backyard deck with clean dining set ready for guests"
+      alt: "A bottle of food-grade mineral oil next to a wooden board."
       tone: ink
     - id: ionclear-solution
       title: Streamline Your Cabinet Storage
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand pulling a squeegee down wet glass"
+      alt: "Gloved hand wiping a window pane with a cloth"
       tone: moss
     - id: conclusion
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-clean-greasy-kitchen-counters/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Pale mineral ring visible at the waterline of a porcelain toilet bowl"
+      alt: "Purple cleaning foam rising inside a white porcelain toilet bowl in a bright bathroom"
       tone: ink
 related:
   - href: /cleaning/how-to-stop-buying-cleaning-sprays/

@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean, organized garage storage area free of rodent activity."
+      alt: "A mouse repellent scent pouch sitting on a wooden storage shelf in an organized home garage."
       tone: moss
     - id: seal-gaps
       title: Seal Small Entry Gaps
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hand pointing a small digital remote control toward an appliance."
+      alt: "RepelNest banner: seller photo of the product beside the headline “Poison-free rodent pouches”"
       tone: ink
     - id: food-storage
       title: Store Food Tightly
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A clean, well-maintained garage interior."
+      alt: "Airtight plastic containers storing bulk food."
       tone: moss
     - id: repelnest-fit
       title: Poison-Free Protection
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A person holding a sleek compact remote control in a living room."
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: ink
     - id: no-traps
       title: Skip Trap Setup
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A warm, comfortable reading corner in a quiet home"
+      alt: "Close-up of permeable non-woven fabric material."
       tone: moss
     - id: read-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean house attic with exposed wooden roof rafters"
+      alt: "Removable dehumidifier water tank being carried to a sink"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

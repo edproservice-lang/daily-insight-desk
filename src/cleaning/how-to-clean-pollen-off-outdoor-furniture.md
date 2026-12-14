@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Top view of a white window robot and its round pads"
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: ink
     - id: wicker-care
       title: Clean Woven Wicker
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Bathroom timer beside a toilet bowl filled with purple foam"
+      alt: "Bright room with a tall window and white walls"
       tone: moss
     - id: jetstrike-rinse
       title: Focus Your Rinse
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A hand turning the fabric dial on a steaming handheld iron"
+      alt: "Close view of dense purple foam packed beneath a toilet rim"
       tone: ink
     - id: cushion-drying
       title: Sun-Dry Completely
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
+      alt: "A row of clean wooden cutting boards, ready to dry and oil"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A clean dry outdoor brick patio surrounded by green foliage."
+      alt: "A wooden cutting board resting on a clean kitchen counter."
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

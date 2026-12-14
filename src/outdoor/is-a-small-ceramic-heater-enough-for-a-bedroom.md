@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Small white portable fan with a front water drawer marked Jmlo"
+      alt: "Illustration of a wooden patio chair, a coiled garden hose, and a terracotta pot against a brick wall"
       tone: ink
     - id: clearance-safety
       title: Three-Foot Clearance
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of a wooden patio chair, a coiled garden hose, and a terracotta pot against a brick wall"
+      alt: "A mouse squeezing through a small hole at the base of a wall"
       tone: moss
     - id: direct-wall-plug
       title: Direct Wall Outlets
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A person reading a home guide on a digital tablet in a cozy room."
+      alt: "A small sitting nook beside a window, with a sofa and built-in shelves"
       tone: ink
     - id: warmmio-spotlight
       title: Warmmio Plug-and-Play
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Tidy garage workbench with tools on wall"
+      alt: "A modern, warm bedroom nightstand with ambient lighting and clean interior decor."
       tone: moss
     - id: learn-more
       title: Optimize Your Comfort
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/is-a-small-ceramic-heater-enough-for-a-bedroom/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A cozy, warm bedroom setup at night with soft lighting."
+      alt: "A neatly made bed in a warm, softly lit bedroom"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
+      alt: "Hands holding a knife against a sharpening stone"
       tone: ink
     - id: card-4
       title: Secure RVs and Storage
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A metal cutting board rinsed under a kitchen faucet"
+      alt: "Green-handled bypass pruners resting on a weathered log"
       tone: moss
     - id: card-5
       title: Avoid High Draft Areas
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hand trowels hanging by their handles from a wooden post"
+      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
       tone: ink
     - id: card-6
       title: RepelNest Pouches Fit
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Spotless granite countertop in bright kitchen"
+      alt: "Suburban home exterior during autumn season"
       tone: moss
     - id: card-7
       title: Read the Full Placement Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of a wooden board and lemons on a kitchen counter"
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

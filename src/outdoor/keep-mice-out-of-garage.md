@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
+      alt: "Flexible conduits rising through a freshly poured concrete slab, a common rodent entry point around utility penetrations."
       tone: ink
     - id: clean
       title: Remove Food and Clutter
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Bathroom exhaust fan and an open window clearing steam after a shower"
+      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
       tone: moss
     - id: deterrent
       title: Add Non‑Toxic Deterrents
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Low sun on a house with large windows"
+      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
       tone: ink
     - id: product
       title: Try RepelNest Pouches
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Flexible conduits passing through a concrete slab, a typical gap that needs to be packed and sealed."
+      alt: "A white house with several windows, seen from the yard"
       tone: moss
     - id: readmore
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
+      alt: "An open interior camper storage compartment."
       tone: ink
 related:
   - href: /cleaning/how-to-clean-patio-pavers-with-a-garden-hose/

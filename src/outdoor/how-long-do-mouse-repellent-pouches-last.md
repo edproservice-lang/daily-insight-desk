@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A mouse squeezing through a small hole at the base of a wall"
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: ink
     - id: card-4
       title: High Airflow Impact
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A harvest mouse climbing on pine cones (Pixabay photo)"
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: moss
     - id: card-5
       title: Steps to Extend Duration
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Measuring cup of clear water next to a small dehumidifier tank"
+      alt: "An uncluttered room with open space around the furniture"
       tone: ink
     - id: card-6
       title: RepelNest Repellent Pouches
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A warm, comfortable living room with soft ambient light"
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: moss
     - id: card-7
       title: Read the Complete Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-long-do-mouse-repellent-pouches-last/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A tidy home workspace kept warm and comfortable"
+      alt: "A warm and inviting modern living room kept comfortable with supplemental heating"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

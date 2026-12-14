@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter"
+      alt: "Pouring mineral oil onto a hardwood cutting board."
       tone: ink
     - id: card-4
       title: Use Food-Grade Mineral Oil
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Colorful peppers sliced on a dark wooden cutting board"
+      alt: "A clean, empty wooden cutting board"
       tone: ink
     - id: card-6
       title: Sharpen Cutlery Effortlessly
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Beetroot on a kitchen surface, a common source of cutting-board stains"
+      alt: "A metal cutting board rinsed under a kitchen faucet"
       tone: moss
     - id: card-7
       title: Read the Full Care Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-often-to-oil-a-wood-cutting-board/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A worn, rustic wooden cutting board standing on a weathered table"
+      alt: "A cleaver cutting a lemon on a wooden cutting board"
       tone: ink
 related:
   - href: /kitchen/best-cutting-board-material-for-raw-meat/

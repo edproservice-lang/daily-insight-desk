@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Spacious modern bathroom vanity and mirror."
+      alt: "A warm, brightly lit living room corner"
       tone: ink
     - id: clearance
       title: Leave Clear Space
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "An old shovel with its blade in the dirt beside a stone wall"
+      alt: "A person reading comfortably in an armchair with warm lighting."
       tone: moss
     - id: warmmio
       title: Warmmio Portable Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hand holding a yellow pre-dosed toilet cleaner pouch above a bathroom counter"
+      alt: "Water pouring into a small steamer tank"
       tone: ink
     - id: living
       title: Warm the Room You Use
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Pruners and garden snips hanging in a row on a wall rack"
+      alt: "A kitchen faucet running a clear rinse of water"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/wall-outlet-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Gloved hand with a microfiber cloth beside a kitchen sink and spray bottle"
+      alt: "A white plastic storage box with a locking lid"
       tone: ink
 faq:
   - q: "What is a wall outlet space heater?"

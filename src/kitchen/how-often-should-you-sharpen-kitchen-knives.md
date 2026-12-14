@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A honing steel on a wooden board. Photo by Donovan Govan, Wikimedia Commons, CC BY-SA 3.0."
+      alt: "A close-up view of a kitchen knife blade on a countertop."
       tone: ink
     - id: card-4
       title: Watch the Edge
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hands rolling a sharpening disc along a knife edge"
+      alt: "A chef knife resting on a honing steel over a wooden cutting board."
       tone: moss
     - id: card-5
       title: Protect Your Edge
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Kitchen knives resting on a wooden cutting board"
+      alt: "Beetroot on a kitchen surface, a common source of cutting-board stains"
       tone: ink
     - id: card-6
       title: Guided Rolling Sharpener
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A close-up view of a kitchen knife blade on a countertop."
+      alt: "Wooden cutting boards standing beside a kitchen sink and hanging utensils"
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A metal cutting board rinsed under a kitchen faucet"
+      alt: "Fresh bread on a wooden board in a kitchen"
       tone: ink
 related:
   - href: /kitchen/are-rolling-knife-sharpeners-good/

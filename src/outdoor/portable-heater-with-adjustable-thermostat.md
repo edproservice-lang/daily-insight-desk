@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A comfortable reading chair with a warm throw blanket"
+      alt: "Stacked white plastic storage bins"
       tone: ink
     - id: safe-placement
       title: Three-Foot Clearance
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Stacked white plastic storage bins"
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: moss
     - id: warmmio-focus
       title: Warmmio Ceramic Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Person working on a car inside a garage"
+      alt: "Close-up of ceramic heating grates emitting warmth"
       tone: ink
     - id: energy-smart
       title: Targeted Energy Savings
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Stack of clean towels in a bathroom setting."
+      alt: "A worn, rustic wooden cutting board standing on a weathered table"
       tone: moss
     - id: read-guide
       title: Explore the Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A person reading comfortably in an armchair with warm lighting."
+      alt: "Coarse salt and wooden spoons on a light wooden board"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

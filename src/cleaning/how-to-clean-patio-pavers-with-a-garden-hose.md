@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Water flowing smoothly over dark grey patio pavers on a sunny day."
+      alt: "Moss growing in the joints of concrete pavers"
       tone: moss
     - id: card-3
       title: Sweep, then wet the stone
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Moss growing in the joints of concrete pavers"
+      alt: "A hose nozzle with a long metal wand and a trigger handle"
       tone: ink
     - id: card-4
       title: Moss needs a brush
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A hose nozzle with a long metal wand and a trigger handle"
+      alt: "Illustration of a coiled garden hose on a brick patio"
       tone: moss
     - id: card-5
       title: Rinse at a low angle
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Patio cushions standing on edge drying under warm sun"
+      alt: "Microfiber towel wiping kitchen surface"
       tone: ink
     - id: card-6
       title: A nozzle shapes the water
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "An unbranded spray bottle, dish soap, sponge, and rubber gloves on a table."
+      alt: "A white house with windows, seen from the yard"
       tone: moss
     - id: card-7
       title: Read the full guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A yellow spray bottle of homemade cleaning solution (Pixabay photo)"
+      alt: "Seller photo of a white two-pad window-cleaning robot on a plain background"
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

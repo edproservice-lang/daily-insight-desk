@@ -45,7 +45,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A living room with a sofa, where clear glass is the point"
+      alt: "White window-cleaning robot with round wiping pads"
       tone: ink
     - id: hand
       title: "Edges are still a hand job"
@@ -53,7 +53,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Gloved hand wiping a window pane with a cloth"
+      alt: "Open bathroom window and exhaust fan ventilating a clean bathroom"
       tone: moss
     - id: sponge
       title: "The first pass is still yours"
@@ -61,7 +61,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Squeegee on a pole held against a window pane"
+      alt: "Hands spraying and wiping an indoor window with a white cloth"
       tone: ink
     - id: house
       title: "Outside is a different job"
@@ -69,7 +69,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Bright room with a tall window and white walls"
+      alt: "A gloved hand wiping a white counter with a cloth"
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -77,7 +77,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Open bathroom window and exhaust fan ventilating a clean bathroom"
+      alt: "A high band of window glass seen from below"
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

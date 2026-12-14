@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
+      alt: "Modern wall mounted space heater warming an open living room wall"
       tone: ink
     - id: place
       title: Set It Where It Stays Put
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Modern wall mounted space heater warming an open living room wall"
+      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
       tone: moss
     - id: warmmio
       title: Warmmio Portable Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Modern wall mounted space heater warming an open living room wall"
+      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
       tone: ink
     - id: inspect
       title: Check the Plug
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Compact white ceramic space heater plugged directly into an indoor electrical wall outlet."
+      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
+      alt: "Modern wall mounted space heater warming an open living room wall"
       tone: ink
 faq:
   - q: "Are plug in space heaters safe?"

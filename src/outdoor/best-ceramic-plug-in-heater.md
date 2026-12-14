@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
+      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
       tone: moss
     - id: digital-controls
       title: Smart Digital Comfort
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A warm and inviting home office workspace."
+      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
       tone: ink
     - id: warmmio-spotlight
       title: Warmmio Portable Heater
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
+      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

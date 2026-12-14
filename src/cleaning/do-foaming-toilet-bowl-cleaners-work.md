@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Two cleaners washing tall floor-to-ceiling indoor windows"
+      alt: "Purple foam climbing the inside of a clean white toilet bowl"
       tone: ink
     - id: twenty-minutes
       title: Give It About 20 Minutes
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A garden hose nozzle spraying a wide fan of water"
+      alt: "Pale mineral ring visible at the waterline of a porcelain toilet bowl"
       tone: moss
     - id: weekly-bag
       title: One Bag a Week
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A garden hose nozzle spraying a wide fan of water onto clean pavers."
+      alt: "Bathroom timer beside a toilet bowl filled with purple foam"
       tone: ink
     - id: safety
       title: Use One Cleaner at a Time
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "White window-cleaning robot with round wiping pads"
+      alt: "Bright bathroom with a spotless white toilet and folded towels"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of a coiled garden hose on a brick patio"
+      alt: "A living room with a sofa, where clear glass is the point"
       tone: ink
 related:
   - href: /cleaning/do-cleaning-tablets-replace-spray-bottles/

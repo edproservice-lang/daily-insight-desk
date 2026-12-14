@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Living room with large windows and a gray sofa"
+      alt: "Sunny backyard deck with clean dining set ready for guests"
       tone: ink
     - id: apply
       title: Apply to Surfaces
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A garden path of light gray paving stones beside a lawn and a hedge"
+      alt: "A modern slatted outdoor armchair on a sunny stone terrace."
       tone: moss
     - id: product
       title: IonClear Electric Spray Bottle
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Standard electric wall receptacle in modern home"
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: ink
     - id: store
       title: Store for Future Use
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Home cook slicing vegetables with a freshly sharpened knife"
+      alt: "A compact blue portable electric heater with a handle and power cord on a marble surface"
       tone: moss
     - id: readmore
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bottle of food-grade mineral oil next to a wooden board."
+      alt: "A compact personal space heater warming a tidy wooden desk and home office chair."
       tone: ink
 related:
   - href: /cleaning/do-cleaning-tablets-replace-spray-bottles/

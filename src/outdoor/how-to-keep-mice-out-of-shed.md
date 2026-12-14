@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-shed/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A green wooden garden shed surrounded by flowers"
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: moss
     - id: step2
       title: Clean Up Food Sources
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-shed/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A worker in protective gear applying spray foam to a wall cavity"
+      alt: "View from inside a wooden garden shed through its open door to the garden"
       tone: ink
     - id: product-card
       title: Deploy RepelNest Pouches
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-shed/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A white plastic storage box with a locking lid"
+      alt: "A green wooden garden shed surrounded by flowers"
       tone: moss
     - id: step3
       title: Remove Nesting Clutter
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-shed/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean bedroom floor with no clutter or tangled power cords."
+      alt: "A worker in protective gear applying spray foam to a wall cavity"
       tone: ink
     - id: mistakes
       title: Avoid Foam-Only Fixes
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-shed/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Interior of a neat wooden storage shed."
       tone: moss
     - id: cta
       title: Read the Full Shed Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-shed/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Exterior of a wooden garden shed in a sunny backyard"
+      alt: "Organized interior of a garden shed with tools hanging on wood walls"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

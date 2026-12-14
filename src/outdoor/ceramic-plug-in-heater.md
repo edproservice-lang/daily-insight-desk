@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
+      alt: "A compact blue portable electric heater with a handle and power cord"
       tone: moss
     - id: ceramic-tech
       title: Ceramic Plate Power
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A compact blue portable electric heater with a handle and power cord"
+      alt: "Power cord plugged directly into a grounded wall receptacle"
       tone: ink
     - id: outlet-safe
       title: Wall Outlet Placement
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A spacious and uncluttered bedroom walkway"
+      alt: "Comfortable reading nook warmed by a personal space heater."
       tone: moss
     - id: no-clutter
       title: Cord-Free Floor Space
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A modern ceramic space heater operating in a cozy home room setting"
+      alt: "A sofa against a textured wall with space beside a side table"
       tone: ink
     - id: warmmio-spot
       title: Warmmio Portable Heater
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A well-organized bedroom with ample space around wall outlets."
+      alt: "A standard wall outlet on a light textured wall"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean bedroom floor with clear space around electrical outlets"
+      alt: "A compact portable heater warming a clean, cozy modern room on a wooden surface"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

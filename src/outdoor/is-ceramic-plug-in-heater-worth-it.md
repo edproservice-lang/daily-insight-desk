@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Essential oil bottles sitting on a clean wooden table."
+      alt: "A warm and inviting modern living room kept comfortable with supplemental heating"
       tone: ink
     - id: card-4
       title: Smart Zone Heating
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Person reading a heating guide online"
+      alt: "Fresh mint leaves beside small glass bottles of essential oil on a white table"
       tone: moss
     - id: card-5
       title: Essential Safety Steps
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Fiberglass insulation on attic floor joists"
+      alt: "Wood framing and floor corner inside a rustic garden shed"
       tone: ink
     - id: card-6
       title: Warmmio Portable Heater
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A neatly arranged bedroom with open floor space"
+      alt: "A bright, clean modern bathroom with tile floor and a vanity counter."
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/is-ceramic-plug-in-heater-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "An uncluttered home office with clean floor clearance around appliances."
+      alt: "Clean attic framing with wooden rafters and insulation"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Close-up of permeable non-woven fabric material."
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: moss
     - id: card-5
       title: Protect Stored Vehicles
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A compact blue portable electric heater with a handle and power cord"
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-mouse-repellent-pouches/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Power cord plugged directly into a grounded wall receptacle"
+      alt: "Clean bedroom floor with no clutter or tangled power cords."
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Bright airy room showing gentle airflow and comfortable living space"
+      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
       tone: ink
     - id: power
       title: Direct Wall Outlets
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A cozy, warmly lit modern living room setup"
+      alt: "Bright airy room showing gentle airflow and comfortable living space"
       tone: moss
     - id: product-card
       title: Heatoor Plug-In Heater
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Neat home living room keeping open clearance near walls"
+      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
       tone: ink
     - id: all-season
       title: All-Season Airflow
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Ceramic space heater in a modern room"
+      alt: "Clear space around a standard wall outlet in a home"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A compact personal space heater warming a tidy wooden desk and home office chair."
+      alt: "Clean bedroom floor with clear space around electrical outlets"
       tone: ink
 related:
   - href: /outdoor/space-heater-with-timer-and-remote/

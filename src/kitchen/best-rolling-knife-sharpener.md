@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A chef knife resting on a honing steel over a wooden cutting board."
+      alt: "Two ceramic mugs, the kind whose unglazed base ring can touch up a knife edge."
       tone: clay
     - id: product
       title: "KatuSharp at a Glance"
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A clean kitchen knife cutting vegetables on a cutting board."
+      alt: "A honing steel on a wooden board. Photo by Donovan Govan, Wikimedia Commons, CC BY-SA 3.0."
       tone: ink
     - id: care
       title: "Keep the Edge Longer"
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Chopped vegetables and a knife on a wooden cutting board"
+      alt: "Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange."
       tone: moss
     - id: read
       title: "Read the Full Guide"
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A thick wooden butcher block board on a kitchen island"
+      alt: "Kitchen knives and citrus slices on a small wooden cutting board"
       tone: ink
 related:
   - href: /kitchen/are-rolling-knife-sharpeners-good/

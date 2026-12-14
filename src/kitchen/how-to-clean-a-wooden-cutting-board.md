@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-clean-a-wooden-cutting-board/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Fresh bread on a wooden board in a kitchen"
+      alt: "Seller photo of a rectangular brushed-metal cutting board with a handle slot"
       tone: moss
     - id: steps
       title: Wash, Rinse, Dry on Edge
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-clean-a-wooden-cutting-board/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a rectangular brushed-metal cutting board with a handle slot"
+      alt: "Clean kitchen knife stored safely beside a wooden cutting board"
       tone: ink
     - id: skip
       title: Do Not Soak the Board
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-clean-a-wooden-cutting-board/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter"
+      alt: "Raw beef on a round wooden cutting board with a bunch of fresh herbs"
       tone: moss
     - id: katori
       title: Katori Titanium Cutting Board
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-clean-a-wooden-cutting-board/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Tomatoes rinsing in a colander at the kitchen sink"
+      alt: "Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter"
       tone: moss
     - id: full-guide
       title: Read the Full Cleaning Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-clean-a-wooden-cutting-board/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Kitchen knives and citrus slices on a small wooden cutting board"
+      alt: "Tomatoes rinsing in a colander at the kitchen sink"
       tone: ink
 related:
   - href: /kitchen/how-to-sanitize-a-wooden-cutting-board/

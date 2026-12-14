@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "An electric meter measuring home power consumption."
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: ink
     - id: card-4
       title: Use Built-In Thermostats
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A cozy, warm room interior during winter season."
+      alt: "Compact white ceramic space heater plugged directly into an indoor electrical wall outlet."
       tone: moss
     - id: card-5
       title: Plug Directly into Wall Outlets
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Gentle warm glow inside a compact heater"
+      alt: "A cozy, warm room interior during winter season."
       tone: ink
     - id: card-6
       title: Compact Ceramic Convenience
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A person reading a practical home heating guide on a laptop."
+      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
       tone: moss
     - id: card-7
       title: Optimize Your Home Heating
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sofa against a textured wall with space beside a side table"
+      alt: "A compact modern space heater warming a quiet room interior"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

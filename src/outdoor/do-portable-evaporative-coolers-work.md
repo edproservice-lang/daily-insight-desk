@@ -47,7 +47,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "An outdoor air-conditioner condenser beside a house"
+      alt: "A bright living room with a window and a sofa"
       tone: ink
     - id: room
       title: "It treats the air in front of it"
@@ -55,7 +55,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bright living room with a window and a sofa"
+      alt: "A living room with a wide window"
       tone: moss
     - id: night
       title: "Not a bedroom air conditioner"
@@ -63,7 +63,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A living room with a wide window"
+      alt: "A bright living room with a sofa, pillows, and open space in front of the seating"
       tone: ink
     - id: condenser
       title: "This is the other machine"
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Small bedroom corner with a compact dehumidifier on a side table"
+      alt: "A cozy, warm bedroom setup at night with soft lighting."
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Comfortable bedroom illuminated with warm night lighting"
+      alt: "Cozy bedroom interior ready for supplemental winter heating"
       tone: ink
 related:
   - href: /cleaning/garment-steamer-vs-iron/

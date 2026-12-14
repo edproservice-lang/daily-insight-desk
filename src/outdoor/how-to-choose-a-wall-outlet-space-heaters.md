@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A standard wall outlet on a light textured wall"
+      alt: "A cozy, warmly lit modern living room setup"
       tone: moss
     - id: card-5
       title: Insist on a Thermostat
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A warm and inviting modern living room kept comfortable with supplemental heating"
+      alt: "A sofa against a textured wall with space beside a side table"
       tone: ink
     - id: card-6
       title: Warmmio Plug-in Heater
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Well-lit and organized shed interior with garden tools on wall pegs"
+      alt: "Cracked, unfinished basement wall and floor where mice can find gaps and nest sites."
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Garden tools hung neatly on a weathered wooden shed wall"
+      alt: "Shovels, rakes, and a coiled hose hanging on the outside wall of a wooden shed"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

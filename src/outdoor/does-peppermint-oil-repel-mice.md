@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Fresh peppermint leaves growing in a garden bed"
+      alt: "A garden pump sprayer applying liquid cleaner to stone pavers."
       tone: ink
     - id: card-4
       title: Slow-Release Botanical Pouches
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A natural repellent pouch sitting on a wooden garage shelf."
+      alt: "Mint leaves in a mortar beside small bottles of essential oil"
       tone: ink
     - id: card-6
       title: Seal Entry Points First
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Roll of metal hardware mesh used for sealing rodent entry gaps"
+      alt: "A natural repellent pouch sitting on a wooden garage shelf."
       tone: moss
     - id: card-7
       title: Read the Full Comparison
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/does-peppermint-oil-repel-mice/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A garden pump sprayer applying liquid cleaner to stone pavers."
+      alt: "Fresh green peppermint leaves growing in sunlight"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

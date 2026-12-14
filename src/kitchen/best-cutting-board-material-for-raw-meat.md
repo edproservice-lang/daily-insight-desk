@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of a wood cutting board, a white plastic board, and a metal board beside a chef’s knife"
+      alt: "Lemon slices arranged on a small wooden cutting board"
       tone: ink
     - id: card-4
       title: Non-Porous Metal Options
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A fresh piece of raw beef resting on a clean kitchen board"
+      alt: "Katori founder Kaito Mason beside the titanium cutting board, with the quote A Chef's Tool for Every Kitchen"
       tone: moss
     - id: card-5
       title: Katori Titanium Board
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Pouring mineral oil onto a hardwood cutting board."
+      alt: "Raw beef on a round wooden cutting board with a bunch of fresh herbs"
       tone: ink
     - id: card-6
       title: Prevent Cross-Contamination
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange."
+      alt: "A clean kitchen knife cutting vegetables on a cutting board."
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Lemon slices arranged on a small wooden cutting board"
+      alt: "A kitchen knife resting on sliced leeks on a wooden cutting board."
       tone: ink
 related:
   - href: /kitchen/are-titanium-cutting-boards-dishwasher-safe/

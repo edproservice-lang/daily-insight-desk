@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "An open interior camper storage compartment."
+      alt: "A classic car parked in a home garage with shelving behind it"
       tone: ink
     - id: card-4
       title: Clean Before Storage
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A motorhome parked in a scenic autumn location."
+      alt: "An uncluttered home office with clean floor clearance around appliances."
       tone: moss
     - id: card-5
       title: Seal Subfloor Gaps
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A classic car parked in a home garage with shelving behind it"
+      alt: "A warm, comfortable reading corner in a quiet home"
       tone: ink
     - id: card-6
       title: RepelNest 10-Pack Deterrent
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Comfortable warmly lit bathroom interior."
+      alt: "A comfortable reading chair with a warm throw blanket"
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-rv/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A shaded stone patio covered in light green moss patches."
+      alt: "A modern slatted outdoor armchair on a sunny stone terrace."
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

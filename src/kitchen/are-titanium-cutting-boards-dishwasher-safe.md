@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hands chopping scallions on a wooden cutting board"
+      alt: "Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter"
       tone: ink
     - id: card-4
       title: Hot, soapy water still works
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter"
+      alt: "Sliced leeks on a wooden board, a quick check of whether a knife still cuts cleanly."
       tone: moss
     - id: card-5
       title: Don’t borrow another board’s result
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Fresh vegetables being chopped on a separate clean cutting board"
+      alt: "Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange."
       tone: moss
     - id: card-7
       title: Read the full guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A wooden cutting board resting on a clean kitchen counter."
+      alt: "Overhead photo of a light wooden cutting board on a dark rustic table, with a skillet, knives, spices, a mortar, and a wooden bowl of herbs, garlic, and an orange."
       tone: ink
 related:
   - href: /kitchen/do-titanium-cutting-boards-dull-knives/

@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
       tone: moss
     - id: product-highlight
       title: Warmmio Portable Heater
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A compact modern space heater warming a tidy home office space"
+      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
       tone: ink
     - id: safety-rules
       title: Wall Outlet Rules
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A well-organized small bedroom with open floor space"
+      alt: "A sofa against a textured wall with space beside a side table"
       tone: moss
     - id: clearance
       title: Maintain Safe Clearance
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
+      alt: "Ceramic space heater in a modern room"
       tone: ink
     - id: zone-control
       title: Smart Zone Heating
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Ceramic heating element dispersing warm air into a modern room"
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: moss
     - id: read-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sofa against a textured wall with space beside a side table"
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

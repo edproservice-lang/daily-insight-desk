@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Interior of a neat wooden storage shed."
+      alt: "Clean, organized garage storage area free of rodent activity."
       tone: moss
     - id: seal-gaps
       title: Seal Small Gaps
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Botanical aromatic oils and natural herbs."
+      alt: "Roll of metal hardware mesh used for sealing rodent entry gaps"
       tone: ink
     - id: secure-food
       title: Store Food Securely
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A finished lower-level living room, the kind of basement space exclusion work is meant to protect."
+      alt: "Compact white mini dehumidifier on a shelf in a small, bright bathroom"
       tone: ink
 related:
   - href: /outdoor/keep-mice-out-of-garage/

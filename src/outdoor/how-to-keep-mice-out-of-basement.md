@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Clean garage storage area with plastic containers."
       tone: moss
     - id: seal
       title: Seal With Copper Mesh
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean, organized garage storage area free of rodent activity."
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
     - id: moisture
       title: Dry Out Damp Rooms
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean garage storage area with plastic containers."
+      alt: "Homeowner enjoying comfortable indoor heating during chilly winter weather"
       tone: moss
     - id: storage
       title: Upgrade Storage
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A small mouse peeking out of a hole at floor level"
+      alt: "Clean, organized garage storage area free of rodent activity."
       tone: ink
     - id: repelnest-pouch
       title: Add Poison-Free Pouches
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-basement/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Homeowner enjoying comfortable indoor heating during chilly winter weather"
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
 related:
   - href: /outdoor/keep-mice-out-of-garage/

@@ -47,7 +47,7 @@ story:
       image: /assets/images/stories/garment-steamer-vs-iron/p3.webp
       imageWidth: 616
       imageHeight: 616
-      alt: "A handheld steamer smoothing a white shirt on a hanger"
+      alt: "Official Rowelle creative: packing the handheld steamer in a suitcase, with the headline Portable & Ready to Go"
       tone: ink
     - id: iron
       title: "Keep the iron"
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/garment-steamer-vs-iron/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Purple foam climbing the inside of a clean white toilet bowl"
+      alt: "Gloved hand wiping a kitchen countertop and cooktop with a microfiber cloth"
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/garment-steamer-vs-iron/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Close view of dense purple foam packed beneath a toilet rim"
+      alt: "Patio cushions standing on edge drying under warm sun"
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/
