@@ -6,7 +6,6 @@
   <title>{{ metaTitle or (title ~ " · Daily Insight Desk") }}</title>
   <meta name="description" content="{{ description }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-  {% if story %}<link rel="amphtml" href="{{ site.url }}/stories/{{ story.slug }}/">{% endif %}
   <link rel="alternate" type="application/rss+xml" title="Daily Insight Desk" href="{{ site.url }}/feed.xml">
   {% if robots %}<meta name="robots" content="{{ robots }}">{% endif %}
   {% if site.googleSiteVerification %}

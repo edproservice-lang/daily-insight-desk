@@ -11,7 +11,7 @@
   <title>{{ storyShareTitle }} — Web Story</title>
   {% set storyDesc = guide.data.story.metaDescription or (("Web Story: " + guide.data.description) | truncate(158, true, "…")) %}
   <meta name="description" content="{{ storyDesc }}">
-  <link rel="canonical" href="{{ site.url }}{{ guide.url }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <meta property="og:site_name" content="Daily Insight Desk">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{{ storyShareTitle }}">
@@ -105,7 +105,7 @@
       </amp-story-grid-layer>
       {% if loop.last %}
       <amp-story-page-outlink layout="nodisplay">
-        <a href="{{ site.url }}{{ guide.url }}">Read the full guide</a>
+        <a href="{{ site.url }}{{ page.url }}">Read the full guide</a>
       </amp-story-page-outlink>
       {% endif %}
     </amp-story-page>
