@@ -177,7 +177,13 @@ async function main() {
     process.exit(0);
   }
 
-  const addedFiles = fetchAddedMarkdownFiles();
+  let addedFiles = fetchAddedMarkdownFiles();
+  if (ONLY_SLUGS.size > 0) {
+    // Manual test run: load the requested articles directly from src/.
+    const { execSync: ex } = await import("node:child_process");
+    const all = ex("git ls-files src", { cwd: ROOT, encoding: "utf8" }).split("\n").filter((f) => f.endsWith(".md"));
+    addedFiles = all.filter((f) => ONLY_SLUGS.has(f.split("/").pop().replace(/\.md$/, "")));
+  }
   log(`Added markdown files in this push: ${addedFiles.length || "(none)"}`);
 
   if (!addedFiles.length) {
