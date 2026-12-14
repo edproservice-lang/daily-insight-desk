@@ -36,6 +36,10 @@ self.addEventListener('notificationclick', function (event) {
       if (focusedWindow) {
         return focusedWindow.focus();
       }
+      const existing = windowClients[0];
+      if (existing && 'navigate' in existing) {
+        return existing.navigate(url).then((c) => c && c.focus());
+      }
       return clients.openWindow(url);
     })
   );
