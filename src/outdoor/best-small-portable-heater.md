@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A compact personal space heater warming a tidy wooden desk and home office chair.
       tone: ink
     - id: ceramic-tech
       title: Rapid Ceramic Heating
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A compact personal space heater warming a tidy wooden desk and home office chair.
       tone: moss
     - id: product-highlight
       title: Meet Warmmio Heater
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-small-portable-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
       tone: moss
     - id: next-steps
       title: Choose Your Heater

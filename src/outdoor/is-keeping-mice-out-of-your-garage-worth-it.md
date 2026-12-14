@@ -25,7 +25,7 @@ story:
     - id: cover
       title: Is Garage Mouse Control Worth It?
       text: Discover why keeping mice out of your garage helps you avoid costly repair bills.
-      image: /assets/images/stories/is-how-to-keep-mice-out-of-garage-worth-it/p1.webp
+      image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p1.webp
       imageWidth: 720
       imageHeight: 960
       alt: A classic car parked in a home garage with shelving behind it
@@ -33,7 +33,7 @@ story:
     - id: wiring-damage
       title: Protect Vehicle Wiring
       text: Mice chew expensive engine harness wiring. Prevention avoids high automotive repair bills.
-      image: /assets/images/stories/is-how-to-keep-mice-out-of-garage-worth-it/p2.webp
+      image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p2.webp
       imageWidth: 720
       imageHeight: 960
       alt: Clean car engine bay free of debris
@@ -41,7 +41,7 @@ story:
     - id: seal-gaps
       title: Seal Small Entry Gaps
       text: Mice squeeze through quarter-inch gaps. Install rubber seals and wire mesh.
-      image: /assets/images/stories/is-how-to-keep-mice-out-of-garage-worth-it/p3.webp
+      image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
       alt: Hand applying sealing tape to close a small gap
@@ -49,7 +49,7 @@ story:
     - id: food-storage
       title: Store Food Tightly
       text: Keep grass seed, pet food, and supplies sealed inside heavy plastic totes.
-      image: /assets/images/stories/is-how-to-keep-mice-out-of-garage-worth-it/p4.webp
+      image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
       alt: Stack of plastic storage containers in garage
@@ -57,7 +57,7 @@ story:
     - id: repelnest-fit
       title: Poison-Free Protection
       text: RepelNest 10-pack pouches offer easy, non-toxic rodent deterrence for garages.
-      image: /assets/images/stories/is-how-to-keep-mice-out-of-garage-worth-it/p5.webp
+      image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
       alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
@@ -65,7 +65,7 @@ story:
     - id: no-traps
       title: Skip Trap Setup
       text: Natural scent pouches protect space without messy traps or dangerous chemical baits.
-      image: /assets/images/stories/is-how-to-keep-mice-out-of-garage-worth-it/p6.webp
+      image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
       alt: Person working on a car inside a garage
@@ -73,7 +73,7 @@ story:
     - id: read-guide
       title: Read the Full Guide
       text: Visit Daily Insight Desk for complete garage rodent prevention and buying advice.
-      image: /assets/images/stories/is-how-to-keep-mice-out-of-garage-worth-it/p7.webp
+      image: /assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
       alt: Tidy garage workbench with tools on wall

@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Compact white ceramic space heater plugged directly into an indoor electrical wall outlet.
       tone: ink
     - id: ceramic-tech
       title: Ceramic Plate Power
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/outlet-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Compact white ceramic space heater plugged directly into an indoor electrical wall outlet.
       tone: moss
     - id: digital-controls
       title: Simple Thermostat Control

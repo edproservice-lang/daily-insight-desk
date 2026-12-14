@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A modern ceramic space heater operating in a cozy home room setting
       tone: ink
     - id: card-2
       title: Understanding Wattage Ratings

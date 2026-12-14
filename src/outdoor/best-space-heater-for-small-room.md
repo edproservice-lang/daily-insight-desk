@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/best-space-heater-for-small-room/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A compact modern space heater warming a tidy home office space
       tone: ink
     - id: ceramic-tech
       title: Fast Ceramic Heating

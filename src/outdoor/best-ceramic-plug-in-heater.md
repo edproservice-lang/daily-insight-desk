@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A compact ceramic heater plugged securely into an indoor wall outlet.
       tone: ink
     - id: ceramic-tech
       title: Ceramic Heat Plates
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A compact ceramic heater plugged securely into an indoor wall outlet.
       tone: moss
     - id: direct-outlet
       title: Direct Wall Outlets
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-ceramic-plug-in-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
       tone: ink
     - id: clearance-rules
       title: Three-Foot Buffer

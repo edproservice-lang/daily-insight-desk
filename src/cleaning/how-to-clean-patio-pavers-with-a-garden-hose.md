@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a garden hose, a watering can, and a plant on a table by a window
+      alt: A garden path of light gray paving stones beside a lawn and a hedge
       tone: ink
     - id: card-2
       title: Keep the sand in the joints
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of garden tools and a coiled hose on a wooden bench
+      alt: Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip
       tone: moss
     - id: card-3
       title: Sweep, then wet the stone
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a coiled garden hose on a brick patio
+      alt: A garden path of light gray paving stones beside a lawn and a hedge
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A cozy home office desk area with warm ambient lighting
       tone: moss
     - id: cordless
       title: Clear Your Floor Space
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
       tone: ink
     - id: safety-rules
       title: Keep Three Feet Clearance
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A cozy home office desk area with warm ambient lighting
       tone: ink
     - id: product-spotlight
       title: Warmmio Plug-In Heater

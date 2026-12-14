@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Raw beef on a round wooden cutting board with a bunch of fresh herbs
       tone: moss
     - id: card-3
       title: Hardwood Elegance
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/best-cutting-board-material-for-raw-meat/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Raw beef on a round wooden cutting board with a bunch of fresh herbs
       tone: moss
     - id: card-5
       title: Katori Titanium Board

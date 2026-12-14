@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A modern plug-in space heater with timer and remote sitting in a warm, cozy room.
       tone: ink
     - id: card-2
       title: Instant Ceramic Heat
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A modern plug-in space heater with timer and remote sitting in a warm, cozy room.
       tone: moss
     - id: card-3
       title: Remote and Touch Control
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/space-heater-with-timer-and-remote/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
       tone: ink
     - id: card-4
       title: Programmable Off-Timers

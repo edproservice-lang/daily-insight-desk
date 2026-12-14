@@ -540,6 +540,33 @@
       "sourceUrl": "https://pixabay.com/photos/reside-bedroom-architecture-modern-3104077/",
       "sourceId": "3104077",
       "role": "hero"
+    },
+    {
+      "slug": "best-mini-dehumidifier",
+      "file": "src/assets/images/guide-best-mini-dehumidifier-1600.webp",
+      "sha256": "a52134350d22d53ae7e86d8c4807edd5c1f277e04ced492e9ac6b5b65bee3d3f",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-rolling-knife-sharpener",
+      "file": "src/assets/images/guide-best-rolling-knife-sharpener-1600.webp",
+      "sha256": "0f7d58b6c47086e888ecdfa20e20dd191312b058211de430fc83481fbc2086b2",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "do-foaming-toilet-bowl-cleaners-work",
+      "file": "src/assets/images/guide-do-foaming-toilet-bowl-cleaners-work-1600.webp",
+      "sha256": "8c4c70a67db0cb3bf1cfbbff00fcac05d00a8c3d90809099478de86918f4ff7e",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }

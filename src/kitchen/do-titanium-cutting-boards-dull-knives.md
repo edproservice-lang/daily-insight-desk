@@ -28,10 +28,10 @@ story:
     - id: cover
       title: "Do titanium boards dull knives?"
       text: "Easy to rinse. Hard on the edge."
-      image: /assets/images/guide-boards-1600.webp
+      image: /assets/images/stories/do-titanium-cutting-boards-dull-knives/p1.webp
       imageWidth: 1600
       imageHeight: 900
-      alt: "Illustration of wood, plastic, and metal cutting boards"
+      alt: Illustration of a wood cutting board, a white plastic board, and a metal board on a stone counter beside a chef’s knife
       tone: ink
     - id: give
       title: "The board should give a little"

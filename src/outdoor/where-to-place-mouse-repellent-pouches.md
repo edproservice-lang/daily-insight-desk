@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
       tone: ink
     - id: card-2
       title: Target Wall Perimeters
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
       tone: moss
     - id: card-3
       title: Protect Vehicle Engines
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
       tone: moss
     - id: card-5
       title: Avoid High Draft Areas
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
       tone: ink
     - id: card-6
       title: RepelNest Pouches Fit
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

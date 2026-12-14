@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Compact white wall outlet space heater warming a modern room
       tone: ink
     - id: card-6
       title: Warmmio Plug-in Heater

@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Clean, organized garage storage area free of rodent activity.
       tone: ink
     - id: how-it-works
       title: Harnessing Rodent Senses
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Clean, organized garage storage area free of rodent activity.
       tone: ink
     - id: secure-food
       title: Store Food Securely
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Clean, organized garage storage area free of rodent activity.
       tone: ink
 related:
   - href: /outdoor/keep-mice-out-of-garage/
