@@ -35,4 +35,4 @@ jobs:
           git config user.email "edproservice@gmail.com"
           git add -A
           git commit -m "Muse: story image fixes and new article images [muse-images]" || echo "nothing to commit"
-          git push origin HEAD:muse/2026-12-14
+          git push origin HEAD:${{ github.ref_name }}
