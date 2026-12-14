@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Wooden crates stored in a dusty attic under the rafters
+      alt: "Clean home attic space with wooden floor joists and fiberglass insulation"
       tone: ink
     - id: why-attics
       title: Why Mice Nest in Attics
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Fiberglass insulation on attic floor joists
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: moss
     - id: scent-barrier
       title: How Scent Vapors Work
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Natural botanical scent ingredients
+      alt: "Suburban home exterior during autumn season"
       tone: ink
     - id: placement-tips
       title: Key Placement Areas
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Wooden attic rafters meeting at the roof peak
+      alt: "Suburban home roofline and gable vents"
       tone: moss
     - id: repelnest-product
       title: RepelNest Repellent Pouches
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: ink
     - id: seasonal-timing
       title: Timing Your Protection
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Suburban home exterior during autumn season
+      alt: "A white house with several windows, seen from the yard"
       tone: moss
     - id: full-guide
       title: Read the Complete Attic Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/mouse-repellent-pouches-for-attics/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Suburban home roofline and gable vents
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
 related:
   - href: /outdoor/how-to-keep-mice-out-of-attic/

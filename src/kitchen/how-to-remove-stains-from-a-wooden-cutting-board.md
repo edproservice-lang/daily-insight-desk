@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-remove-stains-from-a-wooden-cutting-board/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Colorful peppers sliced on a dark wooden cutting board"
+      alt: "A cleaver cutting a lemon on a wooden cutting board"
       tone: ink
     - id: why
       title: Why Wood Picks Up Color
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-remove-stains-from-a-wooden-cutting-board/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Beetroot on a kitchen surface, a common source of cutting-board stains"
+      alt: "Seller photo: Katori titanium cutting board. Seller photo of a rectangular brushed-metal cutting board with a handle slot"
       tone: moss
     - id: lemon
       title: Salt and Lemon Scrub
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-remove-stains-from-a-wooden-cutting-board/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Lemons and a knife on a wooden cutting board"
+      alt: "A fresh lemon cut in half next to coarse sea salt crystals."
       tone: ink
     - id: soda
       title: Coarse Salt for the Scrub
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-remove-stains-from-a-wooden-cutting-board/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Coarse salt and wooden spoons on a light wooden board"
+      alt: "A baguette on a round wooden cutting board"
       tone: moss
     - id: katori
       title: Katori Titanium Cutting Board
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-remove-stains-from-a-wooden-cutting-board/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a rectangular brushed-metal cutting board with a handle slot
+      alt: "A clean, bright modern kitchen with organized cooking tools."
       tone: ink
     - id: oil
       title: After the Citrus Scrub
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-remove-stains-from-a-wooden-cutting-board/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Kitchen knives and citrus slices on a small wooden cutting board"
+      alt: "A measuring cup on a kitchen counter, ready to mix a sanitizing solution"
       tone: moss
     - id: full-guide
       title: Read the Full Stain Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-remove-stains-from-a-wooden-cutting-board/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Tomatoes, basil, and garlic arranged on a rustic wooden board"
+      alt: "Clean kitchen tools neatly organized inside a drawer."
       tone: ink
 related:
   - href: /kitchen/how-to-clean-a-wooden-cutting-board/

@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A warm and organized modern desk area with soft lighting
+      alt: "A cozy home office desk area with warm ambient lighting"
       tone: ink
     - id: room-size
       title: Check Your Room Dimensions
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A cozy home office desk area with warm ambient lighting
+      alt: "Seller photo of a compact gray-and-black Warmmio heater plugged into a wall outlet"
       tone: moss
     - id: cordless
       title: Clear Your Floor Space
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
+      alt: "A warm and organized modern desk area with soft lighting"
       tone: ink
     - id: safety-rules
       title: Keep Three Feet Clearance
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clear space around a standard wall outlet in a home
+      alt: "Cozy bedroom interior ready for supplemental winter heating"
       tone: moss
     - id: ceramic-plates
       title: Fast Ceramic Warmth
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A cozy home office desk area with warm ambient lighting
+      alt: "A person working under a vintage car in a cluttered garage, photographed from floor level"
       tone: ink
     - id: product-spotlight
       title: Warmmio Plug-In Heater
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "Clean white grounded duplex electrical outlet on a drywall surface."
       tone: moss
     - id: conclusion
       title: Plan Your Heating Setup
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/is-wall-outlet-space-heater-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Comfortable armchair with blanket in a warm winter room
+      alt: "A warm, brightly lit living room corner"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

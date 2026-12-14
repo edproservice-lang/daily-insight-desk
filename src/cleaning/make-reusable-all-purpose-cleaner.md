@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A yellow spray bottle of homemade cleaning solution (Pixabay photo)
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: ink
     - id: ingredients
       title: Gather Simple Ingredients
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A reusable spray bottle silhouetted on a table in front of a sunlit window
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: moss
     - id: mix
       title: Mix the Solution
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a white electric spray bottle with a clear reservoir and a faceted power base
+      alt: "Living room with large windows and a gray sofa"
       tone: ink
     - id: apply
       title: Apply to Surfaces
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A reusable spray bottle silhouetted on a table in front of a sunlit window
+      alt: "A garden path of light gray paving stones beside a lawn and a hedge"
       tone: moss
     - id: product
       title: IonClear Electric Spray Bottle
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: IonClear Spray electric spray bottle. Seller photo of a white electric spray bottle with a clear reservoir and a faceted power base"
+      alt: "Standard electric wall receptacle in modern home"
       tone: ink
     - id: store
       title: Store for Future Use
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a white electric spray bottle with a clear reservoir and a faceted power base
+      alt: "Home cook slicing vegetables with a freshly sharpened knife"
       tone: moss
     - id: readmore
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/make-reusable-all-purpose-cleaner/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A reusable spray bottle silhouetted on a table in front of a sunlit window
+      alt: "A bottle of food-grade mineral oil next to a wooden board."
       tone: ink
 related:
   - href: /cleaning/do-cleaning-tablets-replace-spray-bottles/

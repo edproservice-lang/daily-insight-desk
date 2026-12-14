@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Two cleaners washing tall floor-to-ceiling indoor windows
+      alt: "Hands spraying and wiping an indoor window with a white cloth"
       tone: ink
     - id: tools
       title: Tools for Ladder-Free Cleaning
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Squeegee on a pole held against a window pane
+      alt: "Seller photo: Qinux Windobotz. Seller photo of a white two-pad window-cleaning robot"
       tone: moss
     - id: step1
       title: Check the Window First
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Bright room with a tall window and white walls
+      alt: "A high band of window glass seen from below"
       tone: ink
     - id: step2
       title: Apply Cleaner and Squeegee
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Hand pulling a squeegee across wet window glass
+      alt: "A gloved hand pulling a squeegee down wet glass"
       tone: moss
     - id: step3
       title: Detail the Edges
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Gloved hand wiping a window pane with a cloth
+      alt: "Illustration of garden tools and a coiled hose on a bench"
       tone: ink
     - id: product
       title: Qinux Windobotz Robot
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Qinux Windobotz. Seller photo of a white two-pad window-cleaning robot"
+      alt: "Bright modern kitchen with a clean marble countertop and island"
       tone: moss
     - id: cta
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/clean-high-windows-without-ladder/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Living room with large windows and a gray sofa
+      alt: "Rubber gloves, sponges and cleaning supplies on a white counter"
       tone: ink
 related:
   - href: /cleaning/are-window-cleaning-robots-worth-it/

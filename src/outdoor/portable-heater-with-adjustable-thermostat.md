@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A warm, brightly lit living room corner
+      alt: "A compact portable heater warming a clean, cozy modern room on a wooden surface"
       tone: ink
     - id: thermostat-control
       title: How Thermostats Cycle
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A close up view of a digital temperature control screen
+      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
       tone: moss
     - id: ceramic-plates
       title: Fast Ceramic Warmth
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Gentle warm glow inside a compact heater
+      alt: "A comfortable reading chair with a warm throw blanket"
       tone: ink
     - id: safe-placement
       title: Three-Foot Clearance
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A neatly arranged bedroom with open floor space
+      alt: "Stacked white plastic storage bins"
       tone: moss
     - id: warmmio-focus
       title: Warmmio Ceramic Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "Person working on a car inside a garage"
       tone: ink
     - id: energy-smart
       title: Targeted Energy Savings
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A comfortable home office workspace with warm illumination
+      alt: "Stack of clean towels in a bathroom setting."
       tone: moss
     - id: read-guide
       title: Explore the Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/portable-heater-with-adjustable-thermostat/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A comfortable reading chair with a warm throw blanket
+      alt: "A person reading comfortably in an armchair with warm lighting."
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

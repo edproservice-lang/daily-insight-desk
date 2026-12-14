@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A warm and inviting modern living room kept comfortable with supplemental heating
+      alt: "A warm and inviting modern living room kept comfortable with supplemental heating"
       tone: ink
     - id: ceramic-power
       title: Instant Ceramic Heat
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Ceramic heating element dispersing warm air into a modern room
+      alt: "Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
       tone: moss
     - id: smart-controls
       title: Digital Precision Controls
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts
+      alt: "Close up of digital controls on a space heater."
       tone: ink
     - id: safety-first
       title: Essential Safety Features
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A warm and inviting modern living room kept comfortable with supplemental heating
+      alt: "Clear space around a standard wall outlet in a home"
       tone: moss
     - id: clearance-rules
       title: Keep Clear Space
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Spacious and tidy living room with clear floors and proper furniture clearance
+      alt: "A compact personal space heater warming a tidy wooden desk and home office chair."
       tone: ink
     - id: product-highlight
       title: Warmmio Plug-and-Play
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "A compact modern space heater warming a tidy home office space"
       tone: moss
     - id: learn-more
       title: Explore the Complete Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-wall-outlet-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Homeowner enjoying comfortable indoor heating during chilly winter weather
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

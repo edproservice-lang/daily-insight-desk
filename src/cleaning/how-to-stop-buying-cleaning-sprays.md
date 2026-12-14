@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An unbranded spray bottle, dish soap, sponge, and rubber gloves on a table.
+      alt: "An unbranded pink reusable spray bottle against a white background."
       tone: ink
     - id: why-switch
       title: Why Make the Switch?
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clear plastic bottles, a reminder that most of a ready-made spray is water in disposable packaging.
+      alt: "An unbranded pink reusable spray bottle against a white background."
       tone: moss
     - id: core-pantry
       title: Stock Basic Staples
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An open jar of baking soda with a wooden scoop, a pantry staple for homemade scrubs.
+      alt: "An open jar of baking soda with a wooden scoop, a pantry staple for homemade scrubs."
       tone: ink
     - id: easy-formulas
       title: Mix Simple Formulas
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An unbranded trigger spray bottle filled with a yellow cleaning solution.
+      alt: "A white house with windows, seen from the yard"
       tone: moss
     - id: durable-hardware
       title: Use Durable Sprayers
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Amber glass bottles suitable for reusable homemade cleaning sprays.
+      alt: "Bright bathroom with a spotless white toilet and folded towels"
       tone: ink
     - id: ionclear-tech
       title: On-Demand Electrolysis
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a white electric spray bottle with a clear reservoir and a faceted power base"
+      alt: "Hands holding a knife against a sharpening stone"
       tone: moss
     - id: wrap-up
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-stop-buying-cleaning-sprays/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A clean kitchen counter showing a minimalist setup.
+      alt: "A serrated bread knife slicing a loaf"
       tone: ink
 related:
   - href: /cleaning/make-reusable-all-purpose-cleaner/

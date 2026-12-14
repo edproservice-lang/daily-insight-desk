@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Rolling knife sharpener beside a chef knife on a wooden counter"
+      alt: "A rolling knife sharpener disc beside a magnetic angle base on a kitchen counter"
       tone: ink
     - id: angle
       title: "15° or 20°?"
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Knife blade held against a magnetic angle guide"
+      alt: "A rolling knife sharpener disc beside a magnetic angle base on a kitchen counter"
       tone: moss
     - id: grit
       title: "Restore, Then Refine"
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Chef knife, utility knife, and paring knife on a cutting board"
+      alt: "A chef knife resting on a honing steel over a wooden cutting board."
       tone: clay
     - id: product
       title: "KatuSharp at a Glance"
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of the KatuSharp rolling sharpener and magnetic base"
+      alt: "A clean kitchen knife cutting vegetables on a cutting board."
       tone: ink
     - id: care
       title: "Keep the Edge Longer"
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Clean kitchen knife stored safely beside a wooden cutting board"
+      alt: "Chopped vegetables and a knife on a wooden cutting board"
       tone: moss
     - id: read
       title: "Read the Full Guide"
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-rolling-knife-sharpener/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Home cook slicing vegetables with a freshly sharpened knife"
+      alt: "A thick wooden butcher block board on a kitchen island"
       tone: ink
 related:
   - href: /kitchen/are-rolling-knife-sharpeners-good/

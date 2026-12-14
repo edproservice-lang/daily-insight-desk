@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A garden path of light gray paving stones beside a lawn and a hedge
+      alt: "A garden path of light gray paving stones beside a lawn and a hedge"
       tone: ink
     - id: card-2
       title: Keep the sand in the joints
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip
+      alt: "Water flowing smoothly over dark grey patio pavers on a sunny day."
       tone: moss
     - id: card-3
       title: Sweep, then wet the stone
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Water flowing smoothly over dark grey patio pavers on a sunny day.
+      alt: "Moss growing in the joints of concrete pavers"
       tone: ink
     - id: card-4
       title: Moss needs a brush
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Moss growing in the joints of concrete pavers
+      alt: "A hose nozzle with a long metal wand and a trigger handle"
       tone: moss
     - id: card-5
       title: Rinse at a low angle
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A garden hose nozzle spraying a wide fan of water onto clean pavers.
+      alt: "Patio cushions standing on edge drying under warm sun"
       tone: ink
     - id: card-6
       title: A nozzle shapes the water
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
+      alt: "An unbranded spray bottle, dish soap, sponge, and rubber gloves on a table."
       tone: moss
     - id: card-7
       title: Read the full guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-clean-patio-pavers-with-a-garden-hose/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A garden path of light gray paving stones beside a lawn and a hedge
+      alt: "A yellow spray bottle of homemade cleaning solution (Pixabay photo)"
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

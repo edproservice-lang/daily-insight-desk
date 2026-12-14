@@ -29,7 +29,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Dark pump bottles on a bathroom shelf beside a plant"
+      alt: "Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base"
       tone: ink
     - id: bottle
       title: "A reusable electric spray bottle"
@@ -37,7 +37,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base"
+      alt: "IonClear Spray banner: seller photo of the product beside the headline “A reusable electric spray bottle”"
       tone: moss
     - id: mix
       title: "Water, salt, then the button"
@@ -45,7 +45,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base"
+      alt: "Amber glass bottles suitable for reusable homemade cleaning sprays."
       tone: ink
     - id: wipe
       title: "You still wipe"
@@ -53,7 +53,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand wiping a white counter with a cloth"
+      alt: "Dark pump bottles on a bathroom shelf beside a plant"
       tone: moss
     - id: faucet
       title: "Spray, then wipe"
@@ -61,7 +61,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base"
+      alt: "Clear plastic bottles, a reminder that most of a ready-made spray is water in disposable packaging."
       tone: ink
     - id: glass
       title: "Glass is still a squeegee job"
@@ -69,7 +69,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand pulling a squeegee down wet glass"
+      alt: "An unbranded trigger spray bottle filled with a yellow cleaning solution."
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -77,7 +77,7 @@ story:
       image: /assets/images/stories/do-cleaning-tablets-replace-spray-bottles/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand working soapy glass with a sponge"
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: ink
 related:
   - href: /cleaning/are-window-cleaning-robots-worth-it/

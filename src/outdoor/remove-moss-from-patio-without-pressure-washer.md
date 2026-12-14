@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A shaded stone patio covered in light green moss patches.
+      alt: "Green moss growing in the joints of gray herringbone patio pavers"
       tone: ink
     - id: card-2
       title: Understand Moss Growth
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Wet brick patio surface in a shady backyard.
+      alt: "Wet brick patio surface in a shady backyard."
       tone: moss
     - id: card-3
       title: Apply Cleaning Solution
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A garden pump sprayer applying liquid cleaner to stone pavers.
+      alt: "Airtight plastic containers storing bulk food."
       tone: ink
     - id: card-4
       title: Scrub With Deck Broom
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A person scrubbing outdoor stone pavers with a stiff-bristle broom.
+      alt: "A comfortable home office workspace with warm illumination"
       tone: moss
     - id: card-5
       title: Rinse With Garden Hose
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Green moss growing in the joints of gray herringbone patio pavers
+      alt: "A digital display showing timer countdown numbers."
       tone: ink
     - id: card-6
       title: Enhance Hose Performance
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
+      alt: "A compact blue portable electric heater with a handle and power cord"
       tone: moss
     - id: card-7
       title: Read the Complete Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/remove-moss-from-patio-without-pressure-washer/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A clean dry outdoor brick patio surrounded by green foliage.
+      alt: "A modern slatted outdoor armchair on a sunny stone terrace."
       tone: ink
 related:
   - href: /cleaning/how-to-clean-patio-pavers-with-a-garden-hose/

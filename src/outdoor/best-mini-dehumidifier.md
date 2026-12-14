@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Compact mini dehumidifier beside folded towels in a bright closet
+      alt: "Compact white mini dehumidifier on a shelf in a small, bright bathroom"
       tone: ink
     - id: ounces-not-pints
       title: Ounces, Not Pints
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Measuring cup of clear water next to a small dehumidifier tank
+      alt: "Compact white mini dehumidifier on a shelf in a small, bright bathroom"
       tone: moss
     - id: humidity-target
       title: Aim for 30–50% Humidity
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Small hygrometer on a bedroom wall showing indoor humidity
+      alt: "A small sitting nook beside a window, with a sofa and built-in shelves"
       tone: ink
     - id: tank-rhythm
       title: Tank Size Sets the Rhythm
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Removable dehumidifier water tank being carried to a sink
+      alt: "Warm and inviting small living room interior"
       tone: moss
     - id: product-card
       title: Drydon Mini Dehumidifier
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Drydon mini dehumidifier. Seller photo of a white Drydon mini dehumidifier beside its retail box"
+      alt: "A bedroom with a dresser and a windowless blue wall"
       tone: ink
     - id: ventilation
       title: Pair It With Ventilation
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Bathroom exhaust fan and an open window clearing steam after a shower
+      alt: "Mint leaves in a mortar beside small bottles of essential oil"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-mini-dehumidifier/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Small bedroom corner with a compact dehumidifier on a side table
+      alt: "A household dehumidifier against a brick wall. Photo by V.B.Speranza, Wikimedia Commons, CC BY-SA 4.0."
       tone: ink
 related:
   - href: /outdoor/plug-in-heater-for-bathroom/

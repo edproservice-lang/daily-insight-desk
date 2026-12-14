@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Purple foam climbing the inside of a clean white toilet bowl
+      alt: "Purple cleaning foam rising inside a white porcelain toilet bowl in a bright bathroom"
       tone: ink
     - id: foam-is-delivery
       title: Foam Is the Delivery System
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Close view of dense purple foam packed beneath a toilet rim
+      alt: "Purple cleaning foam rising inside a white porcelain toilet bowl in a bright bathroom"
       tone: moss
     - id: hard-water
       title: Hard Water Leaves the Ring
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Pale mineral ring visible at the waterline of a porcelain toilet bowl
+      alt: "Two cleaners washing tall floor-to-ceiling indoor windows"
       tone: ink
     - id: twenty-minutes
       title: Give It About 20 Minutes
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Bathroom timer beside a toilet bowl filled with purple foam
+      alt: "A garden hose nozzle spraying a wide fan of water"
       tone: moss
     - id: weekly-bag
       title: One Bag a Week
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Hand holding a yellow pre-dosed toilet cleaner pouch above a bathroom counter
+      alt: "A garden hose nozzle spraying a wide fan of water onto clean pavers."
       tone: ink
     - id: safety
       title: Use One Cleaner at a Time
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Open bathroom window and exhaust fan ventilating a clean bathroom
+      alt: "White window-cleaning robot with round wiping pads"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Bright bathroom with a spotless white toilet and folded towels
+      alt: "Illustration of a coiled garden hose on a brick patio"
       tone: ink
 related:
   - href: /cleaning/do-cleaning-tablets-replace-spray-bottles/

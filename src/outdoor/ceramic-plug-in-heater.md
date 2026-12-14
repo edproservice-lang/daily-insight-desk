@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A warm, comfortable living room with soft ambient light
+      alt: "A compact modern space heater warming a quiet room interior"
       tone: ink
     - id: purpose
       title: Targeted Zone Heating
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A tidy home workspace kept warm and comfortable
+      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
       tone: moss
     - id: ceramic-tech
       title: Ceramic Plate Power
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Interior room showing warm air circulation and comfort
+      alt: "A compact blue portable electric heater with a handle and power cord"
       tone: ink
     - id: outlet-safe
       title: Wall Outlet Placement
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A standard wall outlet on a light textured wall
+      alt: "A spacious and uncluttered bedroom walkway"
       tone: moss
     - id: no-clutter
       title: Cord-Free Floor Space
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A spacious and uncluttered bedroom walkway
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: ink
     - id: warmmio-spot
       title: Warmmio Portable Heater
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "A well-organized bedroom with ample space around wall outlets."
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/ceramic-plug-in-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A warm, comfortable reading corner in a quiet home
+      alt: "Clean bedroom floor with clear space around electrical outlets"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

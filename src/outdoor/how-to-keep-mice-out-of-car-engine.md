@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-car-engine/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Open hood of a car inside a clean lit garage
+      alt: "Clean open car engine bay parked inside a modern garage"
       tone: ink
     - id: card-2
       title: Why Engines Attract Mice
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-car-engine/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Close up of clean automotive electrical wiring under a car hood
+      alt: "Driver turning ignition key to start car engine"
       tone: moss
     - id: card-3
       title: Clear Away Debris
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-car-engine/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Gloved hands clearing dry leaves out of an engine bay
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: ink
     - id: card-4
       title: Block Intake Vents
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-car-engine/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Roll of metal hardware mesh used for sealing rodent entry gaps
+      alt: "Open hood of a car inside a clean lit garage"
       tone: moss
     - id: card-5
       title: RepelNest Pouches
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-car-engine/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Close up of clean automotive electrical wiring under a car hood"
       tone: ink
     - id: card-6
       title: Exercise Stored Vehicles
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-car-engine/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Driver turning ignition key to start car engine
+      alt: "Modern car parked safely on a clean concrete driveway"
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-keep-mice-out-of-car-engine/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Modern car parked safely on a clean concrete driveway
+      alt: "An open car engine bay stored inside a clean residential garage."
       tone: ink
 related:
   - href: /outdoor/keep-mice-out-of-garage/

@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter
+      alt: "Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter"
       tone: ink
     - id: card-2
       title: FSIS does not name titanium
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a wood cutting board, a white plastic board, and a metal board beside a chef’s knife
+      alt: "Katori founder Kaito Mason beside the titanium cutting board, with the quote A Chef's Tool for Every Kitchen"
       tone: moss
     - id: card-3
       title: One published wash
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A metal cutting board rinsed under a kitchen faucet
+      alt: "Hands chopping scallions on a wooden cutting board"
       tone: ink
     - id: card-4
       title: Hot, soapy water still works
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Hands chopping scallions on a wooden cutting board
+      alt: "Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter"
       tone: moss
     - id: card-5
       title: Don’t borrow another board’s result
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a rectangular brushed-metal cutting board with a handle slot
+      alt: "Raw beef on a round wooden cutting board with a bunch of fresh herbs"
       tone: ink
     - id: card-6
       title: Easy to wash is not the edge
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A chef’s knife on a wooden board beside chopped garlic
+      alt: "Fresh vegetables being chopped on a separate clean cutting board"
       tone: moss
     - id: card-7
       title: Read the full guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/are-titanium-cutting-boards-dishwasher-safe/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter
+      alt: "A wooden cutting board resting on a clean kitchen counter."
       tone: ink
 related:
   - href: /kitchen/do-titanium-cutting-boards-dull-knives/

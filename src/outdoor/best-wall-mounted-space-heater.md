@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A cozy, warmly lit modern living room setup
+      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
       tone: ink
     - id: technology
       title: Ceramic PTC Heating
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Ceramic heating element radiating warmth indoors
+      alt: "Modern electric wall heater mounted neatly on an interior living room wall"
       tone: moss
     - id: clearance
       title: Three-Foot Safety Rule
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Neat home living room keeping open clearance near walls
+      alt: "Bright airy room showing gentle airflow and comfortable living space"
       tone: ink
     - id: power
       title: Direct Wall Outlets
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Modern electric wall heater mounted neatly on an interior living room wall
+      alt: "A cozy, warmly lit modern living room setup"
       tone: moss
     - id: product-card
       title: Heatoor Plug-In Heater
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Heatoor portable heater. Seller photo of a white wall-mounted Heatoor heater with a front vent and a right-hand control panel"
+      alt: "Neat home living room keeping open clearance near walls"
       tone: ink
     - id: all-season
       title: All-Season Airflow
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Bright airy room showing gentle airflow and comfortable living space
+      alt: "Ceramic space heater in a modern room"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/best-wall-mounted-space-heater/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Modern electric wall heater mounted neatly on an interior living room wall
+      alt: "A compact personal space heater warming a tidy wooden desk and home office chair."
       tone: ink
 related:
   - href: /outdoor/space-heater-with-timer-and-remote/

@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean, organized garage storage area free of rodent activity.
+      alt: "Clean, organized garage storage area free of rodent activity."
       tone: ink
     - id: how-it-works
       title: Harnessing Rodent Senses
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Botanical aromatic oils and natural herbs.
+      alt: "RepelNest banner: seller photo of the product beside the headline “Poison-free rodent pouches”"
       tone: moss
     - id: best-zones
       title: Target Enclosed Zones
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Interior of a neat wooden storage shed.
+      alt: "Clean, organized garage storage area free of rodent activity."
       tone: ink
     - id: product-fit
       title: RepelNest Pouches
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Interior of a neat wooden storage shed."
       tone: moss
     - id: seal-gaps
       title: Seal Small Gaps
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean, organized garage storage area free of rodent activity.
+      alt: "Botanical aromatic oils and natural herbs."
       tone: ink
     - id: secure-food
       title: Store Food Securely
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Airtight plastic containers storing bulk food.
+      alt: "A mouse repellent scent pouch sitting on a wooden storage shelf in an organized home garage."
       tone: moss
     - id: read-guide
       title: Protect Your Storage
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/do-mice-repellent-pouches-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean, organized garage storage area free of rodent activity.
+      alt: "A finished lower-level living room, the kind of basement space exclusion work is meant to protect."
       tone: ink
 related:
   - href: /outdoor/keep-mice-out-of-garage/

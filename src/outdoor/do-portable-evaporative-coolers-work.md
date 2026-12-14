@@ -31,7 +31,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bright living room with a window and a sofa"
+      alt: "Seller photo of a small white portable fan with a front water drawer. The drawer is marked Jmlo."
       tone: ink
     - id: unit
       title: "What the checkout shows"
@@ -39,7 +39,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Small white portable fan with a front water drawer marked Jmlo"
+      alt: "HomePro AirCooler banner: seller photo of the product beside the headline “A portable evaporative cooler”"
       tone: moss
     - id: sun
       title: "Dry heat is the case for it"
@@ -47,7 +47,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Low sun on a house with large windows"
+      alt: "An outdoor air-conditioner condenser beside a house"
       tone: ink
     - id: room
       title: "It treats the air in front of it"
@@ -55,7 +55,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A living room with a wide window"
+      alt: "A bright living room with a window and a sofa"
       tone: moss
     - id: night
       title: "Not a bedroom air conditioner"
@@ -63,7 +63,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bedroom with a dresser and a windowless blue wall"
+      alt: "A living room with a wide window"
       tone: ink
     - id: condenser
       title: "This is the other machine"
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "An outdoor air-conditioner condenser beside a house"
+      alt: "Small bedroom corner with a compact dehumidifier on a side table"
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/do-portable-evaporative-coolers-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A white house with several windows, seen from the yard"
+      alt: "Comfortable bedroom illuminated with warm night lighting"
       tone: ink
 related:
   - href: /cleaning/garment-steamer-vs-iron/

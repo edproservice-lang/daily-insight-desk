@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A cozy, warm bedroom setup at night with soft lighting.
+      alt: "A modern, warm bedroom nightstand with ambient lighting and clean interior decor."
       tone: ink
     - id: card-2
       title: Targeted Bedroom Warmth
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A compact portable heater on a table
+      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
       tone: moss
     - id: card-3
       title: Plug-In Design Simplicity
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A standard wall outlet on a light wall
+      alt: "A warm, sunlit bedroom with a cozy atmosphere."
       tone: ink
     - id: card-4
       title: Safety Clearance Rules
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An uncluttered room with open space around the furniture
+      alt: "Comfortable living space ready for cold weather"
       tone: moss
     - id: card-5
       title: Warmmio Ceramic Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "Stack of plastic storage containers in garage"
       tone: ink
     - id: card-6
       title: Convenient Smart Features
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A calm, bright room with a sofa, shelves, and a window
+      alt: "Wooden attic rafters meeting at the roof peak"
       tone: moss
     - id: card-7
       title: Read the Full Fit Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/portable-heater-for-bedroom/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A neatly made bed in a warm, softly lit bedroom
+      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

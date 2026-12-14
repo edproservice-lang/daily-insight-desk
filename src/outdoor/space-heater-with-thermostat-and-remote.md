@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A warm, sunlit bedroom with a cozy atmosphere.
+      alt: "A modern living room with a space heater providing supplemental warmth on a side table."
       tone: ink
     - id: thermostat-control
       title: Precise Digital Thermostat
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A close-up of a modern digital temperature control interface.
+      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
       tone: moss
     - id: remote-convenience
       title: Handheld Remote Control
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A person holding a sleek compact remote control in a living room.
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: ink
     - id: safe-placement
       title: Three-Foot Clearance Rule
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An uncluttered home office with clean floor clearance around appliances.
+      alt: "Shovels, rakes, and a coiled hose hanging on the outside wall of a wooden shed"
       tone: moss
     - id: direct-outlet
       title: Plug Directly Into Wall
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A modern living room with a space heater providing supplemental warmth on a side table.
+      alt: "A gloved hand wiping soapy glass with a sponge"
       tone: ink
     - id: featured-product
       title: Warmmio Ceramic Heater
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "Knife blade held against a magnetic angle guide"
       tone: moss
     - id: read-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/space-heater-with-thermostat-and-remote/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A person reading comfortably in an armchair with warm lighting.
+      alt: "Red-handled pruning shears and a knife on a dusty potting bench"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

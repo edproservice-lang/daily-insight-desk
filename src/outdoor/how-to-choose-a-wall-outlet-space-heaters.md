@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Cozy warm living room corner
+      alt: "Compact white wall outlet space heater warming a modern room"
       tone: ink
     - id: card-2
       title: Check Room Dimensions
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Small home office with cozy lighting
+      alt: "Compact white wall outlet space heater warming a modern room"
       tone: moss
     - id: card-3
       title: Prioritize Ceramic Heat
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Ceramic space heater in a modern room
+      alt: "Cozy warm living room corner"
       tone: ink
     - id: card-4
       title: Confirm Safety Shut-Offs
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Standard electric wall receptacle in modern home
+      alt: "A standard wall outlet on a light textured wall"
       tone: moss
     - id: card-5
       title: Insist on a Thermostat
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Compact white wall outlet space heater warming a modern room
+      alt: "A warm and inviting modern living room kept comfortable with supplemental heating"
       tone: ink
     - id: card-6
       title: Warmmio Plug-in Heater
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "Well-lit and organized shed interior with garden tools on wall pegs"
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-to-choose-a-wall-outlet-space-heaters/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Person reading a heating guide online
+      alt: "Garden tools hung neatly on a weathered wooden shed wall"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

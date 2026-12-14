@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A modern ceramic space heater operating in a cozy home room setting
+      alt: "A modern ceramic space heater operating in a cozy home room setting"
       tone: ink
     - id: card-2
       title: Understanding Wattage Ratings
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An electric meter measuring home power consumption.
+      alt: "A hand adjusting a digital wall thermostat for home energy efficiency."
       tone: moss
     - id: card-3
       title: Zone Heating Saves Energy
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A hand adjusting a digital wall thermostat for home energy efficiency.
+      alt: "An electric meter measuring home power consumption."
       tone: ink
     - id: card-4
       title: Use Built-In Thermostats
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Close up of digital controls on a space heater.
+      alt: "A cozy, warm room interior during winter season."
       tone: moss
     - id: card-5
       title: Plug Directly into Wall Outlets
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A high quality electrical plug inserted directly into a wall outlet.
+      alt: "Gentle warm glow inside a compact heater"
       tone: ink
     - id: card-6
       title: Compact Ceramic Convenience
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Warmmio portable heater. Seller graphic of a compact gray-and-black Warmmio plug-in heater, shown with remote, thermostat, and overheat-protection callouts"
+      alt: "A person reading a practical home heating guide on a laptop."
       tone: moss
     - id: card-7
       title: Optimize Your Home Heating
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/do-ceramic-heaters-use-a-lot-of-electricity/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A cozy, warm room interior during winter season.
+      alt: "A sofa against a textured wall with space beside a side table"
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/

@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sofa against a textured wall with space beside a side table"
+      alt: "A bright living room with a sofa, pillows, and open space in front of the seating"
       tone: ink
     - id: outlet
       title: Plug Into the Wall
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A standard US wall outlet on a textured white wall"
+      alt: "A bright living room with a sofa, pillows, and open space in front of the seating"
       tone: moss
     - id: clearance
       title: Keep Three Feet Clear
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A bright living room with a sofa, a rug, and open floor space"
+      alt: "A sleek ceramic plug-in space heater plugged directly into a wall outlet in a modern home office room."
       tone: ink
     - id: place
       title: Set It Where It Stays Put
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A small sitting nook beside a window, with a sofa and built-in shelves"
+      alt: "Modern wall mounted space heater warming an open living room wall"
       tone: moss
     - id: warmmio
       title: Warmmio Portable Heater
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a compact gray-and-black Warmmio heater plugged into a wall outlet
+      alt: "Modern wall mounted space heater warming an open living room wall"
       tone: ink
     - id: inspect
       title: Check the Plug
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A compact blue portable electric heater with a handle and power cord"
+      alt: "Compact white ceramic space heater plugged directly into an indoor electrical wall outlet."
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A sofa and side table against a textured wall, with open space in the room"
+      alt: "A modern plug-in space heater with timer and remote sitting in a warm, cozy room."
       tone: ink
 faq:
   - q: "Are plug in space heaters safe?"

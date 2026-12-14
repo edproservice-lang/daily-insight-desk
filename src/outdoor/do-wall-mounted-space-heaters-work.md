@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Modern wall mounted space heater warming an open living room wall
+      alt: "Modern wall mounted space heater warming an open living room wall"
       tone: ink
     - id: how-they-heat
       title: Even Convection Heating
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Modern wall mounted space heater warming an open living room wall
+      alt: "Heatoor banner: seller photo of the product beside the headline “A plug-in ceramic wall heater”"
       tone: moss
     - id: space-saving
       title: Zero Floor Clutter
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Clean organized home office with open floor space
+      alt: "Clean organized home office with open floor space"
       tone: ink
     - id: positioning
       title: Placement Matters
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Modern wall mounted space heater warming an open living room wall
+      alt: "Cracked, unfinished basement wall and floor where mice can find gaps and nest sites."
       tone: moss
     - id: safety-first
       title: Safe Direct Plug-In
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Modern wall mounted space heater warming an open living room wall
+      alt: "A bright living room with a sofa, a rug, and open floor space"
       tone: ink
     - id: heatoor-spotlight
       title: Heatoor Ceramic Power
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: Heatoor portable heater. Seller photo of a white wall-mounted Heatoor heater with a front vent and a right-hand control panel"
+      alt: "A sofa against a textured wall with space beside a side table"
       tone: moss
     - id: read-more
       title: Find Your Fit
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/do-wall-mounted-space-heaters-work/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Comfortable living space ready for cold weather
+      alt: "A warm and inviting modern living room kept comfortable with supplemental heating"
       tone: ink
 related:
   - href: /outdoor/best-wall-mounted-space-heater/

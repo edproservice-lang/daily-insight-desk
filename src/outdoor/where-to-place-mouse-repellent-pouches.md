@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
+      alt: "A mouse repellent pouch placed strategically inside a clean home storage cabinet."
       tone: ink
     - id: card-2
       title: Target Wall Perimeters
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
+      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: moss
     - id: card-3
       title: Protect Vehicle Engines
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: An open car engine bay stored inside a clean residential garage.
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: ink
     - id: card-4
       title: Secure RVs and Storage
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
+      alt: "A metal cutting board rinsed under a kitchen faucet"
       tone: moss
     - id: card-5
       title: Avoid High Draft Areas
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
+      alt: "Hand trowels hanging by their handles from a wooden post"
       tone: ink
     - id: card-6
       title: RepelNest Pouches Fit
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Spotless granite countertop in bright kitchen"
       tone: moss
     - id: card-7
       title: Read the Full Placement Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/where-to-place-mouse-repellent-pouches/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A mouse repellent pouch placed strategically inside a clean home storage cabinet.
+      alt: "Illustration of a wooden board and lemons on a kitchen counter"
       tone: ink
 related:
   - href: /outdoor/do-mice-repellent-pouches-work/

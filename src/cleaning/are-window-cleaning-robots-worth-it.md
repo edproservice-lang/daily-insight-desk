@@ -29,7 +29,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A high band of window glass seen from below"
+      alt: "Seller photo of a white two-pad window-cleaning robot on a plain background"
       tone: ink
     - id: unit
       title: "Two pads and a cord"
@@ -37,7 +37,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "White window-cleaning robot with round wiping pads"
+      alt: "Windobotz banner: seller photo of the product beside the headline “Clean indoor windows without a ladder”"
       tone: moss
     - id: pads
       title: "The pads do the wiping"
@@ -45,7 +45,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Top view of a white window robot and its round pads"
+      alt: "A living room with a sofa, where clear glass is the point"
       tone: ink
     - id: hand
       title: "Edges are still a hand job"
@@ -53,7 +53,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand pulling a squeegee down wet glass"
+      alt: "Gloved hand wiping a window pane with a cloth"
       tone: moss
     - id: sponge
       title: "The first pass is still yours"
@@ -61,7 +61,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A gloved hand wiping soapy glass with a sponge"
+      alt: "Squeegee on a pole held against a window pane"
       tone: ink
     - id: house
       title: "Outside is a different job"
@@ -69,7 +69,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A white house with windows, seen from the yard"
+      alt: "Bright room with a tall window and white walls"
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -77,7 +77,7 @@ story:
       image: /assets/images/stories/are-window-cleaning-robots-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A living room with a sofa, where clear glass is the point"
+      alt: "Open bathroom window and exhaust fan ventilating a clean bathroom"
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

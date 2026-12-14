@@ -28,10 +28,10 @@ story:
     - id: cover
       title: "Steamer or iron?"
       text: "A steamer is for one shirt. An iron is for a crease."
-      image: /assets/images/guide-steamer-1600.webp
+      image: /assets/images/stories/garment-steamer-vs-iron/p1.webp
       imageWidth: 1600
       imageHeight: 900
-      alt: "Seller photo of a handheld garment steamer"
+      alt: "Seller photo of a stainless handheld garment steamer with a round mode display and a flat pressing plate"
       tone: ink
     - id: difference
       title: "Steam relaxes. Pressure flattens."
@@ -39,15 +39,15 @@ story:
       image: /assets/images/stories/garment-steamer-vs-iron/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A handheld steamer smoothing a white shirt on a hanger"
+      alt: "Official Rowelle creative: packing the handheld steamer in a suitcase, with the headline Portable & Ready to Go"
       tone: moss
     - id: steamer
       title: "Reach for the steamer"
       text: "Knits, a dress from a suitcase, one hanger before you leave."
-      image: /assets/images/products/rowelle.webp
+      image: /assets/images/stories/garment-steamer-vs-iron/p3.webp
       imageWidth: 616
       imageHeight: 616
-      alt: "Seller photo of a stainless handheld steamer"
+      alt: "A handheld steamer smoothing a white shirt on a hanger"
       tone: ink
     - id: iron
       title: "Keep the iron"
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/garment-steamer-vs-iron/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Water pouring into a small steamer tank"
+      alt: "Purple foam climbing the inside of a clean white toilet bowl"
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/garment-steamer-vs-iron/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A hand turning the fabric dial on a steaming handheld iron"
+      alt: "Close view of dense purple foam packed beneath a toilet rim"
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

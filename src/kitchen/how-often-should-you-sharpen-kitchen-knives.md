@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A clean kitchen knife cutting vegetables on a cutting board.
+      alt: "A kitchen knife resting on sliced leeks on a wooden cutting board."
       tone: ink
     - id: card-2
       title: Honing vs. Sharpening
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A honing steel on a wooden board. Photo by Donovan Govan, Wikimedia Commons, CC BY-SA 3.0."
+      alt: "A kitchen knife resting on sliced leeks on a wooden cutting board."
       tone: moss
     - id: card-3
       title: Spotting a Dull Blade
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A knife slicing through a red ripe tomato cleanly.
+      alt: "A honing steel on a wooden board. Photo by Donovan Govan, Wikimedia Commons, CC BY-SA 3.0."
       tone: ink
     - id: card-4
       title: Watch the Edge
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Sliced leeks on a wooden board, a quick check of whether a knife still cuts cleanly.
+      alt: "Hands rolling a sharpening disc along a knife edge"
       tone: moss
     - id: card-5
       title: Protect Your Edge
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A quality wooden cutting board resting on a counter with a chef knife.
+      alt: "Kitchen knives resting on a wooden cutting board"
       tone: ink
     - id: card-6
       title: Guided Rolling Sharpener
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a wood-wrapped rolling sharpener disc beside a magnetic angle base marked 20 degrees"
+      alt: "A close-up view of a kitchen knife blade on a countertop."
       tone: moss
     - id: card-7
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/how-often-should-you-sharpen-kitchen-knives/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A clean, bright modern kitchen with organized cooking tools.
+      alt: "A metal cutting board rinsed under a kitchen faucet"
       tone: ink
 related:
   - href: /kitchen/are-rolling-knife-sharpeners-good/

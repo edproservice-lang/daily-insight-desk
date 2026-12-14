@@ -28,7 +28,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A modern slatted outdoor armchair on a sunny stone terrace.
+      alt: "A modern slatted outdoor armchair on a sunny stone terrace."
       tone: ink
     - id: dry-brush
       title: Dry-Brush First
@@ -36,7 +36,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A modern slatted outdoor armchair on a sunny stone terrace.
+      alt: "A modern slatted outdoor armchair on a sunny stone terrace."
       tone: moss
     - id: mild-soap
       title: Use Gentle Soap
@@ -44,7 +44,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Soapy bucket with sponge and cloth prepared for washing outdoors
+      alt: "Top view of a white window robot and its round pads"
       tone: ink
     - id: wicker-care
       title: Clean Woven Wicker
@@ -52,7 +52,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Cleaning synthetic wicker patio furniture with soapy water
+      alt: "Bathroom timer beside a toilet bowl filled with purple foam"
       tone: moss
     - id: jetstrike-rinse
       title: Focus Your Rinse
@@ -60,7 +60,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo of a blue-handled JetStrike hose wand with a metal shaft and a brass tip"
+      alt: "A hand turning the fabric dial on a steaming handheld iron"
       tone: ink
     - id: cushion-drying
       title: Sun-Dry Completely
@@ -68,7 +68,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Patio cushions standing on edge drying under warm sun
+      alt: "A reusable spray bottle silhouetted on a table in front of a sunlit window"
       tone: moss
     - id: full-guide
       title: Read the Full Guide
@@ -76,7 +76,7 @@ story:
       image: /assets/images/stories/how-to-clean-pollen-off-outdoor-furniture/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Sunny backyard deck with clean dining set ready for guests
+      alt: "A clean dry outdoor brick patio surrounded by green foliage."
       tone: ink
 related:
   - href: /cleaning/garden-hose-pressure-nozzle/

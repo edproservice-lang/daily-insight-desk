@@ -30,7 +30,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A harvest mouse climbing on pine cones (Pixabay photo)
+      alt: "A person working under a vintage car in a cluttered garage, photographed from floor level"
       tone: ink
     - id: inspect
       title: Spot Every Possible Entry
@@ -38,7 +38,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A person working under a vintage car in a cluttered garage, photographed from floor level
+      alt: "Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
       tone: moss
     - id: seal
       title: Seal Gaps Like a Pro
@@ -46,7 +46,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor
+      alt: "A travel trailer camper parked in a quiet wooded spot during autumn prep."
       tone: ink
     - id: clean
       title: Remove Food and Clutter
@@ -54,7 +54,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A person working under a vintage car in a cluttered garage, photographed from floor level
+      alt: "Bathroom exhaust fan and an open window clearing steam after a shower"
       tone: moss
     - id: deterrent
       title: Add Non‑Toxic Deterrents
@@ -62,7 +62,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A person working under a vintage car in a cluttered garage, photographed from floor level
+      alt: "Low sun on a house with large windows"
       tone: ink
     - id: product
       title: Try RepelNest Pouches
@@ -70,7 +70,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Seller photo: RepelNest repellent pouches. Seller photo of a RepelNest box of rodent repellent pouches beside several filled pouches on a garage floor"
+      alt: "Flexible conduits passing through a concrete slab, a typical gap that needs to be packed and sealed."
       tone: moss
     - id: readmore
       title: Read the Full Guide
@@ -78,7 +78,7 @@ story:
       image: /assets/images/stories/keep-mice-out-of-garage/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: A person working under a vintage car in a cluttered garage, photographed from floor level
+      alt: "Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers"
       tone: ink
 related:
   - href: /cleaning/how-to-clean-patio-pavers-with-a-garden-hose/

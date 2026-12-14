@@ -28,18 +28,18 @@ story:
     - id: cover
       title: "Are rolling sharpeners good?"
       text: "They hold the angle so your wrist does not have to."
-      image: /assets/images/guide-rolling-sharpener-1600.webp
+      image: /assets/images/stories/are-rolling-knife-sharpeners-good/p1.webp
       imageWidth: 1600
       imageHeight: 900
-      alt: "Seller photo of a rolling knife sharpener and its magnetic base"
+      alt: "Seller photo of a wood-wrapped rolling knife sharpener disc beside an angled magnetic base marked 20 degrees"
       tone: ink
     - id: how
       title: "Magnet, then a rolling disc"
       text: "The block sets 15 or 20 degrees. You roll along the edge."
-      image: /assets/images/products/katusharp.webp
+      image: /assets/images/stories/are-rolling-knife-sharpeners-good/p2.webp
       imageWidth: 616
       imageHeight: 616
-      alt: "Seller photo of a wood-wrapped rolling sharpener disc"
+      alt: "Official KatuSharp creative of two chef knives with the AngleLock base set at 15 degrees for a finer edge and 20 degrees for a stronger edge"
       tone: ink
     - id: compare
       title: "Easier than a stone"
@@ -47,7 +47,7 @@ story:
       image: /assets/images/stories/are-rolling-knife-sharpeners-good/p3.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hands holding a knife against a sharpening stone"
+      alt: "A worn kitchen knife held over a granite counter"
       tone: moss
     - id: skip
       title: "Not every knife"
@@ -55,7 +55,7 @@ story:
       image: /assets/images/stories/are-rolling-knife-sharpeners-good/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A serrated bread knife slicing a loaf"
+      alt: "Rolling knife sharpener beside a chef knife on a wooden counter"
       tone: clay
     - id: time
       title: "A neglected knife takes time"
@@ -63,7 +63,7 @@ story:
       image: /assets/images/stories/are-rolling-knife-sharpeners-good/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "A worn kitchen knife held over a granite counter"
+      alt: "A chef’s knife on a wooden board beside chopped garlic"
       tone: ink
     - id: after
       title: "Then cut on wood or plastic"
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/are-rolling-knife-sharpeners-good/p6.webp
       imageWidth: 1600
       imageHeight: 900
-      alt: Seller photo of a wood-wrapped rolling sharpener disc beside a magnetic angle base marked 20 degrees
+      alt: "A knife slicing through a red ripe tomato cleanly."
       tone: moss
     - id: read
       title: "Read the full guide"
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/are-rolling-knife-sharpeners-good/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: "Hands rolling a sharpening disc along a knife edge"
+      alt: "Sliced leeks on a wooden board, a quick check of whether a knife still cuts cleanly."
       tone: ink
 related:
   - href: /kitchen/do-titanium-cutting-boards-dull-knives/
