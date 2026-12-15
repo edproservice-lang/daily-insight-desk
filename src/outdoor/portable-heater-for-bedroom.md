@@ -124,7 +124,7 @@ autowriter:
 
 ## The short answer
 
-A portable heater for bedroom use makes sense when one room runs colder and you want to warm it without turning up the whole house. Pick a compact ceramic model with a thermostat, timer, and automatic shut-off, plug it straight into a wall outlet, keep three feet clear, and switch it off before you sleep.
+A [portable heater for bedroom](/outdoor/wall-mounted-heater-for-bedroom/) use makes sense when one room runs colder and you want to warm it without turning up the whole house. Pick a compact ceramic model with a thermostat, timer, and automatic shut-off, plug it straight into a wall outlet, keep three feet clear, and switch it off before you sleep.
 
 | Option | How it works | Best for | Good to know |
 | --- | --- | --- | --- |

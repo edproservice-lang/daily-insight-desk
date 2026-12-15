@@ -130,7 +130,7 @@ autowriter:
 
 ## The short answer
 
-A small ceramic heater is enough for a bedroom measuring up to 120 or 130 square feet when you need targeted, supplemental warmth. Ceramic heating plates produce rapid personal heat, making them an effective, efficient choice for cozy sleeping spaces when doors remain closed and drafts are properly managed.
+A [small ceramic heater](/outdoor/wall-mounted-heater-for-bedroom/) is enough for a bedroom measuring up to 120 or 130 square feet when you need targeted, supplemental warmth. Ceramic heating plates produce rapid personal heat, making them an effective, efficient choice for cozy sleeping spaces when doors remain closed and drafts are properly managed.
 
 | Bedroom layout | Heating performance | Best approach | Good to know |
 | --- | --- | --- | --- |
