@@ -142,7 +142,7 @@ Choose a santoku if you push-cut or chop straight down, cook lots of vegetables,
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
-<a class="yt-play" href="https://www.youtube.com/watch?v=NIf5CfjRaBE" data-yt="NIf5CfjRaBE" aria-label="Play video: santoku vs chef knife in 44 seconds" style="display:block;width:100%;height:100%">
+<a class="yt-play" href="https://www.youtube.com/watch?v=NIf5CfjRaBE" rel="nofollow noopener" data-yt="NIf5CfjRaBE" aria-label="Play video: santoku vs chef knife in 44 seconds" style="display:block;width:100%;height:100%">
 <img src="/assets/images/guide-santoku-vs-chef-knife-800.webp" alt="Santoku knife with a flat edge beside a chef knife with a curved belly on a wooden cutting board" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
 <span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
 </a>
