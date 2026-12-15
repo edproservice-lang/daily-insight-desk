@@ -46,7 +46,7 @@ permalink: /
             src="{{ shelf.image }}-800.webp"
             srcset="{{ shelf.image }}-800.webp 800w, {{ shelf.image }}-1600.webp 1600w"
             sizes="(min-width: 1040px) 16rem, (min-width: 700px) 45vw, calc(100vw - 2.5rem)"
-            alt=""
+            alt="{{ shelf.alt }}"
             width="{{ shelf.width }}"
             height="{{ shelf.height }}"
             loading="lazy"
@@ -74,7 +74,7 @@ permalink: /
             src="{{ post.data.hero }}-800.webp"
             srcset="{{ post.data.hero }}-800.webp 800w, {{ post.data.hero }}-1600.webp 1600w"
             sizes="(min-width: 700px) 34rem, calc(100vw - 2.5rem)"
-            alt=""
+            alt="{{ post.data.heroAlt or post.data.title }}"
             width="1600"
             height="{{ post.data.heroHeight }}"
             loading="lazy"
@@ -111,7 +111,7 @@ permalink: /
       <div class="story-grid">
         {% for guide in collections.storyGuides %}
         <a class="story-card" href="/stories/{{ guide.data.story.slug }}/">
-          <img src="/assets/images/stories/{{ guide.data.story.slug }}.webp" alt="" width="720" height="960" loading="lazy" decoding="async">
+          <img src="/assets/images/stories/{{ guide.data.story.slug }}.webp" alt="{{ guide.data.heroAlt or guide.data.title }}" width="720" height="960" loading="lazy" decoding="async">
           <span>{{ guide.data.title }}</span>
         </a>
         {% endfor %}

@@ -21,7 +21,7 @@ permalink: /stories/
   <div class="story-grid">
     {% for guide in collections.storyGuides %}
     <a class="story-card" href="/stories/{{ guide.data.story.slug }}/">
-      <img src="/assets/images/stories/{{ guide.data.story.slug }}.webp" alt="" width="720" height="960" loading="lazy" decoding="async">
+      <img src="/assets/images/stories/{{ guide.data.story.slug }}.webp" alt="{{ guide.data.heroAlt or guide.data.title }}" width="720" height="960" loading="lazy" decoding="async">
       <span>{{ guide.data.title }}</span>
     </a>
     {% endfor %}

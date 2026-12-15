@@ -32,7 +32,7 @@ ogType: article
         src="{{ hero }}-800.webp"
         srcset="{{ hero }}-800.webp 800w, {{ hero }}-1600.webp 1600w"
         sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)"
-        alt="{{ heroAlt }}"
+        alt="{{ heroAlt or heroCaption or title }}"
         width="1600"
         height="{{ heroHeight }}"
         fetchpriority="high"
@@ -55,7 +55,7 @@ ogType: article
       <aside class="author">
         {% if namedAuthor %}
           {% if author.photo and "[" not in author.photo %}
-          <img class="avatar" src="{{ author.photo }}" alt="" width="52" height="52">
+          <img class="avatar" src="{{ author.photo }}" alt="Portrait of {{ namedAuthor }}" width="52" height="52">
           {% else %}
           <div class="avatar" aria-hidden="true">{{ namedAuthor[0] }}</div>
           {% endif %}
@@ -126,7 +126,7 @@ ogType: article
     <a class="recommend-card" href="{{ post.url }}">
       <img
         src="{{ post.data.hero }}-800.webp"
-        alt=""
+        alt="{{ post.data.heroAlt or post.data.title }}"
         width="800"
         height="450"
         loading="lazy"
