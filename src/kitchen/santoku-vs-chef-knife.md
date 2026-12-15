@@ -140,6 +140,13 @@ autowriter:
 
 Choose a santoku if you push-cut or chop straight down, cook lots of vegetables, and like a shorter blade that feels easy to steer. Choose a chef knife if you rock through herbs and garlic, prep big batches, and want extra length for cabbage, squash, melons, and roasts.
 
+<figure class="frame mid-figure">
+<video controls preload="none" playsinline poster="/assets/images/guide-santoku-vs-chef-knife-800.webp" width="1280" height="720" style="width:100%;height:auto;display:block" aria-label="Video summary: santoku vs chef knife in 44 seconds">
+<source src="/assets/videos/santoku-vs-chef-knife.mp4" type="video/mp4">
+</video>
+<figcaption>Watch: santoku vs chef knife in 44 seconds. Narration and captions included.</figcaption>
+</figure>
+
 {% affiliateBanner "matsato", "intro" %}
 
 ## Key facts to compare first
