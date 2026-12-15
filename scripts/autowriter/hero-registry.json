@@ -567,6 +567,33 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "santoku-vs-chef-knife",
+      "file": "src/assets/images/guide-santoku-vs-chef-knife-1600.webp",
+      "sha256": "014299bbac27a7ea2651ed9907689bdb49df8da95ab472cfd81ade593c9ebee5",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-portable-garment-steamer",
+      "file": "src/assets/images/guide-best-portable-garment-steamer-1600.webp",
+      "sha256": "b7895c928cf300213f944befd6fec345e0b198f95244fbfee7fc8bb309014f51",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-stainless-steel-pet-fountain",
+      "file": "src/assets/images/guide-best-stainless-steel-pet-fountain-1600.webp",
+      "sha256": "09251a4470e3d696957bc66bbeac056567a198871f95e152389f09bebda04136",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
