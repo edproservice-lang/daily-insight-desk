@@ -167,7 +167,7 @@ Any electrical heating device mounted to an interior wall must prioritize safety
 
 ## How to safely position and install a wall heater
 
-Proper placement ensures efficient heating and complete safety compliance. Before mounting any hardware, inspect your chosen location for practical clearance and power access.
+[Proper placement](/outdoor/wall-mounted-heater-for-bedroom/) ensures efficient heating and complete safety compliance. Before mounting any hardware, inspect your chosen location for practical clearance and power access.
 
 1. **Select an open, interior wall section:** Position the heater where natural airflow can disperse warmth across the room. Avoid mounting units directly below open windows or immediately behind swinging doors.
 2. **Observe required clearance margins:** Follow official guidelines from the [U.S. Fire Administration](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/) by maintaining at least three feet of open clearance around the unit, keeping drapes, furniture, bedding, and paperwork well clear.
