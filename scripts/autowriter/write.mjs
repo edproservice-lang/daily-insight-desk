@@ -9,7 +9,7 @@ import { createHash } from "node:crypto";
 import yaml from "js-yaml";
 import { assignAuthor } from "../../src/_data/authors.js";
 import { insertAffiliateBanners } from "./banner-insert.mjs";
-import { storyAngle } from "./story-angle.mjs";
+import { storyAngle, titleSimilarity } from "./story-angle.mjs";
 import sharp from "sharp";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -40,6 +40,10 @@ function loadPixabayKey() {
 const PIXABAY = loadPixabayKey();
 const PEXELS = (process.env.PEXELS_API_KEY || "").trim(); // dormant; Pexels paused new API keys
 const TODAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date());
+// Article body length (words): drafts outside this range are rejected and
+// retried with instructions (repair, then full redraft). Prompt aims 1,900-2,300.
+const MIN_WORDS = 1750;
+const MAX_WORDS = 2510;
 const AFFIL_HOSTS = ["clickrtrckr.com", "clickomundo.com", "treejammer.com", "tricklyn.com", "flatmountains.com", "pixlbonk.com"];
 
 if (!TEST_PIXABAY) {
@@ -214,7 +218,7 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
   const hdr = join(tmp, "h"), req = join(tmp, "req.json"), respH = join(tmp, "rh"), respB = join(tmp, "rb");
   writeFileSync(hdr, `Authorization: Bearer ${GROQ_KEY}\nContent-Type: application/json\nUser-Agent: ${UA}\n`, { mode: 0o600 });
   const system = json
-    ? "You are a careful article writer. Return only valid JSON that matches the requested schema. No markdown fences and no commentary. When a body field is requested, write a long, complete article of 1,350-1,650 words in that field; short drafts are unusable. Always include faq (4-6 items) and story (exactly 7 cards) as top-level JSON keys, never only as body sections."
+    ? "You are a careful article writer. Return only valid JSON that matches the requested schema. No markdown fences and no commentary. When a body field is requested, write a long, complete article of 1,900-2,300 words in that field (hard limits 1,750-2,510; short drafts are rejected and retried). Always include faq (4-6 items), story (exactly 7 cards) and storyMetaTitle (own short, catchy Web Story title, 25-45 chars, different from the article title) as top-level JSON keys, never only as body sections."
     : "You are a careful article writer. Follow the instructions exactly.";
   let lastErr = "";
   try {
@@ -507,7 +511,11 @@ function checkArticle(a, ctx) {
   if (errs.length) return errs;
   const body = a.body;
   const wc = words(body);
-  if (wc < 1150 || wc > 1900) errs.push(`body has ${wc} words; it must be 1,250-1,750 words`);
+  if (wc < MIN_WORDS) errs.push(`body has ${wc} words; it must be ${MIN_WORDS}-${MAX_WORDS} words (aim 1,900-2,300): expand it with substance — add or deepen H2 sections with practical steps, examples, a comparison table or lists — without filler or repetition`);
+  if (wc > MAX_WORDS) errs.push(`body has ${wc} words; it must be ${MIN_WORDS}-${MAX_WORDS} words (aim 1,900-2,300): trim it down, keeping the short answer, the required sections and the Bottom line`);
+  const storyTitle = String(a.storyMetaTitle || "").replace(/\s+/g, " ").trim().replace(/…+$/, "").trim();
+  if (storyTitle.length < 12 || storyTitle.length > 48) errs.push(`storyMetaTitle must be 12-48 chars (aim 25-45; got ${storyTitle.length}): a short, catchy English Web Story title (storyTitle), different from the article title`);
+  else if (titleSimilarity(storyTitle, a.title) >= 0.6 || titleSimilarity(storyTitle, a.metaTitle) >= 0.6) errs.push("storyMetaTitle is too similar to the article title/metaTitle: write a shorter, catchier Web Story title (storyTitle) with a different angle");
   if (/^# /m.test(body)) errs.push("body must not contain an H1 (# ). Start sections with ## ");
   if ((body.match(/^## /gm) || []).length < 5) errs.push("body needs at least 5 H2 sections");
   if (!/^### /m.test(body)) errs.push("body needs at least one H3 (###) subsection");
@@ -684,7 +692,7 @@ ${clusterBlock(item, existing)}
 ${productBlock}
 
 HARD RULES
-1. Body: 1,300-1,700 words of Markdown. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English and, for a best/vs/worth-it question, states the clear recommendation or verdict (the right type of option for the reader's situation, or the featured product when it matches the query) in that same paragraph. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). This must be the last section in the body; Sources and FAQ are separate JSON fields.
+1. Body: 1,750-2,510 words of Markdown, aiming for 1,900-2,300 (a body under 1,750 words is rejected and you will be asked to expand it). To reach that length with substance, structure it as: the short-answer opening below, then 6-8 H2 sections of roughly 220-320 words each (practical steps, examples, criteria, a comparison table or lists where they help; the Pros and cons, Who it's ideal for and product sections count among them), and the Bottom line at the end. No filler and no repeating the same point in different words to inflate the count. The FAQ (4-6 questions) is a separate JSON field, not part of the body count. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English and, for a best/vs/worth-it question, states the clear recommendation or verdict (the right type of option for the reader's situation, or the featured product when it matches the query) in that same paragraph. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). This must be the last section in the body; Sources and FAQ are separate JSON fields.
 2. Never claim we tested, tried, used, measured, or reviewed anything. Also never state or imply that we did not test or use a product. Do not write phrases such as "we haven't tested", "we have not used", "we did not use", "not hands-on", "this desk has not tested", or "not a test by Daily Insight Desk." No testimonials, quotes from customers, review counts, star ratings, or invented statistics. No medical or health claims. No prices or specs unless given above. Attribute official publications (.gov, .edu, or a care/manual page) clearly. For the featured product, state the given benefits confidently as what the product is designed to do or does (for example, "RepelNest pouches are a poison-free deterrent you place without bait," not "according to the seller, RepelNest..."). Never write hedging phrases such as "according to the seller," "the manufacturer says," "the brand claims," "per the product page," "per the seller," "per the maker," "the seller says," "the seller presents," or "is marketed as." You may still point readers to the current offer, price, or care instructions on the seller's page.
 2b. PRODUCT SALES SECTION: when a product is provided, the "Where X fits" section (or equivalent) and any paragraph that sells the product must be benefits-only and should persuade the reader to look at the offer. Write those benefits as facts about what the product is designed to do, not as attributed claims. Never mention cons, trade-offs, drawbacks, or what the product cannot do in that section.
 2c. PROS AND AUDIENCE: do not undercut the product in "## Pros and cons" or the audience section either. Lead with strong benefits. Turn any limitations into gentle, constructive "good to know" / "best results when" tips (usage, care, or fit). Frame the audience as "who it's ideal for," not "who should skip it." Stay honest: no false claims, no medical claims, no fake testimonials, and never say or imply that we did not test or use the product.
@@ -695,12 +703,12 @@ ${list}
 4c. WHO IT'S FOR AND CALLS TO ACTION: in "## Who it's ideal for" use short bullets by situation ("If you ...: ..."). When a product is provided, put one natural affiliate CTA link in the paragraph right after the table (or the short answer, if there is no table), one in the "Who it's ideal for" section, and one in the benefits-only sales section; each anchor describes the benefit or the next step in 4-8 specific words (for example "see what's included and the current price"), and never "click here" or "buy now".
 5. FAQ: 4-6 real questions people search (phrase them like the People Also Ask box), answers 2-4 sentences, the first sentence answering directly.
 5b. STYLE: US spelling (color, not colour). No brand names except the product above. Do not copy the product facts word for word; paraphrase briefly and let the product box carry the details. Only attribute a claim to a source if that page is specifically about it; otherwise state general advice without attribution. Internal links must read naturally: if a target is only loosely related, write a short bridging sentence that gives the reader a real reason to click.
-6. Web Story: exactly 7 cards. Card 1 is a cover. The last card invites reading the full guide. Card titles 3-7 words, text max 18 words. For each card give a concrete stock-photo search query (2-4 plain words, a real scene, no brand names, no text) and alt text describing that scene. ${product ? 'Set "kind":"product" on exactly one card about the product itself; other cards "kind":"stock".' : 'All cards "kind":"stock".'} Also give the Web Story its own SEO angle so it does not compete with the article in Google: "storyMetaTitle" is a short, visual Story title (max 48 chars; the page adds " — Web Story"), with a different phrasing from "title" and "metaTitle", for example "5 Quick Steps: ...", "... at a Glance", "... in Slides", "... Checklist in Slides". "storyMetaDescription" is a 110-155 char meta description for the Story that presents it as a quick visual story and ends with "Swipe through, then read the full guide." Benefits-only, no invented numbers, no testing claims.
+6. Web Story: exactly 7 cards. Card 1 is a cover. The last card invites reading the full guide. Card titles 3-7 words, text max 18 words. For each card give a concrete stock-photo search query (2-4 plain words, a real scene, no brand names, no text) and alt text describing that scene. ${product ? 'Set "kind":"product" on exactly one card about the product itself; other cards "kind":"stock".' : 'All cards "kind":"stock".'} Also give the Web Story its own SEO angle so it does not compete with the article in Google: "storyMetaTitle" is the Web Story's own short, catchy English title (the storyTitle written to the article front matter; aim 25-45 chars, hard limits 12-48 because the page adds " — Web Story"), clearly different in phrasing from "title" and "metaTitle" — a near-copy is rejected and retried — for example "5 Quick Steps: ...", "... at a Glance", "... in Slides", "... Checklist in Slides". No misleading clickbait and no trailing ellipsis. "storyMetaDescription" is a 110-155 char meta description for the Story that presents it as a quick visual story and ends with "Swipe through, then read the full guide." Benefits-only, no invented numbers, no testing claims.
 7. "related": choose the 3 most related existing articles (href from the list) with a one-sentence note on why.
 8. Mid-article photo: do not put any image, figure, or HTML in the body (the publisher inserts one photo later). Set "midImageSection" to the exact H2 text of a practical how-to section near the middle (not "The short answer", not pros/cons, not "who it's ideal for" or "who it is for"). Set "midImageQuery" to a 2-4 word stock-photo search for a real scene that illustrates that section (no brand names, no text in the scene). Set "midImageAlt" to one descriptive sentence for that photo that naturally includes the target keyword.
 
 Return ONLY JSON with this shape:
-{"title": "question or how-to headline, max 70 chars", "metaTitle": "max 60 chars", "description": "meta description 140-160 chars", "dek": "1-2 sentence standfirst", "slug": "lowercase-hyphen-slug", "readTimeNote": "", "heroQuery": "stock photo search for a wide hero image, 2-4 words", "heroAlt": "alt text for that hero", "midImageSection": "exact H2 text", "midImageQuery": "2-4 word photo search", "midImageAlt": "descriptive alt including the keyword", "body": "markdown", "toc": [{"heading": "exact H2 text", "label": "2-4 word label"}], "faq": [{"q": "", "a": ""}], "sources": [{"name": "Publisher, page title", "url": "https://...", "note": "one sentence on what it supports"}], "related": [{"href": "/path/", "title": "", "note": ""}], "storyMetaTitle": "short visual Web Story title, max 48 chars, different angle from the article title", "storyMetaDescription": "110-155 chars, quick visual story, ends: Swipe through, then read the full guide.", "story": [{"id": "short-id", "title": "", "text": "", "imageQuery": "", "alt": "", "kind": "stock"}]}
+{"title": "question or how-to headline, max 70 chars", "metaTitle": "max 60 chars", "description": "meta description 140-160 chars", "dek": "1-2 sentence standfirst", "slug": "lowercase-hyphen-slug", "readTimeNote": "", "heroQuery": "stock photo search for a wide hero image, 2-4 words", "heroAlt": "alt text for that hero", "midImageSection": "exact H2 text", "midImageQuery": "2-4 word photo search", "midImageAlt": "descriptive alt including the keyword", "body": "markdown", "toc": [{"heading": "exact H2 text", "label": "2-4 word label"}], "faq": [{"q": "", "a": ""}], "sources": [{"name": "Publisher, page title", "url": "https://...", "note": "one sentence on what it supports"}], "related": [{"href": "/path/", "title": "", "note": ""}], "storyMetaTitle": "storyTitle: short, catchy Web Story title, 25-45 chars, different from the article title", "storyMetaDescription": "110-155 chars, quick visual story, ends: Swipe through, then read the full guide.", "story": [{"id": "short-id", "title": "", "text": "", "imageQuery": "", "alt": "", "kind": "stock"}]}
 ${feedback ? `\nYOUR PREVIOUS DRAFT FAILED THESE CHECKS. Fix every one:\n- ${feedback.join("\n- ")}\n` : ""}`;
 }
 
@@ -1125,15 +1133,16 @@ function frontMatter(a, item, wc, heroCredit, storyPages) {
   const tocMap = new Map((a.toc || []).map((t) => [t.heading.trim(), t.label]));
   const toc = [...a.body.matchAll(/^## (.+)$/gm)].map((m) => ({ id: slugify(m[1].trim()), label: tocMap.get(m[1].trim()) || m[1].trim() }));
   toc.push({ id: "sources", label: "Sources" });
+  const angle = storyAngleFields(a, storyPages);
   const fm = {
-    layout: "layouts/article.njk", tags: "guide", title: a.title, metaTitle: a.metaTitle, description: a.description, dek: a.dek,
+    layout: "layouts/article.njk", tags: "guide", title: a.title, metaTitle: a.metaTitle, storyTitle: angle.metaTitle, description: a.description, dek: a.dek,
     silo: item.silo, siloName: silo ? silo.name : item.silo, date: TODAY, updated: TODAY, readTime: `${Math.max(4, Math.round(wc / 200))} min read`,
     authorId: assignAuthor(item.silo, a.slug),
     hero: `/assets/images/guide-${a.slug}`, heroHeight: 900, heroAlt: a.heroAlt, heroCaption: heroCredit.startsWith("Daily Insight Desk") ? "Illustration by Daily Insight Desk." : `Stock photo: ${heroCredit}`,
     ogImage: `/assets/images/guide-${a.slug}-1600.webp`, ogAlt: a.heroAlt, permalink: `/${item.silo}/${a.slug}/`,
     story: {
       slug: a.slug,
-      ...storyAngleFields(a, storyPages),
+      ...angle,
       ...(item.product ? { product: item.product } : {}),
       pages: storyPages,
     },
@@ -1146,7 +1155,8 @@ function frontMatter(a, item, wc, heroCredit, storyPages) {
 
 const GROQ_DRAFT_HINT = `
 CRITICAL FOR THIS DRAFT:
-- The "body" field MUST be 1,350-1,650 words of markdown. Count the words before you return. A short body will be rejected.
+- The "body" field MUST be 1,750-2,510 words of markdown, aiming for 1,900-2,300: short-answer opening, 6-8 H2 sections of roughly 220-320 words each with practical steps/examples, Bottom line at the end, FAQ as a separate field. Count the words before you return. A body outside that range will be rejected and retried.
+- "storyMetaTitle" MUST be the Web Story's own short, catchy English title (storyTitle), 25-45 characters, clearly different from the article title.
 - Do not put "## Sources", "## FAQ", or "## Frequently asked questions" in the body; those belong in the faq and sources JSON fields.
 - Include at least one ### heading, 5+ ## sections, and open with "## The short answer" followed by a 40-60 word paragraph.
 - "faq" must have 4-6 items and "story" must have exactly 7 cards as top-level JSON fields (not body sections).
@@ -1200,7 +1210,7 @@ async function repairDraft(a, errs, item, existing, provider) {
 - ${errs.join("\n- ")}
 
 Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story, storyMetaTitle, storyMetaDescription).
-Rules: "body" MUST be 1,350-1,650 words of markdown (count them). Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
+Rules: "body" MUST be 1,750-2,510 words of markdown, aiming for 1,900-2,300 (count them; expand with substantive H2 sections, steps and examples if short, trim if long — no filler). "storyMetaTitle" MUST be a short, catchy English Web Story title (storyTitle), 25-45 characters, clearly different from the article title. Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
 ${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
 
 PREVIOUS JSON:
