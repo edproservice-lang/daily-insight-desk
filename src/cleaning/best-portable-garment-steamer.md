@@ -142,6 +142,30 @@ autowriter:
 
 The best portable garment steamer for most people combines steady handheld steam, adjustable modes, a tank sized for real touch-ups, and a flat plate for collars and cuffs. Rowelle is a strong fit: 1,200 watts, five steam modes plus dry heat, a 4 fl oz (120 mL) tank, and a 2-in-1 steamer-and-dry-iron design.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=ejbRkwYxqB4" rel="nofollow noopener" data-yt="ejbRkwYxqB4" aria-label="Play video: best portable garment steamer in 44 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-best-portable-garment-steamer-800.webp" alt="A portable handheld garment steamer refreshing a hanging shirt at home" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: best portable garment steamer in 44 seconds. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Best Portable Garment Steamer: Wrinkle-Free Clothes Anywhere";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "rowelle", "intro" %}
 
 ## Key facts to compare first
