@@ -22,7 +22,7 @@ permalink: /authors/
     {% for person in authors.all %}
     <li class="author-index-card">
       <a href="/authors/{{ person.id }}/">
-        <img class="author-photo" src="{{ person.photo }}" alt="" width="160" height="160">
+        <img class="author-photo" src="{{ person.photo }}" alt="Portrait of {{ person.name }}" width="160" height="160">
         <span>
           <h2>{{ person.name }}</h2>
           <p>{{ person.bio }}</p>
