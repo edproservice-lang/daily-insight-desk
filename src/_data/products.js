@@ -305,6 +305,9 @@ const products = {
     width: 800,
     height: 800,
     caption: "Seller photo. Appearance and included items can vary.",
+    coverageHold: true,
+    coverageHoldReason:
+      "MediaScalers paused offer 4843 (BlizzAir) on Dec 15, 2026. No published article uses BlizzAir; its queued portable wall-AC topics are held (pending) until the offer reactivates or a similar wall-AC offer is cataloged. The active HomePro AirCooler is an evaporative cooler, not a wall AC/heater, so the wall-AC topics were not moved to it.",
   },
   drydon: {
     name: "Drydon mini dehumidifier",
