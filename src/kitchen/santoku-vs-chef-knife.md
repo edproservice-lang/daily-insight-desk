@@ -141,11 +141,28 @@ autowriter:
 Choose a santoku if you push-cut or chop straight down, cook lots of vegetables, and like a shorter blade that feels easy to steer. Choose a chef knife if you rock through herbs and garlic, prep big batches, and want extra length for cabbage, squash, melons, and roasts.
 
 <figure class="frame mid-figure">
-<video controls preload="none" playsinline poster="/assets/images/guide-santoku-vs-chef-knife-800.webp" width="1280" height="720" style="width:100%;height:auto;display:block" aria-label="Video summary: santoku vs chef knife in 44 seconds">
-<source src="/assets/videos/santoku-vs-chef-knife.mp4" type="video/mp4">
-</video>
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=NIf5CfjRaBE" rel="nofollow noopener" data-yt="NIf5CfjRaBE" aria-label="Play video: santoku vs chef knife in 44 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-santoku-vs-chef-knife-800.webp" alt="Santoku knife with a flat edge beside a chef knife with a curved belly on a wooden cutting board" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
 <figcaption>Watch: santoku vs chef knife in 44 seconds. Narration and captions included.</figcaption>
 </figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Santoku vs Chef Knife: Which One Do You Actually Need?";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 {% affiliateBanner "matsato", "intro" %}
 
