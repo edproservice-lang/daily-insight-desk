@@ -1,9 +1,9 @@
 {
   "timezone": "America/Fortaleza",
   "start": "2026-12-01",
-  "maxPerAuthorPerDay": 4,
+  "maxBacklogPerAuthorPerDayPerSite": 2,
   "maxSitePostsPerDay": 4,
-  "note": "Backfill of existing guides. Author Facebook/Instagram posts are capped at 4 per author per day across dailyinsightdesk.com and dispatchcove.com combined. Daily Insight Desk site Page and Instagram also receive each Daily article, capped at 4 site posts per day, at varied America/Fortaleza times. Dispatch Cove has no site page yet and is author-only.",
+  "note": "Dated plan ended; post-articles.mjs now drains any remaining backlog oldest first, one per slot, with random pacing (see README Pacing). Daily backlog slots and caps are enforced in the script.",
   "slots": [
     {
       "id": 1,
