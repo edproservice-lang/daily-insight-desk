@@ -142,6 +142,30 @@ autowriter:
 
 Yes. Foaming toilet bowl cleaners work best on hard-water rings, limescale, and rust stains because the foam holds the cleaner against the bowl and under the rim. Fuugu Power Foamer uses one pre-dosed bag, about 20 minutes of dwell time, and a weekly routine.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=NCQM5uUsXbU" rel="nofollow noopener" data-yt="NCQM5uUsXbU" aria-label="Play video: Do Foaming Toilet Bowl Cleaners Work? in 51 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-do-foaming-toilet-bowl-cleaners-work-800.webp" alt="Purple cleaning foam rising inside a white porcelain toilet bowl in a bright bathroom" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do Foaming Toilet Bowl Cleaners Work? (51 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Do Foaming Toilet Bowl Cleaners Work?";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "fuugu", "intro" %}
 
 | Method | Dose or setup | Contact time | Routine | Best use |

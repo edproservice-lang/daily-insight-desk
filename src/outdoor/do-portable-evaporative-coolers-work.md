@@ -131,6 +131,30 @@ A portable evaporative cooler works when the air is hot and dry, and you only ne
 
 HomePro AirCooler, on the checkout we opened November 19, 2026, is a small unit sold for a bedroom, an office, or a living room, with no installation. One unit was listed at $79.95, against a crossed-out $159.99. The page calls the air “humidified,” which is the honest part of the pitch. It does not list a tank size, a wattage, or a noise measurement. Two of the graphics on that checkout also promise “just cold air,” which is the part to ignore.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=stnqVZkp_3s" rel="nofollow noopener" data-yt="stnqVZkp_3s" aria-label="Play video: Do Portable Evaporative Coolers Actually Work? in 41 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-cooler-800.webp" alt="Seller photo of a small white portable fan with a front water drawer. The drawer is marked Jmlo." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do Portable Evaporative Coolers Actually Work? (41 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Do Portable Evaporative Coolers Actually Work?";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "aircooler", "intro" %}
 
 ## How evaporation cools, and why humidity wins
