@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync, statSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { createHash } from "node:crypto";
 import amphtmlValidator from "amphtml-validator";
@@ -23,6 +23,20 @@ function fail(message) {
 }
 
 const files = walk(root);
+
+// Facebook/Instagram posting needs a public JPEG hero next to the WebP
+// (scripts/social/post-articles.mjs). Articles that ship only the WebP
+// silently never post, so fail the build instead (2026-12-16).
+for (const file of files) {
+  const name = file.split("/").pop();
+  if (!name.startsWith("guide-") || !name.endsWith("-1600.webp")) continue;
+  if (name.includes("-mid-")) continue;
+  const jpg = file.replace(/\.webp$/, ".jpg");
+  if (!existsSync(jpg)) {
+    fail(`${name} has no hero JPEG sibling (${name.replace(/\.webp$/, ".jpg")}) for Facebook/Instagram posting`);
+  }
+}
+
 const htmlFiles = files.filter((file) => file.endsWith(".html"));
 const pages = new Map();
 

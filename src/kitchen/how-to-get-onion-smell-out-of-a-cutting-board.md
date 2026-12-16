@@ -283,3 +283,4 @@ To get onion smell out of a cutting board, scrub with lemon and coarse salt for 
 - Daily Insight Desk product catalog, `src/_data/products.js`, checked December 16, 2026. Katori titanium board description, surface and care notes, image, and affiliate link come from the catalog; no price or rating is stated because the catalog does not list a current verified one.
 
 Product details come from the seller's page and can change.
+
