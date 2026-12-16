@@ -263,11 +263,11 @@ Thermoelectric dehumidifiers do work, at ounces-per-day scale in small, warm, li
 
 ## Sources
 
-1. U.S. Environmental Protection Agency, "A Brief Guide to Mold, Moisture and Your Home." [https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home). Humidity below 60 percent, ideally 30 to 50 percent; moisture control and humidity meters. Checked December 16, 2026.
-2. ENERGY STAR, "Dehumidifiers." [https://www.energystar.gov/products/dehumidifiers](https://www.energystar.gov/products/dehumidifiers). Pints-per-day sizing bands, oversizing guidance, frost risk below 65°F, integrated energy factor. Checked December 16, 2026.
-3. Nordic Design Blog, "Are Peltier Dehumidifiers Any Good? Pros and Limits." [https://nordicdesignblog.com/are-peltier-dehumidifiers-any-good/](https://nordicdesignblog.com/are-peltier-dehumidifiers-any-good/). Ounces-per-day scale, dew-point condensation, hygrometer check. Checked December 16, 2026.
-4. ChonDoGiaDung, "Compressor vs Desiccant vs Peltier Dehumidifiers." [https://chondogiadung.com/guides/compressor-vs-desiccant-dehumidifier/](https://chondogiadung.com/guides/compressor-vs-desiccant-dehumidifier/). Typical extraction, efficiency, temperature, and noise ranges. Checked December 16, 2026.
-5. Humidity Logic, "Small Dehumidifier: Mini Peltier vs Small Compressor Guide." [https://www.humiditylogic.com/dehumidifiers/small-dehumidifier/](https://www.humiditylogic.com/dehumidifiers/small-dehumidifier/). Mini output and wattage ranges, cold-space limits. Checked December 16, 2026.
-6. Daily Insight Desk product catalog, `src/_data/products.js`, checked December 16, 2026. Drydon specs, 30-day money-back statement, image, and affiliate link; no price or rating is stated because the catalog lists no current verified one.
+1. U.S. Environmental Protection Agency, "A Brief Guide to Mold, Moisture and Your Home." [epa.gov](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home). Humidity below 60 percent, ideally 30 to 50 percent; moisture control and humidity meters. Checked December 16, 2026.
+2. ENERGY STAR, "Dehumidifiers." [energystar.gov](https://www.energystar.gov/products/dehumidifiers). Pints-per-day sizing bands, oversizing guidance, frost risk below 65°F, integrated energy factor. Checked December 16, 2026.
+3. Nordic Design Blog, "Are Peltier Dehumidifiers Any Good? Pros and Limits." [nordicdesignblog.com](https://nordicdesignblog.com/are-peltier-dehumidifiers-any-good/). Ounces-per-day scale, dew-point condensation, hygrometer check. Checked December 16, 2026.
+4. ChonDoGiaDung, "Compressor vs Desiccant vs Peltier Dehumidifiers." [chondogiadung.com](https://chondogiadung.com/guides/compressor-vs-desiccant-dehumidifier/). Typical extraction, efficiency, temperature, and noise ranges. Checked December 16, 2026.
+5. Humidity Logic, "Small Dehumidifier: Mini Peltier vs Small Compressor Guide." [humiditylogic.com](https://www.humiditylogic.com/dehumidifiers/small-dehumidifier/). Mini output and wattage ranges, cold-space limits. Checked December 16, 2026.
+6. Daily Insight Desk product catalog, checked December 16, 2026. Drydon specs, 30-day money-back statement, image, and affiliate link; no price or rating is stated because the catalog lists no current verified one.
 
 Product details come from the seller's page and can change.
