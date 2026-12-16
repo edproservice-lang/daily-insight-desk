@@ -200,3 +200,7 @@ ogType: article
   ]
 }
 </script>
+
+{% set videoJsonLd = content | videoObjectJsonLd(title, description, date, videoId, youtubeId, video) %}
+{% if videoJsonLd %}<script type="application/ld+json">{{ videoJsonLd | safe }}</script>{% endif %}
+
