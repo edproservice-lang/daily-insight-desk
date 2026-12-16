@@ -470,6 +470,15 @@
       "role": "hero"
     },
     {
+      "slug": "is-portable-heater-for-bedroom-worth-it",
+      "file": "src/assets/images/guide-is-portable-heater-for-bedroom-worth-it-1600.webp",
+      "sha256": "6687bca148bf6f3fe7194be77b6bcb8e95e8128b277ddc8f693745dbd9c22abb",
+      "dhash": "e5ed6d65b7c99a5e",
+      "sourceUrl": "https://pixabay.com/photos/bed-bedroom-carpet-curtains-1839183/",
+      "sourceId": "1839183",
+      "role": "hero"
+    },
+    {
       "slug": "is-wall-outlet-space-heater-worth-it",
       "file": "src/assets/images/guide-is-wall-outlet-space-heater-worth-it-1600.webp",
       "sha256": "efe571ffda4e2cb798ea8d164b8d5c0af2555fe78b896abe5698e23a245a906c",
@@ -596,12 +605,12 @@
       "role": "hero"
     },
     {
-      "slug": "is-portable-heater-for-bedroom-worth-it",
-      "file": "src/assets/images/guide-is-portable-heater-for-bedroom-worth-it-1600.webp",
-      "sha256": "6687bca148bf6f3fe7194be77b6bcb8e95e8128b277ddc8f693745dbd9c22abb",
-      "dhash": "e5ed6d65b7c99a5e",
-      "sourceUrl": "https://pixabay.com/photos/bed-bedroom-carpet-curtains-1839183/",
-      "sourceId": "1839183",
+      "slug": "how-to-choose-a-portable-heater-for-bedroom-apartment",
+      "file": "src/assets/images/guide-how-to-choose-a-portable-heater-for-bedroom-apartment-1600.webp",
+      "sha256": "98cdb8de0cbaac5294e9ee826379582dae21c600bfa1323af21dbae94ea20878",
+      "dhash": "8aa2a2a3a5096d89",
+      "sourceUrl": "https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/",
+      "sourceId": "6778193",
       "role": "hero"
     }
   ]
