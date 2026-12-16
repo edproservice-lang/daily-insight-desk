@@ -8,7 +8,7 @@ pagination:
 permalink: "/{{ shelf.slug }}/"
 eleventyComputed:
   title: "{{ 'Tools & Calculators' if shelf.slug == 'tools' else shelf.name }}"
-  description: "{{ 'Free home and garden calculators from Daily Insight Desk: paint, mulch, dehumidifier size, electricity cost, flooring, and garden hose water usage — plus practical tool guides.' if shelf.slug == 'tools' else shelf.description }}"
+  description: "{{ 'Free home and garden calculators from Daily Insight Desk: paint, mulch, flooring, tile, concrete, BTU sizing, rain barrels, and more — plus practical tool guides.' if shelf.slug == 'tools' else shelf.description }}"
   metaTitle: "{{ 'Free Home and Garden Calculators' if shelf.slug == 'tools' else shelf.name ~ ' guides' }} · Daily Insight Desk"
   ogImage: "{{ shelf.image }}-1600.webp"
   ogAlt: "{{ shelf.alt }}"
@@ -30,7 +30,7 @@ updated: 2026-11-18
         {% if shelf.slug == "tools" %}
         <p class="eyebrow">Free tools</p>
         <h1>Tools &amp; Calculators</h1>
-        <p class="dek">Free home and garden calculators that run in your browser — paint, mulch, dehumidifier size, electricity cost, flooring, and hose water usage. No sign-up, nothing sent anywhere.</p>
+        <p class="dek">Free home and garden calculators that run in your browser — measure once, buy the right amount the first time. No sign-up, nothing sent anywhere.</p>
         <p>Pick a calculator below, type your measurements, and get the answer before you buy. The practical tool guides live further down this page.</p>
         {% else %}
         <p class="eyebrow">Shelf {{ shelf.number }}</p>

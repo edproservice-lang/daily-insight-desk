@@ -71,9 +71,9 @@ export default [
     slug: "tools",
     name: "Tools",
     number: "04",
-    summary: "Free calculators for paint, mulch, flooring, and running costs — plus tool guides.",
+    summary: "Free home and garden calculators — paint, mulch, tile, concrete, BTU sizing, and more — plus tool guides.",
     description:
-      "Free home and garden calculators — paint, mulch, dehumidifier size, electricity cost, flooring, and hose water usage — plus practical tool guides.",
+      "Free home and garden calculators that run in your browser — paint, mulch, flooring, tile, concrete, rain barrels, and more — plus practical tool guides.",
     dek: "The small tools that make the other three shelves possible, and the storage that keeps them from rusting in a bucket.",
     image: "/assets/images/still-tools",
     width: 1600,
