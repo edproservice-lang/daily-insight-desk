@@ -445,8 +445,18 @@ const mdLinks = (md) => [...md.matchAll(/\[([^\]]+)\]\(([^)\s]+)\)/g)].map((m) =
 
 
 // Mechanical fixes done in code so we never spend a Gemini call re-prompting for them.
+function sanitizeProsCons(body) {
+  if (!body || typeof body !== "string") return body;
+  // Remove H2 sections whose title is pros, cons, drawbacks, downsides, limitations, trade-offs (case-insensitive)
+  // but keep "good to know", "best results when", "where ... fits", "who it's ideal for", etc.
+  const regex = /\n##\s+(?:pros\s+and\s+cons|pros\/cons|pros|cons|drawbacks|downsides|limitations|trade[- ]offs)\b[\s\S]*?(?=\n##\s+|\s*$)/gi;
+  let cleaned = body.replace(regex, "");
+  return cleaned;
+}
+
 function autoFix(a, ctx) {
   if (!a || typeof a.body !== "string") return a;
+  a.body = sanitizeProsCons(a.body);
   const stripped = a.body.replace(/\n## (?:Sources|FAQ|Frequently asked questions)\b[\s\S]*?(?=\n## |$)/gi, "\n");
   if (stripped !== a.body) {
     a.body = stripped.trim() + "\n";
@@ -519,13 +529,8 @@ function checkArticle(a, ctx) {
   if (/^# /m.test(body)) errs.push("body must not contain an H1 (# ). Start sections with ## ");
   if ((body.match(/^## /gm) || []).length < 5) errs.push("body needs at least 5 H2 sections");
   if (!/^### /m.test(body)) errs.push("body needs at least one H3 (###) subsection");
-  if (!/^## .*pros and cons/im.test(body)) errs.push('body needs a "## Pros and cons" section (or "## ... pros and cons ...")');
-  if (!/\*\*Pros:?\*\*/.test(body)) errs.push('Pros and cons section must lead with a **Pros** list');
-  if (!/\*\*Good to know:?\*\*|\*\*Best results(?: when)?:?\*\*|^### Good to know|^### Best results/im.test(body)) {
-    errs.push('Pros and cons section needs a **Good to know** or **Best results when** list, not a drawback-style **Cons** list');
-  }
-  if (/^###?\s+Cons\b/m.test(body) || /\*\*Cons:?\*\*/.test(body)) {
-    errs.push('use **Good to know** or **Best results when** instead of a **Cons** heading');
+  if (/^## .*pros (?:and )?cons/im.test(body) || /\*\*Pros:?\*\*/.test(body) || /\*\*Cons:?\*\*/.test(body)) {
+    errs.push('Do not write a "## Pros and cons" section, "**Pros**" list, or "**Cons**" list. Frame benefits as standalone sections instead.');
   }
   if (!/^## .*who .{0,40}(ideal for|(it|this) is for)/im.test(body)) {
     errs.push('body needs a "## Who it\'s ideal for" section (or similar positive fit wording)');
@@ -637,7 +642,7 @@ const INTENT_FORMAT = {
   best: "BEST-OF GUIDE: open with the pick for the reader's situation; then the comparison table; then 'what to look for' criteria; then who each option suits.",
   vs: "HEAD-TO-HEAD: open with a clear verdict by situation (when to choose A, when to choose B); then the comparison table; then 3-4 situations with a pick each.",
   "worth-it": "BUYING DECISION: open with a yes/no/it-depends verdict and the one condition that decides it; then the comparison table or a short fit checklist; then the cases where it pays off.",
-  "pros-cons": "PROS AND CONS: open with the one-sentence balance; then the comparison table; then the pros and the good-to-know tips in detail.",
+  "pros-cons": "BALANCED GUIDE: open with the one-sentence balance; then the comparison table; then benefits and practical tips in detail.",
   overview: "PRODUCT OVERVIEW (not a review): describe what it is and what it is designed to do using only the PRODUCT block; never claim testing or ratings; include the comparison table against the usual alternatives.",
   fit: "FIT GUIDE: open with whether it suits this exact situation and why; then a short table of situations; then how to get the best results there.",
   "how-to": "HOW-TO: open with the shortest correct answer; then numbered steps; then mistakes to avoid. A small table is optional.",
@@ -669,8 +674,7 @@ facts: ${product.summary} ${product.points.join(" ")}
 ${product.rules ? `Offer rules: ${product.rules}` : ""}
 ${product.geo ? `Geo: this offer is for ${product.geo} only. Do not promise shipping or availability outside ${product.geo}.` : ""}
 State these facts confidently as what the product is designed to do or does. Do not hedge them with "according to the seller," "per the seller," "the manufacturer says," "the brand claims," "per the product page," "the seller presents," or "is marketed as."
-Write a short section near the end titled "Where ${product.name} fits" (or similar). In that section, and in every paragraph that sells the product, mention ONLY benefits and persuade the reader to look at the offer. Never mention cons, trade-offs, drawbacks, limitations, or what the product is not. Do not undercut the product there (no "but it won't...", no "treat it as a second surface", no "not a replacement for..."). Elsewhere in the article, keep the how-to honest, but do not undercut the product: the "## Pros and cons" section should lead with strong **Pros**, then a **Good to know** or **Best results when** list of constructive usage, care, or fit tips (not a drawback list). Frame the audience section as "## Who it's ideal for" (or similar), with a short positive fit note rather than a "who should skip it" or "it is not for" block.
-Place this exact line on its own line, once, at the end of that benefits-only sales section: {% product "${item.product}" %}
+Write a short section near the end titled "Where ${product.name} fits" (or similar). In that section, and in every paragraph that sells the product, mention ONLY benefits and persuade the reader to look at the offer. Never mention cons, trade-offs, drawbacks, limitations, or what the product is not. Do not undercut the product there (no "but it won't...", no "treat it as a second surface", no "not a replacement for..."). Elsewhere in the article, keep the how-to honest. **Do not write a "## Pros and cons" section, do not write a "Cons" list, and do not frame "Good to know" or "Best results when" as drawback lists. Frame the audience section as "## Who it's ideal for" with a short positive fit note only.** Place this exact line on its own line, once, at the end of that benefits-only sales section: {% product "${item.product}" %}
 Do not add affiliateBanner shortcodes; the writer inserts three product banners automatically.
 The product box already includes a button to the same offer. Still include in-sentence Markdown links to the affiliate URL: [natural, specific anchor](${product.href}). Write at least two of these CTAs in benefit-focused sentences, where a reader who is ready to look at the offer would naturally want them. Never use "click here", "buy now", or "this guide" as the anchor. Do not place a CTA immediately after a list of drawbacks.
 Do not write an affiliate disclosure, a commission notice, or a "we may earn" line; the site inserts a short note automatically before the first offer link.` : `
@@ -682,7 +686,7 @@ Every article must balance three goals. The piece should read as a useful guide 
 2) ADD REAL VALUE. The guide must stand on its own as practical how-to help even if the reader never clicks a product link. Give clear steps, constructive "good to know" tips, and advice they can use today. Be specific, never filler.
 3) SELL, WITHOUT READING AS AN AD. When a product is provided, give it a benefits-only sales section: concrete benefits, a next step, and in-sentence calls to action to the affiliate URL. In that section, and in any paraphrase of the product box, never mention cons, trade-offs, or drawbacks. Do not write a sales letter, and do not treat the product as the only possible answer in the rest of the guide.
 
-Voice: plain, specific, confident, a little dry; short declarative sentences; practical steps; in Pros and cons, lead with benefits and frame the rest as gentle "good to know" or "best results when" tips, not drawbacks; in the product sales section, only benefits. Persuasive because it is useful, never bland filler, never hype.
+Voice: plain, specific, confident, a little dry; short declarative sentences; practical steps; in the product sales section, only benefits. Persuasive because it is useful, never bland filler, never hype.
 
 ARTICLE TOPIC: ${item.topic}
 TARGET LONG-TAIL SEARCH: "${item.keyword}"
@@ -692,10 +696,10 @@ ${clusterBlock(item, existing)}
 ${productBlock}
 
 HARD RULES
-1. Body: 1,750-2,510 words of Markdown, aiming for 1,900-2,300 (a body under 1,750 words is rejected and you will be asked to expand it). To reach that length with substance, structure it as: the short-answer opening below, then 6-8 H2 sections of roughly 220-320 words each (practical steps, examples, criteria, a comparison table or lists where they help; the Pros and cons, Who it's ideal for and product sections count among them), and the Bottom line at the end. No filler and no repeating the same point in different words to inflate the count. The FAQ (4-6 questions) is a separate JSON field, not part of the body count. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English and, for a best/vs/worth-it question, states the clear recommendation or verdict (the right type of option for the reader's situation, or the featured product when it matches the query) in that same paragraph. No preamble, no "in this guide", no throat-clearing. Then continue the article. Include "## Pros and cons" that leads with a strong bold **Pros** list, then a bold **Good to know** or **Best results when** list of constructive usage, care, or fit tips (never a drawback-style **Cons** list). Include "## Who it's ideal for" (or similar positive wording) with a short positive fit note; do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). This must be the last section in the body; Sources and FAQ are separate JSON fields.
+1. Body: 1,750-2,510 words of Markdown, aiming for 1,900-2,300 (a body under 1,750 words is rejected and you will be asked to expand it). To reach that length with substance, structure it as: the short-answer opening below, then 6-8 H2 sections of roughly 220-320 words each (practical steps, examples, criteria, a comparison table or lists where they help; the Who it's ideal for and product sections count among them), and the Bottom line at the end. No filler and no repeating the same point in different words to inflate the count. The FAQ (4-6 questions) is a separate JSON field, not part of the body count. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English and, for a best/vs/worth-it question, states the clear recommendation or verdict (the right type of option for the reader's situation, or the featured product when it matches the query) in that same paragraph. No preamble, no "in this guide", no throat-clearing. Then continue the article. Do NOT write a "## Pros and cons" section, do not write a "Cons" list, and do not frame "Good to know" or "Best results when" as drawback lists. Do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). This must be the last section in the body; Sources and FAQ are separate JSON fields.
 2. Never claim we tested, tried, used, measured, or reviewed anything. Also never state or imply that we did not test or use a product. Do not write phrases such as "we haven't tested", "we have not used", "we did not use", "not hands-on", "this desk has not tested", or "not a test by Daily Insight Desk." No testimonials, quotes from customers, review counts, star ratings, or invented statistics. No medical or health claims. No prices or specs unless given above. Attribute official publications (.gov, .edu, or a care/manual page) clearly. For the featured product, state the given benefits confidently as what the product is designed to do or does (for example, "RepelNest pouches are a poison-free deterrent you place without bait," not "according to the seller, RepelNest..."). Never write hedging phrases such as "according to the seller," "the manufacturer says," "the brand claims," "per the product page," "per the seller," "per the maker," "the seller says," "the seller presents," or "is marketed as." You may still point readers to the current offer, price, or care instructions on the seller's page.
 2b. PRODUCT SALES SECTION: when a product is provided, the "Where X fits" section (or equivalent) and any paragraph that sells the product must be benefits-only and should persuade the reader to look at the offer. Write those benefits as facts about what the product is designed to do, not as attributed claims. Never mention cons, trade-offs, drawbacks, or what the product cannot do in that section.
-2c. PROS AND AUDIENCE: do not undercut the product in "## Pros and cons" or the audience section either. Lead with strong benefits. Turn any limitations into gentle, constructive "good to know" / "best results when" tips (usage, care, or fit). Frame the audience as "who it's ideal for," not "who should skip it." Stay honest: no false claims, no medical claims, no fake testimonials, and never say or imply that we did not test or use the product.
+2c. PROS AND AUDIENCE: do not undercut the product in any section. Lead with strong benefits. Turn any limitations into gentle, constructive "good to know" / "best results when" tips (usage, care, or fit). Frame the audience as "who it's ideal for," not "who should skip it." Stay honest: no false claims, no medical claims, no fake testimonials, and never say or imply that we did not test or use the product.
 3. INTERNAL LINKS: put 3-6 links to DIFFERENT existing articles from the list below INSIDE normal sentences, as Markdown links [descriptive anchor](/path/). Anchors are 2-6 natural words describing the target topic (vary them; never "click here"/"this guide"). Each target at most once. Never inside headings. Only use URLs from this list:
 ${list}
 4. EXTERNAL SOURCES: cite 2-3 real, neutral authority pages (US .gov, .edu extension services, or an official manufacturer care/manual page) that you are confident exist at that exact URL; link each once inside a sentence in the body and list it in "sources". Also add 2 extra backup candidates at the end of "sources" with "inline": false (prefer stable top-level pages like epa.gov, cdc.gov, usda.gov, extension.umn.edu, extension.psu.edu that are certain to exist). Mark the linked ones "inline": true. Never link to stores, Amazon, marketplaces, or blogs/roundups with affiliate links.
