@@ -140,6 +140,30 @@ autowriter:
 
 The best rolling knife sharpener for most home kitchens is one with a secure magnetic angle base, a 400 grit diamond stage for restoring a dull edge, and a finer stage for refining it. KatuSharp is a strong fit because it offers 15° and 20° settings, 400 and 1000 grit sides, dry use, and a replaceable disc.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=WfiCHrPArF8" rel="nofollow noopener" data-yt="WfiCHrPArF8" aria-label="Play video: Best Rolling Knife Sharpener for Home Kitchens: How to Choose by Angle and Grit in 42 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-best-rolling-knife-sharpener-800.webp" alt="A rolling knife sharpener disc beside a magnetic angle base on a kitchen counter" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Best Rolling Knife Sharpener for Home Kitchens: How to Choose by Angle and Grit (42 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Best Rolling Knife Sharpener for Home Kitchens: How to Choose by Angle and Grit";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "katusharp", "intro" %}
 
 ## Key facts to compare first
