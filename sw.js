@@ -2,7 +2,8 @@ self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
 
 self.addEventListener('push', function (event) {
-  const payload = event.data.json();
+  let payload = event.data.json();
+  if (typeof payload === 'string') { try { payload = JSON.parse(payload); } catch (e) { payload = {}; } }
   const title = payload.title || 'Daily Insight Desk';
   const body = payload.body || '';
   const icon = payload.icon || '/android-chrome-192x192.png';
