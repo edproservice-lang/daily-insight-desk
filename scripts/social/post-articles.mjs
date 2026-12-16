@@ -7,8 +7,20 @@
  * recent (last 10 days) guides not fully in scripts/social/posted-log.json,
  * so a failed run is retried on the next push instead of being lost.
  * Manual: ONLY_SLUGS=slug-a,slug-b node scripts/social/post-articles.mjs
- * Backfill slot: BACKFILL=true BACKFILL_SLOT=1 SKIP_SITE_POSTS=true node scripts/social/post-articles.mjs
+ * Backfill slot: BACKFILL=true BACKFILL_SLOT=1 node scripts/social/post-articles.mjs
  * Dry run: DRY_RUN=true ...
+ *
+ * Pacing (anti-spam, 2026-12-16): Emma Collins and Nate Brooks are the same
+ * author accounts on dailyinsightdesk.com and dispatchcove.com, and both
+ * repos run on the same schedule, so posting is deliberately spread out:
+ * a site-specific random start delay (Daily earlier, Dispatch later),
+ * 30-90s random gaps between destinations of one article, 2-5min random
+ * gaps between articles in one run, at most 3 articles per push run, and
+ * backlog capped at 2 articles per author per day per site (and held when
+ * the author already has 4 posts today on that site). Backfill slots:
+ * Daily posts backlog in slots 1 and 3, Dispatch in slots 1-4, one oldest
+ * unposted article per slot until the backlog reaches zero. The posted log
+ * still prevents duplicates. SOCIAL_SPACING=off disables the waits.
  *
  * Never prints access tokens.
  */
@@ -25,9 +37,58 @@ const LOG_PATH = join(ROOT, "scripts/social/posted-log.json");
 const GRAPH = `https://graph.facebook.com/${process.env.META_GRAPH_VERSION || "v21.0"}`;
 const DRY_RUN = /^(1|true|yes)$/i.test(String(process.env.DRY_RUN || ""));
 const SITE_HOST = new URL(site.url).hostname;
+const SPACING_OFF = /^(off|0|false|no)$/i.test(String(process.env.SOCIAL_SPACING || ""));
+// Emma/Nate accounts are shared between the two sites and both repos share
+// the same cron slots, so each site waits a different random window before
+// posting: Daily goes first, Dispatch later, never in the same burst.
+const PACING = SITE_HOST.includes("dispatchcove")
+  ? { backfillSlots: [1, 2, 3, 4], backfillDelayMin: [8, 15], pushDelayMin: [4, 9] }
+  : { backfillSlots: [1, 3], backfillDelayMin: [1, 6], pushDelayMin: [0, 3] };
+const DEST_GAP_SEC = [30, 90];
+const ARTICLE_GAP_SEC = [120, 300];
+const MAX_ARTICLES_PER_PUSH_RUN = 3;
+const MAX_BACKLOG_PER_AUTHOR_PER_DAY = 2;
+const BACKLOG_HOLD_TOTAL_TODAY = 4;
 
 function log(message) {
   console.log(message);
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function pace(label, minSec, maxSec) {
+  if (SPACING_OFF || maxSec <= 0) return;
+  const seconds = minSec + Math.random() * (maxSec - minSec);
+  log(`Pacing: waiting ${Math.round(seconds)}s (${label}).`);
+  if (!DRY_RUN) await sleep(seconds * 1000);
+}
+
+function fortalezaDate(date = new Date()) {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Fortaleza", year: "numeric", month: "2-digit", day: "2-digit",
+  }).format(date);
+}
+
+function postedTodayCounts(authorId, guides, logData) {
+  const today = fortalezaDate();
+  const dateBySlug = new Map(guides.map((g) => [g.slug, String(g.date || "").slice(0, 10)]));
+  let total = 0;
+  let backlog = 0;
+  for (const row of logData.posts || []) {
+    if (row.authorId !== authorId || !row.postedAt) continue;
+    if (fortalezaDate(new Date(row.postedAt)) !== today) continue;
+    total += 1;
+    const guideDate = dateBySlug.get(row.slug);
+    if (guideDate && guideDate < today) backlog += 1;
+  }
+  return { total, backlog };
+}
+
+function backlogEligible(article, guides, logData, cap = MAX_BACKLOG_PER_AUTHOR_PER_DAY) {
+  const counts = postedTodayCounts(article.authorId, guides, logData);
+  return counts.backlog < cap && counts.total < BACKLOG_HOLD_TOTAL_TODAY;
 }
 
 function redact(value) {
@@ -389,7 +450,14 @@ async function postArticle(article, accounts, logData) {
     await waitForPage(article.url);
   }
 
+  let destinationsPosted = 0;
+  const paceDestination = async () => {
+    if (destinationsPosted > 0) await pace("between destinations", DEST_GAP_SEC[0], DEST_GAP_SEC[1]);
+    destinationsPosted += 1;
+  };
+
   if (!result.facebook?.id) {
+    await paceDestination();
     result.facebook = await postFacebook(account, article, caption);
     log(`Facebook (${author.name}): ${result.facebook.id} ${result.facebook.url}`);
   } else {
@@ -397,6 +465,7 @@ async function postArticle(article, accounts, logData) {
   }
 
   if (!result.instagram?.id) {
+    await paceDestination();
     await waitForUrl(imageUrl);
     result.instagram = await postInstagram(account, article, { imageUrl, caption });
     log(`Instagram (${author.name}): ${result.instagram.id} ${result.instagram.url || ""}`.trim());
@@ -410,10 +479,12 @@ async function postArticle(article, accounts, logData) {
     log("Site Facebook/Instagram skipped for this run (author pages only).");
   } else if (siteAcct?.pageId && siteAcct?.token) {
     if (!result.siteFacebook?.id) {
+      await paceDestination();
       result.siteFacebook = await postFacebook(siteAcct, article, caption);
       log(`Site Facebook: ${result.siteFacebook.id} ${result.siteFacebook.url}`);
     }
     if (siteAcct.igId && !result.siteInstagram?.id) {
+      await paceDestination();
       await waitForUrl(imageUrl);
       result.siteInstagram = await postInstagram({ ...siteAcct }, article, { imageUrl, caption });
       log(`Site Instagram: ${result.siteInstagram.id} ${result.siteInstagram.url || ""}`.trim());
@@ -462,10 +533,39 @@ async function main() {
     const today = (process.env.BACKFILL_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()));
     const slot = String(process.env.BACKFILL_SLOT || "").trim();
     if (!slot) throw new Error("BACKFILL_SLOT is required (1-4)");
-    const slugsForSlot = ((plan.days || {})[today] || {})[slot] || [];
-    if (!slugsForSlot.length) {
-      log(`Backfill: no ${SITE_HOST} articles planned for ${today} slot ${slot}.`);
+    if (!PACING.backfillSlots.includes(Number(slot))) {
+      log(`Backfill: ${SITE_HOST} posts backlog only in slots ${PACING.backfillSlots.join(", ")} (shared author accounts); slot ${slot} skipped.`);
       return;
+    }
+    const logDataBackfill = loadLog();
+    let slugsForSlot = ((plan.days || {})[today] || {})[slot] || [];
+    // A planned slug whose author already hit today's backlog cap waits for
+    // a later slot; the queue then moves to the oldest eligible article.
+    slugsForSlot = slugsForSlot.filter((slug) => {
+      const guide = guides.find((g) => g.slug === slug);
+      return guide && !isFullyPosted(guide, logDataBackfill, accounts) && backlogEligible(guide, guides, logDataBackfill);
+    });
+    if (!slugsForSlot.length) {
+      // The dated plan has ended, but guides kept piling up unposted (the
+      // autowriter commits with the workflow token, which does not trigger
+      // the push workflow). Drain the whole backlog oldest first, one per
+      // slot, respecting the posted log and the per-author daily caps.
+      const unposted = guides
+        .filter((g) => !isFullyPosted(g, logDataBackfill, accounts))
+        .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+      // Cap is 2 backlog per author per day; only when no article fits
+      // under that cap (one author's queue is empty) may the other author
+      // take a third, so a one-author tail does not crawl.
+      const oldest = unposted.find((g) => backlogEligible(g, guides, logDataBackfill))
+        || unposted.find((g) => backlogEligible(g, guides, logDataBackfill, MAX_BACKLOG_PER_AUTHOR_PER_DAY + 1));
+      if (!oldest) {
+        log(unposted.length
+          ? `Backfill ${today} slot ${slot}: ${unposted.length} article(s) still unposted, but both authors hit today's backlog cap; holding until tomorrow.`
+          : `Backfill: no ${SITE_HOST} articles planned for ${today} slot ${slot}, and none unposted.`);
+        return;
+      }
+      slugsForSlot = [oldest.slug];
+      log(`Backfill fallback ${today} slot ${slot}: oldest unposted ${oldest.slug} (${unposted.length} in backlog)`);
     }
     slugs.push(...slugsForSlot);
     log(`Backfill ${today} slot ${slot}: ${slugsForSlot.join(", ")}`);
@@ -481,30 +581,45 @@ async function main() {
     return;
   } else {
     const added = new Set(changedAddedMarkdown());
-    selected = guides.filter((g) => added.has(g.file));
-    log(`New guide files in this push: ${selected.map((g) => g.slug).join(", ") || "(none)"}`);
+    const fresh = guides.filter((g) => added.has(g.file));
+    log(`New guide files in this push: ${fresh.map((g) => g.slug).join(", ") || "(none)"}`);
     // Retry recent guides that are not fully in the posted log, so a failed
-    // run (e.g. hero JPEG missing, 2026-12-14..16) is not lost forever:
-    // the next push touching src/**/*.md posts them, oldest first. The
+    // run (e.g. hero JPEG missing, 2026-12-14..16) is not lost forever.
+    // At most one retry per push run and only while the author is under
+    // today's backlog cap; the scheduled backfill drains the rest. The
     // posted log still prevents duplicates.
     const logDataRetry = loadLog();
     const cutoff = Date.now() - 10 * 24 * 60 * 60 * 1000;
     const retry = guides
-      .filter((g) => !selected.includes(g))
+      .filter((g) => !fresh.includes(g))
       .filter((g) => {
         const t = Date.parse(g.date || "");
-        return Number.isFinite(t) && t >= cutoff && !isFullyPosted(g, logDataRetry, accounts);
+        return Number.isFinite(t) && t >= cutoff && !isFullyPosted(g, logDataRetry, accounts)
+          && backlogEligible(g, guides, logDataRetry);
       })
-      .sort((a, b) => String(a.date).localeCompare(String(b.date)));
-    if (retry.length) {
-      log(`Retrying recent unposted guides: ${retry.map((g) => g.slug).join(", ")}`);
-      selected = [...retry, ...selected];
+      .sort((a, b) => String(a.date).localeCompare(String(b.date)))
+      .slice(0, 1);
+    if (retry.length) log(`Retrying recent unposted guide: ${retry[0].slug}`);
+    selected = [...fresh, ...retry];
+    if (selected.length > MAX_ARTICLES_PER_PUSH_RUN) {
+      const deferred = selected.slice(MAX_ARTICLES_PER_PUSH_RUN);
+      log(`Pacing: deferring ${deferred.map((g) => g.slug).join(", ")} to a later run (max ${MAX_ARTICLES_PER_PUSH_RUN} articles per push run).`);
+      selected = selected.slice(0, MAX_ARTICLES_PER_PUSH_RUN);
     }
   }
 
   const logData = loadLog();
+  const pending = selected.filter((g) => !isFullyPosted(g, logData, accounts));
+  if (pending.length && !slugs.length) {
+    // Push-triggered runs have no requested slugs; manual runs skip the
+    // start delay because a human asked for those posts now.
+    await pace("site start offset", PACING.pushDelayMin[0] * 60, PACING.pushDelayMin[1] * 60);
+  } else if (pending.length && backfill) {
+    await pace("site start offset", PACING.backfillDelayMin[0] * 60, PACING.backfillDelayMin[1] * 60);
+  }
   let changed = false;
   let failures = 0;
+  let articlesPosted = 0;
   for (const article of selected) {
     const existing = entryFor(article, logData);
     if (existing?.facebook?.id && existing?.instagram?.id) {
@@ -515,6 +630,8 @@ async function main() {
         continue;
       }
     }
+    if (articlesPosted > 0) await pace("between articles", ARTICLE_GAP_SEC[0], ARTICLE_GAP_SEC[1]);
+    articlesPosted += 1;
     try {
       const posted = await postArticle(article, accounts, logData);
       if (posted.result) {
