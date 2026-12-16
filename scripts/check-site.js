@@ -310,16 +310,25 @@ if (!statSync(llmsPath, { throwIfNoEntry: false })) {
 for (const [urlPath, html] of pages) {
   if (!/^\/(cleaning|kitchen|outdoor|tools)\/.+/.test(urlPath)) continue;
   let article;
+  let webApp;
+  let faqPage;
   for (const block of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     try {
       const data = JSON.parse(block[1]);
       const nodes = data["@graph"] || [data];
       article = nodes.find((node) => node["@type"] === "Article") || article;
+      webApp = nodes.find((node) => node["@type"] === "WebApplication") || webApp;
+      faqPage = nodes.find((node) => node["@type"] === "FAQPage") || faqPage;
     } catch {
       // invalid JSON-LD is already reported above
     }
   }
-  if (!article) fail(`${urlPath} is missing Article JSON-LD`);
+  // Calculator pages under /tools/ are WebApplications, not articles:
+  // they must carry WebApplication + FAQPage schema instead of Article.
+  if (webApp) {
+    if (!faqPage) fail(`${urlPath} calculator is missing FAQPage JSON-LD`);
+    if (!html.includes('id="calc-result"')) fail(`${urlPath} calculator is missing its result element`);
+  } else if (!article) fail(`${urlPath} is missing Article JSON-LD`);
   else {
     for (const field of ["datePublished", "dateModified", "author", "publisher"]) {
       if (!article[field]) fail(`${urlPath} Article schema is missing ${field}`);

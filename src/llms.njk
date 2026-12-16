@@ -18,6 +18,11 @@ eleventyExcludeFromCollections: true
 {% endfor %}
 {% endif -%}
 {%- endfor %}
+## Free calculators
+
+{% for calc in calculators -%}
+- [{{ calc.name }}]({{ site.url }}/tools/{{ calc.slug }}/): {{ calc.description }}
+{% endfor %}
 ## Optional
 
 - [About {{ site.name }}]({{ site.url }}/about/): Who publishes the site and how the guides are written.

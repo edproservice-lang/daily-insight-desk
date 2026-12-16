@@ -7,9 +7,9 @@ pagination:
   addAllPagesToCollections: true
 permalink: "/{{ shelf.slug }}/"
 eleventyComputed:
-  title: "{{ shelf.name }}"
-  description: "{{ shelf.description }}"
-  metaTitle: "{{ shelf.name }} guides · Daily Insight Desk"
+  title: "{{ 'Tools & Calculators' if shelf.slug == 'tools' else shelf.name }}"
+  description: "{{ 'Free home and garden calculators from Daily Insight Desk: paint, mulch, dehumidifier size, electricity cost, flooring, and garden hose water usage — plus practical tool guides.' if shelf.slug == 'tools' else shelf.description }}"
+  metaTitle: "{{ 'Free Home and Garden Calculators' if shelf.slug == 'tools' else shelf.name ~ ' guides' }} · Daily Insight Desk"
   ogImage: "{{ shelf.image }}-1600.webp"
   ogAlt: "{{ shelf.alt }}"
   lcp: "{{ shelf.image }}"
@@ -27,12 +27,19 @@ updated: 2026-11-18
             <li aria-current="page">{{ shelf.name }}</li>
           </ol>
         </nav>
+        {% if shelf.slug == "tools" %}
+        <p class="eyebrow">Free tools</p>
+        <h1>Tools &amp; Calculators</h1>
+        <p class="dek">Free home and garden calculators that run in your browser — paint, mulch, dehumidifier size, electricity cost, flooring, and hose water usage. No sign-up, nothing sent anywhere.</p>
+        <p>Pick a calculator below, type your measurements, and get the answer before you buy. The practical tool guides live further down this page.</p>
+        {% else %}
         <p class="eyebrow">Shelf {{ shelf.number }}</p>
         <h1>{{ shelf.name }}</h1>
         <p class="dek">{{ shelf.dek }}</p>
         {% for paragraph in shelf.paragraphs %}
         <p>{{ paragraph }}</p>
         {% endfor %}
+        {% endif %}
         {% if shelf.related %}
         <p><a href="{{ shelf.related.href }}">{{ shelf.related.label }}</a></p>
         {% endif %}
@@ -51,9 +58,39 @@ updated: 2026-11-18
       </figure>
     </div>
   </section>
+  {% if shelf.slug == "tools" %}
   <section class="band">
     <div class="wrap">
-      <h2>Published guides</h2>
+      <div class="section-head">
+        <h2>Free calculators</h2>
+      </div>
+      <div class="guide-grid calc-grid">
+        {% for calc in calculators %}
+        <a class="guide-card calc-tool-card" href="/tools/{{ calc.slug }}/">
+          <img
+            src="{{ calc.image }}-800.webp"
+            srcset="{{ calc.image }}-800.webp 800w, {{ calc.image }}-1600.webp 1600w"
+            sizes="(min-width: 1040px) 22rem, (min-width: 700px) 45vw, calc(100vw - 2.5rem)"
+            alt="{{ calc.alt }}"
+            width="1600"
+            height="900"
+            loading="lazy"
+            decoding="async">
+          <div>
+            <p class="kicker">{{ calc.short }}</p>
+            <h3>{{ calc.name }}</h3>
+            <p>{{ calc.summary }}</p>
+            <p class="calc-open">Open calculator →</p>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+  <section class="band">
+    <div class="wrap">
+      <h2>{{ "Tool guides" if shelf.slug == "tools" else "Published guides" }}</h2>
       {% set posts = collections.guide | inSilo(shelf.slug) %}
       <div class="guide-list">
         {% for post in posts %}
@@ -91,7 +128,7 @@ updated: 2026-11-18
     },
     {
       "@type": "CollectionPage",
-      "name": {{ (shelf.name ~ " guides") | dump | safe }},
+      "name": {{ ("Tools & Calculators" if shelf.slug == "tools" else shelf.name ~ " guides") | dump | safe }},
       "description": {{ shelf.description | dump | safe }},
       "url": "{{ site.url }}/{{ shelf.slug }}/",
       "isPartOf": { "@id": "{{ site.url }}/#website" },

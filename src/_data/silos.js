@@ -71,9 +71,9 @@ export default [
     slug: "tools",
     name: "Tools",
     number: "04",
-    summary: "Nozzles, brushes, and a place to put them so they dry.",
+    summary: "Free calculators for paint, mulch, flooring, and running costs — plus tool guides.",
     description:
-      "Tool guides for home and garden: nozzles, brushes, and storage that keeps metal from rusting. Practical advice, not a catalog.",
+      "Free home and garden calculators — paint, mulch, dehumidifier size, electricity cost, flooring, and hose water usage — plus practical tool guides.",
     dek: "The small tools that make the other three shelves possible, and the storage that keeps them from rusting in a bucket.",
     image: "/assets/images/still-tools",
     width: 1600,

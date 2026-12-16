@@ -260,6 +260,8 @@ For a closet that holds the 30 to 50 percent humidity range the EPA recommends, 
 
 The best mini dehumidifier is the one whose daily removal matches your moisture load: ounces per day for a closed closet, bathroom, or small bedroom, and pints per day for basements and wet rooms. The Drydon lists up to 350 ml per day, a 1,000 ml tank, 36 dB operation, and 22.5 W draw, which suits light, steady moisture when paired with ventilation and a 30 to 50 percent humidity target.
 
+Not sure what capacity your room needs? Run the numbers in our free [dehumidifier size calculator](/tools/dehumidifier-size-calculator/) before you buy.
+
 ## Sources
 
 - [U.S. Environmental Protection Agency, What are ten things I need to know about mold?](https://www.epa.gov/mold/what-are-ten-things-i-need-know-about-mold). Reduce indoor humidity to 30–60% by venting bathrooms and dryers outside, using dehumidifiers, and running exhaust fans; dry wet materials within 24–48 hours. Last updated September 8, 2026; checked December 14, 2026.

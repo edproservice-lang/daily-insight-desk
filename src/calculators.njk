@@ -1,0 +1,140 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: calculators
+  size: 1
+  alias: calc
+  addAllPagesToCollections: true
+permalink: "/tools/{{ calc.slug }}/"
+eleventyComputed:
+  title: "{{ calc.name }}"
+  description: "{{ calc.description }}"
+  metaTitle: "{{ calc.name }} · Daily Insight Desk"
+  ogImage: "{{ calc.image }}-1600.webp"
+  ogAlt: "{{ calc.alt }}"
+  section: "tools"
+date: 2026-12-16
+updated: 2026-12-16
+---
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/tools/">Tools</a></li>
+          <li aria-current="page">{{ calc.name }}</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Free calculator</p>
+      <h1>{{ calc.name }}</h1>
+      <p class="dek">{{ calc.dek }}</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap calc-layout">
+      <div class="calc-card">
+        <div class="calc-fields">
+          {{ calc.inputs | safe }}
+        </div>
+        <div class="calc-result" id="calc-result" aria-live="polite"></div>
+        <p class="note">Runs in your browser. Nothing you type is sent anywhere.</p>
+      </div>
+      <figure class="frame">
+        <img
+          src="{{ calc.image }}-800.webp"
+          srcset="{{ calc.image }}-800.webp 800w, {{ calc.image }}-1600.webp 1600w"
+          sizes="(min-width: 960px) 34rem, calc(100vw - 2.5rem)"
+          alt="{{ calc.alt }}"
+          width="1600"
+          height="900"
+          loading="lazy"
+          decoding="async">
+      </figure>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap prose">
+      <h2>How to use this calculator</h2>
+      <ol>
+        {% for step in calc.how %}
+        <li>{{ step }}</li>
+        {% endfor %}
+      </ol>
+      <h2>Questions people ask</h2>
+      {% for item in calc.faq %}
+      <h3>{{ item.q }}</h3>
+      <p>{{ item.a }}</p>
+      {% endfor %}
+      <h2>Related guides</h2>
+      <ul>
+        {% for link in calc.related %}
+        <li><a href="{{ link.href }}">{{ link.label }}</a></li>
+        {% endfor %}
+        <li><a href="/tools/">All free home and garden calculators</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<script>
+(function () {
+  function num(id) {
+    var el = document.getElementById(id);
+    var v = el ? parseFloat(el.value) : 0;
+    return isNaN(v) || v < 0 ? 0 : v;
+  }
+  function fmt(v, digits) {
+    return v.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  }
+  function result(html) {
+    document.getElementById("calc-result").innerHTML = html;
+  }
+  function run() {
+    {{ calc.script | safe }}
+  }
+  document.querySelectorAll(".calc-fields input, .calc-fields select").forEach(function (el) {
+    el.addEventListener("input", run);
+    el.addEventListener("change", run);
+  });
+  run();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "{{ site.url }}/tools/" },
+        { "@type": "ListItem", "position": 3, "name": {{ calc.name | dump | safe }}, "item": "{{ site.url }}/tools/{{ calc.slug }}/" }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": {{ calc.name | dump | safe }},
+      "description": {{ calc.description | dump | safe }},
+      "url": "{{ site.url }}/tools/{{ calc.slug }}/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "{{ site.url }}/#organization" },
+      "isPartOf": { "@id": "{{ site.url }}/#website" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {% for item in calc.faq %}
+        {
+          "@type": "Question",
+          "name": {{ item.q | dump | safe }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | dump | safe }} }
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>

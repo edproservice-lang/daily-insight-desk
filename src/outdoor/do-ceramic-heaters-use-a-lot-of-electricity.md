@@ -214,6 +214,8 @@ Safety features are integrated throughout the unit's construction. Built with ad
 
 {% affiliateBanner "warmmio", "end" %}
 
+Want the cost for your own rate and hours? Our free [electricity cost calculator](/tools/electricity-cost-calculator/) does the math for any appliance.
+
 ## Sources
 
 - [U.S. Consumer Product Safety Commission, Space Heater Safety Center](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Space-Heater-Safety-Information-Center). Outlines direct wall-plug safety and electrical operation guidelines.
