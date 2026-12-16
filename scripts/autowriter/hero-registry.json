@@ -11,6 +11,24 @@
       "role": "hero"
     },
     {
+      "slug": "best-portable-garment-steamer",
+      "file": "src/assets/images/guide-best-portable-garment-steamer-1600.webp",
+      "sha256": "b7895c928cf300213f944befd6fec345e0b198f95244fbfee7fc8bb309014f51",
+      "dhash": "999949c584a4e1f1",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-stainless-steel-pet-fountain",
+      "file": "src/assets/images/guide-best-stainless-steel-pet-fountain-1600.webp",
+      "sha256": "09251a4470e3d696957bc66bbeac056567a198871f95e152389f09bebda04136",
+      "dhash": "3531a1393979617b",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "clean-high-windows-without-ladder",
       "file": "src/assets/images/guide-clean-high-windows-without-ladder-1600.webp",
       "sha256": "c85df3f0b8b84f475d19ed1051afae56763f1b62ae6f2220331aba92d721efc7",
@@ -24,6 +42,15 @@
       "file": "src/assets/images/guide-tablets-1600.webp",
       "sha256": "2a7d2635ef89c3f7a212aec6815a5c46bdf0f072381414359d6efdda15aa3fb6",
       "dhash": "20080c0c4c4d4c48",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "do-foaming-toilet-bowl-cleaners-work",
+      "file": "src/assets/images/guide-do-foaming-toilet-bowl-cleaners-work-1600.webp",
+      "sha256": "8c4c70a67db0cb3bf1cfbbff00fcac05d00a8c3d90809099478de86918f4ff7e",
+      "dhash": "b62626242c393999",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
@@ -103,8 +130,8 @@
     {
       "slug": "are-titanium-cutting-boards-dishwasher-safe",
       "file": "src/assets/images/guide-are-titanium-cutting-boards-dishwasher-safe-1600.webp",
-      "sha256": "1c43d64f47dc820c3f42897bda7900bf50cbc451267031ebf908b806043a4f85",
-      "dhash": "707078383fe7e763",
+      "sha256": "b18263957de72442e04329a9c8e3ec8eef98121b0196f0a221112773f70f47ad",
+      "dhash": "4d67646559dd1327",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
@@ -116,6 +143,15 @@
       "dhash": "143c2c64e6f6f675",
       "sourceUrl": "https://pixabay.com/photos/meat-beef-food-herbs-raw-fresh-6393399/",
       "sourceId": "6393399",
+      "role": "hero"
+    },
+    {
+      "slug": "best-rolling-knife-sharpener",
+      "file": "src/assets/images/guide-best-rolling-knife-sharpener-1600.webp",
+      "sha256": "0f7d58b6c47086e888ecdfa20e20dd191312b058211de430fc83481fbc2086b2",
+      "dhash": "da1a52365d6d6d78",
+      "sourceUrl": "",
+      "sourceId": "",
       "role": "hero"
     },
     {
@@ -191,6 +227,15 @@
       "role": "hero"
     },
     {
+      "slug": "santoku-vs-chef-knife",
+      "file": "src/assets/images/guide-santoku-vs-chef-knife-1600.webp",
+      "sha256": "014299bbac27a7ea2651ed9907689bdb49df8da95ab472cfd81ade593c9ebee5",
+      "dhash": "a3a3a0c6b2b07062",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "are-plug-in-space-heaters-safe",
       "file": "src/assets/images/guide-are-plug-in-space-heaters-safe-1600.webp",
       "sha256": "a8240371ad9b6050a0af0c5df9e3b90ccbde60050daa8933f022ddfcaacbd1ef",
@@ -200,10 +245,28 @@
       "role": "hero"
     },
     {
+      "slug": "best-ceramic-plug-in-heater",
+      "file": "src/assets/images/guide-best-ceramic-plug-in-heater-1600.webp",
+      "sha256": "5187921fa3e63f952207a2aeacbcd2b811c8d28e47825de41483eef21fe3db85",
+      "dhash": "d8d8b8bb99d919b9",
+      "sourceUrl": "https://pixabay.com/photos/tea-drink-beverage-tea-time-2356770/",
+      "sourceId": "2356770",
+      "role": "hero"
+    },
+    {
+      "slug": "best-mini-dehumidifier",
+      "file": "src/assets/images/guide-best-mini-dehumidifier-1600.webp",
+      "sha256": "a52134350d22d53ae7e86d8c4807edd5c1f277e04ced492e9ac6b5b65bee3d3f",
+      "dhash": "767676266a6e6672",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "best-mouse-repellent-pouches",
       "file": "src/assets/images/guide-best-mouse-repellent-pouches-1600.webp",
-      "sha256": "08b782ac2ce6414f54893f3aa457f48f37e60816d9c40be2ea2fac9c1da6aac2",
-      "dhash": "96f74d1db49d9c4e",
+      "sha256": "a39cf00b40d5f7a60231cdc0322db735976f9f400bbb65aafb8522c7cc13a3a8",
+      "dhash": "38786c4c1d5c3626",
       "sourceUrl": "https://pixabay.com/photos/glass-bottle-oil-wellness-flowers-4108085/",
       "sourceId": "4108085",
       "role": "hero"
@@ -220,8 +283,8 @@
     {
       "slug": "best-small-portable-heater",
       "file": "src/assets/images/guide-best-small-portable-heater-1600.webp",
-      "sha256": "95e0a9fa29341f582536841bc8ada27f73254eb3ae320e526c858a368a0814d3",
-      "dhash": "ce42c12c0d430686",
+      "sha256": "25b04574f4b72c1fd44f5429c13bfdb421d8a051834ab279110cfd7e6d6faf38",
+      "dhash": "4d4b49470d0d5d4d",
       "sourceUrl": "https://pixabay.com/photos/coffee-drink-caffeine-beverage-cup-6371149/",
       "sourceId": "6371149",
       "role": "hero"
@@ -229,8 +292,8 @@
     {
       "slug": "best-space-heater-for-small-room",
       "file": "src/assets/images/guide-best-space-heater-for-small-room-1600.webp",
-      "sha256": "f788a006fb80e787f6da5991bd22dbf80c70b3aa5b5cd0c3e0f75ec0280770ff",
-      "dhash": "88183031383830f0",
+      "sha256": "28e5d16ec932167341cc3760481d8632c609535c9c42022a3c97bdc6510ee120",
+      "dhash": "1191535b41396a19",
       "sourceUrl": "https://pixabay.com/photos/girl-asian-looking-up-model-555653/",
       "sourceId": "555653",
       "role": "hero"
@@ -265,8 +328,8 @@
     {
       "slug": "do-ceramic-heaters-use-a-lot-of-electricity",
       "file": "src/assets/images/guide-do-ceramic-heaters-use-a-lot-of-electricity-1600.webp",
-      "sha256": "fda1416e6b00492d3d9a41abd357423ab4862feb2371f07f4c2bcdfed464acdd",
-      "dhash": "4aaf7f6d694d474d",
+      "sha256": "c26f9645941030dc8ae6fc91a5c0ed2ae920e6552532301697cd3e55176adc18",
+      "dhash": "3373733353dd7737",
       "sourceUrl": "https://pixabay.com/photos/room-interior-showpiece-design-1336497/",
       "sourceId": "1336497",
       "role": "hero"
@@ -274,8 +337,8 @@
     {
       "slug": "do-mice-repellent-pouches-work",
       "file": "src/assets/images/guide-do-mice-repellent-pouches-work-1600.webp",
-      "sha256": "84910f2c584ed0d862c8bf79264ae6c7b661bff48b7ca34fe3bf83bc8a7fc4ca",
-      "dhash": "12121011111012a4",
+      "sha256": "88ae6d27b45a5e981685e93a9c9ec8de694dfda19fe1aa481c602b40b87136c7",
+      "dhash": "dc4c9c1c1c5a9e3c",
       "sourceUrl": "https://pixabay.com/photos/apple-computer-browser-business-2568755/",
       "sourceId": "2568755",
       "role": "hero"
@@ -319,10 +382,19 @@
     {
       "slug": "how-long-do-mouse-repellent-pouches-last",
       "file": "src/assets/images/guide-how-long-do-mouse-repellent-pouches-last-1600.webp",
-      "sha256": "32726e3f1320c0d11ac3714d40698fc169768b35675abd002146ebbc01b3ce4e",
-      "dhash": "c731c3c292d3c1e3",
+      "sha256": "302bb85e1e97572ca2e34732a0db80dbfca4ca4415c920e8268d54a9c803a0de",
+      "dhash": "f1f1e1d5a5b2faf5",
       "sourceUrl": "https://pixabay.com/photos/massage-therapy-essential-oils-1612308/",
       "sourceId": "1612308",
+      "role": "hero"
+    },
+    {
+      "slug": "how-to-choose-a-wall-outlet-space-heaters",
+      "file": "src/assets/images/guide-how-to-choose-a-wall-outlet-space-heaters-1600.webp",
+      "sha256": "038eb2081b40035c9c479ffb1af442464d39f87abf41066215973d1aabef6fc9",
+      "dhash": "1d9959692d4d7d1f",
+      "sourceUrl": "https://pixabay.com/photos/plant-succulent-potted-white-space-2004483/",
+      "sourceId": "2004483",
       "role": "hero"
     },
     {
@@ -380,12 +452,30 @@
       "role": "hero"
     },
     {
+      "slug": "is-ceramic-plug-in-heater-worth-it",
+      "file": "src/assets/images/guide-is-ceramic-plug-in-heater-worth-it-1600.webp",
+      "sha256": "b8b30df6dc64c0e84c972f584ae641547665add8756c7f40e2cce27bca23e9cb",
+      "dhash": "fbfbf3e3e3f37bfb",
+      "sourceUrl": "https://pixabay.com/photos/reside-bedroom-architecture-modern-3104077/",
+      "sourceId": "3104077",
+      "role": "hero"
+    },
+    {
       "slug": "is-keeping-mice-out-of-your-garage-worth-it",
       "file": "src/assets/images/guide-is-how-to-keep-mice-out-of-garage-worth-it-1600.webp",
       "sha256": "572a02408c487cbc088c0b4478807f200350f41510b6d6ffc53a013045be8f16",
       "dhash": "dcf8ecc4d3d5e0f0",
       "sourceUrl": "https://pixabay.com/photos/desk-office-space-workspace-tidy-2325627/",
       "sourceId": "2325627",
+      "role": "hero"
+    },
+    {
+      "slug": "is-portable-heater-for-bedroom-worth-it",
+      "file": "src/assets/images/guide-is-portable-heater-for-bedroom-worth-it-1600.webp",
+      "sha256": "6687bca148bf6f3fe7194be77b6bcb8e95e8128b277ddc8f693745dbd9c22abb",
+      "dhash": "e5ed6d65b7c99a5e",
+      "sourceUrl": "https://pixabay.com/photos/bed-bedroom-carpet-curtains-1839183/",
+      "sourceId": "1839183",
       "role": "hero"
     },
     {
@@ -427,8 +517,8 @@
     {
       "slug": "outlet-space-heater",
       "file": "src/assets/images/guide-outlet-space-heater-1600.webp",
-      "sha256": "2241361ee25419d5479062e0300210c96c7029dfdca01cf5d7d5e1363ebf49fc",
-      "dhash": "91333b29d9eb6b23",
+      "sha256": "9268d44eeff437ca2cbbf81bc43a058d2ba2b02f8397ab71782446123ce2da83",
+      "dhash": "39f2f070f2fbab99",
       "sourceUrl": "https://pixabay.com/photos/rabbit-easter-bunny-easter-cute-1159211/",
       "sourceId": "1159211",
       "role": "hero"
@@ -481,8 +571,8 @@
     {
       "slug": "space-heater-with-timer-and-remote",
       "file": "src/assets/images/guide-space-heater-with-timer-and-remote-1600.webp",
-      "sha256": "0822587b2f71f9aada1bcbb92c4867760b85d97a2b575dcc0d08726364d8550a",
-      "dhash": "92f0f0f0e0e4ec2b",
+      "sha256": "6bd50871539c45239d9faab783d404f1eecaa167cdd7458d3a549c94c7a6e3a4",
+      "dhash": "e161b1d9cb8b97c2",
       "sourceUrl": "https://pixabay.com/photos/controls-indoors-room-computer-1853330/",
       "sourceId": "1853330",
       "role": "hero"
@@ -499,8 +589,8 @@
     {
       "slug": "where-to-place-mouse-repellent-pouches",
       "file": "src/assets/images/guide-where-to-place-mouse-repellent-pouches-1600.webp",
-      "sha256": "6d5b5660e805ba4cbb5af9940f862a61f2c429e8b9bd151f4de7bf6c3a42f234",
-      "dhash": "8c82c191c0c050e1",
+      "sha256": "477445ace5c429261ede1e34021610add72f85ae56d6caeeb195e466a9735045",
+      "dhash": "5f6e616b6261473c",
       "sourceUrl": "https://pixabay.com/photos/skincare-coconut-oil-therapy-exotic-2357980/",
       "sourceId": "2357980",
       "role": "hero"
@@ -515,84 +605,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-choose-a-wall-outlet-space-heaters",
-      "file": "src/assets/images/guide-how-to-choose-a-wall-outlet-space-heaters-1600.webp",
-      "sha256": "c018bef547dbf48ef841a484633183140adb9d5fe897d4bfadbe98d7098da901",
-      "dhash": "01818880200020a0",
-      "sourceUrl": "https://pixabay.com/photos/plant-succulent-potted-white-space-2004483/",
-      "sourceId": "2004483",
-      "role": "hero"
-    },
-    {
-      "slug": "best-ceramic-plug-in-heater",
-      "file": "src/assets/images/guide-best-ceramic-plug-in-heater-1600.webp",
-      "sha256": "315f3444c0dc07b2e410720061de6999849ea53993baa74c99a1d43a933017a7",
-      "dhash": "f3e3c3f3f3f4f1f3",
-      "sourceUrl": "https://pixabay.com/photos/tea-drink-beverage-tea-time-2356770/",
-      "sourceId": "2356770",
-      "role": "hero"
-    },
-    {
-      "slug": "is-ceramic-plug-in-heater-worth-it",
-      "file": "src/assets/images/guide-is-ceramic-plug-in-heater-worth-it-1600.webp",
-      "sha256": "b8b30df6dc64c0e84c972f584ae641547665add8756c7f40e2cce27bca23e9cb",
-      "dhash": "fbfbf3e3e3f37bfb",
-      "sourceUrl": "https://pixabay.com/photos/reside-bedroom-architecture-modern-3104077/",
-      "sourceId": "3104077",
-      "role": "hero"
-    },
-    {
-      "slug": "best-mini-dehumidifier",
-      "file": "src/assets/images/guide-best-mini-dehumidifier-1600.webp",
-      "sha256": "a52134350d22d53ae7e86d8c4807edd5c1f277e04ced492e9ac6b5b65bee3d3f",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "best-rolling-knife-sharpener",
-      "file": "src/assets/images/guide-best-rolling-knife-sharpener-1600.webp",
-      "sha256": "0f7d58b6c47086e888ecdfa20e20dd191312b058211de430fc83481fbc2086b2",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "do-foaming-toilet-bowl-cleaners-work",
-      "file": "src/assets/images/guide-do-foaming-toilet-bowl-cleaners-work-1600.webp",
-      "sha256": "8c4c70a67db0cb3bf1cfbbff00fcac05d00a8c3d90809099478de86918f4ff7e",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "santoku-vs-chef-knife",
-      "file": "src/assets/images/guide-santoku-vs-chef-knife-1600.webp",
-      "sha256": "014299bbac27a7ea2651ed9907689bdb49df8da95ab472cfd81ade593c9ebee5",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "best-portable-garment-steamer",
-      "file": "src/assets/images/guide-best-portable-garment-steamer-1600.webp",
-      "sha256": "b7895c928cf300213f944befd6fec345e0b198f95244fbfee7fc8bb309014f51",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "best-stainless-steel-pet-fountain",
-      "file": "src/assets/images/guide-best-stainless-steel-pet-fountain-1600.webp",
-      "sha256": "09251a4470e3d696957bc66bbeac056567a198871f95e152389f09bebda04136",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
+      "slug": "how-to-choose-a-portable-heater-for-bedroom-apartment",
+      "file": "src/assets/images/guide-how-to-choose-a-portable-heater-for-bedroom-apartment-1600.webp",
+      "sha256": "98cdb8de0cbaac5294e9ee826379582dae21c600bfa1323af21dbae94ea20878",
+      "dhash": "8aa2a2a3a5096d89",
+      "sourceUrl": "https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/",
+      "sourceId": "6778193",
       "role": "hero"
     }
   ]
