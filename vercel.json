@@ -132,6 +132,66 @@
       "source": "/facelessforge/bundle/",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/index.xml",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/index.xml/",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/atom.xml",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/atom.xml/",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/rss",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/rss/",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap/",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/404.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/404",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/404/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/stories/is-how-to-keep-mice-out-of-garage-worth-it.webp",
+      "destination": "/assets/images/stories/is-keeping-mice-out-of-your-garage-worth-it.webp",
+      "permanent": true
     }
   ]
 }
