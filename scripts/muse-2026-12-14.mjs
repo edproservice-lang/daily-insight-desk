@@ -18,6 +18,23 @@ import sharp from "sharp";
 const root = process.cwd();
 const IMG = path.join(root, "src/assets/images");
 
+// Calculator card images (2026-12-16): the connector push is text-only, so
+// new tool images travel as base64 in scripts/muse-heroes/tool-*.b64.txt
+// and are decoded here into the WebP sizes the cards serve.
+const heroesDir = path.join(root, "scripts/muse-heroes");
+if (fs.existsSync(heroesDir)) {
+  for (const name of fs.readdirSync(heroesDir).sort()) {
+    if (!name.startsWith("tool-") || !name.endsWith(".b64.txt")) continue;
+    const base = name.replace(/\.b64\.txt$/, "");
+    const buf = Buffer.from(fs.readFileSync(path.join(heroesDir, name), "utf8").replace(/\s/g, ""), "base64");
+    for (const width of [1600, 800]) {
+      const out = path.join(IMG, `${base}-${width}.webp`);
+      await sharp(buf).resize(width, Math.round((width * 9) / 16)).webp({ quality: 82 }).toFile(out);
+    }
+    console.log("tool image:", base);
+  }
+}
+
 let converted = 0;
 for (const name of fs.readdirSync(IMG).sort()) {
   if (!name.startsWith("guide-") || !name.endsWith("-1600.webp")) continue;

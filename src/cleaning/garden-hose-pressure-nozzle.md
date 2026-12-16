@@ -246,3 +246,5 @@ A pressure washer earns its keep on a pump job: a deck you have decided to refin
 The same split, a light everyday tool versus a heavier machine, shows up with clothes. The [garment steamer and iron guide](/cleaning/garment-steamer-vs-iron/) sorts which wrinkles a steamer can finish and which still want an iron.
 
 The rest of the [cleaning shelf](/cleaning/) will take the narrower jobs one at a time: pollen on furniture, vinyl siding, muddy boots. Those titles are listed as upcoming. They are not links until they exist.
+
+Curious how many gallons a rinse actually uses? Our free [garden hose water usage calculator](/tools/garden-hose-water-usage-calculator/) turns flow and minutes into gallons per session.
