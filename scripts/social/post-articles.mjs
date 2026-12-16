@@ -3,8 +3,9 @@
  * Post newly published guides to the author's Facebook Page and Instagram,
  * then to the site page when META_SITE_* secrets are configured.
  *
- * Default (push to main): only newly added guide markdown files under src/, and only if
- * they are not already in scripts/social/posted-log.json.
+ * Default (push to main): newly added guide markdown files under src/, plus
+ * recent (last 10 days) guides not fully in scripts/social/posted-log.json,
+ * so a failed run is retried on the next push instead of being lost.
  * Manual: ONLY_SLUGS=slug-a,slug-b node scripts/social/post-articles.mjs
  * Backfill slot: BACKFILL=true BACKFILL_SLOT=1 SKIP_SITE_POSTS=true node scripts/social/post-articles.mjs
  * Dry run: DRY_RUN=true ...
@@ -155,6 +156,7 @@ function parseFrontMatter(file) {
     authorId: fmValue(block, "authorId"),
     silo: fmValue(block, "silo"),
     hero: fmValue(block, "hero"),
+    date: fmValue(block, "date"),
   };
 }
 
@@ -199,6 +201,7 @@ function listGuides() {
       authorId: data.authorId || "",
       silo: data.silo || "",
       hero: data.hero || "",
+      date: data.date || "",
       permalink,
       url: `${site.url}${permalink}`,
     });
@@ -431,6 +434,14 @@ function upsertLog(logData, result) {
   logData.posts = posts;
 }
 
+function isFullyPosted(article, logData, accounts) {
+  const existing = entryFor(article, logData);
+  if (!existing?.facebook?.id || !existing?.instagram?.id) return false;
+  const siteReady = accounts.site?.pageId && accounts.site?.token;
+  if (!siteReady) return true;
+  return Boolean(existing.siteFacebook?.id && (!accounts.site.igId || existing.siteInstagram?.id));
+}
+
 async function main() {
   const accounts = loadAccounts();
   const missing = ["emma-collins", "nate-brooks"].filter((id) => !accounts[id]);
@@ -472,6 +483,23 @@ async function main() {
     const added = new Set(changedAddedMarkdown());
     selected = guides.filter((g) => added.has(g.file));
     log(`New guide files in this push: ${selected.map((g) => g.slug).join(", ") || "(none)"}`);
+    // Retry recent guides that are not fully in the posted log, so a failed
+    // run (e.g. hero JPEG missing, 2026-12-14..16) is not lost forever:
+    // the next push touching src/**/*.md posts them, oldest first. The
+    // posted log still prevents duplicates.
+    const logDataRetry = loadLog();
+    const cutoff = Date.now() - 10 * 24 * 60 * 60 * 1000;
+    const retry = guides
+      .filter((g) => !selected.includes(g))
+      .filter((g) => {
+        const t = Date.parse(g.date || "");
+        return Number.isFinite(t) && t >= cutoff && !isFullyPosted(g, logDataRetry, accounts);
+      })
+      .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+    if (retry.length) {
+      log(`Retrying recent unposted guides: ${retry.map((g) => g.slug).join(", ")}`);
+      selected = [...retry, ...selected];
+    }
   }
 
   const logData = loadLog();
