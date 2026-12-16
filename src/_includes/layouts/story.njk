@@ -105,7 +105,7 @@
       </amp-story-grid-layer>
       {% if loop.last %}
       <amp-story-page-outlink layout="nodisplay">
-        <a href="{{ site.url }}{{ page.url }}">Read the full guide</a>
+        <a href="{{ site.url }}{{ guide.data.permalink or ('/' ~ guide.data.silo ~ '/' ~ guide.data.story.slug ~ '/') }}">Read the full guide</a>
       </amp-story-page-outlink>
       {% endif %}
     </amp-story-page>

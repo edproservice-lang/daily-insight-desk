@@ -412,6 +412,19 @@ for (const [urlPath, html] of pages) {
   for (const page of storyPages) {
     if (!/<amp-img\b/i.test(page[0])) fail(`${urlPath} story page ${page[1]} has no image`);
   }
+  // The final-page outlink must land on the full article, never back on
+  // the story itself or the home page (regression caught 2026-12-16).
+  const outlink = html.match(/<amp-story-page-outlink\b[^>]*>\s*<a\s+href="([^"]+)"/i);
+  if (!outlink) {
+    fail(`${urlPath} has no amp-story-page-outlink to the full guide`);
+  } else {
+    const target = outlink[1].replace("https://dailyinsightdesk.com", "") || "/";
+    if (target === urlPath || target === "/" || target.startsWith("/stories/")) {
+      fail(`${urlPath} final outlink points to ${outlink[1]} instead of the article`);
+    } else if (!pages.has(target)) {
+      fail(`${urlPath} final outlink target ${target} is not a built page`);
+    }
+  }
 }
 
 // Web Stories are standalone AMP documents. Pairing them with rel=amphtml
