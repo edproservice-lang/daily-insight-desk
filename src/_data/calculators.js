@@ -4,6 +4,7 @@
 export default [
   {
     slug: "paint-calculator",
+    banners: [{ product: "ionclear", variant: "intro" }],
     name: "Paint Calculator",
     short: "How much paint for a room",
     summary: "Gallons and quarts for walls, with doors, windows, and coats counted.",
@@ -44,6 +45,7 @@ export default [
   },
   {
     slug: "mulch-calculator",
+    banners: [{ product: "seesprox", variant: "intro" }, { product: "repelnest", variant: "end" }],
     name: "Mulch Calculator",
     short: "Bags or cubic yards for a bed",
     summary: "Cubic feet, cubic yards, and 2 cu ft bags for any garden bed depth.",
@@ -79,6 +81,7 @@ export default [
   },
   {
     slug: "dehumidifier-size-calculator",
+    banners: [{ product: "drydon", variant: "intro" }, { product: "aircooler", variant: "end" }],
     name: "Dehumidifier Size Calculator",
     short: "Pints per day for your room",
     summary: "The right pints-per-day size for a closet, bathroom, bedroom, or basement.",
@@ -121,6 +124,7 @@ export default [
   },
   {
     slug: "electricity-cost-calculator",
+    banners: [{ product: "warmmio", variant: "intro" }, { product: "aircooler", variant: "end" }],
     name: "Electricity Cost Calculator",
     short: "What an appliance costs to run",
     summary: "Cost per day, month, and year from watts, hours, and your electric rate.",
@@ -156,6 +160,7 @@ export default [
   },
   {
     slug: "flooring-calculator",
+    banners: [{ product: "ionclear", variant: "intro" }],
     name: "Flooring Calculator",
     short: "Square feet and boxes to buy",
     summary: "Floor area with waste allowance, converted into boxes of flooring.",
@@ -191,6 +196,7 @@ export default [
   },
   {
     slug: "garden-hose-water-usage-calculator",
+    banners: [{ product: "jetstrike", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Garden Hose Water Usage Calculator",
     short: "Gallons per watering session",
     summary: "Gallons per session, week, and month from hose flow and minutes of watering.",
@@ -227,6 +233,7 @@ export default [
   },
   {
     slug: "btu-calculator",
+    banners: [{ product: "aircooler", variant: "intro" }, { product: "warmmio", variant: "end" }],
     name: "BTU Calculator",
     short: "Air conditioner size for a room",
     summary: "BTU per hour for cooling or heating, adjusted for ceiling height, sun, people, and kitchen heat.",
@@ -265,6 +272,7 @@ export default [
   },
   {
     slug: "tile-calculator",
+    banners: [{ product: "ionclear", variant: "intro" }, { product: "fuugu", variant: "end" }],
     name: "Tile Calculator",
     short: "Tiles and boxes for a floor or wall",
     summary: "Tile count and boxes to buy from room size, tile size, and a waste allowance.",
@@ -303,6 +311,7 @@ export default [
   },
   {
     slug: "concrete-bag-calculator",
+    banners: [{ product: "jetstrike", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Concrete Bag Calculator",
     short: "Bags of mix for a slab",
     summary: "Cubic yards and 40, 60, or 80 lb bags of concrete mix for a slab, pad, or footing.",
@@ -339,6 +348,7 @@ export default [
   },
   {
     slug: "wallpaper-calculator",
+    banners: [{ product: "ionclear", variant: "intro" }],
     name: "Wallpaper Calculator",
     short: "Rolls for a room or accent wall",
     summary: "Rolls to buy from wall area, roll coverage, and a pattern-matching allowance.",
@@ -379,6 +389,7 @@ export default [
   },
   {
     slug: "soil-compost-calculator",
+    banners: [{ product: "repelnest", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Soil and Compost Calculator",
     short: "Cubic yards and bags for a bed",
     summary: "Soil or compost volume in cubic feet and yards, plus bags, for raised beds and garden beds.",
@@ -414,6 +425,7 @@ export default [
   },
   {
     slug: "grass-seed-calculator",
+    banners: [{ product: "seesprox", variant: "intro" }, { product: "repelnest", variant: "end" }],
     name: "Grass Seed Calculator",
     short: "Pounds of seed for your lawn",
     summary: "Pounds of grass seed for overseeding or a new lawn, from lawn area and seeding rate.",
@@ -449,6 +461,7 @@ export default [
   },
   {
     slug: "fertilizer-calculator",
+    banners: [{ product: "seesprox", variant: "intro" }, { product: "repelnest", variant: "end" }],
     name: "Fertilizer Calculator",
     short: "Pounds of product from the bag analysis",
     summary: "How much fertilizer product to spread, from lawn area, nitrogen rate, and the N-P-K analysis on the bag.",
@@ -485,6 +498,7 @@ export default [
   },
   {
     slug: "curtain-size-calculator",
+    banners: [{ product: "rowelle", variant: "intro" }, { product: "windobotz", variant: "end" }],
     name: "Curtain Size Calculator",
     short: "Panel width and length that fit",
     summary: "Curtain rod width, total fabric width, panel width, and drop length from your window measurements.",
@@ -522,6 +536,7 @@ export default [
   },
   {
     slug: "gravel-calculator",
+    banners: [{ product: "jetstrike", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Gravel Calculator",
     short: "Cubic yards, tons, and bags",
     summary: "Gravel volume and weight for a path, patio base, or driveway strip, in cubic yards, tons, and bags.",
@@ -557,6 +572,7 @@ export default [
   },
   {
     slug: "rain-barrel-savings-calculator",
+    banners: [{ product: "jetstrike", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Rain Barrel Savings Calculator",
     short: "Gallons your roof can catch",
     summary: "Gallons of rainwater a roof section can collect per inch of rain, and what that water is worth.",
@@ -592,6 +608,7 @@ export default [
   },
   {
     slug: "ceiling-fan-size-calculator",
+    banners: [{ product: "aircooler", variant: "intro" }, { product: "heatoor", variant: "end" }],
     name: "Ceiling Fan Size Calculator",
     short: "Blade span for your room",
     summary: "Recommended ceiling fan blade span and mounting from room size and ceiling height.",
@@ -629,6 +646,7 @@ export default [
   },
   {
     slug: "air-purifier-size-calculator",
+    banners: [{ product: "drydon", variant: "intro" }, { product: "aircooler", variant: "end" }],
     name: "Air Purifier Size Calculator",
     short: "CADR your room actually needs",
     summary: "Clean Air Delivery Rate (CADR) in cfm from room size, ceiling height, and air changes per hour.",
@@ -663,6 +681,7 @@ export default [
   },
   {
     slug: "rug-size-calculator",
+    banners: [{ product: "ionclear", variant: "intro" }, { product: "rowelle", variant: "end" }],
     name: "Rug Size Calculator",
     short: "Rug dimensions that fit the room",
     summary: "Maximum rug size and the nearest standard size from room dimensions and floor margin.",
@@ -701,6 +720,7 @@ export default [
   },
   {
     slug: "lighting-lumens-calculator",
+    banners: [{ product: "ionclear", variant: "intro" }],
     name: "Lighting Lumens Calculator",
     short: "How much light a room needs",
     summary: "Total lumens and bulb count for a room, from area and the brightness the room's job requires.",
@@ -740,6 +760,7 @@ export default [
   },
   {
     slug: "fence-panel-calculator",
+    banners: [{ product: "repelnest", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Fence Panel Calculator",
     short: "Panels and posts for a fence run",
     summary: "Fence panels and posts needed from fence length, panel width, and gate openings.",
@@ -777,6 +798,7 @@ export default [
   },
   {
     slug: "deck-board-calculator",
+    banners: [{ product: "jetstrike", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Deck Board Calculator",
     short: "Boards for a deck surface",
     summary: "Deck boards to buy from deck size, board width and length, and a waste allowance.",
@@ -814,6 +836,7 @@ export default [
   },
   {
     slug: "paver-calculator",
+    banners: [{ product: "jetstrike", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Paver Calculator",
     short: "Pavers and sand for a patio",
     summary: "Paver count and bedding sand for a patio or walkway, from area, paver size, and waste.",
@@ -851,6 +874,7 @@ export default [
   },
   {
     slug: "attic-insulation-calculator",
+    banners: [{ product: "repelnest", variant: "intro" }, { product: "pestpulse", variant: "end" }],
     name: "Attic Insulation Calculator",
     short: "Bags to reach your target R-value",
     summary: "Blown-in insulation bags and target depth from attic area, current R-value, and goal R-value.",
@@ -888,6 +912,7 @@ export default [
   },
   {
     slug: "pool-volume-calculator",
+    banners: [{ product: "jetstrike", variant: "intro" }, { product: "seesprox", variant: "end" }],
     name: "Pool Volume Calculator",
     short: "Gallons in your pool",
     summary: "Pool gallons from length, width, average depth, and shape, plus pump turnover time.",
@@ -924,6 +949,7 @@ export default [
   },
   {
     slug: "generator-wattage-calculator",
+    banners: [{ product: "heatoor", variant: "intro" }, { product: "aircooler", variant: "end" }],
     name: "Generator Wattage Calculator",
     short: "Generator size for backup power",
     summary: "Running watts, motor surge, and recommended generator size from the appliances you need to keep on.",

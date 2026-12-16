@@ -53,6 +53,14 @@ updated: 2026-12-16
       </figure>
     </div>
   </section>
+  {% if calc.banners and calc.banners.length %}
+  <section class="band">
+    <div class="wrap prose">
+      <p class="affiliate-note">We may earn a commission if you buy through our links, at no extra cost to you.</p>
+      {% affiliateBanner calc.banners[0].product, calc.banners[0].variant %}
+    </div>
+  </section>
+  {% endif %}
   <section class="band">
     <div class="wrap prose">
       <h2>How to use this calculator</h2>
@@ -66,6 +74,9 @@ updated: 2026-12-16
       <h3>{{ item.q }}</h3>
       <p>{{ item.a }}</p>
       {% endfor %}
+      {% if calc.banners and calc.banners.length > 1 %}
+      {% affiliateBanner calc.banners[1].product, calc.banners[1].variant %}
+      {% endif %}
       <h2>Related guides</h2>
       <ul>
         {% for link in calc.related %}
