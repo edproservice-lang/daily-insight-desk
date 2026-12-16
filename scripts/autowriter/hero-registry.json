@@ -594,6 +594,33 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "how-to-get-onion-smell-out-of-a-cutting-board",
+      "file": "src/assets/images/guide-how-to-get-onion-smell-out-of-a-cutting-board-1600.webp",
+      "sha256": "2e809402e3e48fa7a875fe776679578990975ad963eafe24d1a1584dd75e0007",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "do-uv-toilet-lights-work",
+      "file": "src/assets/images/guide-do-uv-toilet-lights-work-1600.webp",
+      "sha256": "5e9ed0ea239252798d6fe19107ae79e81ebb3c2e3287f6b7efc3ccdc6a79da53",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "do-thermoelectric-dehumidifiers-work",
+      "file": "src/assets/images/guide-do-thermoelectric-dehumidifiers-work-1600.webp",
+      "sha256": "8c79824cec3b5a5884c178b55377a5339e6b7cb9b6cf02380fb0df171f6cf6f7",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
