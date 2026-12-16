@@ -553,11 +553,15 @@ async function main() {
       const unposted = guides
         .filter((g) => !isFullyPosted(g, logDataBackfill, accounts))
         .sort((a, b) => String(a.date).localeCompare(String(b.date)));
-      // Cap is 2 backlog per author per day; only when no article fits
-      // under that cap (one author's queue is empty) may the other author
-      // take a third, so a one-author tail does not crawl.
+      // Cap is 2 backlog per author per day; only when the whole remaining
+      // queue belongs to one author may that author take a third, so a
+      // one-author tail does not crawl. If both authors still have queue
+      // but hit today's caps, the slot holds until tomorrow.
+      const oneAuthorQueue = unposted.length > 0 && unposted.every((g) => g.authorId === unposted[0].authorId);
       const oldest = unposted.find((g) => backlogEligible(g, guides, logDataBackfill))
-        || unposted.find((g) => backlogEligible(g, guides, logDataBackfill, MAX_BACKLOG_PER_AUTHOR_PER_DAY + 1));
+        || (oneAuthorQueue
+          ? unposted.find((g) => backlogEligible(g, guides, logDataBackfill, MAX_BACKLOG_PER_AUTHOR_PER_DAY + 1))
+          : null);
       if (!oldest) {
         log(unposted.length
           ? `Backfill ${today} slot ${slot}: ${unposted.length} article(s) still unposted, but both authors hit today's backlog cap; holding until tomorrow.`
