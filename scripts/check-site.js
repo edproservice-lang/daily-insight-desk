@@ -325,6 +325,31 @@ for (const [urlPath, html] of pages) {
       if (!article[field]) fail(`${urlPath} Article schema is missing ${field}`);
     }
   }
+
+  // VideoObject must match the embed: a YouTube facade without VideoObject
+  // schema (or a VideoObject without a facade) is a build failure.
+  const ytIds = [...new Set([...html.matchAll(/\bdata-yt="([A-Za-z0-9_-]{6,20})"/g)].map((m) => m[1]))];
+  const videoNodes = [];
+  for (const block of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try {
+      const data = JSON.parse(block[1]);
+      for (const node of data["@graph"] || [data]) {
+        if (node["@type"] === "VideoObject") videoNodes.push(node);
+      }
+    } catch { /* invalid JSON-LD already reported */ }
+  }
+  for (const id of ytIds) {
+    const node = videoNodes.find((n) => String(n.embedUrl || "").includes(id) || String(n.contentUrl || "").includes(id));
+    if (!node) fail(`${urlPath} embeds YouTube video ${id} without VideoObject schema`);
+    else for (const field of ["name", "description", "thumbnailUrl", "uploadDate", "contentUrl", "embedUrl"]) {
+      if (!node[field] || (Array.isArray(node[field]) && !node[field].length)) {
+        fail(`${urlPath} VideoObject for ${id} is missing ${field}`);
+      }
+    }
+  }
+  if (!ytIds.length && videoNodes.length) {
+    fail(`${urlPath} has VideoObject schema without a YouTube embed`);
+  }
 }
 
 const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");

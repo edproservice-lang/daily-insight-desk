@@ -95,6 +95,66 @@ function withAffiliateNote(content) {
   return html.slice(0, insertAt) + AFFILIATE_NOTE_HTML + html.slice(insertAt);
 }
 
+
+// VideoObject schema (João, 2026-12-16): when an article embeds a YouTube
+// video (the light yt-play facade with data-yt, a youtube watch/embed URL, or
+// frontmatter videoId/youtubeId/video), emit a valid VideoObject JSON-LD so
+// Search Console / Google can index the video on the article page. The ID is
+// only ever read from the existing embed/frontmatter — never invented.
+// uploadDate: frontmatter videoUploadDate/videoDate when known; otherwise the
+// article date is used as a documented approximation (the video is produced
+// for the article and uploaded after it). Duration comes from frontmatter
+// videoDuration (seconds or ISO 8601) or the facade aria-label/figcaption.
+function youtubeIdFrom(value) {
+  const text = String(value || "").trim();
+  if (!text) return "";
+  if (/^[A-Za-z0-9_-]{6,20}$/.test(text)) return text;
+  const match = text.match(/(?:youtube\.com\/(?:watch\?[^"'\s]*\bv=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,20})/i);
+  return match ? match[1] : "";
+}
+
+function videoDurationIso(value, html) {
+  const raw = String(value || "").trim();
+  if (/^PT(?:\d+H)?(?:\d+M)?(?:\d+(?:\.\d+)?S)?$/.test(raw) && raw !== "PT") return raw;
+  let seconds = Number(raw);
+  if (!Number.isFinite(seconds) || seconds <= 0) {
+    const label = String(html || "").match(/\bin\s+(\d+(?:\.\d+)?)\s+seconds?\b/i)
+      || String(html || "").match(/\b(\d+(?:\.\d+)?)\s*(?:seconds?|segundos?)\b/i);
+    seconds = label ? Number(label[1]) : 0;
+  }
+  if (!Number.isFinite(seconds) || seconds <= 0) return "";
+  const total = Math.round(seconds);
+  const minutes = Math.floor(total / 60);
+  const rest = total % 60;
+  return `PT${minutes ? `${minutes}M` : ""}${rest || !minutes ? `${rest}S` : ""}`;
+}
+
+function videoObjectJsonLd(content, title, description, date, videoId, youtubeId, video) {
+  const html = String(content || "");
+  const videoData = video && typeof video === "object" ? video : {};
+  const id = youtubeIdFrom(videoId) || youtubeIdFrom(youtubeId)
+    || youtubeIdFrom(videoData.id) || youtubeIdFrom(videoData.youtubeId) || youtubeIdFrom(videoData.url)
+    || (html.match(/\bdata-yt="([A-Za-z0-9_-]{6,20})"/) || [])[1]
+    || youtubeIdFrom(html);
+  if (!id) return "";
+  const iframeTitle = (html.match(/iframe\.title\s*=\s*"([^"]+)"/) || [])[1];
+  const uploadDate = toIsoDate(videoData.uploadDate || videoData.date) || toIsoDate(date);
+  const duration = videoDurationIso(videoData.duration, html);
+  const node = {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: String(videoData.title || iframeTitle || title || "").trim(),
+    description: String(videoData.description || description || title || "").trim(),
+    thumbnailUrl: [`https://i.ytimg.com/vi/${id}/hqdefault.jpg`],
+    ...(uploadDate ? { uploadDate } : {}),
+    ...(duration ? { duration } : {}),
+    contentUrl: `https://www.youtube.com/watch?v=${id}`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${id}`,
+  };
+  if (!node.name || !node.description) return "";
+  return JSON.stringify(node).replace(/</g, "\\u003c");
+}
+
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ public: "." });
@@ -190,6 +250,7 @@ export default function (eleventyConfig) {
     return list.sort((a, b) => rank(a) - rank(b) || String(a.data.title || "").localeCompare(String(b.data.title || ""))).slice(0, 12);
   });
   eleventyConfig.addFilter("withAffiliateNote", withAffiliateNote);
+  eleventyConfig.addFilter("videoObjectJsonLd", videoObjectJsonLd);
   eleventyConfig.addFilter("isoDate", toIsoDate);
   eleventyConfig.addFilter("rfc822Date", toRfc822Date);
   eleventyConfig.addFilter("assetMime", (urlPath) => {
