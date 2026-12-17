@@ -1,50 +1,86 @@
-// Muse image step, run by .github/workflows/muse-2026-12-14.yml on every
-// push to a muse/** branch (sharp is installed there; the connector that
-// pushes these text files cannot upload binaries).
-//
-// Social JPEG guarantee (2026-12-16): Facebook/Instagram posting
-// (scripts/social/post-articles.mjs) requires a public JPEG hero
-// (guide-<slug>-1600.jpg). The autowriter already writes one, but the
-// Muse-produced articles of 2026-12-14..16 only had WebP heroes, so their
-// social posts silently failed. This step converts every hero
-// guide-*-1600.webp that is missing its .jpg sibling, without touching the
-// WebP the site serves. Keep this step in future muse/** image scripts so
-// new articles always ship the JPEG too; scripts/check-site.js fails the
-// build when a hero JPEG is missing.
+// Muse 2026-12-17: assemble hero/mid/Web Story images for the 3 new Daily
+// articles from base64 scene images pushed as text (connector is text-only).
+// Keeps the calculator tool-image step and the social JPEG guarantee from
+// the main version of this script. Workflow builds + commits the binaries.
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 import sharp from "sharp";
 
 const root = process.cwd();
 const IMG = path.join(root, "src/assets/images");
+const HEROES = path.join(root, "scripts/muse-heroes");
 
-// Calculator card images (2026-12-16): the connector push is text-only, so
-// new tool images travel as base64 in scripts/muse-heroes/tool-*.b64.txt
-// and are decoded here into the WebP sizes the cards serve.
-const heroesDir = path.join(root, "scripts/muse-heroes");
-if (fs.existsSync(heroesDir)) {
-  for (const name of fs.readdirSync(heroesDir).sort()) {
+const items = [
+  { slug: "high-pressure-hose-nozzle-with-soap-dispenser", scenes: ["hero","foam","rinse","siding",null,"furniture","final"], productImg: "products/jetstrike.webp" },
+  { slug: "rolling-knife-sharpener-vs-whetstone", scenes: ["hero","whetstone","angle","tomato",null,"soak","final"], productImg: "products/cloedar-holkeem.webp" },
+  { slug: "do-ultrasonic-pest-repellers-work", scenes: ["hero","kitchen","sealing","storage",null,"pantry","final"], productImg: "products/pestpulse.webp" },
+];
+
+function decode(slug, name) {
+  const p = path.join(HEROES, `${slug}-${name}.b64.txt`);
+  return Buffer.from(fs.readFileSync(p, "utf8").replace(/\s/g, ""), "base64");
+}
+async function cropTo(src, out, w, h) {
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  await sharp(src).resize(w, h, { fit: "cover", position: "centre" }).webp({ quality: 82 }).toFile(out);
+}
+
+// Calculator card images (kept from main): tool-*.b64.txt -> tool-*-800/1600.webp
+if (fs.existsSync(HEROES)) {
+  for (const name of fs.readdirSync(HEROES).sort()) {
     if (!name.startsWith("tool-") || !name.endsWith(".b64.txt")) continue;
     const base = name.replace(/\.b64\.txt$/, "");
-    const buf = Buffer.from(fs.readFileSync(path.join(heroesDir, name), "utf8").replace(/\s/g, ""), "base64");
+    const buf = Buffer.from(fs.readFileSync(path.join(HEROES, name), "utf8").replace(/\s/g, ""), "base64");
     for (const width of [1600, 800]) {
-      const out = path.join(IMG, `${base}-${width}.webp`);
-      await sharp(buf).resize(width, Math.round((width * 9) / 16)).webp({ quality: 82 }).toFile(out);
+      await sharp(buf).resize(width, Math.round((width * 9) / 16)).webp({ quality: 82 }).toFile(path.join(IMG, `${base}-${width}.webp`));
     }
     console.log("tool image:", base);
   }
 }
 
+const registryPath = path.join(root, "scripts/autowriter/hero-registry.json");
+const registry = JSON.parse(fs.readFileSync(registryPath, "utf8"));
+
+for (const it of items) {
+  const heroBuf = decode(it.slug, "hero");
+  const base = path.join(IMG, `guide-${it.slug}`);
+  await cropTo(heroBuf, `${base}-1600.webp`, 1600, 900);
+  await cropTo(heroBuf, `${base}-800.webp`, 800, 450);
+  const prodPath = path.join(IMG, it.productImg);
+  await cropTo(prodPath, `${base}-mid-1600.webp`, 1600, 900);
+  await cropTo(prodPath, `${base}-mid-800.webp`, 800, 450);
+  for (let i = 0; i < 7; i++) {
+    const src = i === 4 ? prodPath : decode(it.slug, it.scenes[i]);
+    await cropTo(src, path.join(IMG, "stories", it.slug, `p${i + 1}.webp`), 720, 960);
+  }
+  fs.copyFileSync(path.join(IMG, "stories", it.slug, "p1.webp"), path.join(IMG, "stories", `${it.slug}.webp`));
+  const file = `src/assets/images/guide-${it.slug}-1600.webp`;
+  if (!registry.heroes.some((h) => h.slug === it.slug)) {
+    const buf = fs.readFileSync(path.join(root, file));
+    registry.heroes.push({ slug: it.slug, file, sha256: crypto.createHash("sha256").update(buf).digest("hex"), dhash: "", sourceUrl: "", sourceId: "", role: "hero" });
+  }
+  console.log("assembled", it.slug);
+}
+fs.writeFileSync(registryPath, JSON.stringify(registry, null, 2) + "\n");
+
+// Social JPEG guarantee: guide-<slug>-1600.jpg beside every hero WebP.
 let converted = 0;
 for (const name of fs.readdirSync(IMG).sort()) {
-  if (!name.startsWith("guide-") || !name.endsWith("-1600.webp")) continue;
-  if (name.includes("-mid-")) continue;
+  if (!name.startsWith("guide-") || !name.endsWith("-1600.webp") || name.includes("-mid-")) continue;
   const jpg = path.join(IMG, name.replace(/\.webp$/, ".jpg"));
   if (fs.existsSync(jpg)) continue;
-  await sharp(path.join(IMG, name))
-    .jpeg({ quality: 84 })
-    .toFile(jpg);
+  await sharp(path.join(IMG, name)).jpeg({ quality: 84 }).toFile(jpg);
   converted += 1;
   console.log("social jpeg:", path.basename(jpg));
+}
+
+// Remove only this batch's base64 inputs (tool-*.b64.txt stay for calculators).
+for (const it of items) {
+  for (const s of it.scenes) {
+    if (!s) continue;
+    const p = path.join(HEROES, `${it.slug}-${s}.b64.txt`);
+    if (fs.existsSync(p)) fs.rmSync(p);
+  }
 }
 console.log(`done: ${converted} hero JPEG(s) generated`);
