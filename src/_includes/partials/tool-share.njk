@@ -1,0 +1,78 @@
+{% macro shareBlock(name, url, image, slug) %}
+{% set shareText = name ~ " — free calculator from Daily Insight Desk" %}
+<section class="band tool-share" aria-label="Share this free tool">
+  <div class="wrap prose">
+    <style>
+      .tool-share .share-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:.8rem 0}
+      .tool-share .share-actions a,.tool-share .share-actions button{appearance:none;border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:.92rem;line-height:1;padding:.62rem .9rem;text-decoration:none}
+      .tool-share .share-actions a:hover,.tool-share .share-actions button:hover{text-decoration:underline}
+      .tool-share details{margin-top:1rem}
+      .tool-share summary{cursor:pointer;font-weight:700}
+      .tool-share textarea{box-sizing:border-box;display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.82rem;margin:.7rem 0;max-width:100%;min-height:8.5rem;padding:.8rem;width:100%}
+      .tool-share .copy-status{min-height:1.4em}
+    </style>
+    <h2>Share this free tool</h2>
+    <p>Send it to someone planning a project, or put it on your own site with the Daily Insight Desk link included.</p>
+    <div class="share-actions">
+      <a href="https://wa.me/?text={{ (shareText ~ ' ' ~ url) | urlencode }}" target="_blank" rel="nofollow noopener">WhatsApp</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u={{ url | urlencode }}" target="_blank" rel="nofollow noopener">Facebook</a>
+      <a href="https://twitter.com/intent/tweet?text={{ shareText | urlencode }}&amp;url={{ url | urlencode }}" target="_blank" rel="nofollow noopener">X</a>
+      <a href="https://pinterest.com/pin/create/button/?url={{ url | urlencode }}&amp;media={{ image | urlencode }}&amp;description={{ shareText | urlencode }}" target="_blank" rel="nofollow noopener">Pinterest</a>
+      <a href="mailto:?subject={{ shareText | urlencode }}&amp;body={{ (shareText ~ '\n\n' ~ url) | urlencode }}">Email</a>
+      <button type="button" data-copy-text="{{ url }}">Copy link</button>
+    </div>
+    {% if slug %}
+    {% set embedUrl = "https://dailyinsightdesk.com/embed/" ~ slug ~ "/" %}
+    {% set embedCode = '<div style="max-width:760px;margin:0 auto"><iframe src="' ~ embedUrl ~ '" title="' ~ name ~ ' by Daily Insight Desk" loading="lazy" style="width:100%;height:720px;border:0" referrerpolicy="strict-origin-when-cross-origin"></iframe><p style="font:14px/1.4 system-ui,sans-serif;text-align:center;margin:8px 0"><a href="' ~ url ~ '">Calculator by Daily Insight Desk</a></p></div>' %}
+    <details>
+      <summary>Embed this calculator on your site</summary>
+      <p>Copy this code and paste it into your page. The calculator stays free, and the attribution link points back to Daily Insight Desk.</p>
+      <textarea readonly aria-label="Embed code for {{ name }}">{{ embedCode }}</textarea>
+      <div class="share-actions">
+        <button type="button" data-copy-target="previous">Copy embed code</button>
+      </div>
+    </details>
+    {% endif %}
+    <p class="copy-status" aria-live="polite"></p>
+  </div>
+</section>
+<script>
+(function () {
+  var section = document.currentScript.previousElementSibling;
+  if (!section || section.dataset.shareReady) return;
+  section.dataset.shareReady = "true";
+  var status = section.querySelector(".copy-status");
+  function copied(message) {
+    if (status) status.textContent = message;
+  }
+  function fallbackCopy(text) {
+    var field = document.createElement("textarea");
+    field.value = text;
+    field.setAttribute("readonly", "");
+    field.style.position = "fixed";
+    field.style.opacity = "0";
+    document.body.appendChild(field);
+    field.select();
+    try { document.execCommand("copy"); copied("Copied."); }
+    catch (error) { copied("Copy did not work in this browser. Select the text and copy it manually."); }
+    field.remove();
+  }
+  section.querySelectorAll("[data-copy-text], [data-copy-target]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var text = button.dataset.copyText;
+      if (!text && button.dataset.copyTarget === "previous") {
+        var details = button.closest("details");
+        var field = details ? details.querySelector("textarea") : null;
+        text = field ? field.value : "";
+      }
+      if (!text) return;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { copied("Copied."); }, function () { fallbackCopy(text); });
+      } else {
+        fallbackCopy(text);
+      }
+    });
+  });
+})();
+</script>
+{% endmacro %}

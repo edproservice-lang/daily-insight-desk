@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ metaTitle or (title ~ " · Daily Insight Desk") }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ canonicalUrl }}">
+  <meta property="og:site_name" content="Daily Insight Desk">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ metaTitle or title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ canonicalUrl }}">
+  <meta property="og:image" content="{{ site.url }}{{ ogImage or "/assets/images/og.jpg" }}">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    body{margin:0;background:#fff}
+    .calculator-embed{box-sizing:border-box;margin:0 auto;max-width:760px;padding:1rem}
+    .calculator-embed h1{font-size:clamp(1.55rem,5vw,2.25rem);line-height:1.12;margin:.2rem 0 .55rem}
+    .calculator-embed .dek{margin:0 0 1rem}
+    .calculator-embed .attribution{font-size:.92rem;margin:1rem 0 0;text-align:center}
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted'
+    });
+    gtag('js', new Date());
+    gtag('config', '{{ site.ga }}');
+  </script>
+</head>
+<body>
+  {{ content | safe }}
+</body>
+</html>
