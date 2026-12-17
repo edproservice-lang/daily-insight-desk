@@ -14,10 +14,10 @@
     <h2>Share this free tool</h2>
     <p>Send it to someone planning a project, or put it on your own site with the Daily Insight Desk link included.</p>
     <div class="share-actions">
-      <a href="https://wa.me/?text={{ (shareText ~ ' ' ~ url) | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://www.facebook.com/sharer/sharer.php?u={{ url | urlencode }}" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://twitter.com/intent/tweet?text={{ shareText | urlencode }}&amp;url={{ url | urlencode }}" target="_blank" rel="noopener">X</a>
-      <a href="https://pinterest.com/pin/create/button/?url={{ url | urlencode }}&amp;media={{ image | urlencode }}&amp;description={{ shareText | urlencode }}" target="_blank" rel="noopener">Pinterest</a>
+      <a href="https://wa.me/?text={{ (shareText ~ ' ' ~ url) | urlencode }}" target="_blank" rel="nofollow noopener">WhatsApp</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u={{ url | urlencode }}" target="_blank" rel="nofollow noopener">Facebook</a>
+      <a href="https://twitter.com/intent/tweet?text={{ shareText | urlencode }}&amp;url={{ url | urlencode }}" target="_blank" rel="nofollow noopener">X</a>
+      <a href="https://pinterest.com/pin/create/button/?url={{ url | urlencode }}&amp;media={{ image | urlencode }}&amp;description={{ shareText | urlencode }}" target="_blank" rel="nofollow noopener">Pinterest</a>
       <a href="mailto:?subject={{ shareText | urlencode }}&amp;body={{ (shareText ~ '\n\n' ~ url) | urlencode }}">Email</a>
       <button type="button" data-copy-text="{{ url }}">Copy link</button>
     </div>
