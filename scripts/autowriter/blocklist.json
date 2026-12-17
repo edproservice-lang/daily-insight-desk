@@ -1,0 +1,5 @@
+{
+  "_readme": "Hard block for the autowriter. Any queue item whose id, topic, keyword, slug, cluster or product contains one of these terms (case-insensitive), or whose product is one of these keys, is marked 'skipped' and never written. Owner decision (Dec 17, 2026): do not write about or promote ultrasonic pest repellers (PestPulse).",
+  "terms": ["ultrasonic", "pestpulse", "pest pulse", "8CCBXCB"],
+  "products": ["pestpulse"]
+}

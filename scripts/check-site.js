@@ -496,6 +496,18 @@ for (const [urlPath, html] of pages) {
   }
 }
 
+// Owner decision (Dec 17, 2026): the ultrasonic pest repeller offer (PestPulse) was removed.
+// Fail the build if any built page still promotes it.
+{
+  const blockedOffer = [/pestpulse/i, /tricklyn\.com\/J2D6CNH\/8CCBXCB/i];
+  for (const file of files) {
+    if (!/\.(html|xml|txt|json)$/.test(file)) continue;
+    const text = readFileSync(file, "utf8");
+    const hit = blockedOffer.find((re) => re.test(text));
+    if (hit) fail(`${file.slice(root.length)} still promotes the removed ultrasonic repeller offer (${hit})`);
+  }
+}
+
 if (errors.length) {
   console.error(`Site check failed with ${errors.length} problem(s):`);
   for (const error of errors) console.error(`- ${error}`);

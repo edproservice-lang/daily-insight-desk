@@ -10,6 +10,7 @@ import yaml from "js-yaml";
 import { assignAuthor } from "../../src/_data/authors.js";
 import { insertAffiliateBanners } from "./banner-insert.mjs";
 import { storyAngle, titleSimilarity } from "./story-angle.mjs";
+import { blockedMatch, skipBlockedQueueItems, writeQueueFile, BLOCK_RULE } from "./blocklist.mjs";
 import sharp from "sharp";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -697,6 +698,7 @@ ${clusterBlock(item, existing)}
 ${productBlock}
 
 HARD RULES
+0. ${BLOCK_RULE}
 1. Body: 1,750-2,510 words of Markdown, aiming for 1,900-2,300 (a body under 1,750 words is rejected and you will be asked to expand it). To reach that length with substance, structure it as: the short-answer opening below, then 6-8 H2 sections of roughly 220-320 words each (practical steps, examples, criteria, a comparison table or lists where they help; the Who it's ideal for and product sections count among them), and the Bottom line at the end. No filler and no repeating the same point in different words to inflate the count. The FAQ (4-6 questions) is a separate JSON field, not part of the body count. Use ## for sections and ### for subsections. No H1. Open with "## The short answer", then immediately a single 40-60 word paragraph that directly answers the title question in plain English and, for a best/vs/worth-it question, states the clear recommendation or verdict (the right type of option for the reader's situation, or the featured product when it matches the query) in that same paragraph. No preamble, no "in this guide", no throat-clearing. Then continue the article. Do NOT write a "## Pros and cons" section, do not write a "Cons" list, and do not frame "Good to know" or "Best results when" as drawback lists. Do not write a "who should skip it" or "it is not for" block. Do NOT write a Sources or FAQ section in the body. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). This must be the last section in the body; Sources and FAQ are separate JSON fields.
 2. Never claim we tested, tried, used, measured, or reviewed anything. Also never state or imply that we did not test or use a product. Do not write phrases such as "we haven't tested", "we have not used", "we did not use", "not hands-on", "this desk has not tested", or "not a test by Daily Insight Desk." No testimonials, quotes from customers, review counts, star ratings, or invented statistics. No medical or health claims. No prices or specs unless given above. Attribute official publications (.gov, .edu, or a care/manual page) clearly. For the featured product, state the given benefits confidently as what the product is designed to do or does (for example, "RepelNest pouches are a poison-free deterrent you place without bait," not "according to the seller, RepelNest..."). Never write hedging phrases such as "according to the seller," "the manufacturer says," "the brand claims," "per the product page," "per the seller," "per the maker," "the seller says," "the seller presents," or "is marketed as." You may still point readers to the current offer, price, or care instructions on the seller's page.
 2b. PRODUCT SALES SECTION: when a product is provided, the "Where X fits" section (or equivalent) and any paragraph that sells the product must be benefits-only and should persuade the reader to look at the offer. Write those benefits as facts about what the product is designed to do, not as attributed claims. Never mention cons, trade-offs, drawbacks, or what the product cannot do in that section.
@@ -1217,7 +1219,7 @@ async function repairDraft(a, errs, item, existing, provider) {
 - ${errs.join("\n- ")}
 
 Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story, storyMetaTitle, storyMetaDescription).
-Rules: "body" MUST be 1,750-2,510 words of markdown, aiming for 1,900-2,300 (count them; expand with substantive H2 sections, steps and examples if short, trim if long — no filler). "storyMetaTitle" MUST be a short, catchy English Web Story title (storyTitle), 25-45 characters, clearly different from the article title. Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
+${BLOCK_RULE} Rules: "body" MUST be 1,750-2,510 words of markdown, aiming for 1,900-2,300 (count them; expand with substantive H2 sections, steps and examples if short, trim if long — no filler). "storyMetaTitle" MUST be a short, catchy English Web Story title (storyTitle), 25-45 characters, clearly different from the article title. Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
 ${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
 
 PREVIOUS JSON:
@@ -1556,6 +1558,7 @@ await fillHeroDhashes();
 await indexPublishedImages();
 writeHeroRegistry();
 const queue = JSON.parse(readFileSync(QUEUE, "utf8"));
+if (skipBlockedQueueItems(queue, log, "blocklist")) writeQueueFile(QUEUE, queue);
 const results = [];
 let made = 0;
 let fatalStop = "";
@@ -1570,6 +1573,15 @@ for (const item of queue.items) {
     break;
   }
   if (item.status !== "todo") continue;
+  {
+    const blocked = blockedMatch(item);
+    if (blocked) {
+      log("skip ${item.id}: blocked by blocklist.json (\"${blocked}\")");
+      item.status = "skipped"; item.skippedReason = "blocked: ${blocked}";
+      writeQueueFile(QUEUE, queue);
+      continue;
+    }
+  }
   if ((process.env.SKIP_IDS || "").split(",").includes(item.id)) { log(`skip ${item.id}: already drafted in an open PR`); continue; }
   if (item.demand?.level === "none") { log(`skip ${item.id}: no search demand and no usable on-topic variant`); continue; }
   if (item.product && !PRODUCTS[item.product]) { log(`skip ${item.id}: product ${item.product} is not in products.js`); continue; }

@@ -874,7 +874,7 @@ export default [
   },
   {
     slug: "attic-insulation-calculator",
-    banners: [{ product: "repelnest", variant: "intro" }, { product: "pestpulse", variant: "end" }],
+    banners: [{ product: "repelnest", variant: "intro" }],
     name: "Attic Insulation Calculator",
     short: "Bags to reach your target R-value",
     summary: "Blown-in insulation bags and target depth from attic area, current R-value, and goal R-value.",

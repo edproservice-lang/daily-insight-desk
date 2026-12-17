@@ -11,6 +11,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
+import { skipBlockedQueueItems } from "./autowriter/blocklist.mjs";
 
 const QUEUE = join(import.meta.dirname, "autowriter/queue.json");
 const SLEEP_MS = 500;
@@ -419,6 +420,7 @@ function applyDemand(item, result) {
 
 async function main() {
   const queue = JSON.parse(readFileSync(QUEUE, "utf8"));
+  skipBlockedQueueItems(queue, console.log, "blocklist");
   const bingKey = loadBingKey();
   if (!bingKey) {
     console.warn("No Bing Webmaster API key found (BING_WEBMASTER_API_KEY or ~/.secrets/bing_webmaster_api_key). Continuing with Google Autocomplete only.");
@@ -460,6 +462,8 @@ async function main() {
   // Cluster todos stay in file order (pillar first); the demand-based reorder applies only to the other todos.
   const clustered = rechecked.filter((x) => x.cluster);
   const loose = rechecked.filter((x) => !x.cluster);
+  // A keyword rewritten to a blocked term is skipped too.
+  skipBlockedQueueItems({ items: rechecked }, console.log, "blocklist");
   queue.items = [...doneOrOther, ...clustered, ...reorderTodos(loose), ...pending];
   writeQueue(queue);
 

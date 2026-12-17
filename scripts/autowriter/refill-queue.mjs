@@ -31,6 +31,7 @@ import {
   uniqueId,
   writeQueue,
 } from "./coverage-lib.mjs";
+import { blockedMatch, skipBlockedQueueItems } from "./blocklist.mjs";
 
 function titleCaseTopic(keyword) {
   const s = String(keyword || "").trim();
@@ -322,8 +323,17 @@ const refillNotes = await refill(products, queue, seeds, rows);
 // Recompute rows after refill so rotation sees new todos.
 const afterRefill = collectCoverage(products, queue);
 const rotateNotes = await rotate(products, queue, seeds, afterRefill.rows);
+// Hard block: drop newly generated blocked items and skip blocked todos.
+const beforeBlock = queue.items.length;
+queue.items = queue.items.filter((it) => {
+  if (!it.refill || it.status !== "todo") return true;
+  const hit = blockedMatch(it);
+  if (hit) console.log("blocklist: dropped new refill item " + it.id + ": blocked term \"" + hit + "\"");
+  return !hit;
+});
+const blockedChanged = skipBlockedQueueItems(queue, console.log, "blocklist") || queue.items.length !== beforeBlock;
 
-if (refillNotes.length || rotateNotes.length) {
+if (refillNotes.length || rotateNotes.length || blockedChanged) {
   writeQueue(queue);
 }
 

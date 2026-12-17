@@ -277,26 +277,6 @@ const banners = {
       alt: "Lidvio banner: seller photo of the product with the headline “A short automatic cycle”",
     },
   },
-  pestpulse: {
-    intro: {
-      src: "/assets/images/banners/pestpulse-intro.webp",
-      width: 1456,
-      height: 732,
-      alt: "PestPulse banner: seller photo of the product beside the headline “A plug-in ultrasonic repellent”",
-    },
-    mid: {
-      src: "/assets/images/banners/pestpulse-mid.webp",
-      width: 1456,
-      height: 640,
-      alt: "PestPulse banner: seller photo of the product with the headline “Plug it in and leave it”",
-    },
-    end: {
-      src: "/assets/images/banners/pestpulse-end.webp",
-      width: 1456,
-      height: 640,
-      alt: "PestPulse banner: seller photo of the product with the headline “No sprays and no bait”",
-    },
-  },
   seesprox: {
     intro: {
       src: "/assets/images/banners/seesprox-intro.webp",

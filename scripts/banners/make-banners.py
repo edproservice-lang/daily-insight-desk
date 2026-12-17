@@ -170,13 +170,6 @@ COPY = {
         "mid": ("Starts when the lid closes", "A tilt sensor starts the lamp and aroma mist, then shuts off."),
         "end": ("A short automatic cycle", "Designed to run about 90 seconds after the lid shuts."),
     },
-    "pestpulse": {
-        "short": "PestPulse",
-        "image": "pestpulse.webp",
-        "intro": ("A plug-in ultrasonic repellent", "Designed to emit sound pulses, with no sprays or bait."),
-        "mid": ("Plug it in and leave it", "A compact indoor unit with a front button and indicator light."),
-        "end": ("No sprays and no bait", "Designed so the frequency adjusts automatically over time."),
-    },
     "seesprox": {
         "short": "SEES ProX",
         "image": "seesprox.webp",
