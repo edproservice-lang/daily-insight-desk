@@ -1,0 +1,35 @@
+---
+permalink: feed-pinterest.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Daily Insight Desk (Pinterest)</title>
+    <link>{{ site.url }}/</link>
+    <description>{{ site.description }}</description>
+    <language>en-us</language>
+    <atom:link href="{{ site.url }}/feed-pinterest.xml" rel="self" type="application/rss+xml"/>
+{%- if collections.feedPosts.length %}
+    <lastBuildDate>{{ collections.feedPosts[0].date | rfc822Date }}</lastBuildDate>
+{%- endif %}
+{#- Pinterest feed: vertical Web Story cover as the pin image (falls back to the hero),
+    plain-text description with no URL; the article URL goes only in <link>. #}
+{%- for post in collections.feedPosts %}
+{%- set storyPath = ("/assets/images/stories/" + post.data.story.slug + ".webp") if (post.data.story and post.data.story.slug) else "" %}
+{%- set hasStory = storyPath and ((storyPath | assetLength) > 0) %}
+{%- set imagePath = storyPath if hasStory else (post.data.ogImage or (post.data.hero + "-1600.webp" if post.data.hero else "/assets/images/og.jpg")) %}
+{%- set imageUrl = site.url + imagePath %}
+{%- set summary = post.data.description or post.data.dek or "" %}
+    <item>
+      <title>{{ post.data.title }}</title>
+      <link>{{ site.url }}{{ post.url }}</link>
+      <guid isPermaLink="true">{{ site.url }}{{ post.url }}</guid>
+      <pubDate>{{ post.date | rfc822Date }}</pubDate>
+      <description>{{ summary }}</description>
+      <media:content url="{{ imageUrl }}" type="{{ imagePath | assetMime }}" medium="image"/>
+      <enclosure url="{{ imageUrl }}" type="{{ imagePath | assetMime }}" length="{{ imagePath | assetLength }}"/>
+    </item>
+{%- endfor %}
+  </channel>
+</rss>
