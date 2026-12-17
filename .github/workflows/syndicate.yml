@@ -2,7 +2,7 @@ name: Syndicate RSS
 
 on:
   schedule:
-    # Every 6 hours; new dailyinsightdesk.com/feed.xml items go to Tumblr, Bluesky, Instapaper, and the public Google Doc.
+    # Every 6 hours; new dailyinsightdesk.com/feed.xml items go to Tumblr, Bluesky, Instapaper, Mastodon, and the public Google Doc.
     - cron: "0 */6 * * *"
   workflow_dispatch:
 
@@ -35,6 +35,7 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           INSTAPAPER_USERNAME: ${{ secrets.INSTAPAPER_USERNAME }}
           INSTAPAPER_PASSWORD: ${{ secrets.INSTAPAPER_PASSWORD }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
         run: node scripts/syndicate.js
 
       - name: Commit syndication state

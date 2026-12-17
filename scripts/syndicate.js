@@ -124,10 +124,10 @@ function parseFeed(xml) {
 
 function loadState() {
   if (!fs.existsSync(STATE_PATH)) {
-    return { tumblr: [], docs: [], bluesky: [], instapaper: [], diigo: [] };
+    return { tumblr: [], docs: [], bluesky: [], instapaper: [], diigo: [], mastodon: [] };
   }
   const raw = JSON.parse(fs.readFileSync(STATE_PATH, "utf8"));
-  for (const key of ["tumblr", "docs", "bluesky", "instapaper", "diigo"]) {
+  for (const key of ["tumblr", "docs", "bluesky", "instapaper", "diigo", "mastodon"]) {
     if (!Array.isArray(raw[key])) raw[key] = [];
   }
   return raw;
@@ -523,6 +523,61 @@ async function instapaperAdd(item, creds) {
   return { status: res.status };
 }
 
+const MASTODON_INSTANCE = process.env.MASTODON_INSTANCE || "https://mastodon.social";
+const MASTODON_MAX_CHARS = 500;
+
+function mastodonCreds() {
+  const token = (process.env.MASTODON_TOKEN || "").trim();
+  if (!token) {
+    throw new SkipDestination("mastodon", "skipped (MASTODON_TOKEN not set)");
+  }
+  return { token };
+}
+
+function mastodonHashtags(item) {
+  const cat = (item.link.match(/dailyinsightdesk\.com\/([a-z-]+)\//) || [])[1] || "";
+  const map = {
+    kitchen: "#Kitchen #CookingTips",
+    cleaning: "#Cleaning #CleaningTips",
+    outdoor: "#Garden #Outdoor",
+    tools: "#DIY #Tools",
+  };
+  return `#HomeAndGarden ${map[cat] || "#HomeTips"}`.trim();
+}
+
+function mastodonStatus(item) {
+  // Mastodon counts every URL as 23 characters.
+  const tags = mastodonHashtags(item);
+  const title = (item.title || "").trim();
+  let summary = (item.summary || "").trim();
+  const fixed = title.length + 23 + tags.length + 6;
+  const room = MASTODON_MAX_CHARS - fixed;
+  if (room < 20) summary = "";
+  else if (summary.length > room) summary = summary.slice(0, room - 1).trimEnd() + "…";
+  return [title, summary, item.link, tags].filter(Boolean).join("\n\n");
+}
+
+async function mastodonPost(item, creds) {
+  const res = await fetch(`${MASTODON_INSTANCE}/api/v1/statuses`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${creds.token}`,
+      "Content-Type": "application/json",
+      "Idempotency-Key": crypto.createHash("sha256").update(item.guid).digest("hex"),
+    },
+    body: JSON.stringify({
+      status: mastodonStatus(item),
+      visibility: "public",
+      language: "en",
+    }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status}: ${data.error || "unknown error"}`);
+  }
+  return data;
+}
+
 async function maybe(dest, fn) {
   try {
     return await fn();
@@ -551,6 +606,7 @@ async function main() {
     docs: new Set(state.docs),
     bluesky: new Set(state.bluesky),
     instapaper: new Set(state.instapaper),
+    mastodon: new Set(state.mastodon),
   };
 
   let failures = 0;
@@ -558,6 +614,16 @@ async function main() {
   const sa = await maybe("docs", () => loadServiceAccount());
   const bskyCred = await maybe("bluesky", () => bskyCreds());
   const instapaper = await maybe("instapaper", () => instapaperCreds());
+  const mastodon = await maybe("mastodon", () => mastodonCreds());
+  let stateDirty = false;
+  // First Mastodon run: mark the backlog as done and post only the newest item.
+  if (mastodon && mastodon !== "skipped" && !state.mastodon_seeded) {
+    for (const item of items.slice(1)) posted.mastodon.add(item.guid);
+    state.mastodon = [...posted.mastodon];
+    state.mastodon_seeded = new Date().toISOString();
+    stateDirty = true;
+    log("mastodon", `seeded ${posted.mastodon.size} existing item(s); posting only the newest`);
+  }
   warn(
     "diigo",
     "hook disabled (Diigo API keys are premium-only); not posting"
@@ -593,8 +659,7 @@ async function main() {
 
   // Oldest first so the Doc is appended in publish order.
   const chronological = [...items].reverse();
-  let stateDirty = false;
-  const already = { tumblr: 0, docs: 0, bluesky: 0, instapaper: 0 };
+  const already = { tumblr: 0, docs: 0, bluesky: 0, instapaper: 0, mastodon: 0 };
 
   for (const item of chronological) {
     if (tumblr && tumblr !== "skipped") {
@@ -669,6 +734,25 @@ async function main() {
         } catch (err) {
           failures += 1;
           warn("instapaper", `failed ${item.guid}: ${err.message}`);
+        }
+      }
+    }
+
+    if (mastodon && mastodon !== "skipped") {
+      if (posted.mastodon.has(item.guid)) {
+        already.mastodon += 1;
+      } else if (DRY_RUN) {
+        log("mastodon", `dry-run would post ${item.guid}`);
+      } else {
+        try {
+          const result = await mastodonPost(item, mastodon);
+          posted.mastodon.add(item.guid);
+          state.mastodon = [...posted.mastodon];
+          stateDirty = true;
+          log("mastodon", `posted ${item.guid} -> ${result.url}`);
+        } catch (err) {
+          failures += 1;
+          warn("mastodon", `failed ${item.guid}: ${err.message}`);
         }
       }
     }
