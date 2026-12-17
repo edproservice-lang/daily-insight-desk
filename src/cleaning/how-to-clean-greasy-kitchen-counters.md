@@ -126,6 +126,30 @@ autowriter:
 
 To clean greasy kitchen counters without a cabinet full of sprays, apply a grease-cutting surfactant solution made from warm water, mild dish soap, or a dedicated degreasing cleaning tablet. Wipe the surface using a soft microfiber cloth, allow the soap to break down oils for two minutes, and rinse thoroughly with a clean, damp towel before drying.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=zK12uzV0c7M" rel="nofollow noopener" data-yt="zK12uzV0c7M" aria-label="Play video: How to Clean Greasy Kitchen Counters Without Extra Sprays in 48 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-clean-greasy-kitchen-counters-800.webp" alt="Gloved hand wiping a kitchen countertop and cooktop with a microfiber cloth" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Clean Greasy Kitchen Counters Without Extra Sprays (48 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Clean Greasy Kitchen Counters Without Extra Sprays";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "ionclear", "intro" %}
 
 ## Why kitchen counters accumulate stubborn grease
