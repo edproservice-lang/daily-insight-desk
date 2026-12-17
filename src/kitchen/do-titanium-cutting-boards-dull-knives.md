@@ -21,7 +21,7 @@ permalink: /kitchen/do-titanium-cutting-boards-dull-knives/
 
 story:
   slug: do-titanium-cutting-boards-dull-knives
-  metaTitle: "Knife-Friendly Cutting Surfaces in Slides"
+  metaTitle: "Titanium Boards vs. Knife Edges"
   metaDescription: "A quick visual look at why the cutting surface matters for your knife edge, and why wood or plastic is kinder. Swipe through, then read the full guide."
   product: katori
   pages:

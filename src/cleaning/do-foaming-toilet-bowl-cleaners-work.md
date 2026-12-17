@@ -20,12 +20,12 @@ ogAlt: Purple cleaning foam rising inside a white porcelain toilet bowl in a bri
 permalink: /cleaning/do-foaming-toilet-bowl-cleaners-work/
 story:
   slug: do-foaming-toilet-bowl-cleaners-work
-  metaTitle: Do Foaming Toilet Bowl Cleaners Work?
+  metaTitle: "Foam on the Bowl: Does It Work?"
   metaDescription: Foaming toilet cleaners help with hard-water rings and limescale by holding cleaner under the rim. See the 20-minute dwell, weekly routine, and safety checks.
   product: fuugu
   pages:
     - id: cover
-      title: Do Foaming Toilet Bowl Cleaners Work?
+      title: "Foam That Clings Under the Rim"
       text: Yes, for mineral rings and limescale, when the foam holds the cleaner in place long enough.
       image: /assets/images/stories/do-foaming-toilet-bowl-cleaners-work/p1.webp
       imageWidth: 720

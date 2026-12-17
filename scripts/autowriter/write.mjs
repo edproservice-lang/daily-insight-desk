@@ -525,6 +525,7 @@ function checkArticle(a, ctx) {
   if (wc > MAX_WORDS) errs.push(`body has ${wc} words; it must be ${MIN_WORDS}-${MAX_WORDS} words (aim 1,900-2,300): trim it down, keeping the short answer, the required sections and the Bottom line`);
   const storyTitle = String(a.storyMetaTitle || "").replace(/\s+/g, " ").trim().replace(/…+$/, "").trim();
   if (storyTitle.length < 12 || storyTitle.length > 48) errs.push(`storyMetaTitle must be 12-48 chars (aim 25-45; got ${storyTitle.length}): a short, catchy English Web Story title (storyTitle), different from the article title`);
+  else if (storyTitle.length > String(a.title || "").trim().length - 5) errs.push(`storyMetaTitle must be clearly shorter than the article title (${String(a.title).trim().length} chars): use at most ${String(a.title).trim().length - 5} chars`);
   else if (titleSimilarity(storyTitle, a.title) >= 0.6 || titleSimilarity(storyTitle, a.metaTitle) >= 0.6) errs.push("storyMetaTitle is too similar to the article title/metaTitle: write a shorter, catchier Web Story title (storyTitle) with a different angle");
   if (/^# /m.test(body)) errs.push("body must not contain an H1 (# ). Start sections with ## ");
   if ((body.match(/^## /gm) || []).length < 5) errs.push("body needs at least 5 H2 sections");
@@ -1138,6 +1139,8 @@ function frontMatter(a, item, wc, heroCredit, storyPages) {
   const toc = [...a.body.matchAll(/^## (.+)$/gm)].map((m) => ({ id: slugify(m[1].trim()), label: tocMap.get(m[1].trim()) || m[1].trim() }));
   toc.push({ id: "sources", label: "Sources" });
   const angle = storyAngleFields(a, storyPages);
+  // Cover headline must be clearly shorter than the article title (João, 17/12/2026).
+  if (storyPages?.[0] && String(storyPages[0].title || "").trim().length > String(a.title || "").trim().length - 5) storyPages[0].title = angle.metaTitle;
   const fm = {
     layout: "layouts/article.njk", tags: "guide", title: a.title, metaTitle: a.metaTitle, storyTitle: angle.metaTitle, description: a.description, dek: a.dek,
     silo: item.silo, siloName: silo ? silo.name : item.silo, date: TODAY, updated: TODAY, readTime: `${Math.max(4, Math.round(wc / 200))} min read`,

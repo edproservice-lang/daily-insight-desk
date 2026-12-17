@@ -20,10 +20,11 @@ ogAlt: "A compact blue portable electric heater with a handle and power cord on 
 permalink: /outdoor/best-plug-in-space-heater/
 story:
   slug: best-plug-in-space-heater
+  metaTitle: "Plug-In Heater Picks"
   product: warmmio
   pages:
     - id: cover
-      title: Best Plug-In Space Heater
+      title: "Plug-In Heater Picks"
       text: Look for a compact electric unit you plug into a wall outlet, with a thermostat and automatic shut-off.
       image: /assets/images/stories/best-plug-in-space-heater/p1.webp
       imageWidth: 720

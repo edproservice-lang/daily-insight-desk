@@ -20,10 +20,11 @@ ogAlt: "A cleaver cutting a lemon on a wooden cutting board"
 permalink: /kitchen/how-to-remove-stains-from-a-wooden-cutting-board/
 story:
   slug: how-to-remove-stains-from-a-wooden-cutting-board
+  metaTitle: "Lift Stains From a Wood Board"
   product: katori
   pages:
     - id: cover
-      title: How to Remove Stains From a Wooden Cutting Board
+      title: "Lift Stains From a Wood Board"
       text: Use coarse salt and a cut lemon, wait five minutes, then scrape, rinse, and dry the board on edge.
       image: /assets/images/stories/how-to-remove-stains-from-a-wooden-cutting-board/p1.webp
       imageWidth: 720

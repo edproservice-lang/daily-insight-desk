@@ -20,10 +20,11 @@ ogAlt: "A clean wooden cutting board with light knife marks on the face"
 permalink: /kitchen/how-to-sanitize-a-wooden-cutting-board/
 story:
   slug: how-to-sanitize-a-wooden-cutting-board
+  metaTitle: "Sanitize a Wood Cutting Board"
   product: katori
   pages:
     - id: cover
-      title: How to Sanitize a Wooden Cutting Board
+      title: "Sanitize a Wood Cutting Board"
       text: Wash first, then flood the board with the USDA bleach solution, wait several minutes, rinse, and dry it completely.
       image: /assets/images/stories/how-to-sanitize-a-wooden-cutting-board/p1.webp
       imageWidth: 720

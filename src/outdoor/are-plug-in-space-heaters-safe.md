@@ -20,10 +20,11 @@ ogAlt: "A bright living room with a sofa, pillows, and open space in front of th
 permalink: /outdoor/are-plug-in-space-heaters-safe/
 story:
   slug: are-plug-in-space-heaters-safe
+  metaTitle: "Plug-In Heaters: Safe?"
   product: warmmio
   pages:
     - id: cover
-      title: Are Plug-In Space Heaters Safe?
+      title: "Plug-In Heaters: Safe?"
       text: They can be used more safely when you follow CPSC and U.S. Fire Administration habits for outlets, clearance, and shut-off.
       image: /assets/images/stories/are-plug-in-space-heaters-safe/p1.webp
       imageWidth: 720

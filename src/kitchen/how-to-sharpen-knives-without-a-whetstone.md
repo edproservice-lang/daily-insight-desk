@@ -20,7 +20,7 @@ ogAlt: A close-up view of a kitchen knife being sharpened on a counter.
 permalink: /kitchen/how-to-sharpen-knives-without-a-whetstone/
 story:
   slug: how-to-sharpen-knives-without-a-whetstone
-  metaTitle: "Mug, Sandpaper & Roller: Knife Sharpening Slides"
+  metaTitle: "Sharpen Knives Without a Stone"
   metaDescription: "Swipe through quick household ways to bring back a sharp edge, from the ceramic mug trick to sandpaper and guided rollers, then read the full guide."
   product: cloedar
   pages:

@@ -111,7 +111,14 @@ function sentenceCase(s) {
 export function storyAngle({ slug, articleTitle, articleMetaTitle, coverTitle, cards = [], proposed = {} }) {
   const articleTitles = [articleTitle, articleMetaTitle].filter(Boolean);
   const similarToArticle = (t) => Math.max(0, ...articleTitles.map((a) => titleSimilarity(t, a)));
-  const ok = (t) => t && t.length <= 48 && similarToArticle(t) < 0.6;
+  // Hard rule (João, 17/12/2026): the Story title must be clearly shorter than the article title.
+  const maxLen = Math.min(48, clean(articleTitle).length - 5);
+  const ok = (t) => t && t.length <= maxLen && similarToArticle(t) < 0.6;
+  const shorten = (t) => {
+    const words = tidyWords(clean(t).replace(/[?!.]+$/, "").split(" ").filter(Boolean));
+    while (words.length > 1 && words.join(" ").length > maxLen) { words.pop(); tidyWords(words); }
+    return words.join(" ");
+  };
 
   let title = clean(proposed.title);
   if (!ok(title)) {
@@ -121,7 +128,8 @@ export function storyAngle({ slug, articleTitle, articleMetaTitle, coverTitle, c
     } else {
       const core = slugPhrase(slug);
       const options = [fitWithTag("", core, " in Slides"), fitWithTag("Quick Visual Guide: ", core, "")].filter(Boolean);
-      title = options.find((c) => similarToArticle(c) < 0.6) || options[0] || "Quick Visual Guide";
+      title = options.find((c) => ok(c)) || shorten(cover) || shorten(core) || "Quick Visual Guide";
+      if (title.length > maxLen) title = shorten(title) || "Quick Visual Guide";
     }
   }
 

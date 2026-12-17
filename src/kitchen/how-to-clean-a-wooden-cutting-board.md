@@ -20,10 +20,11 @@ ogAlt: "Wooden cutting boards standing beside a kitchen sink and hanging utensil
 permalink: /kitchen/how-to-clean-a-wooden-cutting-board/
 story:
   slug: how-to-clean-a-wooden-cutting-board
+  metaTitle: "Clean a Wood Cutting Board"
   product: katori
   pages:
     - id: cover
-      title: How to Clean a Wooden Cutting Board
+      title: "Clean a Wood Cutting Board"
       text: Wash with hot, soapy water after every use, rinse, and stand the board on edge until it is fully dry.
       image: /assets/images/stories/how-to-clean-a-wooden-cutting-board/p1.webp
       imageWidth: 720
