@@ -71,6 +71,26 @@
       "permanent": true
     },
     {
+      "source": "/outdoor/do-ultrasonic-pest-repellers-work",
+      "destination": "/outdoor/do-mice-repellent-pouches-work/",
+      "permanent": true
+    },
+    {
+      "source": "/outdoor/do-ultrasonic-pest-repellers-work/",
+      "destination": "/outdoor/do-mice-repellent-pouches-work/",
+      "permanent": true
+    },
+    {
+      "source": "/stories/do-ultrasonic-pest-repellers-work",
+      "destination": "/outdoor/do-mice-repellent-pouches-work/",
+      "permanent": true
+    },
+    {
+      "source": "/stories/do-ultrasonic-pest-repellers-work/",
+      "destination": "/outdoor/do-mice-repellent-pouches-work/",
+      "permanent": true
+    },
+    {
       "source": "/outdoor/is-how-to-keep-mice-out-of-garage-worth-it/",
       "destination": "/outdoor/is-keeping-mice-out-of-your-garage-worth-it/",
       "permanent": true
