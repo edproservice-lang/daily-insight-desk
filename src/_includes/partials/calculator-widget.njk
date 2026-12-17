@@ -1,0 +1,30 @@
+<div class="calc-card">
+  <div class="calc-fields">
+    {{ calc.inputs | safe }}
+  </div>
+  <div class="calc-result" id="calc-result" aria-live="polite"></div>
+  <p class="note">Runs in your browser. Nothing you type is sent anywhere.</p>
+</div>
+<script>
+(function () {
+  function num(id) {
+    var el = document.getElementById(id);
+    var v = el ? parseFloat(el.value) : 0;
+    return isNaN(v) || v < 0 ? 0 : v;
+  }
+  function fmt(v, digits) {
+    return v.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  }
+  function result(html) {
+    document.getElementById("calc-result").innerHTML = html;
+  }
+  function run() {
+    {{ calc.script | safe }}
+  }
+  document.querySelectorAll(".calc-fields input, .calc-fields select").forEach(function (el) {
+    el.addEventListener("input", run);
+    el.addEventListener("change", run);
+  });
+  run();
+})();
+</script>

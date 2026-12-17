@@ -17,6 +17,7 @@ eleventyComputed:
 date: 2026-11-18
 updated: 2026-11-18
 ---
+{% import "partials/tool-share.njk" as toolShare %}
 <main id="main">
   <section class="page-hero">
     <div class="wrap page-hero-grid">
@@ -87,6 +88,7 @@ updated: 2026-11-18
       </div>
     </div>
   </section>
+  {{ toolShare.shareBlock("Free Home and Garden Calculators", site.url ~ "/tools/", site.url ~ shelf.image ~ "-1600.webp", "") }}
   {% endif %}
   <section class="band">
     <div class="wrap">

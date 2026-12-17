@@ -1,0 +1,26 @@
+---
+layout: layouts/calculator-embed.njk
+pagination:
+  data: calculators
+  size: 1
+  alias: calc
+permalink: "/embed/{{ calc.slug }}/"
+eleventyExcludeFromCollections: true
+sitemap: false
+robots: "noindex"
+eleventyComputed:
+  title: "{{ calc.name }}"
+  description: "{{ calc.description }}"
+  metaTitle: "{{ calc.name }} · Daily Insight Desk"
+  ogImage: "{{ calc.image }}-1600.webp"
+  canonicalUrl: "{{ site.url }}/tools/{{ calc.slug }}/"
+date: 2026-12-16
+updated: 2026-12-17
+---
+<main class="calculator-embed">
+  <p class="eyebrow">Free calculator</p>
+  <h1>{{ calc.name }}</h1>
+  <p class="dek">{{ calc.dek }}</p>
+  {% include "partials/calculator-widget.njk" %}
+  <p class="attribution"><a href="{{ site.url }}/tools/{{ calc.slug }}/" target="_blank" rel="noopener">Calculator by Daily Insight Desk</a></p>
+</main>
