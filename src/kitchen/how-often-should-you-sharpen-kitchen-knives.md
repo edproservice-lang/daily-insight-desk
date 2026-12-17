@@ -130,6 +130,30 @@ autowriter:
 
 How often you should sharpen kitchen knives depends on how much you cook and what you cut on. Many home cooks hone often and sharpen a few times a year, sooner if a tomato skin or a sheet of paper starts to tear. Lightly used knives can go longer. Watch the edge, not only the calendar.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=xWnGCsQR5eg" rel="nofollow noopener" data-yt="xWnGCsQR5eg" aria-label="Play video: How Often Should You Sharpen Kitchen Knives? in 51 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-often-should-you-sharpen-kitchen-knives-800.webp" alt="A kitchen knife resting on sliced leeks on a wooden cutting board." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How Often Should You Sharpen Kitchen Knives? (51 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How Often Should You Sharpen Kitchen Knives?";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "cloedar", "intro" %}
 
 ## Difference Between Honing and Sharpening

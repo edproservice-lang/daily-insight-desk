@@ -132,6 +132,30 @@ autowriter:
 
 To clean high indoor windows without a ladder, attach a microfiber washer and a squeegee to an extension pole, wet the glass with a mild cleaning solution, and squeegee from the top down in overlapping strokes. For large, smooth panes you clean often, a suction-mounted window-cleaning robot does the reaching for you while you stay on the floor.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=rmKpu0J_v7I" rel="nofollow noopener" data-yt="rmKpu0J_v7I" aria-label="Play video: How to Clean High Indoor Windows Without a Ladder in 45 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-clean-high-windows-without-ladder-800.webp" alt="Hands spraying and wiping an indoor window with a white cloth" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Clean High Indoor Windows Without a Ladder (45 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Clean High Indoor Windows Without a Ladder";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "windobotz", "intro" %}
 
 ## Check the window before you start
