@@ -621,6 +621,33 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "high-pressure-hose-nozzle-with-soap-dispenser",
+      "file": "src/assets/images/guide-high-pressure-hose-nozzle-with-soap-dispenser-1600.webp",
+      "sha256": "938cced5a47a5b1d567150a2748a8e08d9d2407d1925e0fafd8c0c20ecd856d9",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "rolling-knife-sharpener-vs-whetstone",
+      "file": "src/assets/images/guide-rolling-knife-sharpener-vs-whetstone-1600.webp",
+      "sha256": "1d4137097a0d8648b9e15af7b1b676b601fe4ae418a8895d390d54a2af7bf048",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "do-ultrasonic-pest-repellers-work",
+      "file": "src/assets/images/guide-do-ultrasonic-pest-repellers-work-1600.webp",
+      "sha256": "6bb34612341779328fa7ba4a9839d987267e60220b13bb65a89e21283b8ecd0e",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
