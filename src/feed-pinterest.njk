@@ -13,12 +13,13 @@ eleventyExcludeFromCollections: true
 {%- if collections.feedPosts.length %}
     <lastBuildDate>{{ collections.feedPosts[0].date | rfc822Date }}</lastBuildDate>
 {%- endif %}
-{#- Pinterest feed: vertical Web Story cover as the pin image (falls back to the hero),
+{#- Pinterest feed: vertical Web Story cover (JPG copy from scripts/pins) as the pin image (falls back to the hero),
     plain-text description with no URL; the article URL goes only in <link>. #}
 {%- for post in collections.feedPosts %}
-{%- set storyPath = ("/assets/images/stories/" + post.data.story.slug + ".webp") if (post.data.story and post.data.story.slug) else "" %}
-{%- set hasStory = storyPath and ((storyPath | assetLength) > 0) %}
-{%- set imagePath = storyPath if hasStory else (post.data.ogImage or (post.data.hero + "-1600.webp" if post.data.hero else "/assets/images/og.jpg")) %}
+{%- set slug = post.data.story.slug if (post.data.story and post.data.story.slug) else "" %}
+{%- set pinJpg = ("/assets/images/pins/" + slug + ".jpg") if slug else "" %}
+{%- set storyPath = ("/assets/images/stories/" + slug + ".webp") if slug else "" %}
+{%- set imagePath = pinJpg if (pinJpg and ((pinJpg | assetLength) > 0)) else (storyPath if (storyPath and ((storyPath | assetLength) > 0)) else (post.data.ogImage or (post.data.hero + "-1600.webp" if post.data.hero else "/assets/images/og.jpg"))) %}
 {%- set imageUrl = site.url + imagePath %}
 {%- set summary = post.data.description or post.data.dek or "" %}
     <item>

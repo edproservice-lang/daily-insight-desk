@@ -1,0 +1,26 @@
+name: Pinterest JPG covers
+on:
+  push:
+    branches: [main]
+    paths: ["src/assets/images/stories/*.webp"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: pin-jpgs, cancel-in-progress: false }
+jobs:
+  jpgs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - run: python scripts/pins/make_pin_jpgs.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/assets/images/pins
+          git diff --cached --quiet && exit 0
+          git commit -m "Pinterest JPG covers"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
