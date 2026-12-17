@@ -134,6 +134,7 @@ autowriter:
   queueId: hose-nozzle-soap-dispenser
 video:
   id: zK-b8R3odGQ
+  presenter: true
   title: "High Pressure Hose Nozzle With Soap Dispenser: Soap Foam vs. a Plain Rinse Wand"
   uploadDate: 2026-12-17
   duration: 53
