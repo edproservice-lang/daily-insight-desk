@@ -11,7 +11,10 @@ const root = process.cwd();
 const IMG = path.join(root, "src/assets/images");
 const HEROES = path.join(root, "scripts/muse-heroes");
 
-const items = []; // add { slug, scenes, productImg } for a new article batch
+const items = [
+  { slug: "how-to-get-garlic-smell-out-of-plastic", scenes: ["hero", "silicone", "baking-soda", "lemon", null, "sunlight", "final"], productImg: "products/katori.webp" },
+  { slug: "are-electrolyzed-water-cleaners-safe-on-granite", scenes: ["hero", "closeup", "spot-test", "marble", null, "microfiber", "final"], productImg: "products/ionclear-spray.webp" },
+];
 
 function decode(slug, name) {
   const p = path.join(HEROES, `${slug}-${name}.b64.txt`);

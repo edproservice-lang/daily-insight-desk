@@ -657,6 +657,24 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "how-to-get-garlic-smell-out-of-plastic",
+      "file": "src/assets/images/guide-how-to-get-garlic-smell-out-of-plastic-1600.webp",
+      "sha256": "a8dd501b4b622bd7c8f37b6117190fe15e705e49a84c889710b87e382990a2d2",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "are-electrolyzed-water-cleaners-safe-on-granite",
+      "file": "src/assets/images/guide-are-electrolyzed-water-cleaners-safe-on-granite-1600.webp",
+      "sha256": "b9808312021234873ed1ac141e9d6bd1dbbbf4a556d1f27442168c86d3a59c45",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
