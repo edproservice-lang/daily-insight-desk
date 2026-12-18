@@ -102,6 +102,30 @@ autowriter:
 
 The best plug in space heater for a small room is a compact electric unit you plug straight into a wall outlet, with an adjustable thermostat and automatic shut-off. CPSC and the U.S. Fire Administration also say to keep three feet of clearance and to skip extension cords and power strips.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=qqY2oJ89tDI" rel="nofollow noopener" data-yt="qqY2oJ89tDI" aria-label="Play video: Best Plug-In Space Heater in 50 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-best-plug-in-space-heater-800.webp" alt="A compact blue portable electric heater with a handle and power cord on a marble surface" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Best Plug-In Space Heater (50 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Best Plug-In Space Heater";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "warmmio", "intro" %}
 
 ## Why a plug-in heater is useful in one room

@@ -127,6 +127,30 @@ faq:
 
 IonClear Spray is another way to get there without tablets: a reusable electric spray bottle that turns tap water and table salt into a freshly generated solution in about 8 minutes. You fill the 300 ml bottle, add table salt with the included scoop, press the power button, and wait. The same bottle is reused for later batches, so there is no jug to buy again and no tablet to reorder.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=LUTINVeSoZg" rel="nofollow noopener" data-yt="LUTINVeSoZg" aria-label="Play video: Do Cleaning Tablets Replace a Closet of Sprays? in 41 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-tablets-800.webp" alt="Seller photo of a white IonClear Spray electric spray bottle with a clear reservoir and a faceted power base" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do Cleaning Tablets Replace a Closet of Sprays? (41 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Do Cleaning Tablets Replace a Closet of Sprays?";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "ionclear", "intro" %}
 
 ## What IonClear is

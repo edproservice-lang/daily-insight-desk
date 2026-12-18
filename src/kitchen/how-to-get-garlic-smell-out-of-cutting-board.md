@@ -125,6 +125,30 @@ autowriter:
 
 To get garlic smell out of a cutting board, scrub the wood with coarse salt and half a fresh lemon. The salt lifts sulfur compounds from the pores, and the lemon juice helps neutralize what is left. Wash with mild soap, rinse thoroughly, and stand the board on edge until it is fully dry.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=Kf8hiSaEOXE" rel="nofollow noopener" data-yt="Kf8hiSaEOXE" aria-label="Play video: How to Get Garlic Smell Out of a Cutting Board in 45 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-get-garlic-smell-out-of-cutting-board-800.webp" alt="Garlic bulbs, cloves, and onions on a dark wooden cutting board" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Get Garlic Smell Out of a Cutting Board (45 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Get Garlic Smell Out of a Cutting Board";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "katori", "chef" %}
 
 ## Why garlic odors cling to wood cutting boards
