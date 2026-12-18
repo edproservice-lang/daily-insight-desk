@@ -648,6 +648,15 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "is-a-mini-dehumidifier-worth-it",
+      "file": "src/assets/images/guide-is-a-mini-dehumidifier-worth-it-1600.webp",
+      "sha256": "b09f933109d8f31efede82390a3722ccf3f4a7d53f61e51726451b1fd235ead4",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }

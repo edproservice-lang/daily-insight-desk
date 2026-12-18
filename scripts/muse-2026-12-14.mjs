@@ -1,5 +1,5 @@
-// Muse 2026-12-17: assemble hero/mid/Web Story images for the 3 new Daily
-// articles from base64 scene images pushed as text (connector is text-only).
+// Muse 2026-12-18: assemble hero/mid/Web Story images for the new Daily
+// article from base64 scene images pushed as text (connector is text-only).
 // Keeps the calculator tool-image step and the social JPEG guarantee from
 // the main version of this script. Workflow builds + commits the binaries.
 import fs from "node:fs";
@@ -12,9 +12,7 @@ const IMG = path.join(root, "src/assets/images");
 const HEROES = path.join(root, "scripts/muse-heroes");
 
 const items = [
-  { slug: "high-pressure-hose-nozzle-with-soap-dispenser", scenes: ["hero","foam","rinse","siding",null,"furniture","final"], productImg: "products/jetstrike.webp" },
-  { slug: "rolling-knife-sharpener-vs-whetstone", scenes: ["hero","whetstone","angle","tomato",null,"soak","final"], productImg: "products/cloedar-holkeem.webp" },
-  { slug: "do-ultrasonic-pest-repellers-work", scenes: ["hero","kitchen","sealing","storage",null,"pantry","final"], productImg: "products/pestpulse.webp" },
+  { slug: "is-a-mini-dehumidifier-worth-it", scenes: ["hero","condensation","closet","rv",null,"hygrometer","final"], productImg: "products/drydon.webp" },
 ];
 
 function decode(slug, name) {
