@@ -136,11 +136,41 @@ cluster: mini-dehumidifiers
 clusterRole: support
 autowriter:
   queueId: dehumidifier-worth-it
+video:
+  id: 3svM5a8X0p8
+  title: "Is a Mini Dehumidifier Worth It? Costs, Room Fit, and True Value"
+  uploadDate: 2026-12-18
+  duration: 50
+  presenter: true
 ---
 
 ## The short answer
 
 Yes, a mini dehumidifier is worth it for one small, enclosed, mildly damp space: a closet, small bathroom, pantry, or RV. A low-wattage thermoelectric unit keeps humidity in check quietly and costs pennies a day to run. For large rooms, wet basements, or active leaks, fix the moisture source first or choose a compressor dehumidifier. The Drydon mini dehumidifier is one option sized for those small spaces.
+
+<figure class="frame mid-figure">
+<div class="yt-facade yt-facade--presenter" style="position:relative;aspect-ratio:9/16;max-width:400px;margin:0 auto;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=3svM5a8X0p8" rel="nofollow noopener" data-yt="3svM5a8X0p8" aria-label="Play video: Is a Mini Dehumidifier Worth It? Costs, Room Fit, and True Value in 50 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-is-a-mini-dehumidifier-worth-it-800.webp" alt="Compact white mini dehumidifier on a small bathroom vanity shelf beside a mirror in soft daylight" width="720" height="1280" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Is a Mini Dehumidifier Worth It? Costs, Room Fit, and True Value in 50 seconds, presented by Maya, a virtual presenter. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Is a Mini Dehumidifier Worth It? Costs, Room Fit, and True Value";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
 
 {% affiliateBanner "drydon", "intro" %}
 
