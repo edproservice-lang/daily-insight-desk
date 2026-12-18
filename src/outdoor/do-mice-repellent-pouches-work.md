@@ -138,6 +138,30 @@ autowriter:
 
 Yes, mice repellent pouches work well in enclosed spaces like garages, attics, and storage sheds when paired with good sanitation. For property owners seeking a clean, poison-free deterrent that requires no messy cleanup or snap trap resets, [scented repellent pouches](/outdoor/best-mouse-repellent-pouches/) offer a reliable, hassle-free layer of protection.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=RxBj8FPxN6A" rel="nofollow noopener" data-yt="RxBj8FPxN6A" aria-label="Play video: Do Mice Repellent Pouches Work? How and Where They Fit in 48 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-do-mice-repellent-pouches-work-800.webp" alt="Clean, organized garage storage area free of rodent activity." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do Mice Repellent Pouches Work? How and Where They Fit (48 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Do Mice Repellent Pouches Work? How and Where They Fit";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Option | How it works | Best for | Good to know |
 | --- | --- | --- | --- |
 | Scented pouches (RepelNest) | Releases plant-based aromatic oils that deter rodents | Garages, attics, RVs, and storage closets | Simple pouch placement with zero poisons or messy cleanup |
