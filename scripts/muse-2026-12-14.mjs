@@ -11,9 +11,7 @@ const root = process.cwd();
 const IMG = path.join(root, "src/assets/images");
 const HEROES = path.join(root, "scripts/muse-heroes");
 
-const items = [
-  { slug: "is-a-mini-dehumidifier-worth-it", scenes: ["hero","condensation","closet","rv",null,"hygrometer","final"], productImg: "products/drydon.webp" },
-];
+const items = []; // add { slug, scenes, productImg } for a new article batch
 
 function decode(slug, name) {
   const p = path.join(HEROES, `${slug}-${name}.b64.txt`);
