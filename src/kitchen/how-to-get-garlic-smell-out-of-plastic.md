@@ -263,7 +263,7 @@ Keep one or two containers dedicated to garlic, onion, curry, and fish. Store li
 
 ## Where the Katori titanium cutting board fits
 
-Much garlic smell starts at the cutting board, where juice gets pressed into plastic or wood before food ever reaches a container. The Katori titanium cutting board in our catalog has a smooth, non-porous surface that is easy to wash: garlic and onion juices stay on the face and rinse off with hot, soapy water, with no oiling routine. It is low-absorption and straightforward to clean after pungent prep, and the slim metal board stores easily. Check the size, what is included, and the care instructions on the seller's current page before you decide. [See the current Katori offer](https://www.clickomundo.com/J2D6CNH/546X6MD/){:rel="sponsored nofollow noopener" target="_blank"} for the current details.
+Much garlic smell starts at the cutting board, where juice gets pressed into plastic or wood before food ever reaches a container. The Katori titanium cutting board in our catalog has a smooth, non-porous surface that is easy to wash: garlic and onion juices stay on the face and rinse off with hot, soapy water, with no oiling routine. It is low-absorption and straightforward to clean after pungent prep, and the slim metal board stores easily. Check the size, what is included, and the care instructions on the seller's current page before you decide. <a href="https://www.clickomundo.com/J2D6CNH/546X6MD/" rel="sponsored nofollow noopener" target="_blank">See the current Katori offer</a> for the current details.
 
 {% product "katori" %}
 
