@@ -248,6 +248,29 @@ const products = {
     height: 800,
     caption: "Seller photo. Appearance and included items can vary.",
   },
+  pestpulse: {
+    name: "PestPulse ultrasonic pest repellent",
+    summary:
+      "A plug-in ultrasonic pest repellent designed to emit sound pulses that mimic predator patterns and automatically adjust frequency over time, with no sprays or bait.",
+    points: [
+      "It is a silent, plug-and-play indoor unit: you plug it into an outlet and leave it running.",
+      "The sound is described as undetectable to humans and most household pets.",
+      "A 30-day money-back guarantee is stated on the offer. See the current pack options and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/8CCBXCB/",
+    rules: MEDIASCALERS_RULES,
+    geo: "US",
+    cta: "See the current PestPulse offer",
+    image: "/assets/images/products/pestpulse.webp",
+    alt: "Seller photo of a white plug-in PestPulse unit with a front button and a small green indicator light",
+    width: 800,
+    height: 800,
+    caption: "Seller photo. Package details can change.",
+    coverageHold: true,
+    coverageHoldReason:
+      "Ultrasonic repeller offer blocked on Dec 17, 2026: its article was removed and every queued PestPulse topic is skipped (blocked: ultrasonic/pestpulse). Held until the offer is unblocked.",
+  },
+
   seesprox: {
     name: "SEES ProX leaf blower",
     summary:
