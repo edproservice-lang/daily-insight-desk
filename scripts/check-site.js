@@ -37,7 +37,8 @@ for (const file of files) {
   }
 }
 
-const htmlFiles = files.filter((file) => file.endsWith(".html"));
+// MyWOT ownership verification files are plain tokens, not pages.
+const htmlFiles = files.filter((file) => file.endsWith(".html") && !/\/mywot[0-9a-f]+\.html$/.test(file));
 const pages = new Map();
 
 for (const file of htmlFiles) {
