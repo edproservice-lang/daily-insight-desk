@@ -1,4 +1,4 @@
-// Muse 2026-12-18: assemble hero/mid/Web Story images for the new Daily
+// Muse 2026-12-19: assemble hero/mid/Web Story images for the new Daily
 // article from base64 scene images pushed as text (connector is text-only).
 // Keeps the calculator tool-image step and the social JPEG guarantee from
 // the main version of this script. Workflow builds + commits the binaries.
@@ -12,8 +12,9 @@ const IMG = path.join(root, "src/assets/images");
 const HEROES = path.join(root, "scripts/muse-heroes");
 
 const items = [
-  { slug: "how-to-get-garlic-smell-out-of-plastic", scenes: ["hero", "silicone", "baking-soda", "lemon", null, "sunlight", "final"], productImg: "products/katori.webp" },
-  { slug: "are-electrolyzed-water-cleaners-safe-on-granite", scenes: ["hero", "closeup", "spot-test", "marble", null, "microfiber", "final"], productImg: "products/ionclear-spray.webp" },
+  { slug: "rolling-knife-sharpener-vs-pull-through", scenes: ["hero", "angle", "disc", "prep", null, "drawer", "final"], productImg: "products/katusharp.webp" },
+  { slug: "best-foaming-toilet-bowl-cleaner", scenes: ["hero", "ring", "bathroom", "rim", null, "sink", "final"], productImg: "products/fuugu.webp" },
+  { slug: "best-cordless-mini-leaf-blower", scenes: ["porch", "snow", "driveway", "hero", null, "garage", "final"], productImg: "products/seesprox.webp" },
 ];
 
 function decode(slug, name) {
