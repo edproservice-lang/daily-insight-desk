@@ -131,6 +131,31 @@ autowriter:
 
 To sanitize a wooden cutting board after raw meat, poultry, or seafood, wash it first with hot, soapy water and rinse it clean. Then flood the surface with a solution of 1 tablespoon of unscented liquid chlorine bleach in 1 gallon of water, let it stand several minutes, rinse, and dry it completely.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=JIhkFiwLjpo" rel="nofollow noopener" data-yt="JIhkFiwLjpo" aria-label="Play video: How to Sanitize a Wooden Cutting Board in 60 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-sanitize-a-wooden-cutting-board-800.webp" alt="A clean wooden cutting board with light knife marks on the face" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Sanitize a Wooden Cutting Board (60 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Sanitize a Wooden Cutting Board";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "katori", "intro" %}
 
 ## Clean first, then sanitize

@@ -127,6 +127,31 @@ autowriter:
 
 To store garden tools so they don't rust, scrape or rinse off all soil, dry the metal completely, and wipe bare steel with a lightly oiled rag. Then hang the tools on a rack or hooks in a dry shed or garage, so blades and wooden handles never sit on damp soil or concrete.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=RWqb44XL2TI" rel="nofollow noopener" data-yt="RWqb44XL2TI" aria-label="Play video: How to Store Garden Tools So They Don&#x27;t Rust in 44 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-store-garden-tools-so-they-dont-rust-800.webp" alt="Illustration of a scrub brush, pruning shears, a coiled hose, and a terracotta pot on a wooden bench" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Store Garden Tools So They Don't Rust (44 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Store Garden Tools So They Don't Rust";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 That is the whole routine. Extension guides from Oregon, North Carolina, Nevada, and California give the same four steps in slightly different words: clean, dry, oil, store dry. The rest of this guide is how to do each one quickly enough that you actually keep doing it.
 
 {% affiliateBanner "jetstrike", "intro" %}

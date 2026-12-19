@@ -130,6 +130,31 @@ autowriter:
 
 A solid titanium cutting board can often go in the dishwasher, but only when the maker of that board says it can. The metal does not drink water, and it does not rust the way a carbon-steel knife can. That is not a blanket permission slip for every board with “titanium” in the name.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=LLt6alf1w_M" rel="nofollow noopener" data-yt="LLt6alf1w_M" aria-label="Play video: Are Titanium Cutting Boards Dishwasher Safe? in 41 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-are-titanium-cutting-boards-dishwasher-safe-800.webp" alt="Illustration of a wooden cutting board, a bowl of lemons, and a linen towel on a stone counter" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Are Titanium Cutting Boards Dishwasher Safe? (41 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Are Titanium Cutting Boards Dishwasher Safe?";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 Handles, silicone feet, coatings, and wood or plastic rims are not the same material as the face. They are why two boards that look alike can have two different care notes. Follow the care instructions on the current seller page rather than inventing a dishwasher rating for a board that page does not clearly rate.
 
 The ordinary wash is still the one the [USDA’s Food Safety and Inspection Service](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards) describes for cutting boards in general: hot, soapy water after each use, then a rinse and a dry. The machine is a convenience, not a substitute for that habit, and it does not settle the other titanium question. A hard metal face is still a poor everyday chopping surface if you care about the knife, which is the subject of the [titanium cutting board guide](/kitchen/do-titanium-cutting-boards-dull-knives/).
