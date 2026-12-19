@@ -675,6 +675,33 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "rolling-knife-sharpener-vs-pull-through",
+      "file": "src/assets/images/guide-rolling-knife-sharpener-vs-pull-through-1600.webp",
+      "sha256": "90bef9a13c777c037474260e5f0cceeaeabab4fc69833b12b26ab2c2efb972d0",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-foaming-toilet-bowl-cleaner",
+      "file": "src/assets/images/guide-best-foaming-toilet-bowl-cleaner-1600.webp",
+      "sha256": "bb27b65276f3d5a0fe0b90c0bb8041357c54e9bc8f3dc14574ee94a7fa27b05a",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-cordless-mini-leaf-blower",
+      "file": "src/assets/images/guide-best-cordless-mini-leaf-blower-1600.webp",
+      "sha256": "bb5167a41624fc41218d19ad70ed9cc08ba2ec738c5a84e115708d303e82ea2a",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
