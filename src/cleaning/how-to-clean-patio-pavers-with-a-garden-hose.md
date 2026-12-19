@@ -129,6 +129,31 @@ autowriter:
 
 Sweep the patio dry. Wet it. Scrub it in sections with a stiff plastic brush and a bucket of water with a little mild detergent. Rinse with a wide spray held low and aimed across the pavers, toward the edge where water already drains. Let it dry, then sweep sand back into any joint that came up short.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=K55-GDS5xow" rel="nofollow noopener" data-yt="K55-GDS5xow" aria-label="Play video: How to Clean Patio Pavers With a Garden Hose in 41 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-clean-patio-pavers-with-a-garden-hose-800.webp" alt="A garden path of light gray paving stones beside a lawn and a hedge" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Clean Patio Pavers With a Garden Hose (41 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Clean Patio Pavers With a Garden Hose";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 That handles [dust, pollen, mud](/cleaning/how-to-clean-pollen-off-outdoor-furniture/), and most of the gray film on a patio that gets used. It does not dissolve set-in oil, and it does not fix moss that keeps coming back because the spot is shady and damp. The hose is the rinse. The brush does the cleaning. Anyone selling the hose as the whole answer is selling the nozzle.
 
 {% affiliateBanner "jetstrike", "intro" %}
