@@ -130,6 +130,31 @@ autowriter:
 
 You can sharpen knives without a whetstone by using the unglazed bottom rim of a ceramic mug, a honing steel for quick touch-ups, fine-grit sandpaper taped to a flat board, or a manual rolling sharpener that locks your blade at a consistent angle. The rolling sharpener is the easiest way to get a consistent, razor-sharp edge at home.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=tJOOr31w0ao" rel="nofollow noopener" data-yt="tJOOr31w0ao" aria-label="Play video: How to Sharpen Knives Without a Whetstone in 47 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-sharpen-knives-without-a-whetstone-800.webp" alt="A close-up view of a kitchen knife being sharpened on a counter." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Sharpen Knives Without a Whetstone (47 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Sharpen Knives Without a Whetstone";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "cloedar", "intro" %}
 
 ## Why skipping traditional stones is easier than you think
