@@ -702,6 +702,33 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "is-a-finger-hole-chef-knife-easier-to-control",
+      "file": "src/assets/images/guide-is-a-finger-hole-chef-knife-easier-to-control-1600.webp",
+      "sha256": "0b123b0c0e4ef545fb47f480fe0409bad809cc5f97d6bfd77d8703d9be14f8d4",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-window-cleaning-robot",
+      "file": "src/assets/images/guide-best-window-cleaning-robot-1600.webp",
+      "sha256": "43e2093ff0f4a21b68584632f6aae3b218bce5dc9979231b6a293c4cf6364a77",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-garden-hose-nozzle-for-high-pressure",
+      "file": "src/assets/images/guide-best-garden-hose-nozzle-for-high-pressure-1600.webp",
+      "sha256": "89f771e69542a8f4f64903955c1357915a2e460783851ecc8ce296fabf26836d",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
