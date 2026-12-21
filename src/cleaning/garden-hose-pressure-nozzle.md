@@ -2,14 +2,14 @@
 layout: layouts/article.njk
 tags: guide
 title: Do Garden Hose “Pressure” Nozzles Actually Work?
-metaTitle: "High Pressure Hose Nozzle & Attachment: Do They Work? (2026)"
-description: "High pressure hose nozzle and hose attachment guide: how a focused stream rinses patios, cars, and furniture, and what the JetStrike hose wand adds."
+metaTitle: "Best High-Pressure Garden Hose Nozzle & Attachment (2026)"
+description: "Find the most powerful garden hose nozzle and high-pressure attachment for patios, cars, and siding—what hose water pressure can clean and JetStrike tips."
 dek: A nozzle can focus the water already in your hose. It cannot turn that hose into a pressure washer. Here is the difference, and what to do with it on a real patio.
 silo: cleaning
 siloName: Cleaning
 authorId: emma-collins
 date: 2026-11-18
-updated: 2026-12-09
+updated: 2026-12-21
 readTime: 8 min read
 hero: /assets/images/guide-hose
 heroHeight: 900

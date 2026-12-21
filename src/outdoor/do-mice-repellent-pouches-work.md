@@ -2,14 +2,14 @@
 layout: layouts/article.njk
 tags: guide
 title: Do Mice Repellent Pouches Work? How and Where They Fit
-metaTitle: "Do Mouse Repellent Pouches Work? How & Where to Use Them"
-description: Do mice repellent pouches work? Discover how botanical pouches deter rodents in enclosed spaces, where to place them, and how RepelNest pouches fit your home.
+metaTitle: "Do Mouse Repellent Pouches Work? Where to Place Them (2026)"
+description: "Do mouse repellent pouches work? Learn how natural botanical bags deter rodents, exact placement spots for garages and pantries, and how RepelNest fits."
 dek: A practical look at botanical scent pouches, where they deter rodents effectively, and how to use them without poison or messy traps.
 silo: outdoor
 siloName: Outdoor
 authorId: nate-brooks
 date: 2026-11-29
-updated: 2026-12-10
+updated: 2026-12-21
 readTime: 7 min read
 hero: /assets/images/guide-do-mice-repellent-pouches-work
 heroHeight: 900
