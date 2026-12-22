@@ -128,6 +128,31 @@ autowriter:
 
 The best wall mounted space heater combines rapid ceramic heating, simple installation, and robust automatic safety shut-offs. For quick supplemental warmth without cutting drywall or running dedicated electrical circuits, compact plug-in models equipped with mounting kits provide versatile solutions for everyday living spaces.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=MFcB-ojar3Y" rel="nofollow noopener" data-yt="MFcB-ojar3Y" aria-label="Play video: Best Wall Mounted Space Heater: Options and Practical Setup Guide in 51 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-best-wall-mounted-space-heater-800.webp" alt="Modern electric wall heater mounted neatly on an interior living room wall" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Best Wall Mounted Space Heater: Options and Practical Setup Guide (51 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Best Wall Mounted Space Heater: Options and Practical Setup Guide";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Option | How it works | Best for | Good to know |
 | --- | --- | --- | --- |
 | Plug-in ceramic heater | Internal ceramic plates warm air pushed outward with 360° circulation | Small to medium rooms, quick no-wiring wall installs | Plugs directly into standard wall outlets with no venting needed |
