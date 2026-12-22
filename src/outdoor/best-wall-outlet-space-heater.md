@@ -130,6 +130,31 @@ autowriter:
 
 The best wall outlet space heater provides fast ceramic warmth, plugs directly into a standard receptacle without cords, and includes essential auto-shutoff features. For heating compact spaces up to 12 square meters, a ceramic model with digital temperature settings, a timer, and remote control offers the most dependable balance of convenience and spot comfort.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=VIuhDVBLum4" rel="nofollow noopener" data-yt="VIuhDVBLum4" aria-label="Play video: Best Wall Outlet Space Heater: Compact Heating Guide in 46 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-best-wall-outlet-space-heater-800.webp" alt="A warm and inviting modern living room kept comfortable with supplemental heating" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Best Wall Outlet Space Heater: Compact Heating Guide (46 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Best Wall Outlet Space Heater: Compact Heating Guide";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Option Type | Heating Method | Best For |
 | --- | --- | --- |
 | Plug-in ceramic heater | Internal ceramic heating plates with small fan | Spot warming rooms, home offices, and dens |
