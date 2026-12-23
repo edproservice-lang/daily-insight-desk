@@ -133,6 +133,30 @@ faq:
 
 Yes. A titanium cutting board dulls knives faster than a wood or plastic board. The same is true of glass, stone, and other metal boards. The surface is harder than the knife edge, so the edge is what wears, not the board.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=ULoK42yLb1k" rel="nofollow noopener" data-yt="ULoK42yLb1k" aria-label="Play video: Do Titanium Cutting Boards Dull Knives? in 33 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-boards-800.webp" alt="Illustration of a wood cutting board, a white plastic board, and a metal board on a stone counter beside a chef’s knife" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do Titanium Cutting Boards Dull Knives? (33 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Do Titanium Cutting Boards Dull Knives?";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 The other half of the advertisement is also true, and it is why these boards sell. A metal board is easy to rinse. It does not drink [garlic juice the way](/kitchen/how-to-get-garlic-smell-out-of-cutting-board/) a dry wood board can, and it does not ask you to [oil it](/kitchen/how-often-to-oil-a-wood-cutting-board/). Easy to clean is a real household benefit. It does not cancel the knife.
 
 For everyday chopping, use wood or plastic. Keep a hard board, if you want one at all, for the jobs that are mostly a platter: bread you are not sawing for long, or food you are arranging rather than cutting. That is the recommendation from the reporting below, and it is the recommendation of this desk. Serious Eats ran the knife test on a titanium board that is not the Katori board mentioned later. If the edge is already gone, the [rolling knife sharpener guide](/kitchen/are-rolling-knife-sharpeners-good/) is the next kitchen question, and the rest of these notes live on the [kitchen shelf](/kitchen/).

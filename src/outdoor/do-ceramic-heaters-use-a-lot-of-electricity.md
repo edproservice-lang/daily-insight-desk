@@ -126,6 +126,30 @@ autowriter:
 
 Do ceramic heaters use a lot of electricity? Standard electric space heaters draw up to 1,500 watts, which can add up if left running continuously. However, ceramic heaters convert nearly all drawn power directly into usable heat, making them highly efficient for zone-heating small spaces instead of warming an entire house.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=ePC1MfPrSnM" rel="nofollow noopener" data-yt="ePC1MfPrSnM" aria-label="Play video: Do Ceramic Heaters Use a Lot of Electricity? Efficiency Guide in 54 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-do-ceramic-heaters-use-a-lot-of-electricity-800.webp" alt="A modern ceramic space heater operating in a cozy home room setting" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do Ceramic Heaters Use a Lot of Electricity? Efficiency Guide (54 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Do Ceramic Heaters Use a Lot of Electricity? Efficiency Guide";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Heating Strategy | Power Draw & Method | Best For | Good to Know |
 | --- | --- | --- | --- |
 | Zone Space Heating | 400W–1500W instant ceramic heat | Warming an occupied small room | Saves energy by lowering central thermostat |
