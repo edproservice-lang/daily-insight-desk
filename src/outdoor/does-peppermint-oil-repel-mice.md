@@ -132,6 +132,30 @@ autowriter:
 
 Peppermint oil can make a small, enclosed space less inviting to mice, because its strong menthol scent works against their keen sense of smell. Open oil fades quickly and needs frequent refreshing. Slow-release botanical pouches such as RepelNest are designed to keep a steadier scent barrier in garages, attics, and stored vehicles, with no oily mess.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=_mgto5TARv4" rel="nofollow noopener" data-yt="_mgto5TARv4" aria-label="Play video: Does Peppermint Oil Repel Mice? Oil vs. Pouches in 52 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-does-peppermint-oil-repel-mice-800.webp" alt="Fresh mint leaves beside small glass bottles of essential oil on a white table" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Does Peppermint Oil Repel Mice? Oil vs. Pouches (52 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Does Peppermint Oil Repel Mice? Oil vs. Pouches";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Feature | Liquid Peppermint Oil | Mouse Repellent Pouches |
 | --- | --- | --- |
 | **Primary Mechanism** | High-concentration liquid mist or soaked cotton | Granular botanical blend in breathable pouch |

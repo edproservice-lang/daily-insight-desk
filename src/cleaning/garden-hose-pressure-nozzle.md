@@ -131,6 +131,30 @@ faq:
 
 A garden-hose “pressure” nozzle works when the job is a rinse. It puts the water you already pay for into a shape you can aim: a fan for a patio, a stream for mud on a boot, a softer spray for leaves on a chair. That is useful every week of the year.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=GXbdK9by7FQ" rel="nofollow noopener" data-yt="GXbdK9by7FQ" aria-label="Play video: Do Garden Hose “Pressure” Nozzles Actually Work? in 39 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-hose-800.webp" alt="Illustration of a brass outdoor spigot and a hose nozzle rinsing damp brick pavers" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do Garden Hose “Pressure” Nozzles Actually Work? (39 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Do Garden Hose “Pressure” Nozzles Actually Work?";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 It does not work when the ad is selling you a pressure washer. A pressure washer is a machine with a pump. The pump is the whole product. A nozzle on the end of a hose has no pump. It cannot raise the pressure your city, your well, or your home’s plumbing already delivers. If a page, including a page about a nozzle we link below, calls that attachment a pressure washer, read the claim as marketing.
 
 The distinction does not require a brand-by-brand gauge test. One tool adds energy. The other only organizes the flow.

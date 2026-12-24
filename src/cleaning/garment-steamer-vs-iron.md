@@ -131,6 +131,30 @@ faq:
 
 A handheld steamer vs. iron comparison comes down to the job in front of you. A handheld steamer is faster for one shirt on a hanger, knits, and a dress out of a suitcase. An iron still wins on crisp creases, pressed dress shirts, and a full pile of laundry. Choose by what you wear most days.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=-xIv_XUl9mI" rel="nofollow noopener" data-yt="-xIv_XUl9mI" aria-label="Play video: Handheld Steamer vs. Iron Comparison: When Each One Wins in 40 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-steamer-800.webp" alt="Seller photo of a stainless handheld garment steamer with a round mode display and a flat pressing plate" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Handheld Steamer vs. Iron Comparison: When Each One Wins (40 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Handheld Steamer vs. Iron Comparison: When Each One Wins";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 If you only own one, choose based on what you wear. Mostly casual, soft, and unstructured clothes point to a steamer. Dress shirts and creased trousers every workday point to an iron. Good Housekeeping’s cleaning lab, which tests both, says having both gives you the most options.
 
 Handheld 2-in-1 models, like the Rowelle portable steamer covered below, add a small heated plate so you can press a collar or hem without setting up a board. That closes part of the gap, not all of it. What we say about it is based on the maker’s specs and on how this type of tool works.
