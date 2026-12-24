@@ -126,6 +126,30 @@ autowriter:
 
 How long mouse repellent pouches last depends on airflow, humidity, and temperature. Enclosed spaces like closets preserve essential oils longer, while drafty garages or engine bays exhaust scents faster. Replacing pouches on a regular schedule, and whenever the fragrance fades, maintains strong protection. Understanding how long mouse repellent pouches last helps keep your space continuously protected.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=YVGjUzIFLZ8" rel="nofollow noopener" data-yt="YVGjUzIFLZ8" aria-label="Play video: How Long Do Mouse Repellent Pouches Last? Lifespan Guide in 58 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-long-do-mouse-repellent-pouches-last-800.webp" alt="A mouse repellent scent pouch sitting on a wooden storage shelf in an organized home garage." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How Long Do Mouse Repellent Pouches Last? Lifespan Guide (58 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How Long Do Mouse Repellent Pouches Last? Lifespan Guide";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Repellent Type | How it Works | Best For | Good to Know |
 | --- | --- | --- | --- |
 | Essential Oil Pouches | Emits botanical scents that disrupt rodent smell sensors | Enclosed rooms, RVs, car engines, storage totes | High airflow reduces scent duration, so pouches need replacing sooner |
