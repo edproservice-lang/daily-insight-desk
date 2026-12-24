@@ -1441,7 +1441,7 @@
     {
       "id": "fountain-worth-it",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "cleaning",
       "topic": "Is a stainless steel pet fountain worth it?",
       "keyword": "is a stainless steel pet fountain worth it",
@@ -1455,7 +1455,10 @@
         "autocomplete": true,
         "checkedAt": "2026-12-12T00:32:09.986-03:00"
       },
-      "pillar": "fountain-best-stainless"
+      "pillar": "fountain-best-stainless",
+      "slug": "is-a-stainless-steel-pet-fountain-worth-it",
+      "url": "/cleaning/is-a-stainless-steel-pet-fountain-worth-it/",
+      "date": "2026-12-24"
     },
     {
       "id": "blower-best-mini",
@@ -1635,7 +1638,7 @@
     {
       "id": "board-titanium-vs-wood-plastic",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "kitchen",
       "topic": "Titanium vs. wood vs. plastic cutting boards: which fits your kitchen?",
       "keyword": "titanium cutting board vs wood vs plastic",
@@ -1648,12 +1651,15 @@
         "bing": 0,
         "autocomplete": true,
         "checkedAt": "2026-12-12T00:28:21.284-03:00"
-      }
+      },
+      "slug": "titanium-cutting-board-vs-wood-vs-plastic",
+      "url": "/kitchen/titanium-cutting-board-vs-wood-vs-plastic/",
+      "date": "2026-12-24"
     },
     {
       "id": "dehumidifier-peltier-vs-compressor",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "outdoor",
       "topic": "Peltier dehumidifier vs. compressor",
       "keyword": "peltier dehumidifier vs compressor",
@@ -1667,7 +1673,10 @@
         "autocomplete": true,
         "checkedAt": "2026-12-12T00:27:36.703-03:00"
       },
-      "pillar": "dehumidifier-best-mini"
+      "pillar": "dehumidifier-best-mini",
+      "slug": "peltier-dehumidifier-vs-compressor",
+      "url": "/outdoor/peltier-dehumidifier-vs-compressor/",
+      "date": "2026-12-24"
     },
     {
       "id": "sharpener-vs-electric",
