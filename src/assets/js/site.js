@@ -64,4 +64,34 @@
       }
     });
   });
+
+  // Video facade (fix 2026-12-25): the facade is a plain link to YouTube
+  // for no-JS readers, but with JS the click must play inline inside the
+  // article instead of sending the visitor to YouTube. The iframe only
+  // loads on click (light embed) and rel=0 keeps related videos to the
+  // channel's own uploads.
+  document.querySelectorAll(".yt-facade a[data-yt], a.yt-play[data-yt]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      var id = link.getAttribute("data-yt");
+      if (!id) return;
+      event.preventDefault();
+      var box = link.closest ? link.closest(".yt-facade") : null;
+      if (!box) box = link.parentElement;
+      if (!box) return;
+      var iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&playsinline=1&rel=0";
+      iframe.title = link.getAttribute("aria-label") || "Video";
+      iframe.setAttribute("allow", "accelerometer; autoplay; encrypted-media; picture-in-picture; web-share");
+      iframe.setAttribute("allowfullscreen", "");
+      iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+      iframe.style.width = "100%";
+      iframe.style.height = "100%";
+      iframe.style.border = "0";
+      iframe.style.display = "block";
+      box.textContent = "";
+      box.appendChild(iframe);
+    });
+  });
+
 })();
+
