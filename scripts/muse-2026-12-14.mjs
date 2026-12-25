@@ -43,6 +43,13 @@ const registryPath = path.join(root, "scripts/autowriter/hero-registry.json");
 const registry = JSON.parse(fs.readFileSync(registryPath, "utf8"));
 
 for (const it of items) {
+  // Idempotent re-runs: after a batch is assembled its b64 inputs are
+  // removed, so a later muse/** push (e.g. a date-only fix) must skip
+  // items whose images already exist instead of failing on decode.
+  if (!fs.existsSync(path.join(HEROES, `${it.slug}-hero.b64.txt`))) {
+    console.log("skip already assembled:", it.slug);
+    continue;
+  }
   const heroBuf = decode(it.slug, "hero");
   const base = path.join(IMG, `guide-${it.slug}`);
   await cropTo(heroBuf, `${base}-1600.webp`, 1600, 900);

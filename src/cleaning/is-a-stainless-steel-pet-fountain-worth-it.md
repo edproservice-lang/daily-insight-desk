@@ -7,8 +7,8 @@ description: "Is a stainless steel pet fountain worth it? Yes, if you will clean
 dek: "The steel is not magic. It is a smooth drinking surface that stays easier to wash than scratched plastic, paired with moving water some pets prefer. Here is when that trade pays."
 silo: cleaning
 siloName: Cleaning
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-25
+updated: 2026-12-25
 readTime: 9 min read
 authorId: emma-collins
 hero: /assets/images/guide-is-a-stainless-steel-pet-fountain-worth-it

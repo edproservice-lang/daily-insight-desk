@@ -7,8 +7,8 @@ description: "Peltier dehumidifier vs compressor comes down to space: a quiet ch
 dek: "Both boxes promise drier air, but they work at completely different scales. Match the technology to the size of the space and the choice gets easy."
 silo: outdoor
 siloName: Outdoor
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-25
+updated: 2026-12-25
 readTime: 9 min read
 authorId: nate-brooks
 hero: /assets/images/guide-peltier-dehumidifier-vs-compressor
