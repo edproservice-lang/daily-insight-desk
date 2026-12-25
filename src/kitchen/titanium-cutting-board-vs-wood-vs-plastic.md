@@ -7,8 +7,8 @@ description: "Titanium cutting board vs wood vs plastic: how the three materials
 dek: "No board wins every category. Wood is kindest to knives, plastic is cheap and easy to color-code, and titanium asks for almost no upkeep. Here is how to pick."
 silo: kitchen
 siloName: Kitchen
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-25
+updated: 2026-12-25
 readTime: 9 min read
 authorId: emma-collins
 hero: /assets/images/guide-titanium-cutting-board-vs-wood-vs-plastic
