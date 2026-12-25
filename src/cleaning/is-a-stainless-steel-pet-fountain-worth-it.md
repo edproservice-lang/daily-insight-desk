@@ -146,6 +146,30 @@ video:
 
 Yes, a stainless steel pet fountain is worth it if you will clean it regularly and your pet shows any interest in moving water. The steel buys a smooth drinking surface that resists scratches and odors, shows residue at a glance, and wipes clean faster than plastic that has gone hazy. It does not buy a maintenance-free bowl. Rinse every few days, wash the parts about once a week, swap the filter on schedule, and the fountain earns its floor space.
 
+<figure class="frame mid-figure">
+<div class="yt-facade yt-facade--presenter" style="position:relative;aspect-ratio:9/16;max-width:400px;margin:0 auto;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=U6GM14v0tz8" rel="nofollow noopener" data-yt="U6GM14v0tz8" aria-label="Play video: Is a Stainless Steel Pet Fountain Worth It? The Cleaning Trade in 50 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-is-a-stainless-steel-pet-fountain-worth-it-800.webp" alt="Tabby cat drinking from a round stainless steel pet fountain on a bright kitchen floor" width="720" height="1280" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Is a Stainless Steel Pet Fountain Worth It? The Cleaning Trade in 50 seconds, presented by Maya, a virtual presenter. Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Is a Stainless Steel Pet Fountain Worth It? The Cleaning Trade";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "fountail", "intro" %}
 
 ## Key facts to check first
