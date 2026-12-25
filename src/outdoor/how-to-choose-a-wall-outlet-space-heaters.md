@@ -128,6 +128,30 @@ autowriter:
 
 To understand how to choose a wall outlet space heater, focus on ceramic heating efficiency, certified safety shut-offs, and room size matching. Select a direct plug-in ceramic unit designed for compact areas up to 12 square meters that includes an adjustable thermostat, automatic overheat protection, and simple plug-and-play operation for reliable supplementary warmth.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=bawdGs9t5co" rel="nofollow noopener" data-yt="bawdGs9t5co" aria-label="Play video: How to Choose a Wall Outlet Space Heater: Complete Setup Guide in 51 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-choose-a-wall-outlet-space-heaters-800.webp" alt="Compact white wall outlet space heater warming a modern room" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Choose a Wall Outlet Space Heater: Complete Setup Guide (51 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Choose a Wall Outlet Space Heater: Complete Setup Guide";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Heater Style | Heating Method | Best Use Case |
 | --- | --- | --- |
 | Wall Outlet Ceramic | Ceramic plates with internal fan | Small bedrooms, bathrooms, and home offices |

@@ -128,6 +128,30 @@ autowriter:
 
 To learn how to clean pollen off outdoor furniture safely, start by dry-brushing or vacuuming loose powder before adding water. Next, wash surfaces with warm water and mild dish soap using a microfiber cloth or soft sponge. Finally, rinse thoroughly with fresh water and allow everything to air-dry completely under full sun.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=w8JAjz7z_Hs" rel="nofollow noopener" data-yt="w8JAjz7z_Hs" aria-label="Play video: How to Clean Pollen Off Outdoor Furniture Without Ruining It in 51 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-clean-pollen-off-outdoor-furniture-800.webp" alt="A modern slatted outdoor armchair on a sunny stone terrace." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Clean Pollen Off Outdoor Furniture Without Ruining It (51 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Clean Pollen Off Outdoor Furniture Without Ruining It";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 Tree, weed, and grass pollen sticks aggressively to tables, chairs, and cushions. During heavy spring blooms, airborne dust settles overnight, bonding with morning dew and atmospheric grime. If you let that film sit, organic moisture encourages mildew growth and can stain delicate outdoor fabrics.
 
 Cleaning outdoor living spaces does not require harsh chemical solvents. With the right technique, standard household supplies, and proper rinsing pressure, you can quickly restore your deck set to pristine condition.
