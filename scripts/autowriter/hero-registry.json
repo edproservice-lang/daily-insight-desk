@@ -729,6 +729,33 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "is-a-stainless-steel-pet-fountain-worth-it",
+      "file": "src/assets/images/guide-is-a-stainless-steel-pet-fountain-worth-it-1600.webp",
+      "sha256": "db8b98ac435171f4295a71b82605dc06cb0b0c26aa1bea010f74346a8c69e0b2",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "peltier-dehumidifier-vs-compressor",
+      "file": "src/assets/images/guide-peltier-dehumidifier-vs-compressor-1600.webp",
+      "sha256": "620b49fa500a1fc38de81449316e7acab989798d5e905cd2b55348dd166574cf",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "titanium-cutting-board-vs-wood-vs-plastic",
+      "file": "src/assets/images/guide-titanium-cutting-board-vs-wood-vs-plastic-1600.webp",
+      "sha256": "8bb1e5abda46378a3d62fcb3b6abbeed8afa9939e57cd4dc87a7d90cd6afcd49",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
