@@ -1,4 +1,4 @@
-// Muse 2026-12-24: assemble hero/mid/Web Story images for the new Daily
+// Muse 2026-12-26: assemble hero/mid/Web Story images for the new Daily
 // article from base64 scene images pushed as text (connector is text-only).
 // Keeps the calculator tool-image step and the social JPEG guarantee from
 // the main version of this script. Workflow builds + commits the binaries.
@@ -12,9 +12,9 @@ const IMG = path.join(root, "src/assets/images");
 const HEROES = path.join(root, "scripts/muse-heroes");
 
 const items = [
-  { slug: "is-a-stainless-steel-pet-fountain-worth-it", scenes: ["hero", "flow", "pets", "filter", null, "wireless", "final"], productImg: "products/fountail.webp" },
-  { slug: "peltier-dehumidifier-vs-compressor", scenes: ["hero", "closet", "rv", "tank", null, "bedroom", "final"], productImg: "products/drydon.webp" },
-  { slug: "titanium-cutting-board-vs-wood-vs-plastic", scenes: ["compare", "wood", "plastic", "rinse", null, "hero", "final"], productImg: "products/katori.webp" }
+  { slug: "is-a-uv-c-toilet-light-worth-it", scenes: ["hero", "s2", "s3", "s4", null, "s6", "s7"], productImg: "products/lidvio.webp" },
+  { slug: "rolling-knife-sharpener-vs-electric", scenes: ["hero", "s2", "s3", "s4", null, "s6", "s7"], productImg: "products/cloedar-holkeem.webp" },
+  { slug: "do-mini-leaf-blowers-work", scenes: ["hero", "s2", "s3", "s4", null, "s6", "s7"], productImg: "products/seesprox.webp" }
 ];
 
 function decode(slug, name) {
