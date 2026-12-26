@@ -1300,7 +1300,7 @@
     {
       "id": "uv-toilet-worth-it",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "cleaning",
       "topic": "Is a UV-C toilet light worth it?",
       "keyword": "uv-c toilet light worth it",
@@ -1681,7 +1681,7 @@
     {
       "id": "sharpener-vs-electric",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "kitchen",
       "topic": "Rolling knife sharpener vs. electric sharpener",
       "keyword": "rolling knife sharpener vs electric",
@@ -1872,7 +1872,7 @@
     {
       "id": "blower-do-they-work",
       "type": "guide",
-      "status": "todo",
+      "status": "done",
       "silo": "outdoor",
       "topic": "Do mini leaf blowers work?",
       "keyword": "do mini leaf blowers work",
