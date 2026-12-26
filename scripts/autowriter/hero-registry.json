@@ -756,6 +756,33 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "is-a-uv-c-toilet-light-worth-it",
+      "file": "src/assets/images/guide-is-a-uv-c-toilet-light-worth-it-1600.webp",
+      "sha256": "c3d232b86011c5716dacf5a61656e8beb88ef73ca86c119d1077ea7d31ac7422",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "rolling-knife-sharpener-vs-electric",
+      "file": "src/assets/images/guide-rolling-knife-sharpener-vs-electric-1600.webp",
+      "sha256": "2dcb58f28961b817feb4bd6a9f25db69f65f8dff18f377d81c6c31463c2fc211",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "do-mini-leaf-blowers-work",
+      "file": "src/assets/images/guide-do-mini-leaf-blowers-work-1600.webp",
+      "sha256": "bb2e4671e86f9ebb8f1401998bd387b94ba07005886fee7728dda7bc7b575295",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
