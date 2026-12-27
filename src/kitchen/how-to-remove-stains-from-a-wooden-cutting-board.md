@@ -131,6 +131,30 @@ autowriter:
 
 To remove stains from a wooden cutting board, sprinkle coarse salt, rub the surface with a cut lemon, and let it sit for five minutes before scraping and rinsing. A baking-soda paste lifts leftover marks. Wash with soapy water, dry the board on edge, and oil it once it is fully dry.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=soTxsbvhSKY" rel="nofollow noopener" data-yt="soTxsbvhSKY" aria-label="Play video: How to Remove Stains From a Wooden Cutting Board in 53 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-remove-stains-from-a-wooden-cutting-board-800.webp" alt="A cleaver cutting a lemon on a wooden cutting board" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Remove Stains From a Wooden Cutting Board (53 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "How to Remove Stains From a Wooden Cutting Board";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "katori", "intro" %}
 
 ## Why wooden cutting boards stain
