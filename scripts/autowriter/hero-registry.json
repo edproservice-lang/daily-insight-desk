@@ -783,6 +783,33 @@
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
+    },
+    {
+      "slug": "is-a-portable-garment-steamer-worth-it",
+      "file": "src/assets/images/guide-is-a-portable-garment-steamer-worth-it-1600.webp",
+      "sha256": "2fb9982da8fb40cb8853c9840190a6526b57df24e603384ca5cc7c74d7ec7a70",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-portable-evaporative-cooler-for-bedroom",
+      "file": "src/assets/images/guide-best-portable-evaporative-cooler-for-bedroom-1600.webp",
+      "sha256": "5fa37d6afea64cf658a1fc8572cba4705c3247e20806df8701a0c760000b9ef9",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "are-titanium-cutting-boards-hard-on-knives",
+      "file": "src/assets/images/guide-are-titanium-cutting-boards-hard-on-knives-1600.webp",
+      "sha256": "90ee37a202f65fe0c9df470367ec095a08a9ed561c3db8e8cc5d073a0f1888f0",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
