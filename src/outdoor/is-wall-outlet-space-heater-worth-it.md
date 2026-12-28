@@ -130,6 +130,30 @@ autowriter:
 
 A wall outlet space heater is worth it if you need targeted warmth in an enclosed space up to 12 square meters without trailing cords across the floor. For personal heating near a desk or reading nook, a compact ceramic plug-in model provides fast warmth while keeping your floor clear.
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=HLGByJpjQSo" rel="nofollow noopener" data-yt="HLGByJpjQSo" aria-label="Play video: Is a Wall Outlet Space Heater Worth It? What to Know in 55 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-is-wall-outlet-space-heater-worth-it-800.webp" alt="A cozy home office desk area with warm ambient lighting" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Is a Wall Outlet Space Heater Worth It? What to Know (55 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1";
+iframe.title = "Is a Wall Outlet Space Heater Worth It? What to Know";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Heating Method | Mechanism | Ideal Space | Operational Considerations |
 | --- | --- | --- | --- |
 | Wall Outlet Ceramic Heater | Plugs directly into a grounded receptacle; internal PTC ceramic plates radiate heat via an integrated micro-fan | Small enclosed rooms up to 12 sq meters, home offices, compact work nooks | Requires direct connection to a permanent wall socket with three feet of open perimeter space |
