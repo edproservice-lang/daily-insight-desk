@@ -198,7 +198,7 @@ Quartz countertops consist of crushed natural stone bound with synthetic resins.
 
 ### Natural granite and marble
 
-Natural stone countertops rely on topical or penetrating sealers to block oil absorption. Acidic cleaners like vinegar or lemon juice etch unsealed or sealed stone surfaces. Use neutral-pH cleaning solutions or mild dish soaps to lift oils safely without stripping protective stone sealers.
+Natural stone countertops rely on topical or penetrating sealers to block oil absorption. Acidic cleaners like vinegar or lemon juice etch unsealed or sealed stone surfaces. Use neutral-pH cleaning solutions or mild dish soaps to lift oils safely without stripping protective stone sealers. For an electrolyzed-water spray, see [whether electrolyzed water cleaners are safe on granite counters](/cleaning/are-electrolyzed-water-cleaners-safe-on-granite/).
 
 ### Laminate and solid surface counters
 

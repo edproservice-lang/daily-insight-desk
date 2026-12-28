@@ -197,7 +197,7 @@ A lasting switch away from store-bought sprays depends on bottles you can keep r
 *   **Glass Spray Bottles:** Amber or blue glass bottles resist breakdown from vinegar or essential oils. A silicone boot on the base adds drop protection.
 *   **Industrial HDPE Plastic Sprayers:** High-density polyethylene bottles hold up to rough handling. Look for a sturdy trigger sprayer with a nozzle that can switch from a fine mist to a stream.
 *   **Concentrate Systems and Tablets:** If you prefer not to mix pantry ingredients, a concentrated refill tablet or liquid pod is a convenient step. You drop a dry tablet into tap water inside a permanent spray bottle. A closer look at whether [dissolvable cleaning tablets replace single-use bottles](/cleaning/do-cleaning-tablets-replace-spray-bottles/) shows how pre-measured concentrates cut retail bottle waste while keeping a familiar spray format.
-*   **Electrolyzed Water Generators:** These devices use a low-voltage current to convert tap water and table salt into a fresh cleaning solution on demand.
+*   **Electrolyzed Water Generators:** These devices use a low-voltage current to convert tap water and table salt into a fresh cleaning solution on demand. Before using that spray on stone, check [whether electrolyzed water cleaners are safe on granite counters](/cleaning/are-electrolyzed-water-cleaners-safe-on-granite/).
 
 If you would rather buy a ready-made concentrate than mix pantry ingredients, the EPA's page on [identifying greener cleaning products](https://www.epa.gov/greenerproducts/identifying-greener-cleaning-products) is a useful starting point for reading labels.
 
