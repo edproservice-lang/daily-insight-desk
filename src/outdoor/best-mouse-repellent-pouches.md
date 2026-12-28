@@ -3,7 +3,7 @@ layout: layouts/article.njk
 tags: guide
 title: "Best Mouse Repellent Pouches: What to Look For"
 metaTitle: "Best & Most Effective Mouse and Rat Repellent Pouches (2026)"
-description: "Best and most effective mouse repellent pouches, plus rat repellent pouches: botanical scent, breathable fabric, and smart placement with RepelNest."
+description: "The most effective natural mouse repellent pouches and bags: botanical scent, breathable fabric, and exactly where to place them in garages, sheds, and RVs."
 dek: Discover how botanical mouse repellent pouches work, what key features to look for, and where to place them for maximum rodent deterrence.
 silo: outdoor
 siloName: Outdoor

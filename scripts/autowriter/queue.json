@@ -4629,6 +4629,19 @@
       "role": "support",
       "intent": "informational",
       "source": "GSC + Bing weekly analysis 2026-12-21 (Bing pos 2)"
+    },
+    {
+      "id": "mouse-deterrent-bags-vs-traps",
+      "type": "guide",
+      "status": "pending",
+      "silo": "outdoor",
+      "topic": "Mouse deterrent bags vs traps: which works better and when to use each",
+      "keyword": "mouse deterrent bags",
+      "product": "repelnest",
+      "cluster": "mouse-repellent-pouches",
+      "role": "support",
+      "intent": "commercial",
+      "source": "GSC weekly analysis 2026-12-28 (pos 43, 3 imp)"
     }
   ]
 }
