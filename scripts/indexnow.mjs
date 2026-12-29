@@ -137,5 +137,20 @@ if (args.wait) {
   }
 }
 
+
+try {
+  const feedUrl = site.url + "/feed.xml";
+  const response = await fetch("https://pubsubhubbub.appspot.com/", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ "hub.mode": "publish", "hub.url": feedUrl }).toString(),
+    signal: AbortSignal.timeout(10000),
+  });
+  if (response.ok) console.log("WebSub notified hub for " + feedUrl + " -> HTTP " + response.status);
+  else console.warn("WebSub notification failed -> HTTP " + response.status + "; continuing");
+} catch (error) {
+  console.warn("WebSub notification failed: " + error.message + "; continuing");
+}
+
 const urls = args.urls.length ? args.urls : await fetchSitemapUrls();
 await submit(urls);

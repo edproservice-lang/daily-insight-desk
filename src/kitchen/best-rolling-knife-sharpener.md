@@ -168,7 +168,7 @@ link.parentNode.replaceChild(iframe, link);
 
 ## Key facts to compare first
 
-The best rolling knife sharpener is not decided by the shape of the roller alone. Four numbers tell you most of what matters: the angle settings, the coarse grit, the fine grit, and whether the abrasive can be replaced. Those details decide whether the tool matches your knives and whether it stays useful after the first year.
+The best rolling knife sharpener is not decided by the shape of the roller alone. Four numbers tell you most of what matters: the angle settings, the coarse grit, the fine grit, and whether the abrasive can be replaced. Those details decide whether the tool matches your knives and whether it stays useful after the first year. For another perspective, read our guide “[Rolling Knife Sharpener vs Electric: Which Fits Your Knives?](/kitchen/rolling-knife-sharpener-vs-electric/)”.
 
 - **KatuSharp angle settings:** 15° and 20° on a magnetic base.
 - **KatuSharp abrasive:** one two-sided diamond disc, 400 grit to restore and 1000 grit to refine.

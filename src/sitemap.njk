@@ -8,7 +8,7 @@ eleventyExcludeFromCollections: true
 {% if item.url and item.data.sitemap != false and item.outputPath.slice(-5) == ".html" %}
   <url>
     <loc>{{ site.url }}{{ item.url }}</loc>
-    <lastmod>{{ (item.data.updated or item.data.date or "2026-11-18") | isoDate }}</lastmod>
+    <lastmod>{{ item | sitemapLastmod(collections) }}</lastmod>
   </url>
 {% endif %}
 {% endfor %}

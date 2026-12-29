@@ -213,7 +213,7 @@ Then check what the formula leaves out and where it must not go. A bleach-free l
 
 ## Who it serves
 
-A foaming toilet bowl cleaner serves households fighting mineral rings in hard-water areas, renters who want a no-scrub weekly routine that leaves porcelain alone, and anyone tired of kneeling over the bowl with a brush. It also serves busy bathrooms where a scheduled treatment beats good intentions.
+A foaming toilet bowl cleaner serves households fighting mineral rings in hard-water areas, renters who want a no-scrub weekly routine that leaves porcelain alone, and anyone tired of kneeling over the bowl with a brush. It also serves busy bathrooms where a scheduled treatment beats good intentions. For another perspective, read our guide “[Is a UV-C Toilet Light Worth It? The Between-Cleans Verdict](/cleaning/is-a-uv-c-toilet-light-worth-it/)”.
 
 ## Who it's ideal for
 

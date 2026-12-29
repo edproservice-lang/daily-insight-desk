@@ -139,7 +139,7 @@ A small ceramic heater is enough for a bedroom measuring up to 120 or 130 square
 | Large master suite | Localized comfort zone | Position near the bedside seating area | Warms occupied zones effectively without overheating the entire home |
 | Overnight temperature dips | Steady, scheduled temperature control | Use a built-in timer and adjustable thermostat | Shuts off automatically once target ambient levels are achieved |
 
-For homeowners seeking efficient, immediate bedroom spot heating, you can explore the Warmmio portable heater details and current offer to see how modern ceramic plates handle personal bedroom comfort without bulky equipment.
+For homeowners seeking efficient, immediate bedroom spot heating, you can explore the Warmmio portable heater details and current offer to see how modern ceramic plates handle personal bedroom comfort without bulky equipment. For more details, see our guide “[Is a Portable Heater for a Bedroom Worth It?](/outdoor/is-portable-heater-for-bedroom-worth-it/)”.
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">

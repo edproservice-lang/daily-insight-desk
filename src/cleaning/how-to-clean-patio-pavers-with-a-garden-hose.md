@@ -190,7 +190,7 @@ If you already keep one concentrate for most of the house, check that its label 
 
 ### 1. Clear and sweep it dry
 
-Move the chairs, the grill, and the planters. Sweep leaves, grit, and acorns while everything is dry. Wet leaves smear, and grit under a brush acts like sandpaper.
+Move the chairs, the grill, and the planters. Sweep leaves, grit, and acorns while everything is dry. Wet leaves smear, and grit under a brush acts like sandpaper. For another perspective, read our guide “[Do Mini Leaf Blowers Work? Yes, on the Right Surface](/outdoor/do-mini-leaf-blowers-work/)”.
 
 ### 2. Wet the pavers
 

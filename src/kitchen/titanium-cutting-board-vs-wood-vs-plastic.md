@@ -169,7 +169,7 @@ Read the table by the row you care about most. No column wins them all.
 | Storage | Slim, slides in like a baking sheet | Thick and heavy, end grain especially | Light, often thin and flexible |
 | Price pattern | Highest upfront of the three | Low to high, by wood and build | Lowest upfront |
 
-The pattern: a board gentle on knives takes the wear itself — wood fibers part, plastic scores. Titanium shrugs off wear and passes more work to the edge. You are choosing between honing more often and maintaining or replacing the board.
+The pattern: a board gentle on knives takes the wear itself — wood fibers part, plastic scores. Titanium shrugs off wear and passes more work to the edge. You are choosing between honing more often and maintaining or replacing the board. For another perspective, read our guide “[Are Titanium Cutting Boards Hard on Knives? Hardness vs. Edge Wear](/kitchen/are-titanium-cutting-boards-hard-on-knives/)”.
 
 ## Which board is easiest to keep clean?
 

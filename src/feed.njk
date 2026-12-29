@@ -10,6 +10,7 @@ eleventyExcludeFromCollections: true
     <description>{{ site.description }}</description>
     <language>en-us</language>
     <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
 {%- if collections.feedPosts.length %}
     <lastBuildDate>{{ collections.feedPosts[0].date | rfc822Date }}</lastBuildDate>
 {%- endif %}

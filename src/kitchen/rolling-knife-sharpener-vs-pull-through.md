@@ -195,7 +195,7 @@ Read this as a trade, not a scoreboard. Speed and the lowest spend sit on one si
 | Serrated or scissors | Some models add slots for both | No; flat disc cannot reach scallops |
 | Best fit | Budget knives, speed, travel | Knives you chose and want to keep |
 
-Two rows deserve a second look. Replaceable abrasives change the ownership math: a sealed pull-through is finished when its slot wears, while a rolling disc is a wear part you swap. And the serrated row is a real boundary, not fine print. If your drawer is mostly bread knives and kitchen shears, neither verdict in this guide applies cleanly, and a tool with a dedicated serrated position serves you better.
+Two rows deserve a second look. Replaceable abrasives change the ownership math: a sealed pull-through is finished when its slot wears, while a rolling disc is a wear part you swap. And the serrated row is a real boundary, not fine print. If your drawer is mostly bread knives and kitchen shears, neither verdict in this guide applies cleanly, and a tool with a dedicated serrated position serves you better. For more details, see our guide “[Rolling Knife Sharpener vs Electric: Which Fits Your Knives?](/kitchen/rolling-knife-sharpener-vs-electric/)”.
 
 ## Which angle should you sharpen at, 15 or 20 degrees?
 

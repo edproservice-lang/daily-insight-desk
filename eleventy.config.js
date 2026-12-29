@@ -252,6 +252,21 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("withAffiliateNote", withAffiliateNote);
   eleventyConfig.addFilter("videoObjectJsonLd", videoObjectJsonLd);
   eleventyConfig.addFilter("isoDate", toIsoDate);
+  eleventyConfig.addFilter("sitemapLastmod", (item, collections) => {
+    let latest = toIsoDate(item.data.updated || item.data.date || "2026-11-18");
+    const guides = collections.guide || [];
+    let listed = [];
+    if (item.url === "/") listed = guides;
+    else if (item.url === "/stories/") listed = collections.storyGuides || [];
+    else if (String(item.inputPath || "").endsWith("/silo.njk")) {
+      listed = guides.filter((post) => "/" + post.data.silo + "/" === item.url && post.url !== item.url);
+    }
+    for (const post of listed) {
+      const published = toIsoDate(post.data.date || post.date);
+      if (published > latest) latest = published;
+    }
+    return latest;
+  });
   eleventyConfig.addFilter("rfc822Date", toRfc822Date);
   eleventyConfig.addFilter("assetMime", (urlPath) => {
     const ext = String(urlPath || "").split(".").pop().toLowerCase();

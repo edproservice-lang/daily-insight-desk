@@ -176,7 +176,7 @@ Handheld 2-in-1 models, like the Rowelle portable steamer covered below, add a s
 
 Wrinkles are fibers that have been bent and set in place. Heat and moisture relax them. Pressure and weight flatten them into a new shape.
 
-A steamer supplies heat and moisture, and gravity does the rest while the garment hangs. Nothing presses the fabric flat, which is why steamed clothes look smooth but soft, and why steam is kind to textures like knits, velvet, and lace. That moisture is a burst on a shirt. A [portable evaporative cooler](/outdoor/do-portable-evaporative-coolers-work/) adds moisture to a whole room for hours, and it only helps when the air is dry.
+A steamer supplies heat and moisture, and gravity does the rest while the garment hangs. Nothing presses the fabric flat, which is why steamed clothes look smooth but soft, and why steam is kind to textures like knits, velvet, and lace. That moisture is a burst on a shirt. A [portable evaporative cooler](/outdoor/do-portable-evaporative-coolers-work/) adds moisture to a whole room for hours, and it only helps when the air is dry. For another perspective, read our guide “[Is a Portable Garment Steamer Worth It? The 2-in-1 Verdict](/cleaning/is-a-portable-garment-steamer-worth-it/)”.
 
 An iron supplies heat, often steam, and a lot of pressure through a wide, hot plate. That is how you get a crease that stays put. It is also how you flatten a texture you wanted to keep or put a shine on dark fabric.
 

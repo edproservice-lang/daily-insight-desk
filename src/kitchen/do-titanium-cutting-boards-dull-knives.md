@@ -131,7 +131,7 @@ faq:
 
 ## The short answer
 
-Yes. A titanium cutting board dulls knives faster than a wood or plastic board. The same is true of glass, stone, and other metal boards. The surface is harder than the knife edge, so the edge is what wears, not the board.
+Yes. A titanium cutting board dulls knives faster than a wood or plastic board. The same is true of glass, stone, and other metal boards. The surface is harder than the knife edge, so the edge is what wears, not the board. For more details, see our guide “[Are Titanium Cutting Boards Hard on Knives? Hardness vs. Edge Wear](/kitchen/are-titanium-cutting-boards-hard-on-knives/)”.
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">

@@ -228,7 +228,7 @@ The rotating handle adapts between vertical steaming and horizontal pressing, so
 
 ## Which fabrics and garments suit a portable steamer?
 
-Shirts, blouses, dresses, skirts, blazers, trousers, and knit tops refresh well on the hanger, where gravity helps fabric fall smooth. Structured and travel clothes benefit because no board or laundry setup is needed.
+Shirts, blouses, dresses, skirts, blazers, trousers, and knit tops refresh well on the hanger, where gravity helps fabric fall smooth. Structured and travel clothes benefit because no board or laundry setup is needed. For more details, see our guide “[Is a Portable Garment Steamer Worth It? The 2-in-1 Verdict](/cleaning/is-a-portable-garment-steamer-worth-it/)”.
 
 The care label is the authority. Federal care-labeling rules require regular care instructions, ironing temperature when ironing is mentioned, and clear warnings when a procedure would harm the product. Follow do not iron or no steam exactly. Extension guidance adds: know the fiber content, use a temperature tolerated by every fiber in a blend, and test in an inconspicuous place when unsure.
 
