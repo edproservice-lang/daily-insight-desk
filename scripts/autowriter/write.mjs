@@ -106,7 +106,7 @@ const silos = (await import(join(SRC, "_data", "silos.js"))).default;
 // ---------- LLM writers (Gemini primary, Groq fallback) ----------
 let GEMINI_DEAD = "";
 let GROQ_DEAD = "";
-let OVERLOAD_HITS = 0;
+const GEMINI_MODEL_503 = new Map();
 let GROQ_OVERLOAD_HITS = 0;
 let groqLastTokens = 0;
 let groqLastAt = 0;
@@ -151,7 +151,10 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
   let lastErr = "";
   if (GEMINI_DEAD) throw Object.assign(new Error("Gemini unavailable (stopped earlier this run): " + GEMINI_DEAD), { fatal: !canUseGroq() });
   try {
+    let anyModelTried = false;
     for (const model of models) {
+      if ((GEMINI_MODEL_503.get(model) || 0) >= 2) continue;
+      anyModelTried = true;
       for (let attempt = 0; attempt < 2; attempt++) {
         assertBudget(`gemini ${model}`);
         const timeoutSec = Math.max(20, Math.min(GEMINI_CURL_MAX_SEC, Math.floor(remainingMs() / 1000) - 20));
@@ -180,26 +183,28 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
           }
           if ([400, 403, 404].includes(code)) break;
           if (code === 503 || code === 429 || code === 500) {
-            OVERLOAD_HITS++;
-            if (OVERLOAD_HITS >= 2) {
-              GEMINI_DEAD = lastErr;
-              throw Object.assign(new Error("Gemini overloaded or rate-limited repeatedly, giving up: " + lastErr), { fatal: !canUseGroq() });
-            }
-            await sleep(Math.min(15_000, 8_000 * OVERLOAD_HITS));
-            break; // try the next model; same-model retries after 503 have hung for 10 minutes
+            const hits = (GEMINI_MODEL_503.get(model) || 0) + 1;
+            GEMINI_MODEL_503.set(model, hits);
+            if (hits >= 2) log(`skipping overloaded model ${model} for rest of run; trying remaining Gemini models`);
+            await sleep(3_000);
+            break; // try the next model immediately instead of killing all Gemini models
           }
           await sleep(5000);
           continue;
         }
         const text = (data.candidates?.[0]?.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || "").join("");
         if (!text) { lastErr = `${model} empty response (${data.candidates?.[0]?.finishReason || "?"})`; log(lastErr); continue; }
-        OVERLOAD_HITS = 0;
+        GEMINI_MODEL_503.set(model, 0);
         log(`gemini model ${model} answered (${text.length} chars)`);
         if (!json) return { provider: "gemini", model, out: text };
         try {
           return { provider: "gemini", model, out: JSON.parse(text.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "")) };
         } catch { lastErr = `${model} returned invalid JSON`; log(lastErr); }
       }
+    }
+    if (!anyModelTried) {
+      GEMINI_DEAD = lastErr || "all Gemini models overloaded";
+      throw Object.assign(new Error("All Gemini models overloaded: " + GEMINI_DEAD), { fatal: !canUseGroq() });
     }
   } finally { rmSync(tmp, { recursive: true, force: true }); }
   throw new Error(`All Gemini models failed: ${lastErr}`);
@@ -468,6 +473,7 @@ function sanitizeProsCons(body) {
 function autoFix(a, ctx) {
   if (!a || typeof a.body !== "string") return a;
   a.body = sanitizeProsCons(a.body);
+  a.body = a.body.replace(/,?\s*\b(?:according to the (?:seller|manufacturer|brand)|per the (?:seller|manufacturer|product page))\b,?/gi, "");
   const stripped = a.body.replace(/\n## (?:Sources|FAQ|Frequently asked questions)\b[\s\S]*?(?=\n## |$)/gi, "\n");
   if (stripped !== a.body) {
     a.body = stripped.trim() + "\n";
@@ -1268,8 +1274,15 @@ async function rescueSources(a) {
 
 async function repairDraft(a, errs, item, existing, provider) {
   log(`repairing ${provider} draft (${errs.length} checks)`);
+  const curWc = words(a.body || "");
+  const wcNote = curWc < MIN_WORDS
+    ? `Current body word count is ${curWc} words (need ${MIN_WORDS}-${MAX_WORDS}; add roughly ${Math.max(150, 2050 - curWc)} words of substantive detail, do NOT exceed 2,400 words).`
+    : curWc > MAX_WORDS
+      ? `Current body word count is ${curWc} words (need ${MIN_WORDS}-${MAX_WORDS}; trim roughly ${curWc - 2100} words while keeping all required sections).`
+      : `Current body word count is ${curWc} words (already within ${MIN_WORDS}-${MAX_WORDS} — keep the length close to ${curWc} words).`;
   const prompt = `You previously wrote a Daily Insight Desk article as JSON. It failed these quality checks:
 - ${errs.join("\n- ")}
+${wcNote}
 
 Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story, storyMetaTitle, storyMetaDescription).
 ${BLOCK_RULE} Rules: "body" MUST be 1,750-2,510 words of markdown, aiming for 1,900-2,300 (count them; expand with substantive H2 sections, steps and examples if short, trim if long — no filler). "storyMetaTitle" MUST be a short, catchy English Web Story title (storyTitle), 25-45 characters, clearly different from the article title. Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
@@ -1291,8 +1304,8 @@ async function draftPassing(item, existing, feedback, provider) {
   let errs = checkArticle(a, { product: item.product, existing, item });
   if (!a.sources.length) a.sources = await rescueSources(a);
   if (!a.sources.length) errs.push("none of your source URLs returned HTTP 200; give real, stable .gov/.edu/manufacturer URLs");
-  if (errs.length) {
-    log(`draft 1 issues (${provider}): ${errs.join(" | ")}`);
+  for (let rep = 1; rep <= 2 && errs.length; rep++) {
+    log(`${rep === 1 ? "draft 1" : "repair 1"} issues (${provider}): ${errs.join(" | ")}`);
     try {
       a = await repairDraft(a, errs, item, existing, provider);
       a = autoFix(a, { product: item.product, existing });
@@ -1300,7 +1313,8 @@ async function draftPassing(item, existing, feedback, provider) {
       if (!a.sources.length) a.sources = await rescueSources(a);
       if (!a.sources.length) errs.push("no verified sources");
     } catch (e) {
-      log(`repair failed (${provider}): ${e.message}`);
+      log(`repair ${rep} failed (${provider}): ${e.message}`);
+      break;
     }
   }
   if (errs.length) {
