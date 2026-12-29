@@ -141,6 +141,31 @@ autowriter:
 ## The short answer
 To make a reusable all-purpose cleaner at home, mix white vinegar, table salt, and water in a labeled spray bottle, shake until the salt dissolves, then spray the surface and wipe it clean. You can refill the same bottle. A separate option is an electric bottle designed to work with only tap water and salt.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=8HUTiYgsVGc" rel="nofollow noopener" data-yt="8HUTiYgsVGc" aria-label="Play video: How to Make a Reusable All-Purpose Cleaner at Home in 42 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-make-reusable-all-purpose-cleaner-800.webp" alt="A reusable spray bottle silhouetted on a table in front of a sunlit window" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Make a Reusable All-Purpose Cleaner at Home (42 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1&playsinline=1";
+iframe.title = "How to Make a Reusable All-Purpose Cleaner at Home";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 {% affiliateBanner "ionclear", "intro" %}
 
 ## Why make your own cleaner
