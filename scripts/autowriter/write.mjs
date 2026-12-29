@@ -62,8 +62,11 @@ const JOB_LIMIT_MS = Math.max(10 * 60_000, Number(process.env.AUTOWRITER_JOB_MS 
 const ARTICLE_LIMIT_MS = Math.max(3 * 60_000, Number(process.env.AUTOWRITER_ARTICLE_MS || 16 * 60_000) || 16 * 60_000);
 const GEMINI_CURL_MAX_SEC = Math.max(60, Number(process.env.GEMINI_CURL_TIMEOUT || 600) || 600);
 let articleDeadline = 0;
+function jobRemainingMs() {
+  return JOB_LIMIT_MS - (Date.now() - T0);
+}
 function remainingMs() {
-  const caps = [JOB_LIMIT_MS - (Date.now() - T0)];
+  const caps = [jobRemainingMs()];
   if (articleDeadline) caps.push(articleDeadline - Date.now());
   return Math.min(...caps);
 }
@@ -273,7 +276,14 @@ async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" 
             log(`${model} daily quota exhausted; skipping to the next Groq model`);
             break;
           }
-          // 413 on Groq's free tier is often a TPM (tokens-per-minute) refusal, not a context overflow.
+          // 413 on Groq's free tier: if a single request itself exceeds the model's TPM cap, waiting cannot help — skip to the next model.
+          if (code === 413) {
+            const capMatch = `${errMsg} ${raw}`.match(/Limit\s+(\d+),\s*Requested\s+(\d+)/i);
+            if (capMatch && Number(capMatch[2]) > Number(capMatch[1])) {
+              log(`${model} request (${capMatch[2]} tokens) exceeds model TPM limit (${capMatch[1]}); skipping to next Groq model`);
+              break;
+            }
+          }
           if (code === 413 && /tokens per minute|\bTPM\b|rate_limit/i.test(`${errMsg} ${raw}`)) {
             groqLastTokens = Math.max(groqLastTokens, GROQ_TPM);
             groqLastAt = Date.now() - 1000;
@@ -505,6 +515,32 @@ function autoFix(a, ctx) {
       log("auto-inserted product shortcode");
     }
   }
+  // Ensure storyMetaTitle is always shorter, catchier, and distinct from the article title
+  if (a.title) {
+    const rawStoryTitle = String(a.storyMetaTitle || "").replace(/\s+/g, " ").trim().replace(/…+$/, "").trim();
+    const articleLen = String(a.title || "").trim().length;
+    const maxLen = Math.min(48, articleLen > 17 ? articleLen - 5 : 48);
+    const badStoryTitle = !rawStoryTitle
+      || rawStoryTitle.length < 12
+      || rawStoryTitle.length > maxLen
+      || titleSimilarity(rawStoryTitle, a.title) >= 0.6
+      || (a.metaTitle && titleSimilarity(rawStoryTitle, a.metaTitle) >= 0.6);
+    if (badStoryTitle) {
+      const fixedAngle = storyAngle({
+        slug: a.slug || slugify(a.title),
+        articleTitle: a.title,
+        articleMetaTitle: a.metaTitle,
+        coverTitle: Array.isArray(a.story) ? a.story[0]?.title : undefined,
+        cards: Array.isArray(a.story) ? a.story : [],
+        proposed: { title: rawStoryTitle, description: a.storyMetaDescription },
+      });
+      log(`auto-adjusted storyMetaTitle: "${rawStoryTitle}" -> "${fixedAngle.metaTitle}"`);
+      a.storyMetaTitle = fixedAngle.metaTitle;
+      if (!a.storyMetaDescription || String(a.storyMetaDescription).length < 70 || String(a.storyMetaDescription).length > 158) {
+        a.storyMetaDescription = fixedAngle.metaDescription;
+      }
+    }
+  }
   return a;
 }
 
@@ -664,9 +700,26 @@ function clusterBlock(item, existing) {
   return lines.join("\n");
 }
 
+function selectRelevantGuides(item, existing, limit = 30) {
+  if (existing.length <= limit) return existing;
+  const queryText = `${item.topic || ""} ${item.keyword || ""} ${item.cluster || ""} ${item.silo || ""}`.toLowerCase();
+  const qTokens = new Set(queryText.replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 2));
+  const scored = existing.map((g) => {
+    let score = 0;
+    if (item.cluster && g.data.cluster === item.cluster) score += 100;
+    if (item.silo && g.data.silo === item.silo) score += 20;
+    const text = `${g.url} ${g.data.title || ""}`.toLowerCase();
+    for (const t of qTokens) if (text.includes(t)) score += 5;
+    return { g, score };
+  });
+  scored.sort((a, b) => b.score - a.score);
+  return scored.slice(0, limit).map((x) => x.g);
+}
+
 function buildPrompt(item, existing, feedback) {
   const product = item.product ? PRODUCTS[item.product] : null;
-  const list = existing.map((g) => `- ${g.url} | ${g.data.title} | ${g.data.description}`).join("\n");
+  const promptGuides = selectRelevantGuides(item, existing, 30);
+  const list = promptGuides.map((g) => `- ${g.url} | ${g.data.title}`).join("\n");
   const productBlock = product ? `
 PRODUCT FOR THIS ARTICLE (the only facts you may state about it; do NOT invent a price, spec, size, rating, or review):
 key: ${item.product}
@@ -1591,8 +1644,8 @@ for (const item of queue.items) {
   }
   // Keep ~12 minutes for one more topic, or stop if the job budget is almost gone.
   const minToStart = made > 0 ? Math.min(ARTICLE_LIMIT_MS, 12 * 60_000) : 3 * 60_000;
-  if (remainingMs() < minToStart) {
-    log(`stopping with ${Math.round(remainingMs() / 1000)}s left; not enough time to start ${item.id}`);
+  if (jobRemainingMs() < minToStart) {
+    log(`stopping with ${Math.round(jobRemainingMs() / 1000)}s left in job; not enough time to start ${item.id}`);
     break;
   }
   itemsStarted++;
@@ -1634,7 +1687,7 @@ for (const item of queue.items) {
       }
       attemptNote = e.buildLog || e.message;
       if (e.fatal) fatalStop = e.message;
-      if (e.budget && remainingMs() < 90_000) fatalStop = fatalStop || e.message;
+      if (e.budget && jobRemainingMs() < 90_000) fatalStop = fatalStop || e.message;
       sh("git checkout -q -- src scripts/autowriter/queue.json scripts/autowriter/hero-registry.json && git clean -fdq src");
       usedImages.clear();
       loadHeroRegistry();
@@ -1660,3 +1713,7 @@ lines.push("", "Checklist: read for accuracy, confirm no invented specs or price
 writeFileSync(SUMMARY, lines.join("\n") + "\n");
 recordMade(made);
 log(`made ${made} article(s)`);
+if (COUNT > 0 && made === 0) {
+  log("ERROR: 0 articles published in this run; exiting with status 1 so the workflow is not marked successful.");
+  process.exitCode = 1;
+}

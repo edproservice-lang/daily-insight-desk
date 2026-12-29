@@ -2,8 +2,8 @@ name: Daily articles (autowriter)
 
 on:
   schedule:
-    # 10:17 UTC = 07:17 America/Sao_Paulo, Monday-Saturday
-    - cron: "17 10 * * *"
+    # 06:43 UTC = 03:43 America/Sao_Paulo (off-peak UTC to avoid GitHub Actions morning cron delays)
+    - cron: "43 6 * * *"
   workflow_dispatch:
     inputs:
       count:

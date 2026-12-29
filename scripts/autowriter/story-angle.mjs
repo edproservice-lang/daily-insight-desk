@@ -112,23 +112,44 @@ export function storyAngle({ slug, articleTitle, articleMetaTitle, coverTitle, c
   const articleTitles = [articleTitle, articleMetaTitle].filter(Boolean);
   const similarToArticle = (t) => Math.max(0, ...articleTitles.map((a) => titleSimilarity(t, a)));
   // Hard rule (João, 17/12/2026): the Story title must be clearly shorter than the article title.
-  const maxLen = Math.min(48, clean(articleTitle).length - 5);
-  const ok = (t) => t && t.length <= maxLen && similarToArticle(t) < 0.6;
+  const articleLen = clean(articleTitle).length;
+  const maxLen = Math.max(12, Math.min(48, articleLen > 17 ? articleLen - 5 : 48));
+  const ok = (t) => t && t.length >= 12 && t.length <= maxLen && similarToArticle(t) < 0.6;
   const shorten = (t) => {
     const words = tidyWords(clean(t).replace(/[?!.]+$/, "").split(" ").filter(Boolean));
     while (words.length > 1 && words.join(" ").length > maxLen) { words.pop(); tidyWords(words); }
     return words.join(" ");
   };
 
-  let title = clean(proposed.title);
+  let title = clean(proposed.title).replace(/…+$/, "").trim();
   if (!ok(title)) {
-    const cover = clean(coverTitle).replace(/[?!.]+$/, "");
+    const cover = clean(coverTitle).replace(/[?!.…]+$/, "").trim();
     if (ok(cover)) {
       title = cover;
     } else {
-      const core = slugPhrase(slug);
-      const options = [fitWithTag("", core, " in Slides"), fitWithTag("Quick Visual Guide: ", core, "")].filter(Boolean);
-      title = options.find((c) => ok(c)) || shorten(cover) || shorten(core) || "Quick Visual Guide";
+      const core = slugPhrase(slug) || topicPhrase(articleTitle);
+      const coreWords = tidyWords(clean(core).split(" ").filter(Boolean));
+      const candidates = [];
+      // Build progressively shorter core phrases (e.g. 4, 3, 2 words) paired with distinct visual angles
+      for (let len = Math.min(coreWords.length, 4); len >= 1; len--) {
+        const sub = tidyWords(coreWords.slice(0, len)).join(" ");
+        if (!sub) continue;
+        candidates.push(
+          fitWithTag("Quick Visual Guide: ", sub, "", maxLen),
+          fitWithTag("", sub, ": 7-Slide Guide", maxLen),
+          fitWithTag("5 Key Facts: ", sub, "", maxLen),
+          fitWithTag("", sub, " at a Glance", maxLen),
+          fitWithTag("", sub, " in 7 Slides", maxLen),
+          fitWithTag("Visual Checklist: ", sub, "", maxLen),
+        );
+      }
+      // Also consider non-cover card titles from the story itself
+      for (const c of (cards || []).slice(1, -1)) {
+        const ct = clean(typeof c === "string" ? c : c?.title).replace(/[?!.…]+$/, "").trim();
+        if (ct) candidates.push(ct, fitWithTag("Quick Guide: ", ct, "", maxLen));
+      }
+      candidates.push("Quick Visual Guide: 7 Key Takeaways", "7-Slide Visual Checklist");
+      title = candidates.find((c) => ok(c)) || shorten(cover) || shorten(core) || "Quick Visual Guide";
       if (title.length > maxLen) title = shorten(title) || "Quick Visual Guide";
     }
   }
