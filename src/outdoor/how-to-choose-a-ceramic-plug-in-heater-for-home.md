@@ -1,8 +1,8 @@
 ---
 layout: layouts/article.njk
 tags: guide
-title: How to Choose a Ceramic Plug In Heater for Home
-metaTitle: How to Choose a Ceramic Plug In Heater for Home
+title: How to Choose a Ceramic Plug-in Heater for Your Home
+metaTitle: How to Choose a Ceramic Plug-in Heater for Your Home
 storyTitle: Choosing a Ceramic Heater in Slides
 description: Learn how to choose a ceramic plug in heater for home use. Compare safety features, room size fit, digital controls, and smart placement steps.
 dek: Selecting the right direct-wall ceramic heater keeps compact spaces comfortable without taking up floor room or running up heating bills.
@@ -14,10 +14,10 @@ readTime: 10 min read
 authorId: nate-brooks
 hero: /assets/images/guide-how-to-choose-a-ceramic-plug-in-heater-for-home
 heroHeight: 900
-heroAlt: A compact ceramic wall outlet heater plugged into an outlet warming a cozy room
-heroCaption: "Stock photo: Pixabay"
+heroAlt: Close-up of a red ceramic electric space heater with its indicator light on
+heroCaption: "Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons"
 ogImage: /assets/images/guide-how-to-choose-a-ceramic-plug-in-heater-for-home-1600.webp
-ogAlt: A compact ceramic wall outlet heater plugged into an outlet warming a cozy room
+ogAlt: Close-up of a red ceramic electric space heater with its indicator light on
 permalink: /outdoor/how-to-choose-a-ceramic-plug-in-heater-for-home/
 story:
   slug: how-to-choose-a-ceramic-plug-in-heater-for-home

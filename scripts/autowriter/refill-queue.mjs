@@ -14,6 +14,7 @@
  * Run automatically in the daily autowriter workflow after keyword-check and
  * before coverage-check / write. Also: `npm run refill-queue`.
  */
+import { grammarTitle } from "./grammar-title.mjs";
 import {
   MIN_TODO,
   REFILL_BATCH,
@@ -113,7 +114,7 @@ async function buildVerifiedItems(productKey, products, queue, seeds, count) {
       type: "guide",
       status: "todo",
       silo: meta.silo,
-      topic: titleCaseTopic(keyword),
+      topic: grammarTitle(titleCaseTopic(keyword)),
       keyword,
       product: productKey,
       cluster: meta.cluster,

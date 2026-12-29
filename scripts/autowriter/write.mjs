@@ -11,6 +11,7 @@ import { assignAuthor } from "../../src/_data/authors.js";
 import { insertAffiliateBanners } from "./banner-insert.mjs";
 import { storyAngle, titleSimilarity } from "./story-angle.mjs";
 import { blockedMatch, skipBlockedQueueItems, writeQueueFile, BLOCK_RULE } from "./blocklist.mjs";
+import { grammarTitle } from "./grammar-title.mjs";
 import sharp from "sharp";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -60,7 +61,8 @@ const sh = (cmd) => execSync(cmd, { cwd: ROOT, stdio: "pipe", encoding: "utf8", 
 // has a cap so a retry loop cannot burn the whole run.
 const JOB_LIMIT_MS = Math.max(10 * 60_000, Number(process.env.AUTOWRITER_JOB_MS || 50 * 60_000) || 50 * 60_000);
 const ARTICLE_LIMIT_MS = Math.max(3 * 60_000, Number(process.env.AUTOWRITER_ARTICLE_MS || 16 * 60_000) || 16 * 60_000);
-const GEMINI_CURL_MAX_SEC = Math.max(60, Number(process.env.GEMINI_CURL_TIMEOUT || 600) || 600);
+// Per-request cap: a hung Gemini call used to run up to 600s (one 503 took ~9 min).
+const GEMINI_CURL_MAX_SEC = Math.max(60, Number(process.env.GEMINI_CURL_TIMEOUT || 240) || 240);
 let articleDeadline = 0;
 function jobRemainingMs() {
   return JOB_LIMIT_MS - (Date.now() - T0);
@@ -106,7 +108,21 @@ const silos = (await import(join(SRC, "_data", "silos.js"))).default;
 // ---------- LLM writers (Gemini primary, Groq fallback) ----------
 let GEMINI_DEAD = "";
 let GROQ_DEAD = "";
-const GEMINI_MODEL_503 = new Map();
+const GEMINI_MODEL_503 = new Map(); // consecutive overload hits per model
+const GEMINI_COOL_UNTIL = new Map(); // model -> timestamp; overload pauses a model, never bans it for the run
+const GEMINI_COOLDOWN_MS = Math.max(30_000, Number(process.env.GEMINI_COOLDOWN_MS || 180_000) || 180_000);
+function geminiCooling(model) { return (GEMINI_COOL_UNTIL.get(model) || 0) > Date.now(); }
+function coolGeminiModel(model) {
+  const hits = (GEMINI_MODEL_503.get(model) || 0) + 1;
+  GEMINI_MODEL_503.set(model, hits);
+  const ms = Math.min(GEMINI_COOLDOWN_MS * hits, 8 * 60_000);
+  GEMINI_COOL_UNTIL.set(model, Date.now() + ms);
+  log(`${model} cooling down for ${Math.round(ms / 1000)}s (overload hit ${hits}); it is retried after that`);
+}
+function geminiAllCooling(models = MODELS) {
+  const all = [...new Set([...models, ...MODELS])];
+  return all.length > 0 && all.every((m) => geminiCooling(m));
+}
 let GROQ_OVERLOAD_HITS = 0;
 let groqLastTokens = 0;
 let groqLastAt = 0;
@@ -135,15 +151,72 @@ function canUseGroq() { return Boolean(GROQ_KEY) && !GROQ_DEAD && FORCE_PROVIDER
 // so it only writes when Gemini is unavailable, and never for more than this share of the job.
 const GROQ_RUN_BUDGET_MS = Math.max(60_000, Number(process.env.GROQ_RUN_BUDGET_MS || 8 * 60_000) || 8 * 60_000);
 let groqSpentMs = 0;
-function geminiUsable() { return Boolean(KEY) && !GEMINI_DEAD && FORCE_PROVIDER !== "groq"; }
+function geminiUsable() { return Boolean(KEY) && !GEMINI_DEAD && FORCE_PROVIDER !== "groq" && !geminiAllCooling(); }
 function writerProviders() {
   if (FORCE_PROVIDER === "groq") return GROQ_KEY ? ["groq"] : [];
   if (FORCE_PROVIDER === "gemini") return KEY ? ["gemini"] : [];
   const list = [];
-  if (KEY && !GEMINI_DEAD) list.push("gemini");
+  if (KEY && !GEMINI_DEAD && !geminiAllCooling()) list.push("gemini");
+  else if (KEY && !GEMINI_DEAD && geminiAllCooling()) log("all Gemini models are cooling down; using Groq for this attempt");
   if (GROQ_KEY && !GROQ_DEAD && !geminiUsable() && groqSpentMs < GROQ_RUN_BUDGET_MS) list.push("groq");
   return list;
 }
+// Robust JSON parsing for model output: fences, prose around the object,
+// raw newlines/tabs inside strings, trailing commas, bad backslash escapes.
+function parseModelJson(text) {
+  if (text && typeof text === "object") return text;
+  let s = String(text || "").replace(/^\uFEFF/, "").trim();
+  s = s.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "").trim();
+  const tries = [s];
+  const start = s.indexOf("{");
+  const end = s.lastIndexOf("}");
+  if (start >= 0 && end > start) tries.push(s.slice(start, end + 1));
+  for (const t of tries) {
+    try { return JSON.parse(t); } catch {}
+    const fixed = repairJsonText(t);
+    try { return JSON.parse(fixed); } catch {}
+    try { return JSON.parse(fixed.replace(/,\s*([}\]])/g, "$1")); } catch {}
+  }
+  return undefined;
+}
+
+function repairJsonText(src) {
+  let out = "";
+  let inStr = false;
+  for (let i = 0; i < src.length; i++) {
+    const c = src[i];
+    if (!inStr) {
+      if (c === "\"") inStr = true;
+      out += c;
+      continue;
+    }
+    if (c === "\\") {
+      const n = src[i + 1];
+      if (n === undefined) { out += "\\\\"; continue; }
+      if ('"\\/bfnrt'.includes(n)) { out += c + n; i++; continue; }
+      if (n === "u" && /^[0-9a-fA-F]{4}$/.test(src.slice(i + 2, i + 6))) { out += src.slice(i, i + 6); i += 5; continue; }
+      // invalid escape such as \' or \_ : keep the backslash as a literal
+      out += "\\\\";
+      continue;
+    }
+    if (c === "\"") {
+      // A quote ends the string only if the next non-space char is structural.
+      let j = i + 1;
+      while (j < src.length && /\s/.test(src[j])) j++;
+      const nx = src[j];
+      if (nx === undefined || ",}]:".includes(nx)) { inStr = false; out += c; }
+      else out += "\\\"";
+      continue;
+    }
+    if (c === "\n") { out += "\\n"; continue; }
+    if (c === "\r") { out += "\\r"; continue; }
+    if (c === "\t") { out += "\\t"; continue; }
+    if (c.charCodeAt(0) < 0x20) { out += "\\u" + c.charCodeAt(0).toString(16).padStart(4, "0"); continue; }
+    out += c;
+  }
+  return out;
+}
+
 async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS, parts = [] } = {}) {
   // curl instead of fetch: Node's fetch drops responses that take >5 min to start.
   const tmp = mkdtempSync(join(tmpdir(), "aw-"));
@@ -158,7 +231,7 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
   try {
     let anyModelTried = false;
     for (const model of models) {
-      if ((GEMINI_MODEL_503.get(model) || 0) >= 2) continue;
+      if (geminiCooling(model)) continue;
       anyModelTried = true;
       for (let attempt = 0; attempt < 2; attempt++) {
         assertBudget(`gemini ${model}`);
@@ -173,6 +246,7 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
         } catch (e) {
           lastErr = `${model} curl failed (${String(e.message).split("\n")[0].slice(0, 120)})`;
           log(lastErr);
+          coolGeminiModel(model); // hang/timeout: pause this model briefly
           break; // a hang or timeout on this model; try the next one
         }
         let data = {};
@@ -188,11 +262,9 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
           }
           if ([400, 403, 404].includes(code)) break;
           if (code === 503 || code === 429 || code === 500) {
-            const hits = (GEMINI_MODEL_503.get(model) || 0) + 1;
-            GEMINI_MODEL_503.set(model, hits);
-            if (hits >= 2) log(`skipping overloaded model ${model} for rest of run; trying remaining Gemini models`);
+            coolGeminiModel(model);
             await sleep(3_000);
-            break; // try the next model immediately instead of killing all Gemini models
+            break; // try the next model immediately
           }
           await sleep(5000);
           continue;
@@ -200,19 +272,20 @@ async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS,
         const text = (data.candidates?.[0]?.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || "").join("");
         if (!text) { lastErr = `${model} empty response (${data.candidates?.[0]?.finishReason || "?"})`; log(lastErr); continue; }
         GEMINI_MODEL_503.set(model, 0);
+        GEMINI_COOL_UNTIL.delete(model);
         log(`gemini model ${model} answered (${text.length} chars)`);
         if (!json) return { provider: "gemini", model, out: text };
-        try {
-          return { provider: "gemini", model, out: JSON.parse(text.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "")) };
-        } catch { lastErr = `${model} returned invalid JSON`; log(lastErr); }
+        const parsed = parseModelJson(text);
+        if (parsed !== undefined) return { provider: "gemini", model, out: parsed };
+        lastErr = `${model} returned invalid JSON`; log(lastErr);
       }
     }
     if (!anyModelTried) {
-      GEMINI_DEAD = lastErr || "all Gemini models overloaded";
-      throw Object.assign(new Error("All Gemini models overloaded: " + GEMINI_DEAD), { fatal: !canUseGroq() });
+      // Every model is cooling down: temporary, so Gemini stays enabled for later topics.
+      throw Object.assign(new Error("All Gemini models cooling down after overload"), { cooldown: true, geminiUnavailable: true });
     }
   } finally { rmSync(tmp, { recursive: true, force: true }); }
-  throw new Error(`All Gemini models failed: ${lastErr}`);
+  throw Object.assign(new Error(`All Gemini models failed: ${lastErr}`), { geminiUnavailable: geminiAllCooling() || /HTTP (503|429|500)|curl failed|cooling/.test(lastErr) });
 }
 
 function groqRetryMs(headerText, errMsg, attempt) {
@@ -337,9 +410,9 @@ async function groqInner(prompt, { json = true, temperature = 0.8, reasoning = "
         rememberGroqUsage(data, text.length);
         log(`groq model ${model} answered (${text.length} chars, ${groqLastTokens} tokens)`);
         if (!json) return { provider: "groq", model, out: text };
-        try {
-          return { provider: "groq", model, out: JSON.parse(text.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, "")) };
-        } catch { lastErr = `${model} returned invalid JSON`; log(lastErr); }
+        const parsed = parseModelJson(text);
+        if (parsed !== undefined) return { provider: "groq", model, out: parsed };
+        lastErr = `${model} returned invalid JSON`; log(lastErr);
       }
     }
   } finally { rmSync(tmp, { recursive: true, force: true }); }
@@ -357,9 +430,13 @@ async function complete(prompt, { json = true, temperature = 0.8, models, parts 
         return await gemini(prompt, { json, temperature, models: models || MODELS, parts });
       } catch (e) {
         lastErr = e;
-        if (order.includes("groq") && GROQ_KEY && !parts.length && !geminiUsable()) {
-          log(`Gemini failed (${e.message}); falling back to Groq`);
-          continue;
+        if (canUseGroq() && !parts.length && (!geminiUsable() || e.geminiUnavailable || e.cooldown)) {
+          log(`Gemini unavailable for this attempt (${e.message}); falling back to Groq`);
+          try {
+            return await groq(prompt, { json, temperature, reasoning });
+          } catch (ge) {
+            throw ge;
+          }
         }
         throw e;
       }
@@ -533,6 +610,14 @@ function autoFix(a, ctx) {
     if (n === 0) {
       a.body = a.body.replace(/\s*$/, `\n\n{% product "${ctx.product}" %}\n`);
       log("auto-inserted product shortcode");
+    }
+  }
+  for (const k of ["title", "metaTitle"]) {
+    if (typeof a[k] !== "string" || !a[k].trim()) continue;
+    const fixed = grammarTitle(a[k]);
+    if (fixed !== a[k].trim() && (k === "title" || fixed.length <= 65)) {
+      log(`grammar-fixed ${k}: "${a[k]}" -> "${fixed}"`);
+      a[k] = fixed;
     }
   }
   // Ensure storyMetaTitle is always shorter, catchier, and distinct from the article title
@@ -757,7 +842,7 @@ This is a helpful guide with no product box. Do not include any product shortcod
   return `You write for Daily Insight Desk (dailyinsightdesk.com), a US home & garden guide site. US English, US units.
 
 Every article must balance three goals. The piece should read as a useful guide first, not as an ad:
-1) ATTRACT TRAFFIC (SEO). Write for this target long-tail search and the real intent behind it: "${item.keyword}". Put the target keyword, or a very close natural variant, in the title (the title becomes the on-page H1), in the 40-60 word opening answer, and in exactly one H2. Use descriptive, specific H2/H3s a searcher would scan. The first paragraph must be a direct 40-60 word answer to the title question, so a search or AI system can quote it. The FAQ field should cover related questions people actually search.
+1) ATTRACT TRAFFIC (SEO). Write for this target long-tail search and the real intent behind it: "${item.keyword}". Put the target keyword, or a very close natural variant, in the title (the title becomes the on-page H1). The title must be grammatical English with the articles a/an/the where English needs them (write "Is a portable heater for a bedroom worth it?", never "Is portable heater for bedroom worth it?"; write "plug-in", not "plug in", when it modifies a noun); the working topic "${item.topic}" may be a raw keyword, so fix its grammar rather than copying it, in the 40-60 word opening answer, and in exactly one H2. Use descriptive, specific H2/H3s a searcher would scan. The first paragraph must be a direct 40-60 word answer to the title question, so a search or AI system can quote it. The FAQ field should cover related questions people actually search.
 2) ADD REAL VALUE. The guide must stand on its own as practical how-to help even if the reader never clicks a product link. Give clear steps, constructive "good to know" tips, and advice they can use today. Be specific, never filler.
 3) SELL, WITHOUT READING AS AN AD. When a product is provided, give it a benefits-only sales section: concrete benefits, a next step, and in-sentence calls to action to the affiliate URL. In that section, and in any paraphrase of the product box, never mention cons, trade-offs, or drawbacks. Do not write a sales letter, and do not treat the product as the only possible answer in the rest of the guide.
 
@@ -1248,6 +1333,22 @@ CRITICAL FOR THIS DRAFT:
 - End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested").
 `;
 
+/** Keep the article title grammatical even when the queue topic is a raw keyword. */
+function fixDraftTitle(a, item) {
+  for (const k of ["title", "metaTitle"]) {
+    if (typeof a[k] !== "string" || !a[k].trim()) continue;
+    const fixed = grammarTitle(a[k]);
+    if (fixed !== a[k].trim() && (k === "title" || fixed.length <= 65)) {
+      log(`grammar-fixed ${k}: "${a[k]}" -> "${fixed}"`);
+      a[k] = fixed;
+    }
+  }
+  if (item && typeof item.topic === "string") {
+    const t = grammarTitle(item.topic);
+    if (t !== item.topic) { log(`grammar-fixed topic: "${item.topic}" -> "${t}"`); item.topic = t; }
+  }
+}
+
 async function draft(item, existing, feedback, provider) {
   let prompt = buildPrompt(item, existing, feedback);
   if (provider === "groq" || FORCE_PROVIDER === "groq") prompt += GROQ_DRAFT_HINT;
@@ -1256,6 +1357,7 @@ async function draft(item, existing, feedback, provider) {
     : await complete(prompt, { provider, reasoning: provider === "groq" ? "medium" : undefined });
   out._provider = usedProvider;
   out._model = model;
+  fixDraftTitle(out, item);
   out.slug = slugify(out.slug || out.title || item.topic);
   out.related = (out.related || []).filter((r) => existing.some((g) => g.url === r.href));
   // verify sources; unlink any failing or non-authority URL
@@ -1354,25 +1456,90 @@ function ensureInternalLinks(a, ctx) {
   return a;
 }
 
-/** Trim a too-long short-answer paragraph to 40-60 words by dropping trailing sentences, when possible. */
+/** Word count used by the short-answer check. */
+function shortAnswerWords(x) {
+  return String(x).replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "").split(/\s+/).filter(Boolean).length;
+}
+
+/**
+ * Shorten a paragraph to at most `max` words while keeping at least `min`.
+ * 1) drop trailing sentences; 2) cut the next sentence at a clause boundary (, ; : dash);
+ * 3) cut trailing words. Returns "" when no cut lands inside the range.
+ */
+function shortenParagraph(para, min, max, count) {
+  const text = String(para || "").trim();
+  if (count(text) <= max) return text;
+  const finish = (x) => {
+    let y = x.trim().replace(/[,;:\u2013\u2014-]+$/, "").trim();
+    if (!/[.!?]$/.test(y)) y += ".";
+    return y;
+  };
+  const sentences = text.match(/[^.!?]+[.!?]+(\s+|$)/g) || [text];
+  let keep = "";
+  let next = "";
+  for (const snt of sentences) {
+    const cand = (keep + " " + snt).trim();
+    if (count(cand) > max) { next = snt.trim(); break; }
+    keep = cand;
+  }
+  if (keep && count(keep) >= min) return keep.trim();
+  // Clause cut inside the sentence that overflowed.
+  if (next) {
+    const pieces = next.split(/(?<=[,;:\u2014])\s+|\s+\u2013\s+/);
+    let part = keep;
+    for (const piece of pieces) {
+      const cand = (part + " " + piece).trim();
+      if (count(finish(cand)) > max) break;
+      part = cand;
+    }
+    const cut = finish(part);
+    if (part && part !== keep && count(cut) >= min && count(cut) <= max) return cut;
+  }
+  // Word cut: drop trailing words of the whole paragraph down to the range.
+  const tokens = text.split(/\s+/).filter(Boolean);
+  for (let n = tokens.length - 1; n > 0; n--) {
+    const cand = finish(tokens.slice(0, n).join(" "));
+    const c = count(cand);
+    if (c > max) continue;
+    if (c < min) break;
+    // avoid ending on a dangling connector
+    const last = tokens[n - 1].replace(/[^a-z']/gi, "").toLowerCase();
+    if (/^(a|an|the|and|or|but|to|of|for|with|in|on|at|by|from|as|that|which|is|are|be|your|its|their)$/.test(last)) continue;
+    return cand;
+  }
+  return "";
+}
+
+/** Trim a too-long short-answer paragraph into the 40-60 word range. */
 function fixShortAnswerLength(a) {
   const body = a.body;
   const m = body.match(/^(\s*## The short answer\n+)([^\n]+)/i);
   if (!m) return;
   const para = m[2];
-  const count = (x) => x.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "").split(/\s+/).filter(Boolean).length;
-  const n = count(para);
+  const n = shortAnswerWords(para);
   if (n <= 60) return;
-  const sentences = para.match(/[^.!?]+[.!?]+(\s+|$)/g) || [];
-  let keep = "";
-  for (const snt of sentences) {
-    const cand = (keep + " " + snt).trim();
-    if (count(cand) > 60) break;
-    keep = cand;
-  }
-  if (keep && count(keep) >= 40) {
+  const keep = shortenParagraph(para, 40, 60, shortAnswerWords);
+  if (keep && shortAnswerWords(keep) >= 40 && shortAnswerWords(keep) <= 60) {
     a.body = body.replace(m[0], () => m[1] + keep);
-    log(`auto-trimmed short answer from ${n} to ${count(keep)} words`);
+    log(`auto-trimmed short answer from ${n} to ${shortAnswerWords(keep)} words`);
+  }
+}
+
+/** Trim a "## Bottom line" section that is a little over 80 words (up to 120) into 25-80. */
+function fixBottomLineLength(a) {
+  const secs = splitBodySections(a.body);
+  const i = secs.findIndex((sec, k) => k > 0 && /^bottom line$/i.test(sectionHeading(sec)));
+  if (i < 0 || i !== secs.length - 1) return;
+  const lines = secs[i].split("\n");
+  const content = lines.slice(1).join("\n").trim();
+  if (!content || /\n\s*\n/.test(content) || /^([-*]|\d+\.|\||#)/m.test(content)) return; // only a single plain paragraph
+  const n = words(content);
+  if (n <= 80 || n > 120) return;
+  const keep = shortenParagraph(content.replace(/\s*\n\s*/g, " "), 25, 80, words);
+  if (keep && words(keep) >= 25 && words(keep) <= 80) {
+    secs[i] = lines[0] + "\n\n" + keep + "\n";
+    a.body = secs.join("\n");
+    log(`auto-trimmed Bottom line from ${n} to ${words(keep)} words`);
   }
 }
 
@@ -1436,6 +1603,7 @@ function deterministicFixes(a, ctx) {
   if (!a || typeof a.body !== "string") return a;
   ensureInternalLinks(a, ctx);
   fixShortAnswerLength(a);
+  fixBottomLineLength(a);
   ensureH3(a);
   trimLongBody(a);
   const known = new Set(ctx.existing.map((g) => g.url));
@@ -1819,11 +1987,26 @@ async function addBacklinks(newUrl, a, existing, item = {}) {
     for (const p of paras.slice(0, 8)) cands.push({ file: g.file.slice(ROOT.length + 1), line: p.i, text: p.t });
   }
   if (!cands.length) return [];
+  // Groq free tier rejects requests over ~8K tokens: when Gemini cannot take this
+  // call, send only the most related articles and shorten long paragraphs.
+  const groqOnly = !geminiUsable() && canUseGroq();
+  let pool = cands;
+  if (groqOnly) {
+    const keys = new Set(`${a.title} ${a.slug} ${item.keyword || ""}`.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 3));
+    const score = (file) => [...keys].filter((k) => file.toLowerCase().includes(k)).length;
+    const files = [...new Set(cands.map((c) => c.file))].sort((x, y) => score(y) - score(x));
+    const keep = new Set(files.slice(0, 12));
+    pool = cands.filter((c) => keep.has(c.file)).map((c) => ({ ...c, text: c.text.length > 420 ? c.text.slice(0, 420).replace(/\s+\S*$/, "") : c.text }));
+    // paragraph text is cut, so phrases must still be found in the original paragraph later
+    const size = pool.reduce((n, c) => n + c.text.length, 0);
+    if (!pool.length || size > 16000) { log(`backlink call skipped: only Groq available and candidate list is ${size} chars`); return []; }
+    log(`backlink call shrunk for Groq: ${cands.length} -> ${pool.length} paragraphs (${size} chars)`);
+  }
   const prompt = `A new article was published: "${a.title}" at ${newUrl}. Summary: ${a.description}
 From the paragraphs below (from OTHER articles on the same site), pick up to 3 where a reader would genuinely benefit from a link to the new article.${hubUrl ? ` Strongly prefer a paragraph from the cluster pillar (${hubUrl}); include it if any paragraph there fits.` : ""} For each, return an EXACT phrase copied character-for-character from that paragraph (2-7 words, not already inside [...](...), not a heading) that naturally describes the new article's topic. At most one per file. If nothing fits naturally, return fewer or none. Do not rewrite anything.
 Return JSON: {"links":[{"file":"","line":0,"phrase":""}]}
 PARAGRAPHS:
-${cands.map((c) => JSON.stringify(c)).join("\n")}`;
+${pool.map((c) => JSON.stringify(c)).join("\n")}`;
   let out;
   try { out = (await complete(prompt, { temperature: 0.2, models: LITE })).out; } catch (e) { log(`backlink call failed: ${e.message}`); return []; }
   const done = [];
@@ -1906,6 +2089,16 @@ await indexPublishedImages();
 writeHeroRegistry();
 const queue = JSON.parse(readFileSync(QUEUE, "utf8"));
 if (skipBlockedQueueItems(queue, log, "blocklist")) writeQueueFile(QUEUE, queue);
+{
+  let fixedTopics = 0;
+  for (const it of queue.items || []) {
+    if ((it.status !== "todo" && it.status !== "pending") || typeof it.topic !== "string") continue;
+    const t = grammarTitle(it.topic);
+    if (t !== it.topic) { log(`queue title fixed: "${it.topic}" -> "${t}"`); it.topic = t; fixedTopics++; }
+  }
+  if (fixedTopics) writeQueueFile(QUEUE, queue);
+}
+
 const results = [];
 let made = 0;
 let fatalStop = "";

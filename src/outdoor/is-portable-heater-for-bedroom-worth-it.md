@@ -1,8 +1,8 @@
 ---
 layout: layouts/article.njk
 tags: guide
-title: Is a Portable Heater for Bedroom Worth It?
-metaTitle: Is a Portable Heater for Bedroom Worth It?
+title: Is a Portable Heater for a Bedroom Worth It?
+metaTitle: Is a Portable Heater for a Bedroom Worth It?
 storyTitle: "Bedroom Heater: Worth It? Quick Check"
 description: Find out if a portable heater for a bedroom is worth it. Learn fit criteria, setup safety, and when plug-in heating makes sense for your space.
 dek: A practical check to see if compact plug-in heating actually solves your bedroom cold-spot problem, and how to set it up right.
@@ -14,10 +14,10 @@ readTime: 12 min read
 authorId: nate-brooks
 hero: /assets/images/guide-is-portable-heater-for-bedroom-worth-it
 heroHeight: 900
-heroAlt: A compact portable heater warming a cozy bedroom corner in winter.
-heroCaption: "Stock photo: Pixabay"
+heroAlt: A calico cat resting beside a portable electric space heater indoors.
+heroCaption: "Photo: MiNe, CC BY 2.0, via Wikimedia Commons"
 ogImage: /assets/images/guide-is-portable-heater-for-bedroom-worth-it-1600.webp
-ogAlt: A compact portable heater warming a cozy bedroom corner in winter.
+ogAlt: A calico cat resting beside a portable electric space heater indoors.
 permalink: /outdoor/is-portable-heater-for-bedroom-worth-it/
 story:
   slug: is-portable-heater-for-bedroom-worth-it
@@ -31,7 +31,7 @@ story:
       image: /assets/images/stories/is-portable-heater-for-bedroom-worth-it/p1.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A calico cat resting beside a portable electric space heater indoors.
       tone: ink
     - id: size-check
       title: Check Your Room Size
@@ -39,7 +39,7 @@ story:
       image: /assets/images/stories/is-portable-heater-for-bedroom-worth-it/p2.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller photo of the Warmmio portable plug-in heater.
       tone: moss
     - id: product
       title: Smart Control Features
@@ -55,7 +55,7 @@ story:
       image: /assets/images/stories/is-portable-heater-for-bedroom-worth-it/p4.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Close-up of a ceramic electric space heater with its indicator light on.
       tone: moss
     - id: energy
       title: Save on Energy
@@ -63,7 +63,7 @@ story:
       image: /assets/images/stories/is-portable-heater-for-bedroom-worth-it/p5.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller photo of the Warmmio portable plug-in heater.
       tone: ink
     - id: comfort
       title: Better Sleep
@@ -71,7 +71,7 @@ story:
       image: /assets/images/stories/is-portable-heater-for-bedroom-worth-it/p6.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: A calico cat resting beside a portable electric space heater indoors.
       tone: moss
     - id: read-more
       title: Read the Full Guide
@@ -79,7 +79,7 @@ story:
       image: /assets/images/stories/is-portable-heater-for-bedroom-worth-it/p7.webp
       imageWidth: 720
       imageHeight: 960
-      alt: Illustration of home and garden tools
+      alt: Seller photo of the Warmmio portable plug-in heater.
       tone: ink
 related:
   - href: /outdoor/best-plug-in-space-heater/
@@ -207,7 +207,7 @@ By using a portable heater in the bedroom, you can lower the central thermostat 
 To get the best performance, keep the unit free of dust. Wipe the vents and the exterior with a dry cloth every few weeks. Dust can restrict airflow and reduce efficiency. Check the power cord for any signs of wear or damage. If you notice any fraying, stop using the unit and replace the cord or the unit. Store the heater in a dry place when you are not using it. Avoid storing it in a damp basement or garage if you plan to use it next season. Proper care ensures the unit lasts for many years. It is a simple task that takes only a few minutes a month.
 
 ### Cleaning and care
-The ceramic plates inside the unit are easy to clean. You can use a soft brush to remove any dust from the grates. This helps the unit continue to heat effectively. If the unit has a filter, clean it's instructions. Most portable heaters do not have filters, but always check yours. Keeping the unit clean is the best way to ensure it performs at its peak. It is a small effort that leads to a big difference in comfort and reliability.
+The ceramic plates inside the unit are easy to clean. You can use a soft brush to remove any dust from the grates. This helps the unit continue to heat effectively. If the unit has a filter, follow its cleaning instructions. Most portable heaters do not have filters, but always check yours. Keeping the unit clean is the best way to ensure it performs at its peak. It is a small effort that leads to a big difference in comfort and reliability.
 
 For more detail on related situations, see [best plug-in space heater](/outdoor/best-plug-in-space-heater/), [are plug-in space heaters safe](/outdoor/are-plug-in-space-heaters-safe/) and [portable heater for bedroom](/outdoor/portable-heater-for-bedroom/).
 
