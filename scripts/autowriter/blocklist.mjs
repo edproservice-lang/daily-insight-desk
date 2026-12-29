@@ -8,7 +8,7 @@ const TERMS = (cfg.terms || []).map((t) => String(t).toLowerCase()).filter(Boole
 const PRODUCTS = new Set((cfg.products || []).map((p) => String(p).toLowerCase()));
 
 export const BLOCK_RULE =
-  "OWNER RULE: never write about or promote ultrasonic pest repellers (including the PestPulse offer). Do not recommend, link, or feature ultrasonic or plug-in electronic pest repellers.";
+  "OWNER RULE: never write about or promote pest-control or repellent products, including ultrasonic pest repellers (PestPulse) and mouse/rodent repellent pouches (RepelNest). Do not recommend, link, or feature ultrasonic or plug-in electronic pest repellers or repellent pouches.";
 
 /** Returns the matching block term, or "" when the item is allowed. */
 export function blockedMatch(item) {

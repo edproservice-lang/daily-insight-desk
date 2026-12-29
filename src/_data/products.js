@@ -172,6 +172,9 @@ const products = {
     width: 710,
     height: 710,
     caption: "Seller photo. Appearance and included items can vary.",
+    coverageHold: true,
+    coverageHoldReason:
+      "Pest-control/repellent topics removed from the autowriter queue on Dec 29, 2026; queued RepelNest topics are skipped. Held so refill-queue does not add new ones.",
   },
   ionclear: {
     name: "IonClear Spray electric spray bottle",

@@ -1132,7 +1132,8 @@
     {
       "id": "mice-out-of-kitchen-cabinets",
       "type": "guide",
-      "status": "todo",
+      "status": "skipped",
+      "skippedReason": "blocked: repelnest pest-control/repellent topic (owner decision 2026-12-29)",
       "silo": "outdoor",
       "topic": "How to keep mice out of kitchen cabinets",
       "keyword": "how to keep mice out of kitchen cabinets",
@@ -1598,7 +1599,8 @@
     {
       "id": "mice-rat-repellent-pouches",
       "type": "guide",
-      "status": "todo",
+      "status": "skipped",
+      "skippedReason": "blocked: repelnest pest-control/repellent topic (owner decision 2026-12-29)",
       "silo": "outdoor",
       "topic": "Best rat repellent pouches: how they compare with mouse pouches",
       "keyword": "best rat repellent pouches",
@@ -1964,7 +1966,8 @@
     {
       "id": "mice-out-of-house-winter",
       "type": "guide",
-      "status": "todo",
+      "status": "skipped",
+      "skippedReason": "blocked: repelnest pest-control/repellent topic (owner decision 2026-12-29)",
       "silo": "outdoor",
       "topic": "How to keep mice out of the house in winter",
       "keyword": "how to keep mice out of the house in winter",
@@ -2344,7 +2347,8 @@
     {
       "id": "mice-out-of-pantry",
       "type": "guide",
-      "status": "todo",
+      "status": "skipped",
+      "skippedReason": "blocked: repelnest pest-control/repellent topic (owner decision 2026-12-29)",
       "silo": "outdoor",
       "topic": "How to keep mice out of a pantry",
       "keyword": "how to keep mice out of a pantry",
@@ -2684,7 +2688,8 @@
     {
       "id": "mice-repellent-for-cabinets",
       "type": "guide",
-      "status": "todo",
+      "status": "skipped",
+      "skippedReason": "blocked: repelnest pest-control/repellent topic (owner decision 2026-12-29)",
       "silo": "outdoor",
       "topic": "Mouse repellent for cabinets",
       "keyword": "mouse repellent for cabinets",
@@ -4607,7 +4612,8 @@
     {
       "id": "natural-mice-repellent-bags-guide",
       "type": "guide",
-      "status": "todo",
+      "status": "skipped",
+      "skippedReason": "blocked: repelnest pest-control/repellent topic (owner decision 2026-12-29)",
       "silo": "outdoor",
       "topic": "Top-rated natural mice repellent bags and where to place them",
       "keyword": "top rated natural mice repellent bags",
@@ -4633,7 +4639,8 @@
     {
       "id": "mouse-deterrent-bags-vs-traps",
       "type": "guide",
-      "status": "pending",
+      "status": "skipped",
+      "skippedReason": "blocked: repelnest pest-control/repellent topic (owner decision 2026-12-29)",
       "silo": "outdoor",
       "topic": "Mouse deterrent bags vs traps: which works better and when to use each",
       "keyword": "mouse deterrent bags",

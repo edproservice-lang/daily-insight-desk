@@ -131,12 +131,17 @@ function killGroq(reason) {
   return Object.assign(new Error("Groq unavailable: " + reason), { fatal: FORCE_PROVIDER === "groq" || !KEY });
 }
 function canUseGroq() { return Boolean(GROQ_KEY) && !GROQ_DEAD && FORCE_PROVIDER !== "gemini"; }
+// Groq (8,000 TPM) writes ~900-1,500 word drafts and spends minutes on cooldowns,
+// so it only writes when Gemini is unavailable, and never for more than this share of the job.
+const GROQ_RUN_BUDGET_MS = Math.max(60_000, Number(process.env.GROQ_RUN_BUDGET_MS || 8 * 60_000) || 8 * 60_000);
+let groqSpentMs = 0;
+function geminiUsable() { return Boolean(KEY) && !GEMINI_DEAD && FORCE_PROVIDER !== "groq"; }
 function writerProviders() {
   if (FORCE_PROVIDER === "groq") return GROQ_KEY ? ["groq"] : [];
   if (FORCE_PROVIDER === "gemini") return KEY ? ["gemini"] : [];
   const list = [];
   if (KEY && !GEMINI_DEAD) list.push("gemini");
-  if (GROQ_KEY && !GROQ_DEAD) list.push("groq");
+  if (GROQ_KEY && !GROQ_DEAD && !geminiUsable() && groqSpentMs < GROQ_RUN_BUDGET_MS) list.push("groq");
   return list;
 }
 async function gemini(prompt, { json = true, temperature = 0.8, models = MODELS, parts = [] } = {}) {
@@ -223,6 +228,15 @@ function groqRetryMs(headerText, errMsg, attempt) {
 async function groq(prompt, { json = true, temperature = 0.8, reasoning = "low" } = {}) {
   if (!GROQ_KEY) throw new Error("GROQ_API_KEY is missing");
   if (GROQ_DEAD) throw Object.assign(new Error("Groq unavailable (stopped earlier this run): " + GROQ_DEAD), { fatal: true });
+  if (groqSpentMs >= GROQ_RUN_BUDGET_MS) throw Object.assign(new Error(`Groq time budget for this run exhausted (${Math.round(groqSpentMs / 1000)}s)`), { budget: true });
+  const groqCallStart = Date.now();
+  try {
+    return await groqInner(prompt, { json, temperature, reasoning });
+  } finally {
+    groqSpentMs += Date.now() - groqCallStart;
+  }
+}
+async function groqInner(prompt, { json = true, temperature = 0.8, reasoning = "low" } = {}) {
   const tmp = mkdtempSync(join(tmpdir(), "aw-groq-"));
   const hdr = join(tmp, "h"), req = join(tmp, "req.json"), respH = join(tmp, "rh"), respB = join(tmp, "rb");
   writeFileSync(hdr, `Authorization: Bearer ${GROQ_KEY}\nContent-Type: application/json\nUser-Agent: ${UA}\n`, { mode: 0o600 });
@@ -343,7 +357,7 @@ async function complete(prompt, { json = true, temperature = 0.8, models, parts 
         return await gemini(prompt, { json, temperature, models: models || MODELS, parts });
       } catch (e) {
         lastErr = e;
-        if (order.includes("groq") && GROQ_KEY && !parts.length) {
+        if (order.includes("groq") && GROQ_KEY && !parts.length && !geminiUsable()) {
           log(`Gemini failed (${e.message}); falling back to Groq`);
           continue;
         }
@@ -1272,44 +1286,283 @@ async function rescueSources(a) {
   } catch (e) { log(`rescue failed: ${e.message}`); return []; }
 }
 
+// ---------- deterministic fixes (no LLM call) ----------
+function guideProduct(g) {
+  return String(g?.data?.story?.product || g?.data?.product || "").toLowerCase();
+}
+function guideIsBlocked(g) {
+  if (!g) return false;
+  if (["repelnest", "pestpulse"].includes(guideProduct(g))) return true;
+  return Boolean(blockedMatch({ id: g.url, topic: g.data?.title, slug: g.url, product: guideProduct(g) }));
+}
+function splitBodySections(body) {
+  return String(body).split(/\n(?=## )/);
+}
+function sectionHeading(sec) {
+  const m = String(sec).match(/^## (.+)$/m);
+  return m ? m[1].trim() : "";
+}
+function isProtectedSection(sec) {
+  const h = sectionHeading(sec).toLowerCase();
+  return /^the short answer/.test(h) || /^bottom line/.test(h) || /\{%\s*product/.test(sec);
+}
+function internalTargets(body) {
+  return [...new Set(mdLinks(body).filter((l) => l.href.startsWith("/")).map((l) => l.href.split("#")[0]))];
+}
+function anchorFor(g) {
+  let t = String(g.data?.title || "").split(/[?:!|]/)[0].replace(/\s+/g, " ").trim();
+  const w = t.split(" ");
+  if (w.length > 7) t = w.slice(0, 7).join(" ");
+  t = t.split(" ").map((w) => (/^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase())).join(" ");
+  return t || "a related guide";
+}
+
+/** Insert missing in-sentence internal links (3-6 total, cluster pillar/sibling) without an LLM call. */
+function ensureInternalLinks(a, ctx) {
+  if (!a || typeof a.body !== "string") return a;
+  const existing = (ctx.existing || []).filter((g) => g.url && !guideIsBlocked(g));
+  if (!existing.length) return a;
+  const known = new Set((ctx.existing || []).map((g) => g.url));
+  const item = ctx.item || {};
+  const linked = () => internalTargets(a.body).filter((t) => known.has(t));
+  const wanted = [];
+  const mates = item.cluster ? clusterMates(item, existing) : { pillar: null, siblings: [] };
+  if (mates.pillar && !linked().includes(mates.pillar.url)) wanted.push(mates.pillar);
+  if (mates.siblings.length >= 2 && !mates.siblings.some((g) => linked().includes(g.url))) {
+    const sib = mates.siblings.find((g) => !linked().includes(g.url));
+    if (sib) wanted.push(sib);
+  }
+  for (const g of selectRelevantGuides(item, existing, 20)) {
+    if (new Set([...linked(), ...wanted.map((w) => w.url)]).size >= 3) break;
+    if (linked().includes(g.url) || wanted.some((w) => w.url === g.url)) continue;
+    wanted.push(g);
+  }
+  const todo = wanted.filter((g) => !linked().includes(g.url));
+  const room = Math.max(0, 6 - linked().length);
+  todo.length = Math.min(todo.length, room);
+  if (!todo.length) return a;
+  const phrases = todo.map((g) => `[${anchorFor(g)}](${g.url})`);
+  const list = phrases.length === 1 ? phrases[0] : `${phrases.slice(0, -1).join(", ")} and ${phrases[phrases.length - 1]}`;
+  const sentence = `For more detail on related situations, see ${list}.`;
+  let idx = a.body.lastIndexOf("\n## Bottom line");
+  const prod = a.body.search(/\n\{%\s*(?:product|affiliateBanner)/);
+  const cut = [prod >= 0 && (idx < 0 || prod < idx) ? prod : -1].filter((x) => x >= 0);
+  if (cut.length) idx = Math.min(...cut);
+  if (idx >= 0) a.body = a.body.slice(0, idx).replace(/\s*$/, "") + `\n\n${sentence}\n` + a.body.slice(idx);
+  else a.body = a.body.replace(/\s*$/, "") + `\n\n${sentence}\n`;
+  log(`auto-inserted internal links: ${todo.map((g) => g.url).join(", ")}`);
+  return a;
+}
+
+/** Trim a too-long short-answer paragraph to 40-60 words by dropping trailing sentences, when possible. */
+function fixShortAnswerLength(a) {
+  const body = a.body;
+  const m = body.match(/^(\s*## The short answer\n+)([^\n]+)/i);
+  if (!m) return;
+  const para = m[2];
+  const count = (x) => x.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "").split(/\s+/).filter(Boolean).length;
+  const n = count(para);
+  if (n <= 60) return;
+  const sentences = para.match(/[^.!?]+[.!?]+(\s+|$)/g) || [];
+  let keep = "";
+  for (const snt of sentences) {
+    const cand = (keep + " " + snt).trim();
+    if (count(cand) > 60) break;
+    keep = cand;
+  }
+  if (keep && count(keep) >= 40) {
+    a.body = body.replace(m[0], () => m[1] + keep);
+    log(`auto-trimmed short answer from ${n} to ${count(keep)} words`);
+  }
+}
+
+/** Add one H3 inside the longest middle section when the draft has none. */
+function ensureH3(a) {
+  if (/^### /m.test(a.body)) return;
+  const secs = splitBodySections(a.body);
+  let best = -1, bestLen = 0;
+  secs.forEach((sec, i) => {
+    if (i === 0 || isProtectedSection(sec) || !/^## /.test(sec)) return;
+    if (sec.split(/\n\s*\n/).length < 3) return;
+    const len = words(sec);
+    if (len > bestLen) { bestLen = len; best = i; }
+  });
+  if (best < 0) return;
+  const paras = secs[best].split(/\n\s*\n/);
+  let at = -1;
+  for (let i = Math.max(2, Math.floor(paras.length / 2)); i < paras.length; i++) {
+    if (paras[i] && !/^(#|-|\*|\||\{%|>|\d+\.)/.test(paras[i].trim())) { at = i; break; }
+  }
+  if (at < 0) return;
+  paras.splice(at, 0, "### A closer look");
+  secs[best] = paras.join("\n\n");
+  a.body = secs.join("\n");
+  log("auto-inserted an H3 subsection");
+}
+
+/** Remove whole trailing paragraphs from the longest unprotected sections until the body fits. */
+function trimLongBody(a) {
+  const start = words(a.body);
+  let guard = 0;
+  while (words(a.body) > MAX_WORDS && guard++ < 40) {
+    const secs = splitBodySections(a.body);
+    const order = secs.map((sec, i) => ({ i, len: words(sec) }))
+      .filter(({ i }) => i > 0 && /^## /.test(secs[i]) && !isProtectedSection(secs[i]))
+      .sort((x, y) => y.len - x.len);
+    let removed = false;
+    for (const { i } of order) {
+      const blocks = secs[i].split(/\n\s*\n/);
+      for (let b = blocks.length - 1; b >= 1; b--) {
+        const blk = blocks[b].trim();
+        if (!blk || /^(#|\||\{%|<)/.test(blk)) continue;
+        const bw = words(blk);
+        if (bw < 20 || bw > 200) continue;
+        if (words(a.body) - bw < 1950) continue;
+        const trial = secs.map((sec, k) => (k === i ? blocks.filter((_, j) => j !== b).join("\n\n") : sec)).join("\n");
+        const before = internalTargets(a.body).length;
+        if (internalTargets(trial).length < Math.min(before, 3)) continue;
+        a.body = trial;
+        removed = true;
+        break;
+      }
+      if (removed) break;
+    }
+    if (!removed) break;
+  }
+  if (words(a.body) !== start) log(`auto-trimmed long body from ${start} to ${words(a.body)} words`);
+}
+
+function deterministicFixes(a, ctx) {
+  if (!a || typeof a.body !== "string") return a;
+  ensureInternalLinks(a, ctx);
+  fixShortAnswerLength(a);
+  ensureH3(a);
+  trimLongBody(a);
+  const known = new Set(ctx.existing.map((g) => g.url));
+  const seen = new Set();
+  let n = 0;
+  a.body = a.body.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (m, t, href) => {
+    const target = href.split("#")[0];
+    if (!known.has(target) || seen.has(target) || n >= 6) return t;
+    seen.add(target); n++;
+    return m;
+  });
+  return a;
+}
+
+function lengthScore(a) {
+  const wc = words(a?.body || "");
+  if (wc < MIN_WORDS) return MIN_WORDS - wc;
+  if (wc > MAX_WORDS) return wc - MAX_WORDS;
+  return 0;
+}
+
+function bodyOutline(body) {
+  return splitBodySections(body).map((sec, i) => `${i}: ## ${sectionHeading(sec) || "(intro)"} (${words(sec)} words)`).join("\n");
+}
+
+/**
+ * Targeted repair: the model returns only the sections/fields to change, and the
+ * code applies them. The rest of the draft (and its length) stays stable,
+ * instead of a full rewrite that swings the word count.
+ */
 async function repairDraft(a, errs, item, existing, provider) {
   log(`repairing ${provider} draft (${errs.length} checks)`);
   const curWc = words(a.body || "");
+  const target = 2100;
   const wcNote = curWc < MIN_WORDS
-    ? `Current body word count is ${curWc} words (need ${MIN_WORDS}-${MAX_WORDS}; add roughly ${Math.max(150, 2050 - curWc)} words of substantive detail, do NOT exceed 2,400 words).`
+    ? `Current body word count is ${curWc} words. It must be ${MIN_WORDS}-${MAX_WORDS}. ADD about ${target - curWc} words (at least ${MIN_WORDS + 60 - curWc}, and do not push the body past 2,400): expand 1-3 existing middle sections with practical steps, examples or criteria, and/or insert 1-2 new H2 sections before "## Bottom line". Do not shorten other sections.`
     : curWc > MAX_WORDS
-      ? `Current body word count is ${curWc} words (need ${MIN_WORDS}-${MAX_WORDS}; trim roughly ${curWc - 2100} words while keeping all required sections).`
-      : `Current body word count is ${curWc} words (already within ${MIN_WORDS}-${MAX_WORDS} — keep the length close to ${curWc} words).`;
+      ? `Current body word count is ${curWc} words. It must be ${MIN_WORDS}-${MAX_WORDS}. REMOVE about ${curWc - target} words by replacing 1-3 long middle sections with shorter versions. Keep "## The short answer", "## Bottom line" and the product section.`
+      : `Current body word count is ${curWc} words, already within ${MIN_WORDS}-${MAX_WORDS}. Do NOT change the length by more than about 80 words in total.`;
   const prompt = `You previously wrote a Daily Insight Desk article as JSON. It failed these quality checks:
 - ${errs.join("\n- ")}
 ${wcNote}
 
-Return the COMPLETE corrected JSON with the same schema (title, metaTitle, description, dek, slug, readTimeNote, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt, body, toc, faq, sources, related, story, storyMetaTitle, storyMetaDescription).
-${BLOCK_RULE} Rules: "body" MUST be 1,750-2,510 words of markdown, aiming for 1,900-2,300 (count them; expand with substantive H2 sections, steps and examples if short, trim if long — no filler). "storyMetaTitle" MUST be a short, catchy English Web Story title (storyTitle), 25-45 characters, clearly different from the article title. Remove any "## Sources" or "## FAQ" section from the body; keep faq (4-6 items) and sources as JSON fields. story must have exactly 7 cards. description must be 140-160 characters. The first paragraph after "## The short answer" must be 40-60 words. End the body with a "## Bottom line" section (2-3 direct sentences giving the verdict/takeaway; no new numbers/prices/ratings, no brand claims, no "tested"). Keep existing internal links and affiliate CTAs, and add any that are missing. ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
-${provider === "groq" || FORCE_PROVIDER === "groq" ? GROQ_DRAFT_HINT : ""}
+Do NOT rewrite the whole article. Return ONLY a JSON patch with the pieces that must change:
+{
+  "replace_sections": [{"heading": "exact existing H2 text without ##", "markdown": "the full replacement section, starting with its ## heading"}],
+  "insert_sections": [{"markdown": "a full new section starting with ## heading (inserted just before ## Bottom line)"}],
+  "short_answer": "optional: replacement paragraph for the 40-60 word paragraph under ## The short answer",
+  "fields": {"optional replacements for": "title, metaTitle, description, dek, storyMetaTitle, storyMetaDescription, faq, story, sources, related, heroQuery, heroAlt, midImageSection, midImageQuery, midImageAlt"}
+}
+Omit arrays/keys you do not need. Never replace "## The short answer" or "## Bottom line" sections unless a listed check is about them; if "## Bottom line" is missing, add it with insert_sections (it is moved to the end automatically).
+${BLOCK_RULE} Rules: final body must be 1,750-2,510 words of markdown (aim 1,900-2,300), no filler or repetition. Body opens with "## The short answer" followed by a 40-60 word paragraph, has at least 5 H2 sections and at least one ### subsection, a "## Who it's ideal for" section, and ends with "## Bottom line". No "## Pros and cons", no Sources/FAQ in the body. Product sections are benefits only. Never claim or deny that we tested anything. "storyMetaTitle" is a short, catchy English Web Story title, 25-45 characters, clearly different from the article title. faq has 4-6 items; story has exactly 7 cards; description is 140-160 characters. Keep existing internal links and affiliate CTAs and add missing ones (internal links must use URLs from the article list). ${item.product ? `Keep the exact line {% product "${item.product}" %} once, and in-sentence CTAs to ${PRODUCTS[item.product]?.href || "the product URL"}.` : "Do not add a product shortcode."}
 
-PREVIOUS JSON:
+BODY OUTLINE (section index: heading (words)):
+${bodyOutline(a.body || "")}
+
+CURRENT JSON:
 ${JSON.stringify({ ...a, _model: undefined, _provider: undefined, _imageReport: undefined })}
 `;
-  const { provider: usedProvider, model, out } = await complete(prompt, { provider, temperature: 0.5, reasoning: provider === "groq" ? "medium" : undefined });
-  const merged = { ...a, ...out, _provider: usedProvider, _model: model, slug: slugify(out.slug || a.slug || item.topic) };
-  if (!Array.isArray(merged.sources) || !merged.sources.length) merged.sources = a.sources || [];
-  return merged;
+  const { provider: usedProvider, model, out } = await complete(prompt, { provider, temperature: 0.4, reasoning: provider === "groq" ? "medium" : undefined });
+  const isPatch = out && (Array.isArray(out.replace_sections) || Array.isArray(out.insert_sections) || typeof out.short_answer === "string" || (out.fields && typeof out.fields === "object"));
+  if (!isPatch) {
+    // Model returned a full article instead of a patch.
+    const merged = { ...a, ...(out || {}), _provider: usedProvider, _model: model, slug: slugify(out?.slug || a.slug || item.topic) };
+    if (!Array.isArray(merged.sources) || !merged.sources.length) merged.sources = a.sources || [];
+    if (typeof merged.body !== "string") merged.body = a.body;
+    return merged;
+  }
+  const next = { ...a, _provider: usedProvider, _model: model };
+  const fields = out.fields && typeof out.fields === "object" ? out.fields : {};
+  for (const k of ["title", "metaTitle", "description", "dek", "storyMetaTitle", "storyMetaDescription", "faq", "story", "sources", "related", "heroQuery", "heroAlt", "midImageSection", "midImageQuery", "midImageAlt"]) {
+    const v = fields[k] !== undefined ? fields[k] : out[k];
+    if (v !== undefined && v !== null && v !== "") next[k] = v;
+  }
+  if (!Array.isArray(next.sources) || !next.sources.length) next.sources = a.sources || [];
+  let secs = splitBodySections(String(a.body || ""));
+  const norm = (h) => String(h || "").replace(/^#+\s*/, "").replace(/\s+/g, " ").trim().toLowerCase();
+  for (const r of Array.isArray(out.replace_sections) ? out.replace_sections : []) {
+    if (!r || typeof r.markdown !== "string" || !/^## /m.test(r.markdown.trim())) continue;
+    const idx = secs.findIndex((sec, i) => i > 0 && norm(sectionHeading(sec)) === norm(r.heading));
+    if (idx < 0) { log(`repair: section "${r.heading}" not found; skipped replacement`); continue; }
+    secs[idx] = r.markdown.trim() + "\n";
+  }
+  for (const ins of Array.isArray(out.insert_sections) ? out.insert_sections : []) {
+    const md = typeof ins === "string" ? ins : ins?.markdown;
+    if (typeof md !== "string" || !/^## /m.test(md.trim())) continue;
+    const bl = secs.findIndex((sec, i) => i > 0 && /^bottom line$/i.test(sectionHeading(sec)));
+    secs.splice(bl >= 0 ? bl : secs.length, 0, md.trim() + "\n");
+  }
+  let body = secs.join("\n").replace(/\n{3,}/g, "\n\n");
+  if (typeof out.short_answer === "string" && out.short_answer.trim()) {
+    body = body.replace(/^(\s*## The short answer\n+)([^\n]+)/i, (m, h) => h + out.short_answer.trim());
+  }
+  secs = splitBodySections(body);
+  const bl = secs.findIndex((sec, i) => i > 0 && /^bottom line$/i.test(sectionHeading(sec)));
+  if (bl >= 0 && bl !== secs.length - 1) {
+    const [b] = secs.splice(bl, 1);
+    secs.push(b.trim() + "\n");
+    body = secs.join("\n");
+  }
+  next.body = body;
+  log(`targeted repair applied: ${curWc} -> ${words(next.body)} words`);
+  return next;
 }
 
 async function draftPassing(item, existing, feedback, provider) {
   log(`drafting with ${provider}`);
   let a = await draft(item, existing, feedback, provider);
   a = autoFix(a, { product: item.product, existing });
+      a = deterministicFixes(a, { product: item.product, existing, item });
   let errs = checkArticle(a, { product: item.product, existing, item });
   if (!a.sources.length) a.sources = await rescueSources(a);
   if (!a.sources.length) errs.push("none of your source URLs returned HTTP 200; give real, stable .gov/.edu/manufacturer URLs");
   for (let rep = 1; rep <= 2 && errs.length; rep++) {
     log(`${rep === 1 ? "draft 1" : "repair 1"} issues (${provider}): ${errs.join(" | ")}`);
     try {
+      const prev = a;
+      const prevErrs = errs;
       a = await repairDraft(a, errs, item, existing, provider);
       a = autoFix(a, { product: item.product, existing });
+      a = deterministicFixes(a, { product: item.product, existing, item });
       errs = checkArticle(a, { product: item.product, existing, item });
+      if (errs.length && (lengthScore(a) > lengthScore(prev) || errs.length > prevErrs.length + 1)) {
+        log(`repair did not improve the draft (${words(prev.body)} -> ${words(a.body)} words, ${prevErrs.length} -> ${errs.length} issues); keeping the previous draft`);
+        a = prev;
+        errs = prevErrs;
+      }
       if (!a.sources.length) a.sources = await rescueSources(a);
       if (!a.sources.length) errs.push("no verified sources");
     } catch (e) {
@@ -1317,15 +1570,42 @@ async function draftPassing(item, existing, feedback, provider) {
       break;
     }
   }
+  if (errs.length && provider !== "groq") {
+    // One more targeted pass before spending a call on a full redraft.
+    try {
+      log(`repair still has issues (${provider}): ${errs.join(" | ")}; one more targeted repair`);
+      const prev = a, prevErrs = errs;
+      let b = await repairDraft(a, errs, item, existing, provider);
+      b = autoFix(b, { product: item.product, existing });
+      b = deterministicFixes(b, { product: item.product, existing, item });
+      let bErrs = checkArticle(b, { product: item.product, existing, item });
+      if (!b.sources.length) b.sources = await rescueSources(b);
+      if (!b.sources.length) bErrs.push("no verified sources");
+      if (!bErrs.length || (lengthScore(b) <= lengthScore(prev) && bErrs.length <= prevErrs.length)) { a = b; errs = bErrs; }
+    } catch (e) {
+      log(`extra targeted repair failed (${provider}): ${e.message}`);
+    }
+    if (!errs.length) return a;
+  }
   if (errs.length) {
     log(`repair still has issues (${provider}): ${errs.join(" | ")}; doing a full redraft`);
+    const prev = a, prevErrs = errs;
     a = await draft(item, existing, errs, provider);
+    a._prevDraft = { prev, prevErrs };
     a = autoFix(a, { product: item.product, existing });
+      a = deterministicFixes(a, { product: item.product, existing, item });
     errs = checkArticle(a, { product: item.product, existing, item });
     if (!a.sources.length) a.sources = await rescueSources(a);
     if (!a.sources.length) errs.push("no verified sources");
+    const saved = a._prevDraft;
+    delete a._prevDraft;
+    if (errs.length && saved && (lengthScore(saved.prev) < lengthScore(a) || (lengthScore(saved.prev) === lengthScore(a) && saved.prevErrs.length < errs.length))) {
+      log(`redraft is worse than the earlier draft (${words(a.body)} vs ${words(saved.prev.body)} words); keeping the earlier draft`);
+      a = saved.prev; errs = saved.prevErrs;
+    }
     if (errs.length) throw new Error(`draft 2 still fails (${provider}): ${errs.join(" | ")}`);
   }
+  if (a && a._prevDraft) delete a._prevDraft;
   return a;
 }
 
@@ -1643,8 +1923,8 @@ for (const item of queue.items) {
   {
     const blocked = blockedMatch(item);
     if (blocked) {
-      log("skip ${item.id}: blocked by blocklist.json (\"${blocked}\")");
-      item.status = "skipped"; item.skippedReason = "blocked: ${blocked}";
+      log(`skip ${item.id}: blocked by blocklist.json ("${blocked}")`);
+      item.status = "skipped"; item.skippedReason = `blocked: ${blocked}`;
       writeQueueFile(QUEUE, queue);
       continue;
     }
