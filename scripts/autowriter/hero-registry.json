@@ -578,6 +578,15 @@
       "role": "hero"
     },
     {
+      "slug": "how-to-choose-a-ceramic-plug-in-heater-for-home",
+      "file": "src/assets/images/guide-how-to-choose-a-ceramic-plug-in-heater-for-home-1600.webp",
+      "sha256": "b61c7bd9e5a733834686c3eecded3e8929ec0429d7116de0bbb235f6e3c035d8",
+      "dhash": "ecdce6c6c7c7cbcd",
+      "sourceUrl": "https://pixabay.com/photos/girl-sleep-lying-down-dog-pet-1733352/",
+      "sourceId": "1733352",
+      "role": "hero"
+    },
+    {
       "slug": "how-to-choose-a-wall-outlet-space-heaters",
       "file": "src/assets/images/guide-how-to-choose-a-wall-outlet-space-heaters-1600.webp",
       "sha256": "038eb2081b40035c9c479ffb1af442464d39f87abf41066215973d1aabef6fc9",
@@ -803,12 +812,12 @@
       "role": "hero"
     },
     {
-      "slug": "how-to-choose-a-ceramic-plug-in-heater-for-home",
-      "file": "src/assets/images/guide-how-to-choose-a-ceramic-plug-in-heater-for-home-1600.webp",
-      "sha256": "b61c7bd9e5a733834686c3eecded3e8929ec0429d7116de0bbb235f6e3c035d8",
-      "dhash": "ecdce6c6c7c7cbcd",
-      "sourceUrl": "https://pixabay.com/photos/girl-sleep-lying-down-dog-pet-1733352/",
-      "sourceId": "1733352",
+      "slug": "is-portable-heater-for-bedroom-worth-it",
+      "file": "src/assets/images/guide-is-portable-heater-for-bedroom-worth-it-1600.webp",
+      "sha256": "c447598167034de1e521afbf63d060096300392eaadc4b66b68d103b992d0f19",
+      "dhash": "65656c4c4e6d62e2",
+      "sourceUrl": "https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/",
+      "sourceId": "1872196",
       "role": "hero"
     }
   ]
