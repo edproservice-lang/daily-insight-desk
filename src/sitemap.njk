@@ -3,12 +3,13 @@ permalink: sitemap.xml
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {% for item in collections.all %}
 {% if item.url and item.data.sitemap != false and item.outputPath.slice(-5) == ".html" %}
   <url>
     <loc>{{ site.url }}{{ item.url }}</loc>
-    <lastmod>{{ item | sitemapLastmod(collections) }}</lastmod>
+    <lastmod>{{ item | sitemapLastmod(collections) }}</lastmod>{{ item | sitemapImages | safe }}
   </url>
 {% endif %}
 {% endfor %}

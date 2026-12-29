@@ -21,3 +21,12 @@ sitemap: false
     <li><a href="/about/">About</a></li>
   </ul>
 </main>
+<script>
+  if (typeof gtag === "function") {
+    gtag("event", "page_not_found", {
+      page_location: window.location.href,
+      page_path: window.location.pathname + window.location.search,
+      page_referrer: document.referrer || ""
+    });
+  }
+</script>

@@ -4,6 +4,7 @@ import markdownIt from "markdown-it";
 import markdownItAnchor from "markdown-it-anchor";
 import products from "./src/_data/products.js";
 import banners from "./src/_data/banners.js";
+import site from "./src/_data/site.js";
 
 function slugify(value) {
   return String(value)
@@ -266,6 +267,21 @@ export default function (eleventyConfig) {
       if (published > latest) latest = published;
     }
     return latest;
+  });
+  // Google image sitemap extension: absolute URLs of the page's hero/main image,
+  // only for files that exist in src/. Returns ready-to-print <image:image> XML.
+  eleventyConfig.addFilter("sitemapImages", (item) => {
+    const data = item.data || {};
+    const candidates = [];
+    if (data.guide && data.guide.data && data.guide.data.story && data.guide.data.story.slug) {
+      candidates.push(`/assets/images/stories/${data.guide.data.story.slug}.webp`);
+    }
+    if (data.hero) candidates.push(`${data.hero}-1600.webp`, `${data.hero}-800.webp`);
+    if (data.ogImage) candidates.push(data.ogImage);
+    if (data.lcp) candidates.push(`${data.lcp}-1600.webp`);
+    const image = candidates.find((urlPath) => String(urlPath).startsWith("/") && assetPath(urlPath));
+    if (!image) return "";
+    return `\n    <image:image>\n      <image:loc>${esc(site.url + image)}</image:loc>\n    </image:image>`;
   });
   eleventyConfig.addFilter("rfc822Date", toRfc822Date);
   eleventyConfig.addFilter("assetMime", (urlPath) => {

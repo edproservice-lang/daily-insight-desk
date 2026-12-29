@@ -1,0 +1,48 @@
+name: Weekly SEO Report
+
+on:
+  schedule:
+    # Mondays at 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seo-weekly
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build site
+        run: npm run build
+
+      - name: Generate weekly SEO report
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+        run: |
+          node scripts/seo/weekly-report.mjs --out seo-weekly-report.md
+          cat seo-weekly-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload weekly SEO report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-weekly-report
+          path: seo-weekly-report.md
+          retention-days: 30
+          if-no-files-found: warn

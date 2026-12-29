@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import indexnow from "../src/_data/indexnow.js";
 import site from "../src/_data/site.js";
+import { removedUrlsBetween } from "./seo/git-urls.mjs";
 
 const KEY = indexnow.key;
 const HOST = new URL(site.url).hostname;
@@ -153,4 +154,19 @@ try {
 }
 
 const urls = args.urls.length ? args.urls : await fetchSitemapUrls();
+
+// Also tell IndexNow about URLs that disappeared or were redirected since the
+// previous commit (renamed/deleted articles, newly added redirect sources), so
+// search engines learn about the change. Never blocks the normal submission.
+if (!args.urls.length) {
+  try {
+    const removed = removedUrlsBetween("HEAD~1", "HEAD");
+    if (removed.length) {
+      console.log(`IndexNow: adding ${removed.length} removed/redirected URL(s): ${removed.join(", ")}`);
+      urls.push(...removed);
+    }
+  } catch (error) {
+    console.warn("Could not compute removed URLs: " + error.message + "; continuing");
+  }
+}
 await submit(urls);
