@@ -32,8 +32,7 @@ jobs:
         run: npm run build
 
       - name: Generate weekly SEO report
-        env:
-          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+        # Search Console data stays out of this public repo's logs and artifacts.
         run: |
           node scripts/seo/weekly-report.mjs --out seo-weekly-report.md
           cat seo-weekly-report.md >> "$GITHUB_STEP_SUMMARY"
