@@ -126,6 +126,31 @@ autowriter:
 
 Using mouse repellent pouches for RV protection works well when securing enclosed, low-airflow spaces like cabinets, under-bed storage, and basement bays during storage. Botanical pouches release concentrated scents that disrupt rodent scent trails without requiring poison or trap disposal. For winter storage, place pouches throughout sealed interior zones for clean, low-maintenance deterrence.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=ZQOhoOOBfH0" rel="nofollow noopener" data-yt="ZQOhoOOBfH0" aria-label="Play video: Mouse Repellent Pouches for RV Storage: Complete Fit Guide in 57 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-mouse-repellent-pouches-for-rv-800.webp" alt="A travel trailer camper parked in a quiet wooded spot during autumn prep." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Mouse Repellent Pouches for RV Storage: Complete Fit Guide (57 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1&playsinline=1";
+iframe.title = "Mouse Repellent Pouches for RV Storage: Complete Fit Guide";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | RV Storage Area | Airflow Level | Repellent Fit | Primary Benefit |
 | --- | --- | --- | --- |
 | Enclosed interior cabinets | Very Low | Excellent | Shields pantry shelving, paper goods, and linens |
