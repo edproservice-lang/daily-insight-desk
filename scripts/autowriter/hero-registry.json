@@ -855,6 +855,15 @@
       "sourceUrl": "https://pixabay.com/photos/bed-bedroom-room-mattress-hotel-8390092/",
       "sourceId": "8390092",
       "role": "hero"
+    },
+    {
+      "slug": "best-plug-in-heater-for-bathroom",
+      "file": "src/assets/images/guide-best-plug-in-heater-for-bathroom-1600.webp",
+      "sha256": "921fc98c847e1494ccc90d9e1370df8b7447c2b257bf2be90dee85e1ab5619d9",
+      "dhash": "d2d4d4e2c6c894cc",
+      "sourceUrl": "https://pixabay.com/photos/tiles-backdrop-bathroom-ceramic-1846980/",
+      "sourceId": "1846980",
+      "role": "hero"
     }
   ]
 }
