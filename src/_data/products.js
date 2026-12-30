@@ -441,6 +441,154 @@ const products = {
     geo: "US",
     cta: "See the current FrostCrush offer",
   },
+
+  powerheatpro: {
+    name: "Power Heat Pro space heater",
+    summary:
+      "A space heater with TurboWarm ceramic heating. The offer describes a wall-mount or freestanding design.",
+    points: [
+      "The offer describes TurboWarm ceramic heating.",
+      "It is offered as a wall-mount or freestanding heater.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.pixlbonk.com/J2D6CNH/BPS6PJW/",
+    rules: MEDIASCALERS_RULES,
+    geo: "US",
+    cta: "See the current Power Heat Pro offer",
+  },
+  warmvault: {
+    name: "WarmVault winter blanket",
+    summary:
+      "A compact winter blanket with heat-reflective material designed to trap body heat and resist wind.",
+    points: [
+      "Its heat-reflective material is designed to trap body heat and resist wind.",
+      "The offer describes a compact design for cold weather and emergency preparedness.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/BPN23C3/",
+    rules: MEDIASCALERS_RULES,
+    geo: "US",
+    cta: "See the current WarmVault offer",
+  },
+  frostjet: {
+    name: "FrostJet snow blower",
+    summary:
+      "A cordless, air-powered snow blower designed to clear snow from vehicles.",
+    points: [
+      "It is cordless and air-powered.",
+      "The offer describes clearing snow from vehicles without damaging paint.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/BMD5FH5/",
+    rules: MEDIASCALERS_RULES,
+    geo: "US",
+    cta: "See the current FrostJet offer",
+  },
+  pocketcyclone: {
+    name: "Pocket Cyclone mini snow blower",
+    summary:
+      "A compact, cordless mini snow blower designed to clear powdery snow from cars. The offer describes a palm-sized device with a rechargeable battery and focused airflow.",
+    points: [
+      "It is compact and cordless, and the offer describes it as palm-sized.",
+      "It has a rechargeable battery and focused airflow, and is described for clearing powdery snow from cars.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/BMXF5KS/",
+    rules: MEDIASCALERS_RULES,
+    geo: "US",
+    cta: "See the current Pocket Cyclone offer",
+  },
+  warmdrive: {
+    name: "WarmDrive car heater",
+    summary:
+      "A compact car heater described for windscreen defrosting, with rapid heating and adjustable airflow.",
+    points: [
+      "The offer describes a compact design for faster windscreen defrosting.",
+      "It is described with rapid heating and adjustable airflow.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/BMKNZFK/",
+    rules: MEDIASCALERS_RULES,
+    geo: "US",
+    cta: "See the current WarmDrive offer",
+  },
+  melaraair: {
+    name: "Melara Air pillow",
+    summary:
+      "An ergonomic pillow. The offer describes support designed around sleep comfort and neck position.",
+    points: [
+      "The offer describes it as an ergonomic pillow.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.pulsatiq.com/J2D6CNH/BHTJP82/",
+    rules: MEDIASCALERS_RULES,
+    cta: "See the current Melara Air offer",
+  },
+  seirun: {
+    name: "Seirun mold detector",
+    summary:
+      "A mold detector that monitors humidity and temperature in real time and is designed to alert users when conditions favor mold growth.",
+    points: [
+      "It monitors humidity and temperature in real time.",
+      "It is designed to alert users when conditions favor mold growth.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.flatmountains.com/J2D6CNH/BDXLKS7/",
+    rules: MEDIASCALERS_RULES,
+    cta: "See the current Seirun offer",
+  },
+  heaton: {
+    name: "HeatOn heated vest",
+    summary:
+      "A heated vest with heating panels, designed for cold conditions.",
+    points: [
+      "It is a heated vest with heating panels.",
+      "The offer describes it for cold conditions, for outdoor or home use.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.treejammer.com/J2D6CNH/B9K6HQX/",
+    rules: MEDIASCALERS_RULES,
+    cta: "See the current HeatOn offer",
+  },
+  snuggox: {
+    name: "Cloedar Snuggox winter hat",
+    summary:
+      "A winter hat with a dual-layer design and plush lining, described for cold weather and outdoor activities.",
+    points: [
+      "It has a dual-layer design and plush lining.",
+      "The offer describes a secure fit for cold-weather outdoor activities.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.treejammer.com/J2D6CNH/B9GDQ9P/",
+    rules: MEDIASCALERS_RULES,
+    cta: "See the current Cloedar Snuggox offer",
+  },
+  sarttox: {
+    name: "Sarttox steel frying pan",
+    summary:
+      "A multi-layer steel frying pan. The offer describes even heat distribution, compatibility with various cooktops, and ease of cleaning.",
+    points: [
+      "It is a multi-layer steel frying pan.",
+      "The offer describes even heat distribution, compatibility with various cooktops, and ease of cleaning.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.treejammer.com/J2D6CNH/B9F1TK4/",
+    rules: MEDIASCALERS_RULES,
+    cta: "See the current Sarttox offer",
+  },
+  ventoofit: {
+    name: "Ventoofit bathroom safety product",
+    summary:
+      "A bathroom safety product. The offer describes it as a practical, easy-to-install home safety item for bathrooms.",
+    points: [
+      "The offer positions it as a practical bathroom safety product.",
+      "It is described as easy to install.",
+      "See the current offer and directions on the seller’s page.",
+    ],
+    href: "https://www.treejammer.com/J2D6CNH/B9CLZSH/",
+    rules: MEDIASCALERS_RULES,
+    cta: "See the current Ventoofit offer",
+  },
 };
 
 export default products;
