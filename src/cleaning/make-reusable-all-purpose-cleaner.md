@@ -169,7 +169,7 @@ link.parentNode.replaceChild(iframe, link);
 {% affiliateBanner "ionclear", "intro" %}
 
 ## Why make your own cleaner
-Homemade cleaners reduce packaging waste, lower cost, and let you avoid synthetic fragrances that can irritate skin. By controlling ingredients you skip phosphates, ammonia, and petroleum-based solvents common in commercial sprays. The result is a greener, simpler routine that still handles grease, grime, and everyday spills. If you wonder whether cleaning tablets can replace spray bottles, see the comparison in [Do Cleaning Tablets Replace a Closet of Sprays](/cleaning/do-cleaning-tablets-replace-spray-bottles/).
+Homemade cleaners reduce packaging waste, lower cost, and let you avoid synthetic fragrances that can irritate skin. By controlling ingredients you skip phosphates, ammonia, and petroleum-based solvents common in commercial sprays. The result is a greener, simpler routine that still handles grease, grime, and everyday spills. If you wonder [whether cleaning tablets can replace](/cleaning/do-cleaning-tablets-work/) spray bottles, see the comparison in [Do Cleaning Tablets Replace a Closet of Sprays](/cleaning/do-cleaning-tablets-replace-spray-bottles/).
 
 ## Ingredients and safety
 You need only three pantry items: tap water, table salt, and a mild acid such as white vinegar or lemon juice. Vinegar’s acidity helps cut grease and mineral film. Salt is a common kitchen addition in extension-style surface recipes; it does not turn this mix into a registered disinfectant. Use food-grade salt, wear gloves if you have sensitive skin, and keep the bottle out of children’s reach. Label the bottle clearly so no one mistakes it for a drink.

@@ -828,6 +828,15 @@
       "sourceUrl": "https://pixabay.com/photos/real-estate-sofa-living-room-table-9053405/",
       "sourceId": "9053405",
       "role": "hero"
+    },
+    {
+      "slug": "do-cleaning-tablets-work",
+      "file": "src/assets/images/guide-do-cleaning-tablets-work-1600.webp",
+      "sha256": "6912d0ae330d4b1133faf84988162299150512999b407119c3131a7de9390799",
+      "dhash": "8ca66666c6d79392",
+      "sourceUrl": "https://pixabay.com/photos/girl-goggles-mop-cleaning-clean-1531575/",
+      "sourceId": "1531575",
+      "role": "hero"
     }
   ]
 }
