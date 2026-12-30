@@ -583,6 +583,7 @@
       "sha256": "e50678e5d547566fe8c7c4c70be9d31f1eb8f2ffa4691471ea6c88818c3b6ccc",
       "dhash": "19e979797d7d7dbd",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electric_Ceramic_Space_Heater_(32569563908).jpg",
+      "sourceId": "",
       "role": "hero"
     },
     {
@@ -673,6 +674,15 @@
       "dhash": "dcf8ecc4d3d5e0f0",
       "sourceUrl": "https://pixabay.com/photos/desk-office-space-workspace-tidy-2325627/",
       "sourceId": "2325627",
+      "role": "hero"
+    },
+    {
+      "slug": "is-portable-heater-for-bedroom-worth-it",
+      "file": "src/assets/images/guide-is-portable-heater-for-bedroom-worth-it-1600.webp",
+      "sha256": "61f1a59f947476deadb4af0762dde2a9d39983f35a9e15a6a925c5fdb79c3030",
+      "dhash": "b96864636dc9864f",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008-11-28_calico_kitten_observing_an_electrical_space_heater.jpg",
+      "sourceId": "",
       "role": "hero"
     },
     {
@@ -811,11 +821,12 @@
       "role": "hero"
     },
     {
-      "slug": "is-portable-heater-for-bedroom-worth-it",
-      "file": "src/assets/images/guide-is-portable-heater-for-bedroom-worth-it-1600.webp",
-      "sha256": "61f1a59f947476deadb4af0762dde2a9d39983f35a9e15a6a925c5fdb79c3030",
-      "dhash": "b96864636dc9864f",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008-11-28_calico_kitten_observing_an_electrical_space_heater.jpg",
+      "slug": "ptc-ceramic-wall-heater",
+      "file": "src/assets/images/guide-ptc-ceramic-wall-heater-1600.webp",
+      "sha256": "6cd25510e5d1aa1eb8416fcfdeca446cb41985115b008ed1765cc1ba386f15fa",
+      "dhash": "dcc84c4c36ce0626",
+      "sourceUrl": "https://pixabay.com/photos/real-estate-sofa-living-room-table-9053405/",
+      "sourceId": "9053405",
       "role": "hero"
     }
   ]

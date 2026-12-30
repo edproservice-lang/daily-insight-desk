@@ -241,7 +241,7 @@ If you want more insights into zoning and temperature controls for small spaces,
 
 ## Where Heatoor portable heater fits
 
-When you need quick, reliable warmth without remodeling projects or complex tools, the Heatoor portable heater offers an ideal solution. This unit is built around an efficient PTC ceramic heating system paired with full 360-degree heat circulation, ensuring that soothing, steady warmth fills the entire room quickly.
+When you need quick, reliable warmth without remodeling projects or complex tools, the Heatoor portable heater offers an ideal solution. This unit is built around an efficient PTC ceramic heating system paired with full 360-degree heat circulation, ensuring that soothing, steady warmth fills the entire room quickly. For more details, see our guide “[What Is a PTC Ceramic Wall Heater Designed to Do?](/outdoor/ptc-ceramic-wall-heater/)”.
 
 Installation is remarkably simple: it is a no-tools, no-vents, and no-wiring setup. You simply plug the unit into a standard wall outlet, and if you want to clear your floor space, use the included wall-mount kit right out of the box. The packaging comes fully equipped with the main unit, a responsive remote control, the wall-mount hardware, and a straightforward user guide.
 

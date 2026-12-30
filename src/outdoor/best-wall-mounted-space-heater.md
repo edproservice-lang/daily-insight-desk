@@ -174,7 +174,7 @@ Choosing the best wall mounted space heater requires matching the heater’s mec
 </figure>
 ### Heating element technology
 
-Ceramic positive temperature coefficient (PTC) elements are among the most reliable options for supplemental heat. When power flows through PTC ceramic stones, they warm rapidly and naturally self-regulate to prevent overheating. Pairing ceramic components with active circulation ensures that warmth moves evenly across your living area rather than pooling at ceiling level.
+[Ceramic positive temperature coefficient](/outdoor/ptc-ceramic-wall-heater/) (PTC) elements are among the most reliable options for supplemental heat. When power flows through PTC ceramic stones, they warm rapidly and naturally self-regulate to prevent overheating. Pairing ceramic components with active circulation ensures that warmth moves evenly across your living area rather than pooling at ceiling level.
 
 ### Mounting flexibility and installation requirements
 
