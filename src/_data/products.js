@@ -427,6 +427,20 @@ const products = {
     height: 800,
     caption: "Seller photo. Package details can change.",
   },
+  frostcrush: {
+    name: "FrostCrush window defroster",
+    summary:
+      "A cordless, USB-rechargeable window defroster with a motorized 1,600 RPM plastic disc designed to break ice on vehicle windows.",
+    points: [
+      "It is cordless, so you can clear ice from vehicle windows without a power cord.",
+      "It recharges via USB, and its motorized 1,600 RPM plastic disc is designed to break up ice on vehicle windows.",
+      "See the current offer, what’s in the box, and directions on the seller’s page.",
+    ],
+    href: "https://www.tricklyn.com/J2D6CNH/BHN169L/",
+    rules: MEDIASCALERS_RULES,
+    geo: "US",
+    cta: "See the current FrostCrush offer",
+  },
 };
 
 export default products;
