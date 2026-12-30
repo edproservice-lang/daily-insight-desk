@@ -837,6 +837,15 @@
       "sourceUrl": "https://pixabay.com/photos/girl-goggles-mop-cleaning-clean-1531575/",
       "sourceId": "1531575",
       "role": "hero"
+    },
+    {
+      "slug": "best-portable-heater-for-bedroom",
+      "file": "src/assets/images/guide-best-portable-heater-for-bedroom-1600.webp",
+      "sha256": "6e265d2a410b5c84e6ad15086ba018fded2a5751113225b0e96d3bf52e105e19",
+      "dhash": "e8e888cececee4e4",
+      "sourceUrl": "https://pixabay.com/photos/window-pillows-candles-lights-cozy-8431865/",
+      "sourceId": "8431865",
+      "role": "hero"
     }
   ]
 }

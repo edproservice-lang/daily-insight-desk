@@ -190,7 +190,7 @@ Positioning a heater directly underneath a leaky window or directly beside an ex
 
 ## How to position a ceramic heater for bedroom comfort
 
-Correct heater placement ensures both consistent temperature and safe operation. Following established home heating standards protects your living space while maximizing heat distribution.
+Correct heater placement ensures both consistent temperature and safe operation. Following established home heating standards protects your living space while maximizing heat distribution. For more details, see our guide “[What Is the Best Portable Heater for a Bedroom Comfort?](/outdoor/best-portable-heater-for-bedroom/)”.
 
 <figure class="frame mid-figure">
 <a class="product-photo-link affiliate-link" data-product="Warmmio portable heater" href="https://www.pixlbonk.com/J2D6CNH/B5471J9/" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-mid-800.webp" srcset="/assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-mid-800.webp 800w, /assets/images/guide-is-a-small-ceramic-heater-enough-for-a-bedroom-mid-1600.webp 1600w" sizes="(min-width: 1040px) 40rem, calc(100vw - 2.5rem)" alt="Neatly arranged bedroom floor demonstrating how a small ceramic heater is enough for a bedroom when given proper clearance" width="1600" height="900" loading="lazy" decoding="async"></a>
