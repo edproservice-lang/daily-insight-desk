@@ -126,6 +126,31 @@ autowriter:
 
 A space heater with timer and remote lets you set custom warming schedules and control temperature settings from across the room without leaving your bed or desk. Modern ceramic units warm personal spaces up to 12 square meters efficiently while incorporating shut-off timers, tip-over kill switches, and overheat protection for convenient everyday operation.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=QzohU1MGKxI" rel="nofollow noopener" data-yt="QzohU1MGKxI" aria-label="Play video: Space Heater with Timer and Remote Guide: Setup &amp; Features in 52 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-space-heater-with-timer-and-remote-800.webp" alt="A modern plug-in space heater with timer and remote sitting in a warm, cozy room." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Space Heater with Timer and Remote Guide: Setup &amp; Features (52 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1&playsinline=1";
+iframe.title = "Space Heater with Timer and Remote Guide: Setup &amp; Features";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Option | Heating Mechanism | Primary Controls |
 | --- | --- | --- |
 | Plug-In Ceramic Space Heater | Ceramic plates with internal fan | Remote control, digital touch screen, timer |

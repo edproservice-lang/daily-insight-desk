@@ -128,6 +128,31 @@ autowriter:
 
 A plug in heater for bathroom spaces can quickly take the chill off tile and mirrors, provided it plugs directly into a GFCI-protected outlet well away from standing water. Compact ceramic units work best for supplemental heat before showers, as long as they never sit on wet counters or run unattended.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=g8GtCc-z9aY" rel="nofollow noopener" data-yt="g8GtCc-z9aY" aria-label="Play video: Plug In Heater for Bathroom: How to Use One Safely in 49 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-plug-in-heater-for-bathroom-800.webp" alt="A bright, clean modern bathroom with tile floor and a vanity counter." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Plug In Heater for Bathroom: How to Use One Safely (49 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1&playsinline=1";
+iframe.title = "Plug In Heater for Bathroom: How to Use One Safely";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Bathroom layout | Heating fit | Best approach | Good to know |
 |---|---|---|---|
 | Half bath or powder room | Excellent | Compact ceramic wall unit | Fast heat rise without occupying floor area |
