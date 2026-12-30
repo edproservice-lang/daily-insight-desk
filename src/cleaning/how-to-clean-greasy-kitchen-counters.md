@@ -124,7 +124,7 @@ autowriter:
 
 ## The short answer
 
-To clean greasy kitchen counters without a cabinet full of sprays, apply a grease-cutting surfactant solution made from warm water, mild dish soap, or a dedicated degreasing cleaning tablet. Wipe the surface using a soft microfiber cloth, allow the soap to break down oils for two minutes, and rinse thoroughly with a clean, damp towel before drying.
+To clean greasy kitchen counters without a cabinet full of sprays, apply a grease-cutting surfactant solution made from warm water, mild dish soap, or a [dedicated degreasing cleaning tablet](/cleaning/do-cleaning-tablets-work/). Wipe the surface using a soft microfiber cloth, allow the soap to break down oils for two minutes, and rinse thoroughly with a clean, damp towel before drying.
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">

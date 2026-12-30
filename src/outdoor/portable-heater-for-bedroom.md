@@ -124,7 +124,7 @@ autowriter:
 
 ## The short answer
 
-A portable heater for bedroom use makes sense when one room runs colder and you want to warm it without turning up the whole house. Pick a compact ceramic model with a thermostat, timer, and automatic shut-off, plug it straight into a wall outlet, keep three feet clear, and switch it off before you sleep. For another perspective, read our guide “[Best Portable Evaporative Cooler for Bedroom: Dry-Air Picks That Make Sense](/outdoor/best-portable-evaporative-cooler-for-bedroom/)”.
+A [portable heater for bedroom](/outdoor/best-portable-heater-for-bedroom/) use makes sense when one room runs colder and you want to warm it without turning up the whole house. Pick a compact ceramic model with a thermostat, timer, and automatic shut-off, plug it straight into a wall outlet, keep three feet clear, and switch it off before you sleep. For another perspective, read our guide “[Best Portable Evaporative Cooler for Bedroom: Dry-Air Picks That Make Sense](/outdoor/best-portable-evaporative-cooler-for-bedroom/)”.
 
 
 <figure class="frame mid-figure">
