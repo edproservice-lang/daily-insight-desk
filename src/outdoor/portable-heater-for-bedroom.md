@@ -157,7 +157,7 @@ link.parentNode.replaceChild(iframe, link);
 | Oil-Filled Radiator | Warms internal fluid for steady, silent radiant heat | Medium to large bedrooms overnight | Takes longer to reach full heating temperature |
 | Fan-Forced Convection | Passes air over heating coils to circulate warm air | Quick heating across open room layouts | Fan noise and air movement are noticeable |
 
-Selecting the right supplemental heat source depends on room dimensions, floor layout, and how quickly you want warmth. To explore a compact plug-in option designed for small personal zones, explore the Warmmio portable heater specifications and offer details to see how it fits your bedroom setup.
+Selecting the right supplemental heat source depends on room dimensions, floor layout, and how quickly you want warmth. To explore a compact plug-in option designed for small personal zones, explore the Warmmio portable heater specifications and offer details to see how it fits your bedroom setup. For another perspective, read our guide “[How to Choose a Portable Heater for a Bedroom: A Practical Guide](/outdoor/how-to-choose-a-portable-heater-for-a-bedroom/)”.
 
 {% affiliateBanner "warmmio", "intro" %}
 

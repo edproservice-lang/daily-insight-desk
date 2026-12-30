@@ -251,7 +251,7 @@ Keep your wireless remote within arm's reach on your nightstand. If you wake up 
 
 ## Bottom line
 
-Finding the right bedroom heater comes down to choosing efficient ceramic heating, reliable automatic shut-off safety features, and a clear adjustable thermostat. Positioning the unit on a dedicated wall outlet with generous clearance delivers quiet, reliable comfort throughout the night. Select a unit that fits your room dimensions, use built-in timers to manage heating cycles, and enjoy dependable warmth where you need it most.
+Finding the right bedroom heater comes down to choosing efficient ceramic heating, reliable automatic shut-off safety features, and a clear adjustable thermostat. Positioning the unit on a dedicated wall outlet with generous clearance delivers quiet, reliable comfort throughout the night. Select a unit that fits your room dimensions, use built-in timers to manage heating cycles, and enjoy dependable warmth where you need it most. For more details, see our guide “[How to Choose a Portable Heater for a Bedroom: A Practical Guide](/outdoor/how-to-choose-a-portable-heater-for-a-bedroom/)”.
 
 ## Sources
 
