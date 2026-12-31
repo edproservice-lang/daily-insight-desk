@@ -130,6 +130,31 @@ autowriter:
 
 To maximize effectiveness, determine where to place mouse repellent pouches by targeting wall perimeters, entry gaps, and enclosed spaces such as attics, basements, garages, RVs, and vehicle engine bays. Position individual pouches at regular intervals where subtle air currents spread the essential oils, building a concentrated scent barrier that discourages rodents from nesting.
 
+
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=nBLGp4uMkkE" rel="nofollow noopener" data-yt="nBLGp4uMkkE" aria-label="Play video: Where to Place Mouse Repellent Pouches: Complete Placement Guide in 55 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-where-to-place-mouse-repellent-pouches-800.webp" alt="A mouse repellent pouch placed strategically inside a clean home storage cabinet." width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Where to Place Mouse Repellent Pouches: Complete Placement Guide (55 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1&playsinline=1";
+iframe.title = "Where to Place Mouse Repellent Pouches: Complete Placement Guide";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 | Location / Zone | Placement Target | Ideal Spacing | Key Advantage |
 | --- | --- | --- | --- |
 | **Garage & Workshop** | Baseboards, roll-up door corners, trash areas | Regular intervals along walls and door tracks | Blocks ground-level entry and protects stored equipment |
