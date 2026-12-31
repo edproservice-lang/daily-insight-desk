@@ -74,6 +74,15 @@
       "role": "hero"
     },
     {
+      "slug": "do-cleaning-tablets-work",
+      "file": "src/assets/images/guide-do-cleaning-tablets-work-1600.webp",
+      "sha256": "6912d0ae330d4b1133faf84988162299150512999b407119c3131a7de9390799",
+      "dhash": "8ca66666c6d79392",
+      "sourceUrl": "https://pixabay.com/photos/girl-goggles-mop-cleaning-clean-1531575/",
+      "sourceId": "1531575",
+      "role": "hero"
+    },
+    {
       "slug": "do-foaming-toilet-bowl-cleaners-work",
       "file": "src/assets/images/guide-do-foaming-toilet-bowl-cleaners-work-1600.webp",
       "sha256": "8c4c70a67db0cb3bf1cfbbff00fcac05d00a8c3d90809099478de86918f4ff7e",
@@ -452,6 +461,15 @@
       "role": "hero"
     },
     {
+      "slug": "best-portable-heater-for-bedroom",
+      "file": "src/assets/images/guide-best-portable-heater-for-bedroom-1600.webp",
+      "sha256": "6e265d2a410b5c84e6ad15086ba018fded2a5751113225b0e96d3bf52e105e19",
+      "dhash": "e8e888cececee4e4",
+      "sourceUrl": "https://pixabay.com/photos/window-pillows-candles-lights-cozy-8431865/",
+      "sourceId": "8431865",
+      "role": "hero"
+    },
+    {
       "slug": "best-small-portable-heater",
       "file": "src/assets/images/guide-best-small-portable-heater-1600.webp",
       "sha256": "25b04574f4b72c1fd44f5429c13bfdb421d8a051834ab279110cfd7e6d6faf38",
@@ -767,6 +785,15 @@
       "role": "hero"
     },
     {
+      "slug": "ptc-ceramic-wall-heater",
+      "file": "src/assets/images/guide-ptc-ceramic-wall-heater-1600.webp",
+      "sha256": "6cd25510e5d1aa1eb8416fcfdeca446cb41985115b008ed1765cc1ba386f15fa",
+      "dhash": "dcc84c4c36ce0626",
+      "sourceUrl": "https://pixabay.com/photos/real-estate-sofa-living-room-table-9053405/",
+      "sourceId": "9053405",
+      "role": "hero"
+    },
+    {
       "slug": "remove-moss-from-patio-without-pressure-washer",
       "file": "src/assets/images/guide-remove-moss-from-patio-without-pressure-washer-1600.webp",
       "sha256": "a66ee43ed1c4c2cc95b4fa429f3e2accfe6c4226666d5b2cb633f87a0d34448f",
@@ -821,30 +848,12 @@
       "role": "hero"
     },
     {
-      "slug": "ptc-ceramic-wall-heater",
-      "file": "src/assets/images/guide-ptc-ceramic-wall-heater-1600.webp",
-      "sha256": "6cd25510e5d1aa1eb8416fcfdeca446cb41985115b008ed1765cc1ba386f15fa",
-      "dhash": "dcc84c4c36ce0626",
-      "sourceUrl": "https://pixabay.com/photos/real-estate-sofa-living-room-table-9053405/",
-      "sourceId": "9053405",
-      "role": "hero"
-    },
-    {
-      "slug": "do-cleaning-tablets-work",
-      "file": "src/assets/images/guide-do-cleaning-tablets-work-1600.webp",
-      "sha256": "6912d0ae330d4b1133faf84988162299150512999b407119c3131a7de9390799",
-      "dhash": "8ca66666c6d79392",
-      "sourceUrl": "https://pixabay.com/photos/girl-goggles-mop-cleaning-clean-1531575/",
-      "sourceId": "1531575",
-      "role": "hero"
-    },
-    {
-      "slug": "best-portable-heater-for-bedroom",
-      "file": "src/assets/images/guide-best-portable-heater-for-bedroom-1600.webp",
-      "sha256": "6e265d2a410b5c84e6ad15086ba018fded2a5751113225b0e96d3bf52e105e19",
-      "dhash": "e8e888cececee4e4",
-      "sourceUrl": "https://pixabay.com/photos/window-pillows-candles-lights-cozy-8431865/",
-      "sourceId": "8431865",
+      "slug": "how-does-a-ceramic-space-heater-warm-a-room",
+      "file": "src/assets/images/guide-how-does-a-ceramic-space-heater-warm-a-room-1600.webp",
+      "sha256": "8789307f3b1850d0167355f5b09fe5ece358aeef9332c08a6b01ced5988bc67a",
+      "dhash": "e16171716129b3d2",
+      "sourceUrl": "https://pixabay.com/photos/home-house-interior-design-living-2609600/",
+      "sourceId": "2609600",
       "role": "hero"
     }
   ]

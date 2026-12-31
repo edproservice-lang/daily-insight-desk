@@ -209,7 +209,7 @@ Set the unit on a flat, level surface where the front grates point across open f
 
 ## Energy consumption and nighttime running habits
 
-A common question regarding bedroom heating is whether small ceramic units run up electric bills. According to energy efficiency guidance from the U.S. Department of Energy, using supplemental space heaters to warm occupied rooms while lowering the central thermostat saves noticeable energy over an entire winter season.
+A common question regarding bedroom heating is whether small ceramic units run up electric bills. According to energy efficiency guidance from the U.S. Department of Energy, using supplemental space heaters to warm occupied rooms while lowering the central thermostat saves noticeable energy over an entire winter season. For more details, see our guide “[How Does a Ceramic Space Heater Warm a Room?](/outdoor/how-does-a-ceramic-space-heater-warm-a-room/)”.
 
 To learn more about calculating power usage and managing monthly utility bills, consult our overview on [do ceramic heaters use a lot of electricity](/outdoor/do-ceramic-heaters-use-a-lot-of-electricity/). Using an adjustable thermostat prevents the unit from drawing power non-stop. Once the bedroom hits your selected comfort level, the internal thermostat pauses heat generation until the room cools, maintaining a steady temperature through the night.
 
