@@ -262,7 +262,7 @@ Run those six checks and the answer usually names itself. Most kitchens with a k
 
 The KatuSharp is a rolling sharpener built around the two ideas this guide keeps returning to: a magnetic angle base with 15° and 20° faces that holds the knife for you, and a two-sided diamond disc, 400 grit to restore and 1000 grit to refine. It works dry, with no water or oil, so a session is base, roller, and a flat stretch of counter, then everything goes back in the drawer. When the disc eventually wears, it can be replaced instead of replacing the tool.
 
-That spec sheet lines up with the mixed-drawer, keep-them-for-years case: both common angles covered, a real grit progression, and no soaking routine to maintain. The seller's page states the current price, shipping, and 30-day guarantee terms, so check those details there before you decide. [See the current KatuSharp offer](https://www.clickomundo.com/J2D6CNH/B7R6P93/){:rel="sponsored nofollow noopener" target="_blank"} and confirm the terms on the seller's page.
+That spec sheet lines up with the mixed-drawer, keep-them-for-years case: both common angles covered, a real grit progression, and no soaking routine to maintain. The seller's page states the current price, shipping, and 30-day guarantee terms, so check those details there before you decide. <a href="https://www.clickomundo.com/J2D6CNH/B7R6P93/" rel="sponsored nofollow noopener" target="_blank">See the current KatuSharp offer</a> and confirm the terms on the seller's page.
 
 {% product "katusharp" %}
 

@@ -250,7 +250,7 @@ Anyone replacing a scarred board, or setting up a kitchen that cooks most nights
 
 The Katori titanium cutting board is a slim titanium board with a smooth, non-porous, low-absorption surface. Garlic and onion juices stay on the face and rinse off with hot, soapy water, and there is no oiling routine to keep up with. That makes it a natural fit for the dedicated raw-meat and strong-flavor slot in a two-board kitchen, while a wood board handles produce, bread, and your finest knives.
 
-Our catalog lists no price, rating, dimensions, or dishwasher claim for the Katori, so none is claimed here. [See the current Katori offer](https://www.clickomundo.com/J2D6CNH/546X6MD/){:rel="sponsored nofollow noopener" target="_blank"} for the size, what is included, and the care instructions before you decide.
+Our catalog lists no price, rating, dimensions, or dishwasher claim for the Katori, so none is claimed here. <a href="https://www.clickomundo.com/J2D6CNH/546X6MD/" rel="sponsored nofollow noopener" target="_blank">See the current Katori offer</a> for the size, what is included, and the care instructions before you decide.
 
 {% product "katori" %}
 

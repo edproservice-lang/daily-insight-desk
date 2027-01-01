@@ -255,7 +255,7 @@ Pass those checks and a robot will keep your biggest glass presentable. Mostly s
 
 The Qinux Windobotz is a window-cleaning robot with suction, water spray, wiping pads, and a remote, designed for repeated light cleaning on smooth indoor glass. Suction holds the unit on the pane, a dual water spray and the wiping pads clean the glass, and you control the run with the remote. That is the exact pattern this guide recommends for large indoor panes: grip, even dampness, and floor-level control.
 
-It is a convenient way to clean large, smooth indoor windows without dragging out a ladder for every light wipe, which is the job most homes actually skip. Our catalog lists no price, rating, tank size, or suction figure for the Windobotz, so none is claimed here. [See the current Windobotz offer](https://www.treejammer.com/J2D6CNH/B98T7C9/){:rel="sponsored nofollow noopener" target="_blank"} for the current price, what is in the box, and the return terms before you decide.
+It is a convenient way to clean large, smooth indoor windows without dragging out a ladder for every light wipe, which is the job most homes actually skip. Our catalog lists no price, rating, tank size, or suction figure for the Windobotz, so none is claimed here. <a href="https://www.treejammer.com/J2D6CNH/B98T7C9/" rel="sponsored nofollow noopener" target="_blank">See the current Windobotz offer</a> for the current price, what is in the box, and the return terms before you decide.
 
 {% product "windobotz" %}
 

@@ -244,7 +244,7 @@ Pass those checks and the purchase is low-risk: a simple unit doing a simple job
 
 The HomePro AirCooler matches the bedside brief in specific, checkable ways. It is a small portable evaporative cooler that blows a humidified breeze, with an adjustable fan switch and no installation, so there is no window bracket to fit and nothing to undo when you move. Its compact size suits a desk or a bedside table, which is exactly where a personal cooler does its best work: close to the sleeper, aimed across the pillow.
 
-A 30-day return is stated on the offer, which gives you time to run the only test that matters, a few warm nights in your own bedroom with your own humidity. Our catalog lists no airflow, coverage, tank, noise, or rating figures for it, so none are claimed here, and the price recorded in our catalog was a checkout listing from November 19, 2026, not a current price. [See the current HomePro AirCooler offer](https://www.tricklyn.com/J2D6CNH/T82ZTW/){:rel="sponsored nofollow noopener" target="_blank"} for the current price, box contents, and return terms, and check your bedroom humidity before you order.
+A 30-day return is stated on the offer, which gives you time to run the only test that matters, a few warm nights in your own bedroom with your own humidity. Our catalog lists no airflow, coverage, tank, noise, or rating figures for it, so none are claimed here, and the price recorded in our catalog was a checkout listing from November 19, 2026, not a current price. <a href="https://www.tricklyn.com/J2D6CNH/T82ZTW/" rel="sponsored nofollow noopener" target="_blank">See the current HomePro AirCooler offer</a> for the current price, box contents, and return terms, and check your bedroom humidity before you order.
 
 {% product "aircooler" %}
 

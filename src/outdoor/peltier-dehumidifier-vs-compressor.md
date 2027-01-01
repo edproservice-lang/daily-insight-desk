@@ -251,7 +251,7 @@ Pass those checks and the type chooses itself. Small and enclosed, go Peltier. R
 
 The Drydon mini dehumidifier sits squarely on the Peltier side. It is a compact thermoelectric unit with no compressor, listed for bathroom, bedroom, closet, kitchen, small basement, and RV use. The catalog lists a 1,000 ml removable tank, a 22.5 W draw, and extraction of up to 350 ml (12 oz) a day at 86°F and 80% relative humidity, inside the published mini range of roughly 8 to 24 ounces a day. It is listed at 36 dB, with one-button operation and auto shut-off.
 
-Listed details: DC 9V 2.5A power, a 145×217 mm body at 1,200 g, operating range of 59 to 104°F and above 45% relative humidity, and a box with the unit, removable tank, and power cord. A 30-day money-back guarantee is stated. Our catalog lists no price or rating, so none is claimed here. [See the current Drydon offer](https://www.tricklyn.com/J2D6CNH/9P9NQCR/){:rel="sponsored nofollow noopener" target="_blank"} for the current price and terms before you decide.
+Listed details: DC 9V 2.5A power, a 145×217 mm body at 1,200 g, operating range of 59 to 104°F and above 45% relative humidity, and a box with the unit, removable tank, and power cord. A 30-day money-back guarantee is stated. Our catalog lists no price or rating, so none is claimed here. <a href="https://www.tricklyn.com/J2D6CNH/9P9NQCR/" rel="sponsored nofollow noopener" target="_blank">See the current Drydon offer</a> for the current price and terms before you decide.
 
 {% product "drydon" %}
 
