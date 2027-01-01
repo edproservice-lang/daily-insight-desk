@@ -249,7 +249,7 @@ Home cooks who prep raw protein and strong-smelling produce, anyone tired of a b
 
 Katori fits the setup this guide describes: a titanium board with a smooth, non-porous surface that is easy to wash and needs no oiling. That is the profile you want for the raw and pungent side of prep, where the board's job is to take chicken juice, garlic, and onion, then come clean in seconds and smell like nothing.
 
-Pair it with your sturdy everyday knife, slice rather than hammer, hone weekly, and keep your finest thin-edged knife on wood. Our catalog lists no price, rating, or size for Katori, so none is claimed here. [See the current Katori offer](https://www.clickomundo.com/J2D6CNH/546X6MD/){:rel="sponsored nofollow noopener" target="_blank"} for the current price and details, and check the listing against the checklist above before you decide.
+Pair it with your sturdy everyday knife, slice rather than hammer, hone weekly, and keep your finest thin-edged knife on wood. Our catalog lists no price, rating, or size for Katori, so none is claimed here. <a href="https://www.clickomundo.com/J2D6CNH/546X6MD/" rel="sponsored nofollow noopener" target="_blank">See the current Katori offer</a> for the current price and details, and check the listing against the checklist above before you decide.
 
 {% product "katori" %}
 

@@ -254,7 +254,7 @@ Pass those checks and a cordless mini will earn its hook by the door. If your ma
 
 The SEES ProX is a cordless portable mini leaf blower with a brushless motor and a rechargeable battery, listed for snow, leaves, dust, and grass clippings. Its listed max air speed is 160 mph, which suits the porch, patio, deck, and driveway work described above. No CFM, runtime, price, or rating is stated in our catalog, so none is claimed here. For more details, see our guide “[Do Mini Leaf Blowers Work? Yes, on the Right Surface](/outdoor/do-mini-leaf-blowers-work/)”.
 
-Size is part of the appeal. At 10.83 inches high, 4.72 inches long, and 1.97 inches wide, and weighing 4.41 lb, it carries easily around the yard without a cord and stores in a small space. The box lists the blower, a charging cable, and a rechargeable battery, and a 30-day money-back guarantee is stated on the offer. For quick, frequent cleanups on hard surfaces, those specs line up with the job. [See the current SEES ProX offer](https://www.tricklyn.com/J2D6CNH/9SQWKW9/){:rel="sponsored nofollow noopener" target="_blank"} for the current details before you decide.
+Size is part of the appeal. At 10.83 inches high, 4.72 inches long, and 1.97 inches wide, and weighing 4.41 lb, it carries easily around the yard without a cord and stores in a small space. The box lists the blower, a charging cable, and a rechargeable battery, and a 30-day money-back guarantee is stated on the offer. For quick, frequent cleanups on hard surfaces, those specs line up with the job. <a href="https://www.tricklyn.com/J2D6CNH/9SQWKW9/" rel="sponsored nofollow noopener" target="_blank">See the current SEES ProX offer</a> for the current details before you decide.
 
 {% product "seesprox" %}
 

@@ -248,7 +248,7 @@ Home cooks whose knives have gone dull and who do not want to learn a whetstone.
 
 The Cloedar Holkeem is a manual rolling sharpener with a magnetic angle base and two diamond discs: 400 grit to restore a worn edge, and 10,000 grit to polish and refine it. There is no electricity, cord, or battery involved; the base holds the knife and you roll the disc along the edge, with no whetstone technique to learn. Our catalog lists it for everyday kitchen knives, with a 14-day money-back guarantee stated on the offer.
 
-That puts it squarely on the control side of this comparison: visible edge, gradual steel removal, quiet use, and a coarse-to-polish progression in one tool. Our catalog lists no price, rating, or stated angle for the Cloedar, so none is claimed here. [See the current Cloedar Holkeem offer](https://www.treejammer.com/J2D6CNH/B9B843W/){:rel="sponsored nofollow noopener" target="_blank"} for the angle details, what is included, and the guarantee terms before you decide.
+That puts it squarely on the control side of this comparison: visible edge, gradual steel removal, quiet use, and a coarse-to-polish progression in one tool. Our catalog lists no price, rating, or stated angle for the Cloedar, so none is claimed here. <a href="https://www.treejammer.com/J2D6CNH/B9B843W/" rel="sponsored nofollow noopener" target="_blank">See the current Cloedar Holkeem offer</a> for the angle details, what is included, and the guarantee terms before you decide.
 
 {% product "cloedar" %}
 

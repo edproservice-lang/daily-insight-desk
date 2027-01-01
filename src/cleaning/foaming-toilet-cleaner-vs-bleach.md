@@ -252,7 +252,7 @@ Hard-water households scrubbing a ring that keeps returning, anyone with crust u
 
 Fuugu fits the mineral side in checkable ways. Tear open a pre-dosed sachet, pour it into the bowl, and purple foam climbs the sides and under the rim. Wait about 20 minutes, then flush. The listing says it is made for hard-water rings, limescale and rust, with no chlorine bleach, ammonia or quats, at 1 sachet per toilet per week in a box of 2. It is also listed for bathtub ring, sink limescale and garbage disposal, not for natural stone, marble or unsealed surfaces, with a 60-day money-back guarantee cited in the offer.
 
-Our catalog lists no price, rating or disinfecting claim, so none is claimed here. [See the current Fuugu Power Foamer offer](https://www.flatmountains.com/J2D6CNH/9X464GS/){:rel="sponsored nofollow noopener" target="_blank"} for pricing, contents and guarantee terms, and check for an in-tank tablet before the first sachet.
+Our catalog lists no price, rating or disinfecting claim, so none is claimed here. <a href="https://www.flatmountains.com/J2D6CNH/9X464GS/" rel="sponsored nofollow noopener" target="_blank">See the current Fuugu Power Foamer offer</a> for pricing, contents and guarantee terms, and check for an in-tank tablet before the first sachet.
 
 {% product "fuugu" %}
 

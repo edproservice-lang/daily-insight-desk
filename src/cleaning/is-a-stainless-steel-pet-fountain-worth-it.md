@@ -277,7 +277,7 @@ Pass those checks and steel is a sensible upgrade. Fail the cleaning or filter c
 
 The FounTail pet fountain lines up with those checks in specific ways. It is wireless and rechargeable, so it can sit where your pet already drinks rather than at the nearest outlet. The bowl is 304 food-grade stainless steel and BPA-free, with a 4 L (135 oz) capacity above the common 80 to 110 ounce range, which suits multi-pet homes or anyone tired of refills. Filtration is triple-layer, and three flow modes let you test which movement your pet prefers.
 
-The seller states up to 30 days per charge, under 25 dB, and a water-level indicator, with filter life of about two weeks. It is described as tool-free and dishwasher safe, which speaks to the weekly wash. A 30-day money-back guarantee is stated. Our catalog lists no price or rating, so none is claimed here. [See the current FounTail offer](https://www.tricklyn.com/J2D6CNH/9GMLCQF/){:rel="sponsored nofollow noopener" target="_blank"} for the current price, box contents, replacement filters, and guarantee terms.
+The seller states up to 30 days per charge, under 25 dB, and a water-level indicator, with filter life of about two weeks. It is described as tool-free and dishwasher safe, which speaks to the weekly wash. A 30-day money-back guarantee is stated. Our catalog lists no price or rating, so none is claimed here. <a href="https://www.tricklyn.com/J2D6CNH/9GMLCQF/" rel="sponsored nofollow noopener" target="_blank">See the current FounTail offer</a> for the current price, box contents, replacement filters, and guarantee terms.
 
 {% product "fountail" %}
 

@@ -249,7 +249,7 @@ Run through those seven checks and you will know within one dinner whether the a
 
 The Matsato Osuren is a stainless-steel, santoku-style chef's knife built around exactly this idea: a precision index-finger hole in the blade, designed to give you a more secure, balanced grip as you cut. The handle is pakka and acacia wood, a hard wood with a dark grain, shaped for a comfortable hold. The blade is ice-hardened, and the product page describes cooling the steel below −100°C as part of that process.
 
-That maps onto the checklist: santoku-style profile for push cuts, hole anchoring your hand near the balance point, wood handle rewarding hand washing. A 60-day return policy is stated on the seller's page, so you can judge the grip over real meals. No price or rating is stated in our catalog, so none is claimed here. [See the current Matsato offer](https://www.flatmountains.com/J2D6CNH/9WT7NRR/){:rel="sponsored nofollow noopener" target="_blank"} for the current details, care terms, and return policy before you decide.
+That maps onto the checklist: santoku-style profile for push cuts, hole anchoring your hand near the balance point, wood handle rewarding hand washing. A 60-day return policy is stated on the seller's page, so you can judge the grip over real meals. No price or rating is stated in our catalog, so none is claimed here. <a href="https://www.flatmountains.com/J2D6CNH/9WT7NRR/" rel="sponsored nofollow noopener" target="_blank">See the current Matsato offer</a> for the current details, care terms, and return policy before you decide.
 
 {% product "matsato" %}
 
