@@ -160,7 +160,7 @@ Think of the mini as a powered broom for the jobs that show up every week. Leave
 
 Hard surfaces are where it feels effortless. On concrete, pavers, decking, and porch boards, dry leaves skitter ahead of the airstream and gather where you aim them, ideally onto a tarp, into a bed, or toward a corner you can scoop from. Work in one direction, keep the nozzle low and angled, and let the air do the herding. Short bursts near planters and door tracks lift out the grit a broom leaves behind.
 
-Light snow is the winter version of the same job. A dusting on steps, a walkway, or a car roof blows off before it compacts, which is why the SEES ProX listing includes light snow alongside leaves, dust, and grass clippings. Fresh, dry snow moves; wet, heavy snow belongs to a shovel.
+Light snow is the winter version of the same job. A dusting on steps, a walkway, or a car roof blows off before it compacts, which is why the SEES ProX listing includes light snow alongside leaves, dust, and grass clippings. Fresh, dry snow moves; wet, heavy snow belongs to a shovel. For another perspective, read our guide “[How to Remove Ice from Car Windows Quickly and Safely](/outdoor/remove-ice-car-windows/)”.
 
 The pattern to notice: frequent, small, and mostly dry. If your cleanup list sounds like that, a mini will get used constantly, which is exactly what makes it worth owning. Once the loose debris is gone, a wash finishes the surface, as in our guide to [cleaning patio pavers with a garden hose](/cleaning/how-to-clean-patio-pavers-with-a-garden-hose/).
 

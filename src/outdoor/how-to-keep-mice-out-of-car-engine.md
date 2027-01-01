@@ -167,7 +167,7 @@ Car engine bays offer everything a rodent seeks: warmth, shelter, protection fro
 
 Modern vehicles present an additional lure due to wire insulation. Many automotive manufacturers use soy-based electrical wire casing. According to the Penn State Extension guide on vehicle rodent damage, mice and rats chew on these wires not only to gather soft material for nests but also because the plant-based materials appeal to their gnawing instincts. Rodents must constantly chew to wear down their fast-growing teeth.
 
-Furthermore, engine compartments contain numerous hidden voids. Leaves, acorns, fiber insulation, and road debris accumulate in air filter boxes and cowl panels. If a vehicle sits parked in one place for several days, mice quickly transform these quiet spaces into active nesting sites.
+Furthermore, engine compartments contain numerous hidden voids. Leaves, acorns, fiber insulation, and road debris accumulate in air filter boxes and cowl panels. If a vehicle sits parked in one place for several days, mice quickly transform these quiet spaces into active nesting sites. For more details, see our guide “[How to Remove Ice from Car Windows Quickly and Safely](/outdoor/remove-ice-car-windows/)”.
 
 If you park indoors, addressing your overall building perimeter is equally vital. Learn [how to keep mice out of your garage](/outdoor/keep-mice-out-of-garage/) to establish a strong outer defense before pests ever reach your tires.
 

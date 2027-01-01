@@ -130,7 +130,7 @@ link.parentNode.replaceChild(iframe, link);
 
 ## What a wall outlet space heater is designed to do
 
-The name is literal. A wall outlet space heater is an electric space heater that draws its power from a standard wall receptacle in the room you want to warm. Some compact models, including the Warmmio unit in this guide, plug into the outlet itself. Others sit on the floor or a table and still use a wall outlet at the end of their cord. In both cases the important connection is the same: the heater goes into the wall, not into a power strip and not into an extension cord.
+The name is literal. A wall outlet space heater is an electric space heater that draws its power from a standard wall receptacle in the room you want to warm. Some compact models, including the Warmmio unit in this guide, plug into the outlet itself. Others sit on the floor or a table and still use a wall outlet at the end of their cord. In both cases the important connection is the same: the heater goes into the wall, not into a power strip and not into an extension cord. For another perspective, read our guide “[Is a Wall Outlet Space Heater Worth It? What Reddit Gets Right](/outdoor/is-wall-outlet-space-heater-worth-it-reddit/)”.
 
 That form is designed for a small, enclosed room rather than a whole floor. You warm the home office, the guest room, or the sitting area you are actually using. For a broader look at controls, certification marks, and how to compare units, see the site’s guide to the [best plug in space heater](/outdoor/best-plug-in-space-heater/).
 

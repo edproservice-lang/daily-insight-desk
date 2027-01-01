@@ -128,7 +128,7 @@ autowriter:
 
 ## The short answer
 
-A wall outlet space heater is worth it if you need targeted warmth in an enclosed space up to 12 square meters without trailing cords across the floor. For personal heating near a desk or reading nook, a compact ceramic plug-in model provides fast warmth while keeping your floor clear.
+A wall outlet space heater is worth it if you need targeted warmth in an enclosed space up to 12 square meters without trailing cords across the floor. For personal heating near a desk or reading nook, a compact ceramic plug-in model provides fast warmth while keeping your floor clear. For more details, see our guide “[Is a Wall Outlet Space Heater Worth It? What Reddit Gets Right](/outdoor/is-wall-outlet-space-heater-worth-it-reddit/)”.
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
