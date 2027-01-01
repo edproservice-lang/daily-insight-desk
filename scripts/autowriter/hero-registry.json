@@ -846,6 +846,33 @@
       "sourceUrl": "https://pixabay.com/photos/window-pillows-candles-lights-cozy-8431865/",
       "sourceId": "8431865",
       "role": "hero"
+    },
+    {
+      "slug": "rolling-knife-sharpener-for-japanese-knives",
+      "file": "src/assets/images/guide-rolling-knife-sharpener-for-japanese-knives-1600.webp",
+      "sha256": "c0e0a40dd64cfb0f80b0707bf225742d9c1b456dce5cbf80dca77f2e7f425b66",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "foaming-toilet-cleaner-vs-bleach",
+      "file": "src/assets/images/guide-foaming-toilet-cleaner-vs-bleach-1600.webp",
+      "sha256": "23b13d29569b66809e8419ee7cd61a21717a972de9cd3b3c04829392ea6d67c2",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "mini-dehumidifier-for-closet",
+      "file": "src/assets/images/guide-mini-dehumidifier-for-closet-1600.webp",
+      "sha256": "35cac537bc502134647c2a0522df064317c7e4c2447d4af4c8ad9c13a47572db",
+      "dhash": "",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
     }
   ]
 }
