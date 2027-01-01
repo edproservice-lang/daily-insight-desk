@@ -146,6 +146,30 @@ Scrub the board with coarse salt and half a lemon, let it sit about 5 minutes, r
 
 {% affiliateBanner "katori", "intro" %}
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=8l5-mtxGiyg" rel="nofollow noopener" data-yt="8l5-mtxGiyg" aria-label="Play video: How to Get Onion Smell Out of a Cutting Board (Wood, Plastic and Bamboo) in 43 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-how-to-get-onion-smell-out-of-a-cutting-board-800.webp" alt="Halved yellow onion, sliced onion rings, a lemon half and coarse salt on a wooden cutting board" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: How to Get Onion Smell Out of a Cutting Board (Wood, Plastic and Bamboo) (43 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1&playsinline=1";
+iframe.title = "How to Get Onion Smell Out of a Cutting Board (Wood, Plastic and Bamboo)";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 ## Key facts to check first
 
 University of Maine Cooperative Extension notes that wood can absorb moisture, while nonporous surfaces are easier to clean. It recommends washing wood with warm water and dish soap, avoiding soaking, and drying immediately, and lists undiluted white vinegar (5%) and 3% hydrogen peroxide as food-safe household options.

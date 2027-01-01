@@ -140,6 +140,30 @@ Yes, within clear limits. UV-C light can inactivate microorganisms on surfaces i
 
 {% affiliateBanner "lidvio", "intro" %}
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=rZX7x8g9w9I" rel="nofollow noopener" data-yt="rZX7x8g9w9I" aria-label="Play video: Do UV Toilet Lights Work? What a Closed-Lid Cycle Can and Cannot Do in 44 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-do-uv-toilet-lights-work-800.webp" alt="A closed white toilet lid in a bright bathroom with a soft violet glow at the seam" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do UV Toilet Lights Work? What a Closed-Lid Cycle Can and Cannot Do (44 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1&playsinline=1";
+iframe.title = "Do UV Toilet Lights Work? What a Closed-Lid Cycle Can and Cannot Do";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 ## Key facts to compare first
 
 The question "do UV toilet lights work" turns on physics, not on how bright the glow looks. The U.S. Environmental Protection Agency (EPA) notes that it does not routinely review the safety or efficacy of UV light devices, and that effectiveness depends on duration of use, distance from the surface, wavelength, the organism targeted, bulb strength and age, and shadow areas. Keep those variables in mind and the marketing claims get much easier to judge.

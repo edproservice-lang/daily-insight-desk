@@ -142,6 +142,30 @@ Yes, thermoelectric dehumidifiers work for light dampness in small, enclosed, wa
 
 {% affiliateBanner "drydon", "intro" %}
 
+<figure class="frame mid-figure">
+<div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
+<a class="yt-play" href="https://www.youtube.com/watch?v=-46sxWbAmxY" rel="nofollow noopener" data-yt="-46sxWbAmxY" aria-label="Play video: Do Thermoelectric Dehumidifiers Work? What a Peltier Mini Can Really Dry in 44 seconds" style="display:block;width:100%;height:100%">
+<img src="/assets/images/guide-do-thermoelectric-dehumidifiers-work-800.webp" alt="A compact white mini dehumidifier with a translucent tank on a closet floor below shelves of folded sweaters" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">
+<span aria-hidden="true" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);color:#fff;font-size:24px;line-height:48px;text-align:center">&#9654;</span></span>
+</a>
+</div>
+<figcaption>Watch: Do Thermoelectric Dehumidifiers Work? What a Peltier Mini Can Really Dry (44 seconds). Narration and captions included.</figcaption>
+</figure>
+<script>
+document.querySelectorAll(".yt-play").forEach(function (link) {
+link.addEventListener("click", function (event) {
+event.preventDefault();
+var iframe = document.createElement("iframe");
+iframe.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?rel=0&autoplay=1&playsinline=1";
+iframe.title = "Do Thermoelectric Dehumidifiers Work? What a Peltier Mini Can Really Dry";
+iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+iframe.allowFullscreen = true;
+iframe.style.cssText = "width:100%;height:100%;border:0;display:block";
+link.parentNode.replaceChild(iframe, link);
+});
+});
+</script>
+
 ## Key facts checked Dec 16, 2026
 
 The honest answer is a question of scale. A Peltier mini is a real dehumidifier with a small cold surface, condensing real water at a fraction of a compressor appliance's rate, and that fraction decides where it belongs.
