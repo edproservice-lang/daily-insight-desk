@@ -891,6 +891,15 @@
       "sourceUrl": "https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/",
       "sourceId": "1872196",
       "role": "hero"
+    },
+    {
+      "slug": "remove-ice-car-windows",
+      "file": "src/assets/images/guide-remove-ice-car-windows-1600.webp",
+      "sha256": "1659dce9bd84507c26bdab75ecdb6afeeefac185c1d53612d7ad378ae1272211",
+      "dhash": "f0f0f0f0e4cd5ad8",
+      "sourceUrl": "https://pixabay.com/photos/winter-frozen-froze-front-window-791086/",
+      "sourceId": "791086",
+      "role": "hero"
     }
   ]
 }
