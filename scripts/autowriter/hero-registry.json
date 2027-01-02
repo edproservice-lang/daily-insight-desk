@@ -713,6 +713,15 @@
       "role": "hero"
     },
     {
+      "slug": "is-plug-in-heater-for-bathroom-worth-it",
+      "file": "src/assets/images/guide-is-plug-in-heater-for-bathroom-worth-it-1600.webp",
+      "sha256": "9c25e39c8fbb170c888e2f4c0d61b9881f1f2538abac90102f9a0d626087f6a3",
+      "dhash": "d1c1c1c1d5c589cd",
+      "sourceUrl": "https://pixabay.com/photos/bathroom-furniture-interior-design-6686057/",
+      "sourceId": "6686057",
+      "role": "hero"
+    },
+    {
       "slug": "is-portable-heater-for-bedroom-worth-it",
       "file": "src/assets/images/guide-is-portable-heater-for-bedroom-worth-it-1600.webp",
       "sha256": "61f1a59f947476deadb4af0762dde2a9d39983f35a9e15a6a925c5fdb79c3030",
@@ -875,12 +884,12 @@
       "role": "hero"
     },
     {
-      "slug": "is-plug-in-heater-for-bathroom-worth-it",
-      "file": "src/assets/images/guide-is-plug-in-heater-for-bathroom-worth-it-1600.webp",
-      "sha256": "9c25e39c8fbb170c888e2f4c0d61b9881f1f2538abac90102f9a0d626087f6a3",
-      "dhash": "d1c1c1c1d5c589cd",
-      "sourceUrl": "https://pixabay.com/photos/bathroom-furniture-interior-design-6686057/",
-      "sourceId": "6686057",
+      "slug": "best-space-heater-with-thermostat-and-remote",
+      "file": "src/assets/images/guide-best-space-heater-with-thermostat-and-remote-1600.webp",
+      "sha256": "f831f8a2fc85ece4296b8c1cf86bdc470268cc75b89069be7a279a1565621fee",
+      "dhash": "4f4f436363636323",
+      "sourceUrl": "https://pixabay.com/photos/apartment-carpet-chair-living-room-1835482/",
+      "sourceId": "1835482",
       "role": "hero"
     }
   ]

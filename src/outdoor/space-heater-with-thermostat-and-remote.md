@@ -124,7 +124,7 @@ autowriter:
 
 ## The short answer
 
-The best choice when shopping for a space heater with thermostat and remote is a compact ceramic model that plugs directly into a standard outlet. Units like the Warmmio portable heater give you instant zone warmth, precise cycle control, and handheld convenience without cluttering floor pathways or running noisy central heating systems.
+The best choice when shopping for a space heater with thermostat and remote is a compact ceramic model that plugs directly into a standard outlet. Units like the Warmmio portable heater give you instant zone warmth, precise cycle control, and handheld convenience without cluttering floor pathways or running noisy central heating systems. For more details, see our guide “[What Is the Best Space Heater with Thermostat and Remote?](/outdoor/best-space-heater-with-thermostat-and-remote/)”.
 
 
 <figure class="frame mid-figure">
