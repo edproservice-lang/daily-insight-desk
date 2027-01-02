@@ -891,6 +891,15 @@
       "sourceUrl": "https://pixabay.com/photos/apartment-carpet-chair-living-room-1835482/",
       "sourceId": "1835482",
       "role": "hero"
+    },
+    {
+      "slug": "how-does-a-heat-reflective-winter-blanket-trap-body-heat",
+      "file": "src/assets/images/guide-how-does-a-heat-reflective-winter-blanket-trap-body-heat-1600.webp",
+      "sha256": "82accaf178136caf3c4bb90abbbd6e5676b6e8ef0b2da9091c64377ae8e25573",
+      "dhash": "f654d8d8f03270d1",
+      "sourceUrl": "https://pixabay.com/photos/emergency-blanket-foil-silver-foil-3164031/",
+      "sourceId": "3164031",
+      "role": "hero"
     }
   ]
 }
