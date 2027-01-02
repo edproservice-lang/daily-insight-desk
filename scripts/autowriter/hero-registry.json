@@ -74,6 +74,15 @@
       "role": "hero"
     },
     {
+      "slug": "do-cleaning-tablets-work",
+      "file": "src/assets/images/guide-do-cleaning-tablets-work-1600.webp",
+      "sha256": "6912d0ae330d4b1133faf84988162299150512999b407119c3131a7de9390799",
+      "dhash": "8ca66666c6d79392",
+      "sourceUrl": "https://pixabay.com/photos/girl-goggles-mop-cleaning-clean-1531575/",
+      "sourceId": "1531575",
+      "role": "hero"
+    },
+    {
       "slug": "do-foaming-toilet-bowl-cleaners-work",
       "file": "src/assets/images/guide-do-foaming-toilet-bowl-cleaners-work-1600.webp",
       "sha256": "8c4c70a67db0cb3bf1cfbbff00fcac05d00a8c3d90809099478de86918f4ff7e",
@@ -87,6 +96,15 @@
       "file": "src/assets/images/guide-do-uv-toilet-lights-work-1600.webp",
       "sha256": "5e9ed0ea239252798d6fe19107ae79e81ebb3c2e3287f6b7efc3ccdc6a79da53",
       "dhash": "283c3a8a91c192c2",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "foaming-toilet-cleaner-vs-bleach",
+      "file": "src/assets/images/guide-foaming-toilet-cleaner-vs-bleach-1600.webp",
+      "sha256": "23b13d29569b66809e8419ee7cd61a21717a972de9cd3b3c04829392ea6d67c2",
+      "dhash": "2b398a0a9b98908c",
       "sourceUrl": "",
       "sourceId": "",
       "role": "hero"
@@ -335,6 +353,15 @@
       "role": "hero"
     },
     {
+      "slug": "rolling-knife-sharpener-for-japanese-knives",
+      "file": "src/assets/images/guide-rolling-knife-sharpener-for-japanese-knives-1600.webp",
+      "sha256": "c0e0a40dd64cfb0f80b0707bf225742d9c1b456dce5cbf80dca77f2e7f425b66",
+      "dhash": "0888889685436cb1",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "rolling-knife-sharpener-vs-electric",
       "file": "src/assets/images/guide-rolling-knife-sharpener-vs-electric-1600.webp",
       "sha256": "2dcb58f28961b817feb4bd6a9f25db69f65f8dff18f377d81c6c31463c2fc211",
@@ -449,6 +476,15 @@
       "dhash": "edcde98849ca18e4",
       "sourceUrl": "",
       "sourceId": "",
+      "role": "hero"
+    },
+    {
+      "slug": "best-portable-heater-for-bedroom",
+      "file": "src/assets/images/guide-best-portable-heater-for-bedroom-1600.webp",
+      "sha256": "6e265d2a410b5c84e6ad15086ba018fded2a5751113225b0e96d3bf52e105e19",
+      "dhash": "e8e888cececee4e4",
+      "sourceUrl": "https://pixabay.com/photos/window-pillows-candles-lights-cozy-8431865/",
+      "sourceId": "8431865",
       "role": "hero"
     },
     {
@@ -704,6 +740,15 @@
       "role": "hero"
     },
     {
+      "slug": "mini-dehumidifier-for-closet",
+      "file": "src/assets/images/guide-mini-dehumidifier-for-closet-1600.webp",
+      "sha256": "35cac537bc502134647c2a0522df064317c7e4c2447d4af4c8ad9c13a47572db",
+      "dhash": "269a9a9a9a1a1ab2",
+      "sourceUrl": "",
+      "sourceId": "",
+      "role": "hero"
+    },
+    {
       "slug": "mouse-repellent-pouches-for-attics",
       "file": "src/assets/images/guide-mouse-repellent-pouches-for-attics-1600.webp",
       "sha256": "06b16178314cd8c6afff4a23143010c4652a9502aa0f148ea36cbe72668bb309",
@@ -767,6 +812,15 @@
       "role": "hero"
     },
     {
+      "slug": "ptc-ceramic-wall-heater",
+      "file": "src/assets/images/guide-ptc-ceramic-wall-heater-1600.webp",
+      "sha256": "6cd25510e5d1aa1eb8416fcfdeca446cb41985115b008ed1765cc1ba386f15fa",
+      "dhash": "dcc84c4c36ce0626",
+      "sourceUrl": "https://pixabay.com/photos/real-estate-sofa-living-room-table-9053405/",
+      "sourceId": "9053405",
+      "role": "hero"
+    },
+    {
       "slug": "remove-moss-from-patio-without-pressure-washer",
       "file": "src/assets/images/guide-remove-moss-from-patio-without-pressure-washer-1600.webp",
       "sha256": "a66ee43ed1c4c2cc95b4fa429f3e2accfe6c4226666d5b2cb633f87a0d34448f",
@@ -821,57 +875,12 @@
       "role": "hero"
     },
     {
-      "slug": "ptc-ceramic-wall-heater",
-      "file": "src/assets/images/guide-ptc-ceramic-wall-heater-1600.webp",
-      "sha256": "6cd25510e5d1aa1eb8416fcfdeca446cb41985115b008ed1765cc1ba386f15fa",
-      "dhash": "dcc84c4c36ce0626",
-      "sourceUrl": "https://pixabay.com/photos/real-estate-sofa-living-room-table-9053405/",
-      "sourceId": "9053405",
-      "role": "hero"
-    },
-    {
-      "slug": "do-cleaning-tablets-work",
-      "file": "src/assets/images/guide-do-cleaning-tablets-work-1600.webp",
-      "sha256": "6912d0ae330d4b1133faf84988162299150512999b407119c3131a7de9390799",
-      "dhash": "8ca66666c6d79392",
-      "sourceUrl": "https://pixabay.com/photos/girl-goggles-mop-cleaning-clean-1531575/",
-      "sourceId": "1531575",
-      "role": "hero"
-    },
-    {
-      "slug": "best-portable-heater-for-bedroom",
-      "file": "src/assets/images/guide-best-portable-heater-for-bedroom-1600.webp",
-      "sha256": "6e265d2a410b5c84e6ad15086ba018fded2a5751113225b0e96d3bf52e105e19",
-      "dhash": "e8e888cececee4e4",
-      "sourceUrl": "https://pixabay.com/photos/window-pillows-candles-lights-cozy-8431865/",
-      "sourceId": "8431865",
-      "role": "hero"
-    },
-    {
-      "slug": "rolling-knife-sharpener-for-japanese-knives",
-      "file": "src/assets/images/guide-rolling-knife-sharpener-for-japanese-knives-1600.webp",
-      "sha256": "c0e0a40dd64cfb0f80b0707bf225742d9c1b456dce5cbf80dca77f2e7f425b66",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "foaming-toilet-cleaner-vs-bleach",
-      "file": "src/assets/images/guide-foaming-toilet-cleaner-vs-bleach-1600.webp",
-      "sha256": "23b13d29569b66809e8419ee7cd61a21717a972de9cd3b3c04829392ea6d67c2",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
-      "role": "hero"
-    },
-    {
-      "slug": "mini-dehumidifier-for-closet",
-      "file": "src/assets/images/guide-mini-dehumidifier-for-closet-1600.webp",
-      "sha256": "35cac537bc502134647c2a0522df064317c7e4c2447d4af4c8ad9c13a47572db",
-      "dhash": "",
-      "sourceUrl": "",
-      "sourceId": "",
+      "slug": "is-plug-in-heater-for-bathroom-worth-it",
+      "file": "src/assets/images/guide-is-plug-in-heater-for-bathroom-worth-it-1600.webp",
+      "sha256": "9c25e39c8fbb170c888e2f4c0d61b9881f1f2538abac90102f9a0d626087f6a3",
+      "dhash": "d1c1c1c1d5c589cd",
+      "sourceUrl": "https://pixabay.com/photos/bathroom-furniture-interior-design-6686057/",
+      "sourceId": "6686057",
       "role": "hero"
     }
   ]

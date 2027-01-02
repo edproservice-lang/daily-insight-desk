@@ -126,7 +126,7 @@ autowriter:
 
 ## The short answer
 
-A plug in heater for bathroom spaces can quickly take the chill off tile and mirrors, provided it plugs directly into a GFCI-protected outlet well away from standing water. Compact ceramic units work best for supplemental heat before showers, as long as they never sit on wet counters or run unattended.
+A plug in heater for bathroom spaces can quickly take the chill off tile and mirrors, provided it plugs directly into a GFCI-protected outlet well away from standing water. Compact ceramic units work best for supplemental heat before showers, as long as they never sit on wet counters or run unattended. For more details, see our guide “[Is a Plug-In Heater for a Bathroom Worth It? Buyer Guide](/outdoor/is-plug-in-heater-for-bathroom-worth-it/)”.
 
 
 <figure class="frame mid-figure">
