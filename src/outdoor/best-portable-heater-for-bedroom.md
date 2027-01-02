@@ -189,7 +189,7 @@ Furthermore, modern bedroom heaters should include internal thermal cutoffs. If 
 
 Placement determines how effectively a portable heater warms your space. Placing a unit in a tight corner or directly behind an open bedroom door traps heat against the wall, causing the thermostat to shut down prematurely while the bed remains cold.
 
-For balanced warmth, position the heater along an interior wall facing the main living zone of the bedroom. Keep the front grates aimed toward the center of the room, well clear of hanging blankets, nightstands, and clothing piles. If your bedroom experiences cold drafts from an older window frame, positioning the heater a few feet away from the window—blowing inward—creates a thermal curtain that blocks incoming chill.
+For balanced warmth, position the heater along an interior wall facing the main living zone of the bedroom. Keep the front grates aimed toward the center of the room, well clear of hanging blankets, nightstands, and clothing piles. If your bedroom experiences cold drafts from an older window frame, positioning the heater a few feet away from the window—blowing inward—creates a thermal curtain that blocks incoming chill. For more details, see our guide “[How Does a Heat Reflective Winter Blanket Trap Body Heat?](/outdoor/how-does-a-heat-reflective-winter-blanket-trap-body-heat/)”.
 
 Elevating wall-mounted or direct-plug units slightly above floor level keeps dust and floor fibers from collecting in the intake grate. For homeowners managing tighter layouts, reviewing our tips on [how to choose a wall outlet space heater](/outdoor/how-to-choose-a-wall-outlet-space-heaters/) can help you select the ideal socket location for unobstructed air delivery.
 

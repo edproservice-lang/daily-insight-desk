@@ -100,7 +100,7 @@ autowriter:
 
 ## The short answer
 
-The best plug in space heater for a small room is a compact electric unit you plug straight into a wall outlet, with an adjustable thermostat and automatic shut-off. CPSC and the U.S. Fire Administration also say to keep three feet of clearance and to skip extension cords and power strips.
+The best [plug in space heater](/outdoor/is-plug-in-heater-for-bathroom-worth-it/) for a small room is a compact electric unit you plug straight into a wall outlet, with an adjustable thermostat and automatic shut-off. CPSC and the U.S. Fire Administration also say to keep three feet of clearance and to skip extension cords and power strips.
 
 <figure class="frame mid-figure">
 <div class="yt-facade" style="position:relative;aspect-ratio:16/9;background:#000">
